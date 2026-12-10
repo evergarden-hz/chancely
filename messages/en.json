@@ -176,6 +176,14 @@
     "how2": "Matches for your grade and interests",
     "how3": "Application tracker and portfolio"
   },
+  "stub": {
+    "days": "{days, plural, =0 {last day} one {day left} other {days left}}",
+    "closed": "closed",
+    "usually": "usually",
+    "rolling": "rolling",
+    "selection": "by selection",
+    "none": "no date"
+  },
   "catalog": {
     "title": "Opportunity catalog",
     "search": "Search by name or organiser",
@@ -195,13 +203,22 @@
     "deadline3": "Within 3 months",
     "sort": "Sort",
     "sortDeadline": "By deadline",
-    "sortMatch": "By match",
+    "sortMatch": "For me",
     "sortMatchLogin": "Log in and fill in your profile to sort by match",
     "apply": "Show",
     "reset": "Reset",
     "results": "{count, plural, one {# result} other {# results}}",
     "empty": "Nothing found. Try changing the filters.",
-    "online": "Online / several countries"
+    "online": "Online / several countries",
+    "lead": "Olympiads, contests, summer schools and scholarships. Every entry is checked against an official source.",
+    "found": "{count, plural, one {# opportunity} other {# opportunities}}",
+    "anyDeadline": "Any",
+    "clearAll": "Clear all",
+    "show": "{count, plural, =0 {Nothing found} one {Show #} other {Show #}}",
+    "prev": "Previous",
+    "next": "Next",
+    "removeFilter": "Remove filter",
+    "closeFilters": "Close"
   },
   "opp": {
     "official": "Official website",
@@ -339,6 +356,9 @@
     "tabCatalog": "Catalog",
     "tabSaved": "Applications",
     "tabPortfolio": "Portfolio",
+    "hello": "Hi, {name}",
+    "helloAnon": "Hi",
+    "headline": "Find your chance",
     "forYou": "For you",
     "byDeadline": "By deadline",
     "profileHint": "Fill in your profile in the bot to get personal picks: /settings",

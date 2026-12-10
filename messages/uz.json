@@ -176,6 +176,14 @@
     "how2": "Sinf va qiziqishlarga qarab tanlov",
     "how3": "Arizalar trekeri va portfolio"
   },
+  "stub": {
+    "days": "{days, plural, =0 {bugun oxirgi} other {kun qoldi}}",
+    "closed": "yopilgan",
+    "usually": "odatda",
+    "rolling": "doimiy qabul",
+    "selection": "saralash orqali",
+    "none": "sana yoʻq"
+  },
   "catalog": {
     "title": "Imkoniyatlar katalogi",
     "search": "Qidirish: nomi yoki tashkilotchi",
@@ -195,13 +203,22 @@
     "deadline3": "3 oy ichida",
     "sort": "Saralash",
     "sortDeadline": "Muddat boʻyicha",
-    "sortMatch": "Moslik boʻyicha",
+    "sortMatch": "Menga mos",
     "sortMatchLogin": "Moslik boʻyicha saralash uchun kiring va profilni toʻldiring",
     "apply": "Koʻrsatish",
     "reset": "Tozalash",
     "results": "{count, plural, one {# ta natija} other {# ta natija}}",
     "empty": "Hech narsa topilmadi. Filtrlarni oʻzgartirib koʻring.",
-    "online": "Onlayn / turli davlatlar"
+    "online": "Onlayn / turli davlatlar",
+    "lead": "Olimpiadalar, tanlovlar, yozgi maktablar va stipendiyalar. Har bir yozuv rasmiy manba bilan tekshirilgan.",
+    "found": "{count, plural, one {# ta imkoniyat} other {# ta imkoniyat}}",
+    "anyDeadline": "Istalgan",
+    "clearAll": "Hammasini tozalash",
+    "show": "{count, plural, =0 {Hech narsa topilmadi} other {# tasini koʻrsatish}}",
+    "prev": "Oldingi",
+    "next": "Keyingi",
+    "removeFilter": "Filtrni olib tashlash",
+    "closeFilters": "Yopish"
   },
   "opp": {
     "official": "Rasmiy sayt",
@@ -339,6 +356,9 @@
     "tabCatalog": "Katalog",
     "tabSaved": "Arizalarim",
     "tabPortfolio": "Portfolio",
+    "hello": "Salom, {name}",
+    "helloAnon": "Salom",
+    "headline": "Imkoniyatingni top",
     "forYou": "Siz uchun",
     "byDeadline": "Muddat boʻyicha",
     "profileHint": "Shaxsiy tanlov uchun botda profilni toʻldiring: /settings",

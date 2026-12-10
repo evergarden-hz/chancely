@@ -1,13 +1,27 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
+import {
+  ActiveChips,
+  CatalogNav,
+  FilterPanel,
+  FilterSheet,
+  Results,
+  SearchBox,
+  SortSwitch,
+  type ControlLabels,
+  type FilterGroup,
+  TypeSwitches,
+} from "@/components/catalog/CatalogControls";
+import { IconChevronRight } from "@/components/icons";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { Link } from "@/i18n/navigation";
 import { getCurrentUser } from "@/lib/auth/session";
+import { filtersToParams, GRADES, type CatalogFilters } from "@/lib/catalog-filters";
 import { OPPORTUNITY_FORMATS, OPPORTUNITY_TYPES, SUBJECTS } from "@/lib/constants";
 import { countryName } from "@/lib/format";
 import { pageLocale, type SearchParams } from "@/lib/locale";
 import { matchOpportunity, rankOpportunities } from "@/lib/matching";
-import { listPublic, parseFilters, publicCountries, type CatalogFilters } from "@/lib/opportunities";
+import { listPublic, parseFilters, publicCountries } from "@/lib/opportunities";
 import { matchProfileOf } from "@/lib/profile";
 import { alternates } from "@/lib/site";
 
@@ -19,12 +33,24 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return { title: t("title"), alternates: alternates(locale, "/catalog") };
 }
 
-function qs(f: CatalogFilters, page?: number): string {
-  const p = new URLSearchParams();
-  for (const [k, v] of Object.entries(f)) if (v !== undefined && v !== "") p.set(k, String(v));
-  if (page && page > 1) p.set("page", String(page));
+function href(f: CatalogFilters, page: number): string {
+  const p = filtersToParams(f);
+  if (page > 1) p.set("page", String(page));
   const s = p.toString();
-  return s ? `?${s}` : "";
+  return `/catalog${s ? `?${s}` : ""}`;
+}
+
+/** 1 … 4 5 6 … 12 */
+function pageWindow(page: number, pages: number): (number | "…")[] {
+  const keep = new Set([1, pages, page - 1, page, page + 1].filter((n) => n >= 1 && n <= pages));
+  const out: (number | "…")[] = [];
+  let prev = 0;
+  for (const n of [...keep].sort((a, b) => a - b)) {
+    if (n - prev > 1) out.push("…");
+    out.push(n);
+    prev = n;
+  }
+  return out;
 }
 
 export default async function Catalog({ params, searchParams }: { params: Promise<{ locale: string }>; searchParams: SearchParams }) {
@@ -45,81 +71,110 @@ export default async function Catalog({ params, searchParams }: { params: Promis
   const page = Math.min(pages, Math.max(1, Number(Array.isArray(sp.page) ? sp.page[0] : sp.page) || 1));
   const shown = items.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
 
-  const select = (name: keyof CatalogFilters, label: string, options: [string, string][]) => (
-    <label className="block">
-      <span className="label">{label}</span>
-      <select name={name} defaultValue={(f[name] as string | number | undefined)?.toString() ?? ""} className="input">
-        <option value="">{t("catalog.all")}</option>
-        {options.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
-      </select>
-    </label>
-  );
+  const byName = (a: [string, string], b: [string, string]) => a[1].localeCompare(b[1], locale);
+  const typeOptions = OPPORTUNITY_TYPES.map((v) => [v, t(`typePlural.${v}`)] as [string, string]);
+  const groups: FilterGroup[] = [
+    { key: "deadline", title: t("catalog.deadline"), options: [["month", t("catalog.deadlineMonth")], ["3months", t("catalog.deadline3")]] },
+    { key: "budget", title: t("catalog.budget"), options: [["free", t("catalog.budgetFree")], ["full", t("catalog.budgetFull")]] },
+    { key: "grade", title: t("catalog.grade"), options: GRADES.map((g) => [String(g), t("catalog.gradeN", { grade: g })]) },
+    { key: "subject", title: t("catalog.subject"), options: SUBJECTS.map((v) => [v, t(`subject.${v}`)] as [string, string]).sort(byName), fold: 10 },
+    { key: "format", title: t("catalog.format"), options: OPPORTUNITY_FORMATS.map((v) => [v, t(`format.${v}`)]) },
+    { key: "country", title: t("catalog.country"), options: countries.map((c) => [c, countryName(c, locale)] as [string, string]).sort(byName), fold: 10 },
+  ];
+  const labelOf: Record<string, string> = {};
+  for (const [v, l] of typeOptions) labelOf[`type:${v}`] = l;
+  for (const g of groups) for (const [v, l] of g.options) labelOf[`${g.key}:${v}`] = l;
 
-  const sortedCountries = countries
-    .map((c) => [c, countryName(c, locale)] as [string, string])
-    .sort((a, b) => a[1].localeCompare(b[1], locale));
+  const labels: ControlLabels = {
+    search: t("catalog.search"),
+    filters: t("catalog.filters"),
+    clearAll: t("catalog.clearAll"),
+    close: t("catalog.closeFilters"),
+    show: t("catalog.apply"),
+    remove: t("catalog.removeFilter"),
+    sortDeadline: t("catalog.sortDeadline"),
+    sortMatch: t("catalog.sortMatch"),
+    sortMatchHint: t("catalog.sortMatchLogin"),
+  };
 
   return (
-    <div className="container-page py-6 sm:py-8">
-      <h1 className="h1">{t("catalog.title")}</h1>
-
-      <form method="get" className="mt-4" role="search">
-        <div className="flex gap-2">
-          <label className="flex-1">
-            <span className="sr-only">{t("catalog.search")}</span>
-            <input type="search" name="q" defaultValue={f.q ?? ""} placeholder={t("catalog.search")} className="input min-h-11" maxLength={100} />
-          </label>
-          <button className="btn-primary min-h-11">{t("catalog.apply")}</button>
-        </div>
-        <details className="card mt-3 p-4" open={Object.keys(f).some((k) => k !== "q" && k !== "sort")}>
-          <summary className="cursor-pointer text-sm font-semibold">{t("catalog.filters")}</summary>
-          <div className="mt-4 grid grid-cols-2 gap-3 md:grid-cols-4">
-            {select("type", t("catalog.type"), OPPORTUNITY_TYPES.map((v) => [v, t(`type.${v}`)]))}
-            {select("subject", t("catalog.subject"), SUBJECTS.map((v) => [v, t(`subject.${v}`)] as [string, string]).sort((a, b) => a[1].localeCompare(b[1], locale)))}
-            {select("grade", t("catalog.grade"), [8, 9, 10, 11, 12].map((g) => [String(g), t("catalog.gradeN", { grade: g })]))}
-            {select("country", t("catalog.country"), sortedCountries)}
-            {select("format", t("catalog.format"), OPPORTUNITY_FORMATS.map((v) => [v, t(`format.${v}`)]))}
-            {select("budget", t("catalog.budget"), [["free", t("catalog.budgetFree")], ["full", t("catalog.budgetFull")]])}
-            {select("deadline", t("catalog.deadline"), [["month", t("catalog.deadlineMonth")], ["3months", t("catalog.deadline3")]])}
-            <label className="block">
-              <span className="label">{t("catalog.sort")}</span>
-              <select name="sort" defaultValue={f.sort ?? "deadline"} className="input">
-                <option value="deadline">{t("catalog.sortDeadline")}</option>
-                <option value="match" disabled={!profile}>{t("catalog.sortMatch")}</option>
-              </select>
-            </label>
+    <CatalogNav filters={f}>
+      <section className="border-b border-stone-200/70">
+        <div className="container-page pt-6 pb-5 sm:pt-12 sm:pb-6">
+          <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
+            <div>
+              <h1 className="font-display text-[34px] leading-none font-semibold tracking-[-0.025em] sm:text-6xl">{t("catalog.title")}</h1>
+              <p className="mt-3 hidden max-w-xl text-[15px] leading-relaxed text-stone-600 sm:block">{t("catalog.lead")}</p>
+            </div>
+            <p className="font-display text-lg text-stone-500 tabular-nums sm:text-xl" aria-live="polite">
+              {t("catalog.found", { count: items.length })}
+            </p>
           </div>
-          {!profile && <p className="mt-3 text-xs text-stone-500">{t("catalog.sortMatchLogin")}</p>}
-          <div className="mt-4 flex gap-2">
-            <button className="btn-primary">{t("catalog.apply")}</button>
-            <Link href="/catalog" className="btn-secondary">{t("catalog.reset")}</Link>
+          <div className="mt-5 space-y-3 sm:mt-6">
+            <SearchBox label={labels.search} />
+            <TypeSwitches options={typeOptions} />
           </div>
-        </details>
-      </form>
-
-      <p className="mt-5 mb-3 text-sm text-stone-600" aria-live="polite">{t("catalog.results", { count: items.length })}</p>
-      {shown.length === 0 ? (
-        <p className="card p-8 text-center text-stone-600">{t("catalog.empty")}</p>
-      ) : (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {shown.map((o) => <OpportunityCard key={o.id} o={o} locale={locale} match={o.match} />)}
         </div>
-      )}
+      </section>
 
-      {pages > 1 && (
-        <nav className="mt-8 flex flex-wrap justify-center gap-2" aria-label="pagination">
-          {Array.from({ length: pages }, (_, i) => i + 1).map((n) => (
-            <Link
-              key={n}
-              href={`/catalog${qs(f, n)}`}
-              aria-current={n === page ? "page" : undefined}
-              className={`btn min-w-10 ${n === page ? "bg-brand-600 text-white" : "border border-stone-300 bg-white"}`}
-            >
-              {n}
-            </Link>
-          ))}
-        </nav>
-      )}
-    </div>
+      <div className="container-page grid gap-8 pt-6 pb-16 lg:grid-cols-[260px_minmax(0,1fr)]">
+        <aside className="hidden lg:block">
+          <div className="sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto pr-2 pb-6 [scrollbar-width:thin]">
+            <FilterPanel groups={groups} />
+          </div>
+        </aside>
+
+        <div className="min-w-0">
+          <div className="mb-4 flex items-center gap-2">
+            <FilterSheet groups={groups} labels={labels} total={t("catalog.show", { count: items.length })} />
+            <div className="ml-auto">
+              <SortSwitch labels={labels} canMatch={!!profile} />
+            </div>
+          </div>
+          <div className="mb-5">
+            <ActiveChips labelOf={labelOf} labels={labels} />
+          </div>
+
+          <Results>
+            {shown.length === 0 ? (
+              <div className="rounded-[20px] border border-dashed border-stone-300 px-6 py-16 text-center">
+                <p className="font-display text-2xl font-semibold">{t("catalog.empty")}</p>
+              </div>
+            ) : (
+              <div className="grid gap-3 xl:grid-cols-2">
+                {shown.map((o) => <OpportunityCard key={o.id} o={o} locale={locale} match={o.match} />)}
+              </div>
+            )}
+
+            {pages > 1 && (
+              <nav className="mt-10 flex items-center justify-center gap-1" aria-label="pagination">
+                {page > 1 && (
+                  <Link href={href(f, page - 1)} className="btn h-10 rounded-full px-4 text-stone-700 hover:bg-stone-200/60">{t("catalog.prev")}</Link>
+                )}
+                {pageWindow(page, pages).map((n, i) =>
+                  n === "…" ? (
+                    <span key={`gap${i}`} className="px-1 text-stone-400">…</span>
+                  ) : (
+                    <Link
+                      key={n}
+                      href={href(f, n)}
+                      aria-current={n === page ? "page" : undefined}
+                      className={`grid size-10 place-items-center rounded-full text-sm font-semibold tabular-nums ${n === page ? "bg-ink text-white" : "text-stone-700 hover:bg-stone-200/60"}`}
+                    >
+                      {n}
+                    </Link>
+                  ),
+                )}
+                {page < pages && (
+                  <Link href={href(f, page + 1)} className="btn h-10 rounded-full px-4 text-stone-700 hover:bg-stone-200/60">
+                    {t("catalog.next")} <IconChevronRight className="size-4" />
+                  </Link>
+                )}
+              </nav>
+            )}
+          </Results>
+        </div>
+      </div>
+    </CatalogNav>
   );
 }

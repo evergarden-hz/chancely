@@ -6,6 +6,7 @@ import { useTranslations } from "use-intl";
 import type { TmaCard } from "@/lib/tma/present";
 import { IconPin, IconStar, IconStarFilled } from "@/components/icons";
 import { DeadlineBadge, deadlineTone, MatchBadge as MatchBadgeView, TypeBadge } from "@/components/ui/badges";
+import { Ticket, TypeLabel } from "@/components/ui/ticket";
 import { haptic } from "./telegram";
 import { useTma } from "./TmaRoot";
 
@@ -23,36 +24,38 @@ export function DeadlineText({ card, className = "" }: { card: Pick<TmaCard, "de
   return <DeadlineBadge main={card.deadline.main} extra={card.deadline.extra} tone={deadlineTone(card.state)} className={className} />;
 }
 
-/** Catalog / tracker card. `onToggleSave` shows the ☆ button. */
+/** Catalog / tracker card: the shared ticket in Telegram colours. `onToggleSave` shows the star. */
 export function OpportunityCard({ card, onToggleSave, children }: { card: TmaCard; onToggleSave?: () => void; children?: ReactNode }) {
-  const t = useTranslations("tma");
+  const t = useTranslations();
   return (
-    <article className="section relative p-3.5">
-      <div className="flex items-start gap-2">
-        <Link href={`/tma/o/${card.slug}`} className="min-w-0 flex-1" onClick={() => haptic.select()}>
-          <div className="flex flex-wrap items-center gap-1.5">
-            <TypeChip type={card.type} />
-            {card.match && <MatchBadge score={card.match.score} />}
-          </div>
-          <h3 className="mt-1.5 text-[16px] leading-snug font-semibold">{card.title}</h3>
-          {card.short && <p className="mt-1 line-clamp-2 text-sm text-tg-subtitle">{card.short}</p>}
-          <DeadlineText card={card} className="mt-2" />
-          <p className="hint mt-1.5 flex items-center gap-1.5"><IconPin className="size-3.5 shrink-0" /><span className="truncate">{card.place}</span></p>
+    <div className="relative">
+      <Ticket stub={card.deadline.stub} pageBg="bg-tg-secondary" edge="border-transparent" className="border-transparent bg-tg-section" compact>
+        <div className="flex items-center gap-2 pr-8">
+          <TypeLabel type={card.type} label={t(`type.${card.type}`)} />
+          {card.match && <MatchBadge score={card.match.score} />}
+        </div>
+        <Link href={`/tma/o/${card.slug}`} className="text-[16px] leading-snug font-semibold after:absolute after:inset-0" onClick={() => haptic.select()}>
+          {card.title}
         </Link>
-        {onToggleSave && (
-          <button
-            type="button"
-            onClick={onToggleSave}
-            aria-pressed={!!card.saved}
-            aria-label={card.saved ? t("saved") : t("save")}
-            className={`-mt-1.5 -mr-1.5 shrink-0 rounded-full p-2 transition-transform active:scale-90 ${card.saved ? "text-accent" : "text-tg-hint"}`}
-          >
-            {card.saved ? <IconStarFilled className="size-6" /> : <IconStar className="size-6" />}
-          </button>
-        )}
-      </div>
-      {children}
-    </article>
+        <p className="hint flex min-w-0 items-center gap-1 text-[13px]">
+          <IconPin className="size-3.5 shrink-0" />
+          <span className="truncate">{card.place}</span>
+        </p>
+        <p className="text-[13px] font-medium text-tg-subtitle">{card.deadline.main}</p>
+        {children && <div className="relative z-[1]">{children}</div>}
+      </Ticket>
+      {onToggleSave && (
+        <button
+          type="button"
+          onClick={onToggleSave}
+          aria-pressed={!!card.saved}
+          aria-label={card.saved ? t("tma.saved") : t("tma.save")}
+          className={`absolute top-1.5 right-1.5 z-[2] grid size-10 place-items-center rounded-full transition-transform active:scale-90 ${card.saved ? "text-accent" : "text-tg-hint"}`}
+        >
+          {card.saved ? <IconStarFilled className="size-[22px]" /> : <IconStar className="size-[22px]" />}
+        </button>
+      )}
+    </div>
   );
 }
 

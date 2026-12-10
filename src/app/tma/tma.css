@@ -44,7 +44,8 @@
   --color-tg-destructive: var(--tg-theme-destructive-text-color, var(--fb-destructive));
   --color-accent: #e3822c;
   --color-tg-separator: var(--tg-theme-section-separator-color, var(--fb-separator));
-  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-literata), Georgia, serif;
+  --font-sans: var(--font-onest), -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
 html,

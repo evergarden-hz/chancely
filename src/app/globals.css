@@ -73,11 +73,11 @@
   }
 
 @utility input {
-    @apply block w-full rounded-xl border border-stone-300 bg-white px-3 py-2 text-sm placeholder:text-stone-400 focus:border-brand-500 focus:outline-none;
+    @apply block w-full rounded-[14px] border-0 bg-white px-3.5 py-2.5 text-[15px] text-ink shadow-[0_0_0_1px_rgb(15_31_25/0.12)] transition-shadow placeholder:text-stone-400 focus:shadow-[0_0_0_2px_var(--color-brand-500)] focus:outline-none;
   }
 
 @utility label {
-    @apply mb-1 block text-sm font-medium text-stone-700;
+    @apply mb-1.5 block text-[13px] font-bold text-ink;
   }
 
 @utility h1 {
@@ -123,14 +123,6 @@
   }
 }
 
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
-  }
-}
-@utility animate-marquee {
-  animation: marquee 40s linear infinite;
-}
 
 @utility prose-text {
     @apply whitespace-pre-line leading-relaxed text-stone-700;

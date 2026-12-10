@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { TypeChip } from "@/components/OpportunityBits";
+import { IconArrowRight, IconCalendar, IconChevronRight, IconClock } from "@/components/icons";
+import { TypeLabel } from "@/components/ui/ticket";
 import { Link } from "@/i18n/navigation";
-import { formatDate, monthName } from "@/lib/format";
+import { OPPORTUNITY_TYPES } from "@/lib/constants";
+import { countryName, INTL_LOCALE, monthName } from "@/lib/format";
 import { pageLocale, type SearchParams } from "@/lib/locale";
 import { listPublic } from "@/lib/opportunities";
 import { todayInTashkent } from "@/lib/schemas/common";
 import { alternates } from "@/lib/site";
-import { tr, type PublicOpportunity } from "@/lib/types";
+import { tr, type Locale, type PublicOpportunity } from "@/lib/types";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -46,68 +48,123 @@ export default async function CalendarPage({ params, searchParams }: { params: P
     new Intl.DateTimeFormat(locale === "uz" ? "uz-Latn" : locale, { weekday: "short", timeZone: "UTC" }).format(new Date(Date.UTC(2026, 0, 5 + i))),
   );
 
+  const intl = INTL_LOCALE[locale];
+  const dayName = (date: string) => new Intl.DateTimeFormat(intl, { weekday: "short", timeZone: "UTC" }).format(new Date(`${date}T00:00:00Z`));
+  const types = (date: string) => [...new Set((byDay.get(date) ?? []).map((o) => o.type))];
+
   return (
-    <div className="container-page py-6 sm:py-8">
-      <h1 className="h1">{t("calendar.title")}</h1>
-      <p className="mt-1 text-stone-600">{t("calendar.lead")}</p>
+    <div className="relative">
+      <div aria-hidden className="pointer-events-none absolute -top-40 -right-40 size-[520px] rounded-full bg-accent-300/25 blur-[120px]" />
+      <div className="container-page relative py-8 sm:py-14">
+        <p className="eyebrow">{t("calendar.eyebrow")}</p>
+        <h1 className="display-2 mt-3">{t.rich("calendar.titleRich", { em: (c) => <em>{c}</em> })}</h1>
+        <p className="mt-4 max-w-xl text-[16px] leading-relaxed text-muted">{t("calendar.lead")}</p>
 
-      <div className="mt-6 flex items-center justify-between gap-2">
-        <Link href={`/calendar?month=${shift(ym, -1)}`} className="btn-secondary" aria-label="previous month">←</Link>
-        <h2 className="h2 text-center">{monthName(month, locale)} {year}</h2>
-        <Link href={`/calendar?month=${shift(ym, 1)}`} className="btn-secondary" aria-label="next month">→</Link>
-      </div>
-
-      <div className="card mt-4 grid grid-cols-7 gap-px overflow-hidden bg-stone-200 p-0 text-center text-xs sm:text-sm">
-        {weekdays.map((w) => <div key={w} className="bg-stone-50 py-2 font-medium text-stone-500">{w}</div>)}
-        {Array.from({ length: firstWeekday }, (_, i) => <div key={`e${i}`} className="bg-white" />)}
-        {Array.from({ length: daysInMonth }, (_, i) => {
-          const date = `${ym}-${String(i + 1).padStart(2, "0")}`;
-          const n = byDay.get(date)?.length ?? 0;
-          const isToday = date === today;
-          return (
-            <div key={date} className={`min-h-12 bg-white p-1 sm:min-h-16 ${isToday ? "ring-2 ring-brand-500 ring-inset" : ""}`}>
-              <div className={`text-left ${date < today ? "text-stone-400" : ""}`}>{i + 1}</div>
-              {n > 0 && (
-                <a href={`#d-${date}`} className="mt-1 inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-brand-600 px-1.5 text-xs font-semibold text-white">
-                  {n}
-                </a>
-              )}
+        <div className="mt-10 grid items-start gap-6 lg:grid-cols-[440px_minmax(0,1fr)] lg:gap-10">
+          {/* month */}
+          <div className="surface p-4 sm:p-6 lg:sticky lg:top-24">
+            <div className="flex items-center justify-between gap-2">
+              <Link href={`/calendar?month=${shift(ym, -1)}`} className="grid size-10 place-items-center rounded-full bg-stone-100 text-ink hover:bg-stone-200" aria-label={t("catalog.prev")}>
+                <IconChevronRight className="size-5 rotate-180" />
+              </Link>
+              <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink capitalize">
+                {monthName(month, locale)} <span className="font-display font-medium text-brand-600 italic">{year}</span>
+              </h2>
+              <Link href={`/calendar?month=${shift(ym, 1)}`} className="grid size-10 place-items-center rounded-full bg-stone-100 text-ink hover:bg-stone-200" aria-label={t("catalog.next")}>
+                <IconChevronRight className="size-5" />
+              </Link>
             </div>
-          );
-        })}
-      </div>
-
-      <div className="mt-8 space-y-6">
-        {exact.length === 0 && <p className="card p-6 text-center text-stone-600">{t("calendar.empty")}</p>}
-        {[...byDay.entries()].map(([date, items]) => (
-          <section key={date} id={`d-${date}`} className="scroll-mt-20">
-            <h3 className={`mb-2 text-sm font-semibold ${date < today ? "text-stone-400" : "text-stone-800"}`}>{formatDate(date, locale)}</h3>
-            <ul className="space-y-2">
-              {items.map((o) => <Row key={o.id} o={o} locale={locale} />)}
+            <div className="mt-5 grid grid-cols-7 gap-1 text-center">
+              {weekdays.map((w) => <div key={w} className="pb-2 text-[11px] font-bold tracking-[0.08em] text-muted uppercase">{w}</div>)}
+              {Array.from({ length: firstWeekday }, (_, i) => <div key={`e${i}`} />)}
+              {Array.from({ length: daysInMonth }, (_, i) => {
+                const date = `${ym}-${String(i + 1).padStart(2, "0")}`;
+                const ts = types(date);
+                const isToday = date === today;
+                const past = date < today;
+                const cls = `relative flex aspect-square flex-col items-center justify-center rounded-[12px] text-[15px] font-bold tabular-nums transition-colors ${
+                  isToday ? "bg-brand-700 text-white" : ts.length ? "bg-brand-50 text-ink hover:bg-brand-100" : past ? "text-stone-300" : "text-ink"
+                }`;
+                const dots = ts.length > 0 && (
+                  <span className="absolute bottom-[18%] flex gap-0.5">
+                    {ts.slice(0, 3).map((ty) => <span key={ty} className={`size-1.5 rounded-full ${DOT[ty]}`} />)}
+                  </span>
+                );
+                return ts.length ? (
+                  <a key={date} href={`#d-${date}`} className={cls}>{i + 1}{dots}</a>
+                ) : (
+                  <div key={date} className={cls}>{i + 1}</div>
+                );
+              })}
+            </div>
+            <ul className="mt-5 flex flex-wrap gap-x-4 gap-y-1.5 border-t border-stone-900/[0.06] pt-4 text-[12px] font-semibold text-muted">
+              {OPPORTUNITY_TYPES.map((ty) => (
+                <li key={ty} className="inline-flex items-center gap-1.5"><span className={`size-2 rounded-full ${DOT[ty]}`} />{t(`typePlural.${ty}`)}</li>
+              ))}
             </ul>
-          </section>
-        ))}
+          </div>
 
-        {usual.length > 0 && (
-          <section>
-            <h3 className="mb-2 text-sm font-semibold text-stone-600">{t("calendar.usually")}</h3>
-            <ul className="space-y-2">
-              {usual.map((o) => <Row key={o.id} o={o} locale={locale} />)}
-            </ul>
-          </section>
-        )}
+          {/* agenda */}
+          <div className="min-w-0">
+            {exact.length === 0 && (
+              <div className="surface grid place-items-center gap-3 p-10 text-center">
+                <IconCalendar className="size-10 text-brand-300" />
+                <p className="text-[16px] font-semibold text-muted">{t("calendar.empty")}</p>
+              </div>
+            )}
+            <ol className="space-y-6">
+              {[...byDay.entries()].map(([date, items]) => (
+                <li key={date} id={`d-${date}`} className={`grid scroll-mt-28 grid-cols-[64px_minmax(0,1fr)] gap-4 ${date < today ? "opacity-55" : ""}`}>
+                  <div className="pt-2 text-center">
+                    <span className={`block text-[40px] leading-none font-extrabold tracking-[-0.05em] tabular-nums ${date === today ? "text-accent-500" : "text-brand-700"}`}>{Number(date.slice(8))}</span>
+                    <span className="mt-1 block text-[12px] font-bold text-muted uppercase">{dayName(date)}</span>
+                  </div>
+                  <ul className="space-y-2">
+                    {items.map((o) => <Row key={o.id} o={o} locale={locale} />)}
+                  </ul>
+                </li>
+              ))}
+            </ol>
+
+            {usual.length > 0 && (
+              <section className="mt-10 rounded-[24px] border-2 border-dashed border-stone-900/10 p-5 sm:p-6">
+                <h3 className="flex items-center gap-2 text-[15px] font-extrabold text-ink">
+                  <IconClock className="size-[18px] text-accent-500" /> {t("calendar.usually")}
+                </h3>
+                <ul className="mt-4 space-y-2">
+                  {usual.map((o) => <Row key={o.id} o={o} locale={locale} />)}
+                </ul>
+              </section>
+            )}
+          </div>
+        </div>
       </div>
     </div>
   );
 }
 
-async function Row({ o, locale }: { o: PublicOpportunity; locale: "uz" | "ru" | "en" }) {
+const DOT: Record<string, string> = {
+  olympiad: "bg-olympiad",
+  contest_grant: "bg-contest",
+  summer_program: "bg-summer",
+  scholarship: "bg-scholarship",
+};
+
+async function Row({ o, locale }: { o: PublicOpportunity; locale: Locale }) {
+  const t = await getTranslations();
   return (
     <li>
-      <Link href={`/opportunities/${o.slug}`} className="card flex items-center gap-3 p-3 hover:shadow-md">
-        <TypeChip type={o.type} />
-        <span className="flex-1 text-sm font-medium">{tr(o.title, locale)}</span>
-        <span aria-hidden className="text-stone-400">›</span>
+      <Link
+        href={`/opportunities/${o.slug}`}
+        className="group flex items-center gap-4 rounded-[18px] bg-white py-3.5 pr-4 pl-3 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.25)] transition-transform hover:-translate-y-0.5"
+      >
+        <span className={`w-1 self-stretch rounded-full ${DOT[o.type]}`} />
+        <span className="min-w-0 flex-1">
+          <TypeLabel type={o.type} label={t(`type.${o.type}`)} />
+          <span className="mt-0.5 block truncate text-[15px] font-bold text-ink">{tr(o.title, locale)}</span>
+          <span className="block truncate text-[13px] text-muted">{[o.organizer, o.country ? countryName(o.country, locale) : null].filter(Boolean).join(" · ")}</span>
+        </span>
+        <IconArrowRight className="size-5 shrink-0 text-stone-300 transition-colors group-hover:text-brand-700" />
       </Link>
     </li>
   );

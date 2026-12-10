@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import type { ReactNode } from "react";
 import { IconArrowRight, IconBell, IconSearch, IconStar, IconFile, TYPE_ICON } from "@/components/icons";
-import { Logo } from "@/components/Logo";
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { Link } from "@/i18n/navigation";
 import { getCurrentUser } from "@/lib/auth/session";
 import { OPPORTUNITY_TYPES } from "@/lib/constants";
 import { deadlineSummary } from "@/lib/deadline";
-import { countryName } from "@/lib/format";
+import { countryName, INTL_LOCALE } from "@/lib/format";
 import { pageLocale, type SearchParams } from "@/lib/locale";
 import { rankOpportunities } from "@/lib/matching";
 import { countsByType, listPublic, upcomingDeadlines } from "@/lib/opportunities";
@@ -25,29 +24,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 const em = { em: (c: ReactNode) => <em>{c}</em> };
 
 const DOT: Record<string, string> = {
-  olympiad: "bg-olympiad",
-  contest_grant: "bg-contest",
-  summer_program: "bg-summer",
-  scholarship: "bg-scholarship",
+  olympiad: "bg-[#d9a6e0]",
+  contest_grant: "bg-[#f2c46b]",
+  summer_program: "bg-accent-400",
+  scholarship: "bg-[#8cc7df]",
 };
-
-/** Short, recognisable names for the hero orbit and the marquee. */
-function shortNames(all: PublicOpportunity[], locale: Locale, max: number, skip = 0): { name: string; type: string }[] {
-  const out: { name: string; type: string }[] = [];
-  const seen = new Set<string>();
-  const byType = OPPORTUNITY_TYPES.map((ty) => all.filter((o) => o.type === ty));
-  for (let i = 0; out.length < max + skip && i < 60; i++) {
-    for (const list of byType) {
-      const o = list[i];
-      if (!o) continue;
-      const name = tr(o.title, locale).split(/ [—–(:]/)[0]!.trim();
-      if (name.length > 26 || name.length < 3 || seen.has(name)) continue;
-      seen.add(name);
-      out.push({ name, type: o.type });
-    }
-  }
-  return out.slice(skip, skip + max);
-}
 
 function topCountries(list: PublicOpportunity[], locale: Locale, n: number): string[] {
   const count = new Map<string, number>();
@@ -66,9 +47,9 @@ export default async function Home({ params, searchParams }: { params: Promise<{
   const picked = profile ? rankOpportunities(all, profile).slice(0, 4) : [];
   const tg = telegramBotLink();
   const total = OPPORTUNITY_TYPES.reduce((n, type) => n + (counts[type] ?? 0), 0);
-  const orbit = shortNames(all, locale, 6);
-  const marquee = shortNames(all, locale, 14, 6);
-  const nearest = upcoming[0];
+  const countries = new Set(all.map((o) => o.country).filter(Boolean)).size;
+  const free = all.filter((o) => o.cost_type === "free").length;
+  const closingSoon = all.filter((o) => o.days_left != null && o.days_left >= 0 && o.days_left <= 30).length;
   const of = (type: OpportunityType) => all.filter((o) => o.type === type);
 
   return (
@@ -103,53 +84,17 @@ export default async function Home({ params, searchParams }: { params: Promise<{
             </div>
           </div>
 
-          {/* orbit */}
-          <div className="relative mx-auto aspect-square w-full max-w-[520px]" aria-hidden>
-            <div className="absolute inset-[6%] rounded-full border border-dashed border-brand-700/15" />
-            <div className="absolute inset-[22%] rounded-full border border-brand-700/10" />
-            <div className="absolute inset-[34%] grid place-items-center rounded-full bg-gradient-to-br from-brand-500 to-brand-800 shadow-[0_30px_60px_-20px_rgb(24_83_63/0.7)]">
-              <Logo className="size-[46%] drop-shadow-lg [&_rect]:fill-transparent" />
-            </div>
-            <span className="absolute top-[68%] left-1/2 -translate-x-1/2 rounded-full bg-white px-3 py-1.5 text-[12px] font-bold whitespace-nowrap text-ink shadow-[0_8px_24px_-10px_rgb(15_31_25/0.35)]">
-              {t("home.orbitCenter")}
-            </span>
-            {orbit.map((o, i) => {
-              const pos = [
-                "top-[4%] left-[12%] -rotate-3 sm:left-[30%]",
-                "top-[16%] right-[0%] rotate-2",
-                "top-[44%] -left-[2%] -rotate-2",
-                "top-[50%] right-[-3%] rotate-3",
-                "bottom-[8%] left-[8%] rotate-2",
-                "bottom-[2%] right-[18%] -rotate-2",
-              ][i];
-              return (
-                <span key={o.name} className={`absolute inline-flex max-w-[60%] items-center gap-2 rounded-full bg-white px-3 py-2 text-[12px] font-bold text-ink shadow-[0_10px_26px_-12px_rgb(15_31_25/0.4)] sm:text-[13px] ${pos}`}>
-                  <span className={`size-2 shrink-0 rounded-full ${DOT[o.type]}`} />
-                  <span className="truncate">{o.name}</span>
-                </span>
-              );
-            })}
-            {nearest?.days_left != null && (
-              <span className="absolute top-[2%] right-[6%] rotate-[8deg] rounded-[10px] bg-accent-500 px-3 py-1.5 text-[12px] font-extrabold text-white shadow-[0_10px_24px_-8px_rgb(227_130_44/0.7)]">
-                {t("home.stamp", { days: nearest.days_left })}
-              </span>
-            )}
-          </div>
+          <DepartureBoard t={tt} locale={locale} list={upcoming.slice(0, 5)} />
         </div>
 
-        {/* marquee */}
-        {marquee.length > 0 && (
-          <div className="relative border-y border-stone-900/[0.06] bg-white/70 py-4 backdrop-blur">
-            <div className="flex w-max animate-marquee gap-8 motion-reduce:animate-none" aria-hidden>
-              {[...marquee, ...marquee].map((m, i) => (
-                <span key={i} className="flex items-center gap-8 text-[19px] font-extrabold tracking-[-0.02em] whitespace-nowrap text-stone-400">
-                  {m.name}
-                  <span className="size-1.5 rounded-full bg-accent-500" />
-                </span>
-              ))}
-            </div>
-          </div>
-        )}
+        <StatsBand
+          items={[
+            [total, t("home.statTotal")],
+            [countries, t("home.statCountries")],
+            [free, t("home.statFree")],
+            [closingSoon, t("home.statSoon")],
+          ]}
+        />
       </section>
 
       {/* ───────────── Categories bento ───────────── */}
@@ -385,6 +330,97 @@ function Chips({ items, tone }: { items: string[]; tone: string }) {
       {items.map((c) => (
         <span key={c} className={`rounded-full px-3 py-1.5 text-[13px] font-bold ${tone}`}>{c}</span>
       ))}
+    </div>
+  );
+}
+
+/** Hero: an airport-style departures board, but for deadlines. */
+function DepartureBoard({ t, locale, list }: { t: T; locale: Locale; list: PublicOpportunity[] }) {
+  const today = new Intl.DateTimeFormat(INTL_LOCALE[locale], { day: "numeric", month: "long", timeZone: "Asia/Tashkent" }).format(new Date());
+  return (
+    <div className="relative mx-auto w-full max-w-[560px] lg:mr-0">
+      <div aria-hidden className="absolute inset-x-8 -bottom-4 h-10 rounded-[28px] bg-brand-900/20 blur-2xl" />
+      <div className="relative overflow-hidden rounded-[28px] bg-[#13241d] p-4 text-white shadow-[0_40px_80px_-40px_rgb(13_46_35/0.9)] sm:p-5">
+        <div aria-hidden className="pointer-events-none absolute -top-24 -right-16 size-64 rounded-full bg-brand-500/30 blur-[80px]" />
+        <div className="relative flex items-center justify-between gap-3 px-1">
+          <p className="flex items-center gap-2 text-[12px] font-extrabold tracking-[0.14em] text-white/90 uppercase">
+            <span className="relative flex size-2">
+              <span className="absolute inset-0 animate-ping rounded-full bg-accent-400 opacity-70 motion-reduce:animate-none" />
+              <span className="relative size-2 rounded-full bg-accent-400" />
+            </span>
+            {t("home.boardTitle")}
+          </p>
+          <p className="text-[12px] font-semibold text-white/50 tabular-nums">{t("home.boardToday", { date: today })}</p>
+        </div>
+        <div className="relative mt-4 grid grid-cols-[76px_minmax(0,1fr)] sm:grid-cols-[76px_minmax(0,1fr)_auto] gap-x-3 px-1 pb-2 text-[10px] font-bold tracking-[0.12em] text-white/35 uppercase">
+          <span>{t("home.boardDays")}</span>
+          <span>{t("home.boardWhat")}</span>
+          <span className="hidden text-right sm:block">{t("home.boardStatus")}</span>
+        </div>
+        <ul className="relative space-y-1.5">
+          {list.map((o) => {
+            const days = o.days_left ?? 0;
+            const digits = String(Math.min(days, 999)).padStart(3, "0").split("");
+            const closing = days <= 14;
+            return (
+              <li key={o.id}>
+                <Link
+                  href={`/opportunities/${o.slug}`}
+                  className="grid grid-cols-[76px_minmax(0,1fr)] sm:grid-cols-[76px_minmax(0,1fr)_auto] items-center gap-x-3 rounded-[14px] bg-white/[0.04] px-1 py-2 ring-1 ring-white/[0.06] transition-colors hover:bg-white/[0.09]"
+                >
+                  <span className="flex gap-[3px] pl-1.5" aria-label={t("home.stamp", { days })}>
+                    {digits.map((d, i) => (
+                      <span
+                        key={i}
+                        className={`relative grid h-8 w-[20px] place-items-center rounded-[5px] bg-[#0b1813] text-[17px] font-extrabold tabular-nums shadow-[inset_0_-1px_0_rgb(255_255_255/0.06)] after:absolute after:inset-x-0 after:top-1/2 after:h-px after:bg-black/60 ${
+                          i < digits.length - String(days).length ? "text-white/15" : closing ? "text-accent-300" : "text-[#e8efe9]"
+                        }`}
+                      >
+                        {d}
+                      </span>
+                    ))}
+                  </span>
+                  <span className="min-w-0">
+                    <span className="flex items-baseline gap-2 sm:items-center">
+                      <span className={`size-1.5 shrink-0 -translate-y-0.5 sm:translate-y-0 rounded-full ${DOT[o.type]}`} />
+                      <span className="line-clamp-2 text-[14px] leading-snug font-bold sm:truncate">{tr(o.title, locale)}</span>
+                    </span>
+                    <span className="mt-0.5 block truncate pl-3.5 text-[11px] font-semibold text-white/45">
+                      {t(`type.${o.type}`)}
+                      {o.country ? ` · ${countryName(o.country, locale)}` : ""}
+                    </span>
+                  </span>
+                  <span
+                    className={`mr-1.5 hidden rounded-[7px] px-2 sm:inline-block py-1 text-[10px] font-extrabold tracking-[0.08em] whitespace-nowrap uppercase ${
+                      closing ? "bg-accent-500 text-white" : "bg-brand-500/25 text-[#bfe3cf]"
+                    }`}
+                  >
+                    {closing ? t("home.boardClosing") : t("home.boardOpen")}
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+        <Link href="/calendar" className="relative mt-3 flex items-center justify-center gap-1.5 rounded-[14px] py-2.5 text-[13px] font-bold text-white/70 transition-colors hover:bg-white/[0.06] hover:text-white">
+          {t("home.seeCalendar")} <IconArrowRight className="size-4" />
+        </Link>
+      </div>
+    </div>
+  );
+}
+
+function StatsBand({ items }: { items: [number, string][] }) {
+  return (
+    <div className="container-page relative pb-4">
+      <dl className="grid grid-cols-2 overflow-hidden rounded-[24px] bg-white shadow-[0_1px_2px_rgb(15_31_25/0.04),0_14px_36px_-18px_rgb(15_31_25/0.16)] lg:grid-cols-4">
+        {items.map(([n, label], i) => (
+          <div key={label} className={`px-5 py-5 sm:px-7 sm:py-6 ${i % 2 ? "border-l border-stone-900/[0.06]" : ""} ${i > 1 ? "border-t border-stone-900/[0.06] lg:border-t-0" : ""} ${i === 2 ? "lg:border-l" : ""}`}>
+            <dt className="text-[13px] font-semibold text-muted">{label}</dt>
+            <dd className={`mt-1 text-[40px] leading-none font-extrabold tracking-[-0.05em] tabular-nums sm:text-[48px] ${i === 3 ? "text-accent-500" : "text-brand-700"}`}>{n}</dd>
+          </div>
+        ))}
+      </dl>
     </div>
   );
 }

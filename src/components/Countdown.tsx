@@ -18,7 +18,7 @@ export function Countdown({ deadline }: { deadline: string }) {
   if (now === null || now > end) return null;
   const hoursTotal = Math.floor((end - now) / 3_600_000);
   return (
-    <span className="font-mono text-2xl font-bold tabular-nums sm:text-3xl" aria-live="off">
+    <span className="text-[22px] font-extrabold tracking-[-0.03em] tabular-nums" aria-live="off">
       {t("countdown", { days: Math.floor(hoursTotal / 24), hours: hoursTotal % 24 })}
     </span>
   );

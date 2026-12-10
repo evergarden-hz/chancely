@@ -47,7 +47,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
   const profile = matchProfileOf(user);
   const match = profile ? matchOpportunity(o, profile) : null;
   const saved = user ? await savedFor(user.id, o.id) : null;
-  const similar = (await listPublic({ type: o.type }))
+  const similar = (await listPublic({ type: [o.type] }))
     .filter((x) => x.id !== o.id && x.subjects.some((s) => o.subjects.includes(s)) && x.deadline_state !== "closed")
     .slice(0, 3);
 
@@ -63,7 +63,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
         <article>
           <div className="flex flex-wrap items-center gap-1.5">
             <TypeChip type={o.type} />
-            <span className="chip bg-slate-100 text-slate-700">{t(`level.${o.level}`)}</span>
+            <span className="chip bg-stone-100 text-stone-700">{t(`level.${o.level}`)}</span>
             {o.verification_status === "verified" ? (
               <span className="chip bg-emerald-50 text-emerald-700">✓ {t("verification.verified")}</span>
             ) : (
@@ -71,16 +71,16 @@ export default async function OpportunityPage({ params }: { params: Params }) {
             )}
           </div>
           <h1 className="h1 mt-3">{tr(o.title, locale)}</h1>
-          <p className="mt-2 text-lg text-slate-700">{tr(o.short_description, locale)}</p>
+          <p className="mt-2 text-lg text-stone-700">{tr(o.short_description, locale)}</p>
 
           {o.verification_status !== "verified" && (
             <p className="mt-4 rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-900">{t("verification.needsCheckHint")}</p>
           )}
 
-          <dl className="card mt-6 divide-y divide-slate-100">
+          <dl className="card mt-6 divide-y divide-stone-100">
             {facts.map(([k, v]) => (
               <div key={k} className="grid gap-1 px-4 py-3 sm:grid-cols-[180px_1fr]">
-                <dt className="text-sm text-slate-500">{k}</dt>
+                <dt className="text-sm text-stone-500">{k}</dt>
                 <dd className="text-sm font-medium">{v}</dd>
               </div>
             ))}
@@ -102,15 +102,15 @@ export default async function OpportunityPage({ params }: { params: Params }) {
                 <li key={s}><a href={s} target="_blank" rel="noopener noreferrer nofollow" className="break-all text-brand-700 hover:underline">{s}</a></li>
               ))}
             </ul>
-            {o.last_verified_at && <p className="mt-3 text-xs text-slate-500">{t("verification.lastChecked", { date: formatDate(o.last_verified_at, locale) })}</p>}
-            <p className="mt-1 text-xs"><Link href={`/suggest?about=${o.slug}`} className="text-slate-500 underline hover:text-slate-700">{t("opp.reportIssue")}</Link></p>
+            {o.last_verified_at && <p className="mt-3 text-xs text-stone-500">{t("verification.lastChecked", { date: formatDate(o.last_verified_at, locale) })}</p>}
+            <p className="mt-1 text-xs"><Link href={`/suggest?about=${o.slug}`} className="text-stone-500 underline hover:text-stone-700">{t("opp.reportIssue")}</Link></p>
           </section>
         </article>
 
         <aside className="space-y-4 lg:sticky lg:top-20 lg:self-start">
           <div className="card space-y-4 p-5">
             <DeadlineLine o={o} locale={locale} />
-            {tr(o.deadline_note, locale) && <p className="text-xs text-slate-500">{tr(o.deadline_note, locale)}</p>}
+            {tr(o.deadline_note, locale) && <p className="text-xs text-stone-500">{tr(o.deadline_note, locale)}</p>}
             {o.application_deadline && o.days_left !== null && o.days_left >= 0 && <Countdown deadline={o.application_deadline} />}
 
             <div className="grid gap-2">

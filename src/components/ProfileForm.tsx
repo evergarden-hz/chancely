@@ -10,7 +10,7 @@ const LANG_NAME: Record<string, string> = { uz: "Oʻzbekcha", ru: "Русски�
 
 function Check({ name, value, checked, label }: { name: string; value: string; checked: boolean; label: string }) {
   return (
-    <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm has-checked:border-brand-500 has-checked:bg-brand-50">
+    <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-stone-200 bg-white px-3 py-2 text-sm has-checked:border-brand-500 has-checked:bg-brand-50">
       <input type="checkbox" name={name} value={value} defaultChecked={checked} className="h-4 w-4 accent-brand-600" />
       {label}
     </label>
@@ -61,7 +61,7 @@ export function ProfileForm({ user, countries, locale }: { user: AppUser; countr
 
         <fieldset>
           <legend className="label">{t("profile.countries")}</legend>
-          <p className="mb-2 text-xs text-slate-500">{t("profile.countriesHint")}</p>
+          <p className="mb-2 text-xs text-stone-500">{t("profile.countriesHint")}</p>
           <div className="grid max-h-64 grid-cols-2 gap-2 overflow-y-auto sm:grid-cols-3">
             {countries.map(([c, l]) => <Check key={c} name="target_countries" value={c} checked={user.target_countries.includes(c)} label={l} />)}
           </div>
@@ -111,13 +111,13 @@ export function ProfileForm({ user, countries, locale }: { user: AppUser; countr
 
       <section className="card mt-10 border-red-200 p-5">
         <h2 className="h2 text-red-800">{t("profile.danger")}</h2>
-        <p className="mt-1 text-sm text-slate-600">{t("profile.dangerText")}</p>
+        <p className="mt-1 text-sm text-stone-600">{t("profile.dangerText")}</p>
         <form action={delAction} className="mt-4 flex flex-col gap-2 sm:flex-row">
           <input type="hidden" name="locale" value={locale} />
           <input name="confirm" placeholder="DELETE" autoComplete="off" className="input sm:max-w-48" aria-label={t("profile.deleteConfirm")} />
           <button className="btn-danger" disabled={deleting}>{t("profile.delete")}</button>
         </form>
-        <p className="mt-2 text-xs text-slate-500">{t("profile.deleteConfirm")}</p>
+        <p className="mt-2 text-xs text-stone-500">{t("profile.deleteConfirm")}</p>
         {delState.error && <p className="mt-2 text-sm text-red-700">{t(`errors.${delState.error}`)}</p>}
       </section>
     </>

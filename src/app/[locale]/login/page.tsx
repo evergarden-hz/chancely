@@ -26,8 +26,8 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
     <div className="container-page max-w-md py-12">
       <div className="card p-6 text-center">
         <h1 className="h1">{t("title")}</h1>
-        {sp.next && <p className="mt-2 text-sm text-slate-600">{t("required")}</p>}
-        <p className="mt-3 text-sm text-slate-600">{t("lead")}</p>
+        {sp.next && <p className="mt-2 text-sm text-stone-600">{t("required")}</p>}
+        <p className="mt-3 text-sm text-stone-600">{t("lead")}</p>
         {sp.error && (
           <p role="alert" className="mt-4 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-800">
             {sp.error === "rate" ? t("tooMany") : t("failed")}
@@ -40,7 +40,7 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
 
       {devLoginEnabled() && (
         <form action={devLogin} className="card mt-6 space-y-3 border-dashed p-5">
-          <p className="text-sm font-semibold text-slate-700">{t("dev")}</p>
+          <p className="text-sm font-semibold text-stone-700">{t("dev")}</p>
           <input type="hidden" name="locale" value={locale} />
           <input type="hidden" name="next" value={next} />
           <div className="grid grid-cols-2 gap-2">

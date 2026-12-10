@@ -4,39 +4,23 @@ import Link from "next/link";
 import { useCallback, useEffect, useState, type ReactNode } from "react";
 import { useTranslations } from "use-intl";
 import type { TmaCard } from "@/lib/tma/present";
+import { IconPin, IconStar, IconStarFilled } from "@/components/icons";
+import { DeadlineBadge, deadlineTone, MatchBadge as MatchBadgeView, TypeBadge } from "@/components/ui/badges";
 import { haptic } from "./telegram";
 import { useTma } from "./TmaRoot";
 
-const TYPE_STYLE: Record<string, string> = {
-  olympiad: "bg-violet-500/15 text-violet-700 dark:text-violet-300",
-  contest_grant: "bg-amber-500/15 text-amber-700 dark:text-amber-300",
-  summer_program: "bg-emerald-500/15 text-emerald-700 dark:text-emerald-300",
-  scholarship: "bg-sky-500/15 text-sky-700 dark:text-sky-300",
-};
-export const TYPE_EMOJI: Record<string, string> = { olympiad: "🏅", contest_grant: "🏆", summer_program: "☀️", scholarship: "🎓" };
-
 export function TypeChip({ type }: { type: string }) {
   const t = useTranslations("type");
-  return <span className={`rounded-md px-1.5 py-0.5 text-xs font-semibold ${TYPE_STYLE[type] ?? "bg-tg-hint/15 text-tg-hint"}`}>{TYPE_EMOJI[type]} {t(type)}</span>;
+  return <TypeBadge type={type} label={t(type)} />;
 }
 
 export function MatchBadge({ score }: { score: number }) {
   const t = useTranslations("reason");
-  const tone = score >= 75 ? "bg-emerald-600" : score >= 50 ? "bg-tg-button" : "bg-tg-hint";
-  return <span className={`rounded-md px-1.5 py-0.5 text-xs font-semibold text-white ${tone}`}>{t("match", { score })}</span>;
+  return <MatchBadgeView score={score} label={t("match", { score })} />;
 }
 
 export function DeadlineText({ card, className = "" }: { card: Pick<TmaCard, "deadline" | "state">; className?: string }) {
-  const urgent = card.state === "closing_soon";
-  const open = card.state === "open" || urgent;
-  return (
-    <p className={`text-sm ${className}`}>
-      <span className={open ? "font-medium" : "text-tg-hint"}>📅 {card.deadline.main}</span>
-      {card.deadline.extra && (
-        <span className={`ml-1.5 font-semibold ${urgent ? "text-red-600 dark:text-red-400" : "text-emerald-600 dark:text-emerald-400"}`}>· {card.deadline.extra}</span>
-      )}
-    </p>
-  );
+  return <DeadlineBadge main={card.deadline.main} extra={card.deadline.extra} tone={deadlineTone(card.state)} className={className} />;
 }
 
 /** Catalog / tracker card. `onToggleSave` shows the ☆ button. */
@@ -53,7 +37,7 @@ export function OpportunityCard({ card, onToggleSave, children }: { card: TmaCar
           <h3 className="mt-1.5 text-[16px] leading-snug font-semibold">{card.title}</h3>
           {card.short && <p className="mt-1 line-clamp-2 text-sm text-tg-subtitle">{card.short}</p>}
           <DeadlineText card={card} className="mt-2" />
-          <p className="hint mt-0.5">📍 {card.place}</p>
+          <p className="hint mt-1.5 flex items-center gap-1.5"><IconPin className="size-3.5 shrink-0" /><span className="truncate">{card.place}</span></p>
         </Link>
         {onToggleSave && (
           <button
@@ -61,9 +45,9 @@ export function OpportunityCard({ card, onToggleSave, children }: { card: TmaCar
             onClick={onToggleSave}
             aria-pressed={!!card.saved}
             aria-label={card.saved ? t("saved") : t("save")}
-            className={`-mt-1 -mr-1 shrink-0 rounded-full p-2 text-2xl leading-none ${card.saved ? "text-amber-500" : "text-tg-hint"}`}
+            className={`-mt-1.5 -mr-1.5 shrink-0 rounded-full p-2 transition-transform active:scale-90 ${card.saved ? "text-accent" : "text-tg-hint"}`}
           >
-            {card.saved ? "★" : "☆"}
+            {card.saved ? <IconStarFilled className="size-6" /> : <IconStar className="size-6" />}
           </button>
         )}
       </div>

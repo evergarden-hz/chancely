@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { IntlProvider, useTranslations } from "use-intl";
 import type { TmaMe } from "@/lib/tma/present";
+import { IconBookmark, IconCompass, IconOlympiad } from "@/components/icons";
 import { applyTheme, haptic, tg } from "./telegram";
 
 type Messages = Record<string, unknown>;
@@ -33,9 +34,9 @@ export function useTma(): Ctx {
 }
 
 const TABS = [
-  { href: "/tma", key: "tabCatalog", icon: "🧭" },
-  { href: "/tma/saved", key: "tabSaved", icon: "⭐" },
-  { href: "/tma/portfolio", key: "tabPortfolio", icon: "🏅" },
+  { href: "/tma", key: "tabCatalog", icon: IconCompass },
+  { href: "/tma/saved", key: "tabSaved", icon: IconBookmark },
+  { href: "/tma/portfolio", key: "tabPortfolio", icon: IconOlympiad },
 ] as const;
 
 export function TmaRoot({ children, bot }: { children: ReactNode; bot: string | null }) {
@@ -212,7 +213,7 @@ function TabBar() {
               className={`flex flex-col items-center gap-0.5 py-2 text-[11px] font-medium ${active ? "text-tg-button" : "text-tg-hint"}`}
               aria-current={active ? "page" : undefined}
             >
-              <span className={`text-xl leading-none ${active ? "" : "opacity-60 grayscale"}`} aria-hidden>{tab.icon}</span>
+              <tab.icon className="size-6" strokeWidth={active ? 2.1 : 1.75} />
               {t(tab.key)}
             </Link>
           );
@@ -239,7 +240,7 @@ function Outside({ bot }: { bot: string | null }) {
   ];
   return (
     <div className="mx-auto flex min-h-screen max-w-md flex-col justify-center gap-5 p-6 text-center">
-      <div className="text-5xl" aria-hidden>🧭</div>
+      <IconCompass className="mx-auto size-14 text-tg-button" />
       {lines.map(([h, p]) => (
         <div key={h}>
           <p className="font-semibold">{h}</p>

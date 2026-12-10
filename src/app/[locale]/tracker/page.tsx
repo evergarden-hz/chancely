@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 const COLUMN_STYLE: Record<string, string> = {
-  interested: "border-t-slate-400",
+  interested: "border-t-stone-400",
   preparing: "border-t-amber-400",
   submitted: "border-t-brand-500",
   result_received: "border-t-emerald-500",
@@ -32,11 +32,11 @@ export default async function TrackerPage({ params }: { params: Promise<{ locale
   return (
     <div className="container-page py-6 sm:py-8">
       <h1 className="h1">{t("tracker.title")}</h1>
-      <p className="mt-1 text-sm text-slate-600">{t("tracker.lead")}</p>
+      <p className="mt-1 text-sm text-stone-600">{t("tracker.lead")}</p>
 
       {items.length === 0 ? (
         <div className="card mt-6 p-8 text-center">
-          <p className="text-slate-600">{t("tracker.empty")}</p>
+          <p className="text-stone-600">{t("tracker.empty")}</p>
           <Link href="/catalog" className="btn-primary mt-4">{t("home.browse")}</Link>
         </div>
       ) : (
@@ -46,9 +46,9 @@ export default async function TrackerPage({ params }: { params: Promise<{ locale
               .filter((i) => i.status === status)
               .sort((a, b) => (a.opportunity && b.opportunity ? byDeadline(a.opportunity, b.opportunity) : 0));
             return (
-              <section key={status} className={`rounded-2xl border-t-4 bg-slate-100/70 p-3 ${COLUMN_STYLE[status]}`}>
+              <section key={status} className={`rounded-2xl border-t-4 bg-stone-100/70 p-3 ${COLUMN_STYLE[status]}`}>
                 <h2 className="mb-3 flex items-center justify-between text-sm font-semibold">
-                  {t(`status.${status}`)} <span className="chip bg-white text-slate-600">{col.length}</span>
+                  {t(`status.${status}`)} <span className="chip bg-white text-stone-600">{col.length}</span>
                 </h2>
                 <ul className="space-y-3">
                   {col.map((i) => <Item key={i.id} item={i} locale={locale} />)}
@@ -75,7 +75,7 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
           <DeadlineLine o={o} locale={locale} compact />
         </>
       ) : (
-        <p className="text-sm text-slate-500">—</p>
+        <p className="text-sm text-stone-500">—</p>
       )}
 
       <details>
@@ -90,12 +90,12 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
           <button className="btn-primary w-full">{t("profile.save")}</button>
         </form>
       </details>
-      {item.result && <p className="text-xs text-slate-600"><span className="font-medium">{t("tracker.result")}:</span> {item.result}</p>}
+      {item.result && <p className="text-xs text-stone-600"><span className="font-medium">{t("tracker.result")}:</span> {item.result}</p>}
 
-      <div className="flex flex-wrap gap-2 border-t border-slate-100 pt-2 text-xs">
+      <div className="flex flex-wrap gap-2 border-t border-stone-100 pt-2 text-xs">
         <form action={toggleRemind}>
           {hiddenId}
-          <button className={`rounded-lg px-2 py-1 ${item.remind ? "bg-amber-100 text-amber-900" : "bg-slate-100 text-slate-600"}`} aria-pressed={item.remind}>
+          <button className={`rounded-lg px-2 py-1 ${item.remind ? "bg-amber-100 text-amber-900" : "bg-stone-100 text-stone-600"}`} aria-pressed={item.remind}>
             🔔 {item.remind ? t("opp.reminding") : t("opp.remind")}
           </button>
         </form>
@@ -104,7 +104,7 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
         )}
         <form action={toggleSaved} className="ml-auto">
           {hiddenId}
-          <button className="rounded-lg px-2 py-1 text-slate-500 hover:bg-red-50 hover:text-red-700">{t("tracker.remove")}</button>
+          <button className="rounded-lg px-2 py-1 text-stone-500 hover:bg-red-50 hover:text-red-700">{t("tracker.remove")}</button>
         </form>
       </div>
     </li>

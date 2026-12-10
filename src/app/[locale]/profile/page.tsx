@@ -22,9 +22,9 @@ export default async function ProfilePage({ params }: { params: Promise<{ locale
   return (
     <div className="container-page max-w-3xl py-6 sm:py-8">
       <h1 className="h1">{t("title")}</h1>
-      <p className="mt-1 text-sm text-slate-600">{t("lead")}</p>
-      <p className="mt-3 text-sm text-slate-500">
-        {t("telegram")}: <span className="font-medium text-slate-700">{user.first_name}{user.telegram_username ? ` (@${user.telegram_username})` : ""}</span>
+      <p className="mt-1 text-sm text-stone-600">{t("lead")}</p>
+      <p className="mt-3 text-sm text-stone-500">
+        {t("telegram")}: <span className="font-medium text-stone-700">{user.first_name}{user.telegram_username ? ` (@${user.telegram_username})` : ""}</span>
       </p>
       <div className="mt-6">
         <ProfileForm user={user} countries={countries} locale={locale} />

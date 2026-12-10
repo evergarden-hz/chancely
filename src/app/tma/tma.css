@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "../tokens.css";
 
 /* Dark styles follow Telegram's colour scheme (set by TmaRoot), not the OS. */
 @custom-variant dark (&:where([data-scheme="dark"], [data-scheme="dark"] *));
@@ -41,6 +42,7 @@
   --color-tg-accent: var(--tg-theme-accent-text-color, var(--tg-theme-link-color, var(--fb-link)));
   --color-tg-subtitle: var(--tg-theme-subtitle-text-color, var(--tg-theme-hint-color, var(--fb-hint)));
   --color-tg-destructive: var(--tg-theme-destructive-text-color, var(--fb-destructive));
+  --color-accent: #e3822c;
   --color-tg-separator: var(--tg-theme-section-separator-color, var(--fb-separator));
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }

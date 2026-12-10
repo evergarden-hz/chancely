@@ -89,7 +89,7 @@ export default async function Catalog({ params, searchParams }: { params: Promis
               </select>
             </label>
           </div>
-          {!profile && <p className="mt-3 text-xs text-slate-500">{t("catalog.sortMatchLogin")}</p>}
+          {!profile && <p className="mt-3 text-xs text-stone-500">{t("catalog.sortMatchLogin")}</p>}
           <div className="mt-4 flex gap-2">
             <button className="btn-primary">{t("catalog.apply")}</button>
             <Link href="/catalog" className="btn-secondary">{t("catalog.reset")}</Link>
@@ -97,9 +97,9 @@ export default async function Catalog({ params, searchParams }: { params: Promis
         </details>
       </form>
 
-      <p className="mt-5 mb-3 text-sm text-slate-600" aria-live="polite">{t("catalog.results", { count: items.length })}</p>
+      <p className="mt-5 mb-3 text-sm text-stone-600" aria-live="polite">{t("catalog.results", { count: items.length })}</p>
       {shown.length === 0 ? (
-        <p className="card p-8 text-center text-slate-600">{t("catalog.empty")}</p>
+        <p className="card p-8 text-center text-stone-600">{t("catalog.empty")}</p>
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {shown.map((o) => <OpportunityCard key={o.id} o={o} locale={locale} match={o.match} />)}
@@ -113,7 +113,7 @@ export default async function Catalog({ params, searchParams }: { params: Promis
               key={n}
               href={`/catalog${qs(f, n)}`}
               aria-current={n === page ? "page" : undefined}
-              className={`btn min-w-10 ${n === page ? "bg-brand-600 text-white" : "border border-slate-300 bg-white"}`}
+              className={`btn min-w-10 ${n === page ? "bg-brand-600 text-white" : "border border-stone-300 bg-white"}`}
             >
               {n}
             </Link>

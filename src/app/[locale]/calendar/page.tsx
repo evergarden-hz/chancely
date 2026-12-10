@@ -49,7 +49,7 @@ export default async function CalendarPage({ params, searchParams }: { params: P
   return (
     <div className="container-page py-6 sm:py-8">
       <h1 className="h1">{t("calendar.title")}</h1>
-      <p className="mt-1 text-slate-600">{t("calendar.lead")}</p>
+      <p className="mt-1 text-stone-600">{t("calendar.lead")}</p>
 
       <div className="mt-6 flex items-center justify-between gap-2">
         <Link href={`/calendar?month=${shift(ym, -1)}`} className="btn-secondary" aria-label="previous month">←</Link>
@@ -57,8 +57,8 @@ export default async function CalendarPage({ params, searchParams }: { params: P
         <Link href={`/calendar?month=${shift(ym, 1)}`} className="btn-secondary" aria-label="next month">→</Link>
       </div>
 
-      <div className="card mt-4 grid grid-cols-7 gap-px overflow-hidden bg-slate-200 p-0 text-center text-xs sm:text-sm">
-        {weekdays.map((w) => <div key={w} className="bg-slate-50 py-2 font-medium text-slate-500">{w}</div>)}
+      <div className="card mt-4 grid grid-cols-7 gap-px overflow-hidden bg-stone-200 p-0 text-center text-xs sm:text-sm">
+        {weekdays.map((w) => <div key={w} className="bg-stone-50 py-2 font-medium text-stone-500">{w}</div>)}
         {Array.from({ length: firstWeekday }, (_, i) => <div key={`e${i}`} className="bg-white" />)}
         {Array.from({ length: daysInMonth }, (_, i) => {
           const date = `${ym}-${String(i + 1).padStart(2, "0")}`;
@@ -66,7 +66,7 @@ export default async function CalendarPage({ params, searchParams }: { params: P
           const isToday = date === today;
           return (
             <div key={date} className={`min-h-12 bg-white p-1 sm:min-h-16 ${isToday ? "ring-2 ring-brand-500 ring-inset" : ""}`}>
-              <div className={`text-left ${date < today ? "text-slate-400" : ""}`}>{i + 1}</div>
+              <div className={`text-left ${date < today ? "text-stone-400" : ""}`}>{i + 1}</div>
               {n > 0 && (
                 <a href={`#d-${date}`} className="mt-1 inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-brand-600 px-1.5 text-xs font-semibold text-white">
                   {n}
@@ -78,10 +78,10 @@ export default async function CalendarPage({ params, searchParams }: { params: P
       </div>
 
       <div className="mt-8 space-y-6">
-        {exact.length === 0 && <p className="card p-6 text-center text-slate-600">{t("calendar.empty")}</p>}
+        {exact.length === 0 && <p className="card p-6 text-center text-stone-600">{t("calendar.empty")}</p>}
         {[...byDay.entries()].map(([date, items]) => (
           <section key={date} id={`d-${date}`} className="scroll-mt-20">
-            <h3 className={`mb-2 text-sm font-semibold ${date < today ? "text-slate-400" : "text-slate-800"}`}>{formatDate(date, locale)}</h3>
+            <h3 className={`mb-2 text-sm font-semibold ${date < today ? "text-stone-400" : "text-stone-800"}`}>{formatDate(date, locale)}</h3>
             <ul className="space-y-2">
               {items.map((o) => <Row key={o.id} o={o} locale={locale} />)}
             </ul>
@@ -90,7 +90,7 @@ export default async function CalendarPage({ params, searchParams }: { params: P
 
         {usual.length > 0 && (
           <section>
-            <h3 className="mb-2 text-sm font-semibold text-slate-600">{t("calendar.usually")}</h3>
+            <h3 className="mb-2 text-sm font-semibold text-stone-600">{t("calendar.usually")}</h3>
             <ul className="space-y-2">
               {usual.map((o) => <Row key={o.id} o={o} locale={locale} />)}
             </ul>
@@ -107,7 +107,7 @@ async function Row({ o, locale }: { o: PublicOpportunity; locale: "uz" | "ru" | 
       <Link href={`/opportunities/${o.slug}`} className="card flex items-center gap-3 p-3 hover:shadow-md">
         <TypeChip type={o.type} />
         <span className="flex-1 text-sm font-medium">{tr(o.title, locale)}</span>
-        <span aria-hidden className="text-slate-400">›</span>
+        <span aria-hidden className="text-stone-400">›</span>
       </Link>
     </li>
   );

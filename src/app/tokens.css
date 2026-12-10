@@ -1,0 +1,35 @@
+/*
+ * Shared design tokens: imported by the website (globals.css) and the Mini App (tma.css).
+ * Category colours are muted on purpose: they label, they don't shout.
+ * Dark values switch on [data-scheme="dark"] (the Mini App sets it from Telegram's theme).
+ */
+@theme {
+  --color-olympiad: #6b3a72;
+  --color-olympiad-soft: #f4e9f3;
+  --color-contest: #8a560d;
+  --color-contest-soft: #fbefdc;
+  --color-summer: #a2432a;
+  --color-summer-soft: #fbe7df;
+  --color-scholarship: #1d5d78;
+  --color-scholarship-soft: #e1eff4;
+
+  --color-urgent: #b4321f;
+  --color-urgent-soft: #fbe5e0;
+  --color-open: #1d6b4f;
+  --color-open-soft: #e2f1ea;
+}
+
+[data-scheme="dark"] {
+  --color-olympiad: #e2b6e8;
+  --color-olympiad-soft: rgb(160 90 170 / 0.22);
+  --color-contest: #f1c27a;
+  --color-contest-soft: rgb(220 150 40 / 0.2);
+  --color-summer: #f3a58e;
+  --color-summer-soft: rgb(220 100 70 / 0.2);
+  --color-scholarship: #9dd1e6;
+  --color-scholarship-soft: rgb(60 150 190 / 0.2);
+  --color-urgent: #ff9a88;
+  --color-urgent-soft: rgb(230 80 60 / 0.2);
+  --color-open: #8fd9b6;
+  --color-open-soft: rgb(60 170 120 / 0.2);
+}

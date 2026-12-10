@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { OpportunityCard } from "@/components/OpportunityCard";
+import { TYPE_ICON } from "@/components/icons";
 import { Link } from "@/i18n/navigation";
 import { getCurrentUser } from "@/lib/auth/session";
 import { OPPORTUNITY_TYPES } from "@/lib/constants";
@@ -15,7 +16,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return { alternates: alternates(locale, "/") };
 }
 
-const TYPE_ICON: Record<string, string> = { olympiad: "🏅", contest_grant: "🏆", summer_program: "☀️", scholarship: "🎓" };
+const TYPE_TONE: Record<string, string> = {
+  olympiad: "bg-olympiad-soft text-olympiad",
+  contest_grant: "bg-contest-soft text-contest",
+  summer_program: "bg-summer-soft text-summer",
+  scholarship: "bg-scholarship-soft text-scholarship",
+};
 
 export default async function Home({ params, searchParams }: { params: Promise<{ locale: string }>; searchParams: SearchParams }) {
   const locale = await pageLocale(params);
@@ -34,10 +40,10 @@ export default async function Home({ params, searchParams }: { params: Promise<{
           <p className="rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-900">{t("errors.forbidden")}</p>
         </div>
       )}
-      <section className="bg-gradient-to-b from-brand-50 to-slate-50">
+      <section className="border-b border-stone-200/70">
         <div className="container-page py-10 sm:py-16">
-          <h1 className="max-w-2xl text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">{t("home.title")}</h1>
-          <p className="mt-4 max-w-2xl text-base text-slate-700 sm:text-lg">{t("home.lead")}</p>
+          <h1 className="max-w-2xl font-display text-4xl leading-[1.05] font-semibold tracking-[-0.02em] text-ink sm:text-6xl">{t("home.title")}</h1>
+          <p className="mt-4 max-w-2xl text-base text-stone-700 sm:text-lg">{t("home.lead")}</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link href="/catalog" className="btn-primary px-5 py-3 text-base">{t("home.browse")}</Link>
             {tg && (
@@ -46,9 +52,9 @@ export default async function Home({ params, searchParams }: { params: Promise<{
               </a>
             )}
           </div>
-          <ul className="mt-8 grid gap-2 text-sm text-slate-700 sm:grid-cols-3">
+          <ul className="mt-8 grid gap-2 text-sm text-stone-700 sm:grid-cols-3">
             {(["how1", "how2", "how3"] as const).map((k) => (
-              <li key={k} className="flex items-center gap-2"><span className="text-brand-600">●</span>{t(`home.${k}`)}</li>
+              <li key={k} className="flex items-center gap-2"><span className="size-1.5 shrink-0 rounded-full bg-accent-500" aria-hidden />{t(`home.${k}`)}</li>
             ))}
           </ul>
         </div>
@@ -59,10 +65,13 @@ export default async function Home({ params, searchParams }: { params: Promise<{
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
           {OPPORTUNITY_TYPES.map((type) => (
             <Link key={type} href={`/catalog?type=${type}`} className="card flex items-center gap-3 p-4 hover:shadow-md">
-              <span className="text-2xl" aria-hidden>{TYPE_ICON[type]}</span>
+              {(() => {
+                const Icon = TYPE_ICON[type];
+                return <span className={`grid size-11 shrink-0 place-items-center rounded-xl ${TYPE_TONE[type]}`}><Icon className="size-6" /></span>;
+              })()}
               <span>
                 <span className="block text-sm font-semibold sm:text-base">{t(`typePlural.${type}`)}</span>
-                <span className="text-xs text-slate-500">{t("home.count", { count: counts[type] })}</span>
+                <span className="text-xs text-stone-500">{t("home.count", { count: counts[type] })}</span>
               </span>
             </Link>
           ))}
@@ -72,7 +81,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
       {user && !profile && (
         <section className="container-page mt-8">
           <div className="card flex flex-col gap-3 border-brand-200 bg-brand-50 p-5 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-sm text-slate-800">{t("home.fillProfile")}</p>
+            <p className="text-sm text-stone-800">{t("home.fillProfile")}</p>
             <Link href="/profile" className="btn-primary shrink-0">{t("home.toProfile")}</Link>
           </div>
         </section>
@@ -101,13 +110,13 @@ export default async function Home({ params, searchParams }: { params: Promise<{
       </section>
 
       <section className="container-page mt-10">
-        <div className="card flex flex-col gap-4 bg-slate-900 p-6 text-white sm:flex-row sm:items-center sm:justify-between">
+        <div className="card flex flex-col gap-4 border-brand-900 bg-brand-900 p-6 text-white sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h2 className="h2">{t("home.telegramTitle")}</h2>
-            <p className="mt-1 text-sm text-slate-300">{t("home.telegramText")}</p>
+            <p className="mt-1 text-sm text-brand-100/80">{t("home.telegramText")}</p>
           </div>
           {tg && (
-            <a href={tg} className="btn shrink-0 bg-white text-slate-900 hover:bg-slate-100" target="_blank" rel="noopener noreferrer">
+            <a href={tg} className="btn shrink-0 bg-white text-stone-900 hover:bg-stone-100" target="_blank" rel="noopener noreferrer">
               <TelegramIcon /> {t("nav.openTelegram")}
             </a>
           )}

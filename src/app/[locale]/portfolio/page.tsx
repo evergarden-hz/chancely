@@ -36,7 +36,7 @@ export default async function PortfolioPage({ params, searchParams }: { params: 
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="h1">{t("title")}</h1>
-          <p className="mt-1 text-sm text-slate-600">{t("lead")}</p>
+          <p className="mt-1 text-sm text-stone-600">{t("lead")}</p>
         </div>
         {items.length > 0 && (
           <a href={`/api/portfolio/pdf?locale=${locale}`} className="btn-secondary">⬇ {t("pdf")}</a>
@@ -51,7 +51,7 @@ export default async function PortfolioPage({ params, searchParams }: { params: 
       </details>
 
       {items.length === 0 ? (
-        <p className="mt-6 text-center text-slate-500">{t("empty")}</p>
+        <p className="mt-6 text-center text-stone-500">{t("empty")}</p>
       ) : (
         <ul className="mt-6 space-y-3">
           {items.map((a) => <AchievementItem key={a.id} a={a} today={today} dateLabel={formatDate(a.date, locale)} />)}

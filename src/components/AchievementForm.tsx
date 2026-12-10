@@ -82,7 +82,7 @@ export function AchievementForm({ initial, today, onDone }: { initial?: Achievem
       </label>
       <label className="block">
         <span className="label">{t("portfolio.proof")}</span>
-        <input type="file" name="file" accept={PROOF_MIME_TYPES.join(",")} className="block w-full text-sm file:mr-3 file:rounded-lg file:border-0 file:bg-slate-100 file:px-3 file:py-2 file:font-medium" />
+        <input type="file" name="file" accept={PROOF_MIME_TYPES.join(",")} className="block w-full text-sm file:mr-3 file:rounded-lg file:border-0 file:bg-stone-100 file:px-3 file:py-2 file:font-medium" />
       </label>
       <div className="flex items-center gap-3">
         <button className="btn-primary" disabled={pending}>{t("portfolio.save")}</button>

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T06:45:18.217Z",
+  "checked_at": "2026-12-10T07:15:15.241Z",
   "results": [
     {
       "url": "https://www.imo-official.org/",
@@ -1043,6 +1043,887 @@
       "error": null,
       "slugs": [
         "mard-oglon-state-prize"
+      ]
+    },
+    {
+      "url": "https://promys.org/programs/promys/for-students/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://promys.org/programs/promys/for-students/",
+      "error": null,
+      "slugs": [
+        "promys"
+      ]
+    },
+    {
+      "url": "https://promys.org/programs/promys/for-international-students/",
+      "ok": false,
+      "status": 404,
+      "final_url": "https://promys.org/programs/promys/for-international-students/",
+      "error": null,
+      "slugs": [
+        "promys"
+      ]
+    },
+    {
+      "url": "https://promys.org/scholarships/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://promys.org/programs/promys/for-students/scholarships/",
+      "error": null,
+      "slugs": [
+        "promys"
+      ]
+    },
+    {
+      "url": "https://ssp.org/getting-started/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ssp.org/getting-started/",
+      "error": null,
+      "slugs": [
+        "summer-science-program"
+      ]
+    },
+    {
+      "url": "https://ssp.org/fees-financial-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ssp.org/fees-financial-aid/",
+      "error": null,
+      "slugs": [
+        "summer-science-program"
+      ]
+    },
+    {
+      "url": "https://ssp.org/application/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ssp.org/application/",
+      "error": null,
+      "slugs": [
+        "summer-science-program"
+      ]
+    },
+    {
+      "url": "https://rossprogram.org/participants/application/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://rossprogram.org/participants/application/",
+      "error": null,
+      "slugs": [
+        "ross-program"
+      ]
+    },
+    {
+      "url": "https://www.mathcamp.org/admission/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.mathcamp.org/admission/",
+      "error": null,
+      "slugs": [
+        "canada-usa-mathcamp"
+      ]
+    },
+    {
+      "url": "https://www.mathcamp.org/admission/deadlines/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.mathcamp.org/admission/deadlines/",
+      "error": null,
+      "slugs": [
+        "canada-usa-mathcamp"
+      ]
+    },
+    {
+      "url": "https://www.mathcamp.org/admission/tuition/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.mathcamp.org/admission/tuition/",
+      "error": null,
+      "slugs": [
+        "canada-usa-mathcamp"
+      ]
+    },
+    {
+      "url": "https://globalscholars.yale.edu/eligibility",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalscholars.yale.edu/eligibility",
+      "error": null,
+      "slugs": [
+        "yale-young-global-scholars"
+      ]
+    },
+    {
+      "url": "https://globalscholars.yale.edu/application-deadlines",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalscholars.yale.edu/application-deadlines",
+      "error": null,
+      "slugs": [
+        "yale-young-global-scholars"
+      ]
+    },
+    {
+      "url": "https://globalscholars.yale.edu/tuition",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalscholars.yale.edu/tuition",
+      "error": null,
+      "slugs": [
+        "yale-young-global-scholars"
+      ]
+    },
+    {
+      "url": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
+      "error": null,
+      "slugs": [
+        "techgirls"
+      ]
+    },
+    {
+      "url": "https://uz.usembassy.gov/techgirls/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://uz.usembassy.gov/techgirls/",
+      "error": null,
+      "slugs": [
+        "techgirls"
+      ]
+    },
+    {
+      "url": "https://www.spacecamp.no/apply/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://spacecamp.no/apply/",
+      "error": null,
+      "slugs": [
+        "european-space-camp"
+      ]
+    },
+    {
+      "url": "https://www.spacecamp.no/scholarships/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://spacecamp.no/scholarships/",
+      "error": null,
+      "slugs": [
+        "european-space-camp"
+      ]
+    },
+    {
+      "url": "https://sumac.spcs.stanford.edu/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sumac.spcs.stanford.edu/",
+      "error": null,
+      "slugs": [
+        "stanford-sumac"
+      ]
+    },
+    {
+      "url": "https://sumac.spcs.stanford.edu/sumac-admissions",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sumac.spcs.stanford.edu/sumac-admissions",
+      "error": null,
+      "slugs": [
+        "stanford-sumac"
+      ]
+    },
+    {
+      "url": "https://sumac.spcs.stanford.edu/sumac-financial-aid",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sumac.spcs.stanford.edu/sumac-financial-aid",
+      "error": null,
+      "slugs": [
+        "stanford-sumac"
+      ]
+    },
+    {
+      "url": "https://sites.lsa.umich.edu/mmss/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sites.lsa.umich.edu/mmss/",
+      "error": null,
+      "slugs": [
+        "michigan-math-science-scholars"
+      ]
+    },
+    {
+      "url": "https://sites.lsa.umich.edu/mmss/apply-to-the-mmss-program/guidelines-for-applying/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sites.lsa.umich.edu/mmss/apply-to-the-mmss-program/guidelines-for-applying/",
+      "error": null,
+      "slugs": [
+        "michigan-math-science-scholars"
+      ]
+    },
+    {
+      "url": "https://sites.lsa.umich.edu/mmss/mmss-program-fees/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sites.lsa.umich.edu/mmss/mmss-program-fees/",
+      "error": null,
+      "slugs": [
+        "michigan-math-science-scholars"
+      ]
+    },
+    {
+      "url": "https://www.awesomemath.org/summer-program/overview/program-information/",
+      "ok": false,
+      "status": 502,
+      "final_url": "https://www.awesomemath.org/summer-program/overview/program-information/",
+      "error": null,
+      "slugs": [
+        "awesomemath-summer-program"
+      ]
+    },
+    {
+      "url": "https://summer.harvard.edu/high-school-programs/secondary-school-program/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.harvard.edu/high-school-programs/secondary-school-program/",
+      "error": null,
+      "slugs": [
+        "harvard-secondary-school-program"
+      ]
+    },
+    {
+      "url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
+      "error": null,
+      "slugs": [
+        "harvard-pre-college-program"
+      ]
+    },
+    {
+      "url": "https://summer.harvard.edu/high-school-programs/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.harvard.edu/high-school-programs/",
+      "error": null,
+      "slugs": [
+        "harvard-pre-college-program"
+      ]
+    },
+    {
+      "url": "https://summer.uchicago.edu/immersion/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.uchicago.edu/immersion/",
+      "error": null,
+      "slugs": [
+        "uchicago-immersion"
+      ]
+    },
+    {
+      "url": "https://summer.uchicago.edu/pre-college/pre-college-costs/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.uchicago.edu/pre-college/pre-college-costs/",
+      "error": null,
+      "slugs": [
+        "uchicago-immersion"
+      ]
+    },
+    {
+      "url": "https://summer.stanford.edu/applying/dates-and-deadlines",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.stanford.edu/applying/dates-and-deadlines",
+      "error": null,
+      "slugs": [
+        "stanford-summer-session-high-school"
+      ]
+    },
+    {
+      "url": "https://summer.stanford.edu/cost",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.stanford.edu/cost",
+      "error": null,
+      "slugs": [
+        "stanford-summer-session-high-school"
+      ]
+    },
+    {
+      "url": "https://summer.stanford.edu/applying/international-students",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.stanford.edu/applying/international-students",
+      "error": null,
+      "slugs": [
+        "stanford-summer-session-high-school"
+      ]
+    },
+    {
+      "url": "https://summerinstitutes.spcs.stanford.edu/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://summerinstitutes.spcs.stanford.edu/",
+      "error": null,
+      "slugs": [
+        "stanford-pre-collegiate-summer-institutes"
+      ]
+    },
+    {
+      "url": "https://summerinstitutes.spcs.stanford.edu/admissions-si",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://summerinstitutes.spcs.stanford.edu/admissions-si",
+      "error": null,
+      "slugs": [
+        "stanford-pre-collegiate-summer-institutes"
+      ]
+    },
+    {
+      "url": "https://launchx.com/admissions",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.launchx.com/admissions",
+      "error": null,
+      "slugs": [
+        "launchx"
+      ]
+    },
+    {
+      "url": "https://launchx.com/admissions/cost",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.launchx.com/admissions/cost",
+      "error": null,
+      "slugs": [
+        "launchx"
+      ]
+    },
+    {
+      "url": "https://www.cmu.edu/pre-college/admission/index.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.cmu.edu/pre-college/admission/index.html",
+      "error": null,
+      "slugs": [
+        "cmu-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.cmu.edu/pre-college/admission/international-applicants.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.cmu.edu/pre-college/admission/international-applicants.html",
+      "error": null,
+      "slugs": [
+        "cmu-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.cmu.edu/pre-college/cost-financial-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.cmu.edu/pre-college/cost-financial-aid/",
+      "error": null,
+      "slugs": [
+        "cmu-pre-college"
+      ]
+    },
+    {
+      "url": "https://precollege.brown.edu/apply/admissions-decisions",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.brown.edu/apply/admissions-decisions",
+      "error": null,
+      "slugs": [
+        "brown-pre-college"
+      ]
+    },
+    {
+      "url": "https://precollege.brown.edu/costs-aid/program-dates-and-costs",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.brown.edu/costs-aid/program-dates-and-costs",
+      "error": null,
+      "slugs": [
+        "brown-pre-college"
+      ]
+    },
+    {
+      "url": "https://precollege.brown.edu/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.brown.edu/",
+      "error": null,
+      "slugs": [
+        "brown-pre-college"
+      ]
+    },
+    {
+      "url": "https://summer.georgetown.edu/resources/resources-for-international-students/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.georgetown.edu/resources/resources-for-international-students/",
+      "error": null,
+      "slugs": [
+        "georgetown-summer-high-school"
+      ]
+    },
+    {
+      "url": "https://summer.georgetown.edu/costs-scholarships/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.georgetown.edu/costs-scholarships/",
+      "error": null,
+      "slugs": [
+        "georgetown-summer-high-school"
+      ]
+    },
+    {
+      "url": "https://summer.georgetown.edu/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.georgetown.edu/",
+      "error": null,
+      "slugs": [
+        "georgetown-summer-high-school"
+      ]
+    },
+    {
+      "url": "https://summer.jhu.edu/programs-courses/pre-college-programs/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://summer.jhu.edu/programs-courses/pre-college-programs/",
+      "error": null,
+      "slugs": [
+        "jhu-pre-college"
+      ]
+    },
+    {
+      "url": "https://summer.jhu.edu/international-students/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://summer.jhu.edu/international-students/",
+      "error": null,
+      "slugs": [
+        "jhu-pre-college"
+      ]
+    },
+    {
+      "url": "https://precollege.washu.edu/high-school-summer-scholars-program",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.washu.edu/high-school-summer-scholars-program",
+      "error": null,
+      "slugs": [
+        "washu-high-school-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://precollege.washu.edu/fees-scholarships",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.washu.edu/fees-scholarships",
+      "error": null,
+      "slugs": [
+        "washu-high-school-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://precollege.nd.edu/summer-scholars/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.nd.edu/summer-scholars/",
+      "error": null,
+      "slugs": [
+        "notre-dame-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://precollege.nd.edu/summer-scholars/dates-deadlines/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.nd.edu/summer-scholars/dates-deadlines/",
+      "error": null,
+      "slugs": [
+        "notre-dame-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://precollege.nd.edu/summer-scholars/eligibility-and-application-requirements/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.nd.edu/summer-scholars/eligibility-and-application-requirements/",
+      "error": null,
+      "slugs": [
+        "notre-dame-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://precollege.nd.edu/summer-scholars/tuition-fees-and-financial-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.nd.edu/summer-scholars/tuition-fees-and-financial-aid/",
+      "error": null,
+      "slugs": [
+        "notre-dame-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege-program.html",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege-program.html",
+      "error": null,
+      "slugs": [
+        "nyu-precollege"
+      ]
+    },
+    {
+      "url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege/program-dates.html",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege/program-dates.html",
+      "error": null,
+      "slugs": [
+        "nyu-precollege"
+      ]
+    },
+    {
+      "url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege/tuition-and-scholarships.html",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege/tuition-and-scholarships.html",
+      "error": null,
+      "slugs": [
+        "nyu-precollege"
+      ]
+    },
+    {
+      "url": "https://sps.northwestern.edu/college-preparation/international.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://sps.northwestern.edu/college-preparation/international.html",
+      "error": null,
+      "slugs": [
+        "northwestern-college-prep"
+      ]
+    },
+    {
+      "url": "https://sps.northwestern.edu/college-preparation/admission.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://sps.northwestern.edu/college-preparation/admission.html",
+      "error": null,
+      "slugs": [
+        "northwestern-college-prep"
+      ]
+    },
+    {
+      "url": "https://sps.northwestern.edu/college-preparation/frequently-asked-questions.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://sps.northwestern.edu/college-preparation/frequently-asked-questions.html",
+      "error": null,
+      "slugs": [
+        "northwestern-college-prep"
+      ]
+    },
+    {
+      "url": "https://summer.ucla.edu/summer-programs/summer-college-immersion-program/scip/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.ucla.edu/summer-programs/summer-college-immersion-program/scip/",
+      "error": null,
+      "slugs": [
+        "ucla-summer-college-immersion"
+      ]
+    },
+    {
+      "url": "https://summer.ucla.edu/calendar/key-academic-dates/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.ucla.edu/calendar/key-academic-dates/",
+      "error": null,
+      "slugs": [
+        "ucla-summer-college-immersion"
+      ]
+    },
+    {
+      "url": "https://hs.sas.upenn.edu/summer-programs/academies",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://hs.sas.upenn.edu/summer-programs/academies",
+      "error": null,
+      "slugs": [
+        "penn-summer-academies"
+      ]
+    },
+    {
+      "url": "https://hs.sas.upenn.edu/summer-programs/tuition",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://hs.sas.upenn.edu/summer-programs/tuition",
+      "error": null,
+      "slugs": [
+        "penn-summer-academies"
+      ]
+    },
+    {
+      "url": "https://hs.sas.upenn.edu/summer-programs/application-information",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://hs.sas.upenn.edu/summer-programs/application-information",
+      "error": null,
+      "slugs": [
+        "penn-summer-academies"
+      ]
+    },
+    {
+      "url": "https://precollege.sps.columbia.edu/admissions/applying-pre-college-programs",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.sps.columbia.edu/admissions/applying-pre-college-programs",
+      "error": null,
+      "slugs": [
+        "columbia-pre-college"
+      ]
+    },
+    {
+      "url": "https://globalyouth.wharton.upenn.edu/programs-courses/leadership-in-the-business-world/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalyouth.wharton.upenn.edu/programs-courses/leadership-in-the-business-world/",
+      "error": null,
+      "slugs": [
+        "wharton-leadership-business-world"
+      ]
+    },
+    {
+      "url": "https://globalyouth.wharton.upenn.edu/application-information/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalyouth.wharton.upenn.edu/application-information/",
+      "error": null,
+      "slugs": [
+        "wharton-leadership-business-world"
+      ]
+    },
+    {
+      "url": "https://globalyouth.wharton.upenn.edu/costs-and-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalyouth.wharton.upenn.edu/costs-and-aid/",
+      "error": null,
+      "slugs": [
+        "wharton-leadership-business-world"
+      ]
+    },
+    {
+      "url": "https://precollege.berkeley.edu/residential",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.berkeley.edu/residential",
+      "error": null,
+      "slugs": [
+        "berkeley-pre-college-scholars"
+      ]
+    },
+    {
+      "url": "https://www.kcl.ac.uk/summer/summer-on-campus/pre-university-summer-school",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.kcl.ac.uk/summer/summer-on-campus/pre-university-summer-school",
+      "error": null,
+      "slugs": [
+        "kcl-pre-university-summer-school"
+      ]
+    },
+    {
+      "url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/",
+      "error": null,
+      "slugs": [
+        "imperial-global-summer-school"
+      ]
+    },
+    {
+      "url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/applying/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/applying/",
+      "error": null,
+      "slugs": [
+        "imperial-global-summer-school"
+      ]
+    },
+    {
+      "url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/fees/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/fees/",
+      "error": null,
+      "slugs": [
+        "imperial-global-summer-school"
+      ]
+    },
+    {
+      "url": "https://warwick.ac.uk/study/summer-with-warwick/pre-university-summer-school/dates/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://warwick.ac.uk/study/summer-with-warwick/pre-university-summer-school/dates/",
+      "error": null,
+      "slugs": [
+        "warwick-pre-university-summer-school"
+      ]
+    },
+    {
+      "url": "https://www.immerse.education/summer-schools/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.immerse.education/summer-schools",
+      "error": null,
+      "slugs": [
+        "immerse-education-summer-schools",
+        "ted-summer-school"
+      ]
+    },
+    {
+      "url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/eligibility/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/eligibility/",
+      "error": null,
+      "slugs": [
+        "sciences-po-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/how-to-apply/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/how-to-apply/",
+      "error": null,
+      "slugs": [
+        "sciences-po-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/tuition-fees/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/tuition-fees/",
+      "error": null,
+      "slugs": [
+        "sciences-po-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/on-campus-programme/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/on-campus-programme/",
+      "error": null,
+      "slugs": [
+        "sciences-po-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.ie.edu/ie-summer-school/pre-university/pre-university-summer-program/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.ie.edu/ie-summer-school/pre-university/pre-university-summer-program/",
+      "error": null,
+      "slugs": [
+        "ie-pre-university-summer"
+      ]
+    },
+    {
+      "url": "https://www.ie.edu/ie-summer-school/pre-university/admissions-and-fees/",
+      "ok": false,
+      "status": 404,
+      "final_url": "https://www.ie.edu/ie-summer-school/page-not-found/?error_404&uri=https://www.ie.edu/ie-summer-school/pre-university/admissions-and-fees/",
+      "error": null,
+      "slugs": [
+        "ie-pre-university-summer"
+      ]
+    },
+    {
+      "url": "https://www.unibocconi.it/en/programs/summer-school/high-school-students/info-and-applying",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.unibocconi.it/en/programs/summer-school/high-school-students/info-and-applying",
+      "error": null,
+      "slugs": [
+        "bocconi-summer-school-high-school"
+      ]
+    },
+    {
+      "url": "https://www.unibocconi.it/en/programs/summer-school/summer-school-high-school-students",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.unibocconi.it/en/programs/summer-school/summer-school-high-school-students",
+      "error": null,
+      "slugs": [
+        "bocconi-summer-school-high-school"
+      ]
+    },
+    {
+      "url": "https://www.goethe.de/ins/de/en/jug/djc.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.goethe.de/ins/de/en/jug/djc.html",
+      "error": null,
+      "slugs": [
+        "goethe-youth-camps"
+      ]
+    },
+    {
+      "url": "https://www.pasch-net.de/de/projekte/jugendkurse-in-deutschland.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.pasch-net.de/de/projekte/jugendkurse-in-deutschland.html",
+      "error": null,
+      "slugs": [
+        "pasch-youth-courses"
+      ]
+    },
+    {
+      "url": "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/",
+      "error": null,
+      "slugs": [
+        "technion-ignite"
+      ]
+    },
+    {
+      "url": "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/requirements-timelines/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/requirements-timelines/",
+      "error": null,
+      "slugs": [
+        "technion-ignite"
+      ]
+    },
+    {
+      "url": "https://extendedlearning.ubc.ca/programs-high-school-students/ubc-future-global-leaders",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://extendedlearning.ubc.ca/programs-high-school-students/ubc-future-global-leaders",
+      "error": null,
+      "slugs": [
+        "ubc-future-global-leaders"
       ]
     }
   ]

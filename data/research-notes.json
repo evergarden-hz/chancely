@@ -168,6 +168,132 @@
       "reason": "No Uzbekistan national organiser or team selection page found.",
       "source": "https://first.global/",
       "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Research Science Institute (RSI)",
+      "reason": "International students apply only through a partner agency of their country; no route for Uzbekistan found.",
+      "source": "https://www.cee.org/programs/apply-rsi",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "PROMYS Europe",
+      "reason": "Open only to residents of Europe.",
+      "source": "https://promys.org/programs/promys-europe/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Telluride Association Summer Seminar (TASS)",
+      "reason": "Programme paused for summer 2027.",
+      "source": "https://www.tellurideassociation.org/news/tass-pause-2027/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Boston University RISE",
+      "reason": "Domestic (US) students only.",
+      "source": "https://www.bu.edu/summer/high-school-programs/rise-internship-practicum/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Weizmann ISSI",
+      "reason": "Ages 18–20 and selection only through national 'friends of Weizmann' organisations; no route for Uzbekistan.",
+      "source": "https://www.weizmann.ac.il/feinberg/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Sakura Science (high school)",
+      "reason": "Invitation only, through Japanese host institutions; students cannot apply directly.",
+      "source": "https://ssp.jst.go.jp/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Hampshire College Summer Studies in Mathematics (HCSSiM)",
+      "reason": "Hampshire College is closing; 2027 location and dates unclear.",
+      "source": "https://hcssim.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Koç University Summer Academy",
+      "reason": "Day programme without accommodation; not practical for students from Uzbekistan.",
+      "source": "https://www.ku.edu.tr/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Duke Summer Session for high school students",
+      "reason": "Non-residential.",
+      "source": "https://learnmore.duke.edu/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Emory Pre-College",
+      "reason": "International students are not eligible.",
+      "source": "https://precollege.emory.edu/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Nazarbayev University Summer Camp",
+      "reason": "Students from Kazakhstan only.",
+      "source": "https://nu.edu.kz/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Chinese Bridge summer camps",
+      "reason": "Run through Confucius Institutes by invitation; no direct application route found.",
+      "source": "https://www.chinese.cn/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "HKUST summer programmes for secondary students",
+      "reason": "2027 fees and deadlines not yet announced.",
+      "source": "https://hkust.edu.hk/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Tufts Pre-College International Relations Intensive",
+      "reason": "2027 application deadline not published.",
+      "source": "https://precollege.tufts.edu/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Boston University Summer Term (Academic Immersion / Summer Challenge)",
+      "reason": "2027 details and application not published until 15 December 2026; recheck later.",
+      "source": "https://www.bu.edu/summer/high-school-programs/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Cornell Precollege Studies",
+      "reason": "Summer 2027 details not published yet ('check back in December').",
+      "source": "https://sce.cornell.edu/audience/precollege-studies/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Asian Science Camp",
+      "reason": "Eligibility of Uzbekistan seen only in a social-media post; not confirmed on the official site.",
+      "source": "https://asc2026.hku.hk/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Pioneer Research Institute",
+      "reason": "Year-round online research programme, not a summer programme; summer deadline published only in January.",
+      "source": "https://pioneeracademics.com/pioneer-research-institute/admission/",
+      "checked_at": "2026-12-10"
     }
   ],
   "unreachable": [
@@ -274,6 +400,69 @@
       "used_for": "nasa-space-apps-challenge",
       "error": "TLS certificate chain not verifiable from the container",
       "note": "Pages read via Firecrawl instead; record is needs_check.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://perimeterinstitute.ca/",
+      "used_for": "ISSYP (Perimeter Institute) — excluded",
+      "error": "Programme page returned 403/404; could not confirm 2027 eligibility.",
+      "note": "Not included.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://sumac.spcs.stanford.edu/",
+      "used_for": "stanford-sumac",
+      "error": "403 to automated requests",
+      "note": "Pages read via Firecrawl.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://summerinstitutes.spcs.stanford.edu/",
+      "used_for": "stanford-pre-collegiate-summer-institutes",
+      "error": "403 to automated requests",
+      "note": "Pages read via Firecrawl.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://sites.lsa.umich.edu/mmss/",
+      "used_for": "michigan-math-science-scholars",
+      "error": "403 to automated requests",
+      "note": "Pages read via Firecrawl.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://summer.jhu.edu/",
+      "used_for": "jhu-pre-college",
+      "error": "403 to automated requests",
+      "note": "Facts taken from Firecrawl search excerpts.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege-program.html",
+      "used_for": "nyu-precollege",
+      "error": "403 to automated requests",
+      "note": "Pages read via Firecrawl.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/",
+      "used_for": "imperial-global-summer-school",
+      "error": "403 to automated requests",
+      "note": "Pages read via Firecrawl.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://uz.usembassy.gov/techgirls/",
+      "used_for": "techgirls",
+      "error": "403 to automated requests",
+      "note": "Deadline month from search excerpt of this embassy page; record is needs_check.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.awesomemath.org/summer-program/overview/program-information/",
+      "used_for": "awesomemath-summer-program",
+      "error": "Intermittent 502",
+      "note": "Page was read successfully earlier the same day.",
       "checked_at": "2026-12-10"
     }
   ]

@@ -90,6 +90,12 @@ describe("OpportunityInputSchema", () => {
     );
   });
 
+  it("rolling admission needs no typical month but stays needs_check", () => {
+    const rolling = { ...valid, application_deadline: null, tags: ["rolling"] };
+    assert.deepEqual(issues({ ...rolling, verification_status: "needs_check" }), []);
+    assert.ok(issues(rolling).includes("verification_status"));
+  });
+
   it("checks ranges and fees", () => {
     assert.ok(issues({ ...valid, grade_min: 11, grade_max: 9 }).includes("grade_max"));
     assert.ok(issues({ ...valid, fee_amount: 10 }).includes("fee_amount"));

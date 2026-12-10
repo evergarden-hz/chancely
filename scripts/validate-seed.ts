@@ -69,7 +69,7 @@ for (const o of all) {
     if (/[Ѐ-ӿ]/.test(o[field].uz)) errors.push(`${p}: ${field}.uz contains Cyrillic (Uzbek must be Latin)`);
   }
 
-  if (o.application_mode === "direct" && o.is_recurring && !o.application_deadline && !o.typical_deadline_month)
+  if (o.application_mode === "direct" && o.is_recurring && !o.application_deadline && !o.typical_deadline_month && !o.tags.includes("rolling"))
     errors.push(`${p}: recurring direct application without a deadline needs typical_deadline_month`);
 }
 

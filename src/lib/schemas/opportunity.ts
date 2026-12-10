@@ -96,7 +96,9 @@ function crossFieldRules(o: Base, ctx: z.RefinementCtx) {
   // Spec rule 3: recurring programme without an exact date -> typical month + needs_check.
   // (For national-team olympiads there is no personal deadline, so no month is required.)
   if (o.application_deadline === null && o.is_recurring) {
-    if (o.typical_deadline_month === null && o.application_mode === "direct")
+    // Rolling admission (tag "rolling"): open until places fill, no closing month to store.
+    const rolling = o.tags.includes("rolling");
+    if (o.typical_deadline_month === null && o.application_mode === "direct" && !rolling)
       issue("typical_deadline_month", "recurring programme without a deadline needs typical_deadline_month");
     // Without a personal deadline a record can still be "verified" when nobody applies
     // directly (national team / school entry) and the dates of the next edition are confirmed.

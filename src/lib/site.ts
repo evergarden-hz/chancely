@@ -31,3 +31,9 @@ export function safeReturnPath(p: string | null | undefined): string {
   if (!p || !p.startsWith("/") || p.startsWith("//") || p.includes("\\") || p.length > 300) return "/";
   return p;
 }
+
+/** Numeric bot id: the part of the bot token before the colon. Public (it is in every t.me link to the bot). */
+export function botId(): string | null {
+  const id = process.env.TELEGRAM_BOT_TOKEN?.split(":")[0];
+  return id && /^\d+$/.test(id) ? id : null;
+}

@@ -311,7 +311,9 @@
     "headline": "One login, <em>three places</em>.",
     "place_site": "Website: catalog, calendar, applications and portfolio",
     "place_bot": "Bot: deadline reminders",
-    "place_app": "Mini App: everything inside Telegram"
+    "place_app": "Mini App: everything inside Telegram",
+    "button": "Log in with Telegram",
+    "fallback": "Button not showing? Log in via the link:"
   },
   "profile": {
     "title": "Profile",

@@ -311,7 +311,9 @@
     "headline": "Один вход — <em>три места</em>.",
     "place_site": "Сайт: каталог, календарь, заявки и портфолио",
     "place_bot": "Бот: напоминания о дедлайнах",
-    "place_app": "Mini App: всё внутри Telegram"
+    "place_app": "Mini App: всё внутри Telegram",
+    "button": "Войти через Telegram",
+    "fallback": "Кнопка не появилась? Войдите по ссылке:"
   },
   "profile": {
     "title": "Профиль",

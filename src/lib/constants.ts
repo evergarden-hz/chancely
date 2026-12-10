@@ -1,0 +1,108 @@
+/**
+ * Single source of truth for enum values on the TypeScript side.
+ * Must match the Postgres enums in supabase/migrations/*_schema.sql.
+ * `npm run db:check-enums` compares both against a running database.
+ */
+
+export const LOCALES = ["uz", "ru", "en"] as const;
+export const DEFAULT_LOCALE = "uz" as const;
+
+export const OPPORTUNITY_TYPES = ["olympiad", "contest_grant", "summer_program", "scholarship"] as const;
+export const OPPORTUNITY_FORMATS = ["online", "offline", "hybrid"] as const;
+export const OPPORTUNITY_LEVELS = ["school", "regional", "national", "international"] as const;
+export const COST_TYPES = ["free", "paid"] as const;
+export const FUNDING_TYPES = ["full", "partial", "none"] as const;
+export const VERIFICATION_STATUSES = ["verified", "needs_check", "outdated"] as const;
+export const PUBLICATION_STATUSES = ["draft", "published", "archived"] as const;
+export const LINK_STATUSES = ["ok", "broken", "unknown"] as const;
+export const DEADLINE_STATES = ["open", "closing_soon", "awaiting_next_cycle", "closed", "no_deadline"] as const;
+
+export const SUBJECTS = [
+  "math",
+  "physics",
+  "chemistry",
+  "biology",
+  "computer_science",
+  "astronomy",
+  "geography",
+  "history",
+  "economics",
+  "business",
+  "social_sciences",
+  "law",
+  "languages",
+  "literature",
+  "art",
+  "music",
+  "engineering",
+  "robotics",
+  "environment",
+  "medicine",
+  "general",
+] as const;
+
+export const UZ_REGIONS = [
+  "andijan",
+  "bukhara",
+  "fergana",
+  "jizzakh",
+  "kashkadarya",
+  "khorezm",
+  "namangan",
+  "navoi",
+  "samarkand",
+  "surkhandarya",
+  "syrdarya",
+  "tashkent_region",
+  "tashkent_city",
+  "karakalpakstan",
+] as const;
+
+export const USER_ROLES = ["user", "admin"] as const;
+export const USER_GOALS = ["olympiads", "study_abroad", "summer_schools", "grants"] as const;
+export const BUDGET_PREFERENCES = ["free_only", "any"] as const;
+export const ENGLISH_LEVELS = ["none", "a1", "a2", "b1", "b2", "c1", "c2"] as const;
+export const DIGEST_FREQUENCIES = ["weekly", "off"] as const;
+export const APPLICATION_STATUSES = ["interested", "preparing", "submitted", "result_received"] as const;
+export const ACHIEVEMENT_TYPES = ["olympiad", "contest", "project", "volunteering", "course", "other"] as const;
+export const SUBMISSION_STATUSES = ["pending", "approved", "rejected"] as const;
+export const NOTIFICATION_STATUSES = ["sent", "failed"] as const;
+
+/** Postgres enum name -> TS values. Used by scripts/check-enums.ts. */
+export const DB_ENUMS: Record<string, readonly string[]> = {
+  app_language: LOCALES,
+  opportunity_type: OPPORTUNITY_TYPES,
+  opportunity_format: OPPORTUNITY_FORMATS,
+  opportunity_level: OPPORTUNITY_LEVELS,
+  cost_type: COST_TYPES,
+  funding_type: FUNDING_TYPES,
+  verification_status: VERIFICATION_STATUSES,
+  publication_status: PUBLICATION_STATUSES,
+  link_status: LINK_STATUSES,
+  deadline_state: DEADLINE_STATES,
+  subject: SUBJECTS,
+  uz_region: UZ_REGIONS,
+  user_role: USER_ROLES,
+  user_goal: USER_GOALS,
+  budget_preference: BUDGET_PREFERENCES,
+  english_level: ENGLISH_LEVELS,
+  digest_frequency: DIGEST_FREQUENCIES,
+  application_status: APPLICATION_STATUSES,
+  achievement_type: ACHIEVEMENT_TYPES,
+  submission_status: SUBMISSION_STATUSES,
+  notification_status: NOTIFICATION_STATUSES,
+};
+
+/** Days before a deadline when reminders are sent. */
+export const REMINDER_DAYS = [30, 14, 7, 3, 1] as const;
+
+/** Records older than this many days lose `verified` status. */
+export const VERIFICATION_TTL_DAYS = 90;
+
+/** Portfolio proof uploads. */
+export const PROOF_BUCKET = "proofs";
+export const PROOF_MAX_BYTES = 5 * 1024 * 1024;
+export const PROOF_MIME_TYPES = ["application/pdf", "image/jpeg", "image/png", "image/webp"] as const;
+
+/** Business timezone: deadlines and "today" are evaluated in Tashkent. */
+export const APP_TIMEZONE = "Asia/Tashkent";

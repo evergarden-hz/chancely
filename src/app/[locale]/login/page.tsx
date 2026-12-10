@@ -7,7 +7,7 @@ import { TelegramLogin } from "@/components/TelegramLogin";
 import { devLoginEnabled } from "@/lib/auth/dev";
 import { getCurrentUser } from "@/lib/auth/session";
 import { pageLocale, type SearchParams } from "@/lib/locale";
-import { botUsername, safeReturnPath } from "@/lib/site";
+import { botId, botUsername, safeReturnPath } from "@/lib/site";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -53,7 +53,7 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
               </p>
             )}
             <div className="mt-6">
-              {bot ? <TelegramLogin bot={bot} locale={locale} next={next} /> : <p className="text-sm text-amber-800">{t("notConfigured")}</p>}
+              {bot ? <TelegramLogin bot={bot} botId={botId()} locale={locale} next={next} labels={{ button: t("button"), fallback: t("fallback") }} /> : <p className="text-sm text-amber-800">{t("notConfigured")}</p>}
             </div>
           </div>
         </div>

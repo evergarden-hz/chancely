@@ -311,7 +311,9 @@
     "headline": "Bitta kirish — <em>uch joy</em>.",
     "place_site": "Sayt: katalog, taqvim, arizalar va portfolio",
     "place_bot": "Bot: muddatlar haqida eslatmalar",
-    "place_app": "Mini App: hammasi Telegram ichida"
+    "place_app": "Mini App: hammasi Telegram ichida",
+    "button": "Telegram orqali kirish",
+    "fallback": "Tugma chiqmadimi? Havola orqali kiring:"
   },
   "profile": {
     "title": "Profil",

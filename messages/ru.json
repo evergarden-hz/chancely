@@ -221,6 +221,8 @@
     "search": "Поиск: название или организатор",
     "filters": "Фильтры",
     "all": "Все",
+    "moreCountries": "Ещё {count} стран",
+    "proofAttached": "Файл прикреплён",
     "type": "Тип",
     "subject": "Предмет",
     "grade": "Класс",
@@ -459,7 +461,11 @@
     "openOnSite": "Открыть на сайте",
     "openApp": "📱 Открыть в приложении",
     "openTracker": "📱 Мои заявки в приложении",
-    "menuButton": "Приложение"
+    "menuButton": "Приложение",
+    "all": "Все",
+    "moreCountries": "Ещё {count} стран",
+    "proofAttached": "Файл прикреплён",
+    "tabProfile": "Профиль"
   },
   "bot": {
     "chooseLanguage": "Tilni tanlang · Выберите язык · Choose your language",

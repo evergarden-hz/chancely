@@ -6,7 +6,8 @@ import { useTranslations } from "use-intl";
 import { ACHIEVEMENT_TYPES, OPPORTUNITY_LEVELS, PROOF_BUCKET, PROOF_MAX_BYTES, PROOF_MIME_TYPES } from "@/lib/constants";
 import { alertDialog, confirmDialog, haptic } from "../telegram";
 import { ApiError, useMainButton, useTma } from "../TmaRoot";
-import { Empty, ErrorBox, Spinner, useApiData } from "../ui";
+import { IconFile, IconMedal, IconPlus, IconStar, IconTrash } from "@/components/icons";
+import { Empty, ErrorBox, ScreenTitle, Spinner, useApiData } from "../ui";
 
 interface Achievement {
   id: string;
@@ -79,33 +80,35 @@ export default function PortfolioScreen() {
 
   return (
     <div className="space-y-3">
-      <header className="px-1">
-        <h1 className="text-[22px] font-bold">{t("portfolio.title")}</h1>
-        <p className="hint">{t("portfolio.lead")}</p>
-      </header>
-      <button className="tg-btn w-full bg-tg-section text-tg-link" onClick={() => { haptic.select(); setAdding(true); }}>
-        ＋ {t("portfolio.add")}
+      <ScreenTitle eyebrow={t("portfolio.title")}>{t.rich("portfolio.titleRich", { em: (c) => <em>{c}</em> })}</ScreenTitle>
+      <p className="hint px-1">{t("portfolio.lead")}</p>
+      <button className="tg-btn w-full justify-start bg-tg-section text-tg-link" onClick={() => { haptic.select(); setAdding(true); }}>
+        <span className="grid size-8 place-items-center rounded-full bg-tg-button text-tg-button-text"><IconPlus className="size-4" /></span>
+        {t("portfolio.add")}
       </button>
       {error ? (
         <ErrorBox onRetry={() => void reload()} />
       ) : loading && !data ? (
         <Spinner />
       ) : !data?.items.length ? (
-        <Empty icon="🏅" text={t("portfolio.empty")} />
+        <Empty icon={<IconStar />} text={t("portfolio.empty")} />
       ) : (
         <ul className="space-y-2.5">
           {data.items.map((a) => (
-            <li key={a.id} className="section p-3.5">
-              <div className="flex items-start gap-2">
+            <li key={a.id} className="section p-4">
+              <div className="flex items-start gap-3">
+                <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-accent/15 text-accent"><IconMedal className="size-[22px]" /></span>
                 <div className="min-w-0 flex-1">
-                  <h3 className="font-semibold">{a.title}</h3>
-                  <p className="hint mt-0.5">{a.meta}</p>
-                  {a.result && <p className="mt-1 text-[15px] font-medium">🏆 {a.result}</p>}
-                  {a.description && <p className="mt-1 text-sm whitespace-pre-line text-tg-subtitle">{a.description}</p>}
-                  {a.hasProof && <p className="hint mt-1">{t("tma.hasProof")}</p>}
+                  <h3 className="text-[16px] leading-snug font-extrabold tracking-[-0.02em]">{a.title}</h3>
+                  <p className="hint mt-0.5 text-[13px]">{a.meta}</p>
+                  {a.result && <span className="mt-2 inline-block rounded-full bg-accent/15 px-2.5 py-1 text-[12px] font-bold text-accent">{a.result}</span>}
+                  {a.description && <p className="mt-2 text-sm whitespace-pre-line text-tg-subtitle">{a.description}</p>}
+                  {a.hasProof && (
+                    <p className="hint mt-2 inline-flex items-center gap-1 text-[12px] font-semibold"><IconFile className="size-3.5" /> {t("tma.proofAttached")}</p>
+                  )}
                 </div>
-                <button className="shrink-0 rounded-full p-2 text-tg-destructive" aria-label={t("portfolio.delete")} onClick={() => void remove(a.id)}>
-                  ✕
+                <button className="grid size-9 shrink-0 place-items-center rounded-full text-tg-hint active:text-tg-destructive" aria-label={t("portfolio.delete")} onClick={() => void remove(a.id)}>
+                  <IconTrash className="size-[18px]" />
                 </button>
               </div>
             </li>
@@ -198,7 +201,7 @@ function AchievementForm({ bind, onBusy, onDone }: { bind: React.RefObject<{ sub
         void submit();
       }}
     >
-      <h1 className="px-1 text-[22px] font-bold">{t("portfolio.add")}</h1>
+      <ScreenTitle eyebrow={t("portfolio.title")}>{t("portfolio.add")}</ScreenTitle>
       <div className="section space-y-3 p-4">
         <label className="block">
           <span className="hint">{t("portfolio.titleField")} *</span>
@@ -233,7 +236,7 @@ function AchievementForm({ bind, onBusy, onDone }: { bind: React.RefObject<{ sub
         </label>
         <label className="block">
           <span className="hint">{t("portfolio.proof")}</span>
-          <input name="proof" type="file" accept={PROOF_MIME_TYPES.join(",")} className="mt-1 block w-full text-sm text-tg-hint file:mr-3 file:rounded-lg file:border-0 file:bg-tg-button file:px-3 file:py-1.5 file:text-sm file:font-semibold file:text-tg-button-text" />
+          <input name="proof" type="file" accept={PROOF_MIME_TYPES.join(",")} className="mt-1 block w-full text-sm text-tg-hint file:mr-3 file:rounded-[10px] file:border-0 file:bg-tg-button file:px-3 file:py-1.5 file:text-sm file:font-semibold file:text-tg-button-text" />
         </label>
       </div>
       {status && <p className="hint px-1">{status}</p>}

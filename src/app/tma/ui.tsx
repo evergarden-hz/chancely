@@ -59,6 +59,16 @@ export function OpportunityCard({ card, onToggleSave, children }: { card: TmaCar
   );
 }
 
+/** Screen title in the site's voice: heavy sans with one italic serif word. */
+export function ScreenTitle({ eyebrow, children }: { eyebrow?: string; children: ReactNode }) {
+  return (
+    <header className="px-1 pt-1 pb-1">
+      {eyebrow && <p className="text-[12px] font-extrabold tracking-[0.12em] text-accent uppercase">{eyebrow}</p>}
+      <h1 className="mt-1 text-[32px] leading-[1] font-extrabold tracking-[-0.045em] [&_em]:font-display [&_em]:font-medium [&_em]:tracking-[-0.02em] [&_em]:text-tg-accent [&_em]:italic">{children}</h1>
+    </header>
+  );
+}
+
 export function Spinner({ className = "" }: { className?: string }) {
   return (
     <div className={`flex justify-center py-10 ${className}`}>
@@ -77,11 +87,11 @@ export function ErrorBox({ onRetry }: { onRetry: () => void }) {
   );
 }
 
-export function Empty({ icon, text, action }: { icon: string; text: string; action?: ReactNode }) {
+export function Empty({ icon, text, action }: { icon: ReactNode; text: string; action?: ReactNode }) {
   return (
     <div className="section flex flex-col items-center gap-3 px-6 py-10 text-center">
-      <span className="text-4xl" aria-hidden>{icon}</span>
-      <p className="hint">{text}</p>
+      <span className="grid size-16 place-items-center rounded-full bg-accent/12 text-accent [&_svg]:size-8" aria-hidden>{icon}</span>
+      <p className="hint max-w-xs text-[15px]">{text}</p>
       {action}
     </div>
   );

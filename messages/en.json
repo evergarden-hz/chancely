@@ -221,6 +221,8 @@
     "search": "Search by name or organiser",
     "filters": "Filters",
     "all": "All",
+    "moreCountries": "{count} more countries",
+    "proofAttached": "File attached",
     "type": "Type",
     "subject": "Subject",
     "grade": "Grade",
@@ -459,7 +461,11 @@
     "openOnSite": "Open on the website",
     "openApp": "📱 Open in the app",
     "openTracker": "📱 My applications in the app",
-    "menuButton": "App"
+    "menuButton": "App",
+    "all": "All",
+    "moreCountries": "{count} more countries",
+    "proofAttached": "File attached",
+    "tabProfile": "Profile"
   },
   "bot": {
     "chooseLanguage": "Tilni tanlang · Выберите язык · Choose your language",

@@ -58,16 +58,16 @@ body {
 }
 
 @utility section {
-  @apply rounded-2xl bg-tg-section;
+  @apply rounded-[20px] bg-tg-section;
 }
 @utility field {
-  @apply w-full rounded-xl border border-tg-separator bg-tg-bg px-3 py-2.5 text-[15px] text-tg-text outline-none placeholder:text-tg-hint focus:border-tg-button;
+  @apply w-full rounded-[14px] border border-tg-separator bg-tg-bg px-3.5 py-2.5 text-[15px] text-tg-text outline-none placeholder:text-tg-hint focus:border-tg-button;
 }
 @utility pill {
   @apply inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-colors;
 }
 @utility tg-btn {
-  @apply inline-flex items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-[15px] font-semibold transition-opacity active:opacity-70 disabled:opacity-50;
+  @apply inline-flex min-h-12 items-center justify-center gap-1.5 rounded-[14px] px-4 py-2.5 text-[15px] font-bold transition-opacity active:opacity-70 disabled:opacity-50;
 }
 @utility hint {
   @apply text-sm text-tg-hint;

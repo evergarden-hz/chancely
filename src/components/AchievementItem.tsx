@@ -5,7 +5,7 @@ import { useState } from "react";
 import { deleteAchievement, removeProof } from "@/app/actions/portfolio";
 import type { Achievement } from "@/lib/types";
 import { AchievementForm } from "./AchievementForm";
-import { IconFile, IconTrash } from "./icons";
+import { IconFile, IconMedal, IconTrash } from "./icons";
 
 export function AchievementItem({ a, dateLabel, today }: { a: Achievement; dateLabel: string; today: string }) {
   const t = useTranslations();
@@ -24,7 +24,7 @@ export function AchievementItem({ a, dateLabel, today }: { a: Achievement; dateL
   return (
     <li className="group flex gap-4 rounded-[22px] bg-white p-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.25)] sm:p-5">
       <span className={`grid size-12 shrink-0 place-items-center rounded-[16px] ${tone}`}>
-        <Medal className="size-6" />
+        <IconMedal className="size-6" />
       </span>
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-start justify-between gap-2">
@@ -70,13 +70,3 @@ const TONE: Record<string, string> = {
   course: "bg-summer-soft text-summer",
   other: "bg-stone-100 text-stone-500",
 };
-
-function Medal({ className }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
-      <path d="M8 3h8l-2.5 6h-3z" />
-      <circle cx="12" cy="15" r="6" />
-      <path d="m12 12.2.9 1.8 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2L9.1 14.3l2-.3z" fill="currentColor" stroke="none" />
-    </svg>
-  );
-}

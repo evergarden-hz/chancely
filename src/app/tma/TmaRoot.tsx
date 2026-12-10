@@ -5,7 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { IntlProvider, useTranslations } from "use-intl";
 import type { TmaMe } from "@/lib/tma/present";
-import { IconBookmark, IconCompass, IconOlympiad } from "@/components/icons";
+import { IconBookmark, IconCompass, IconOlympiad, IconUser } from "@/components/icons";
 import { applyTheme, haptic, tg } from "./telegram";
 
 type Messages = Record<string, unknown>;
@@ -23,6 +23,8 @@ interface Ctx {
   setLanguage: (language: string) => Promise<void>;
   /** A screen can take over the Back button (e.g. to close a form); null gives it back. */
   setBackHandler: (h: (() => void) | null) => void;
+  /** After a profile save: the new "me" (grade, hasProfile) for the other screens. */
+  setMe: (me: TmaMe) => void;
 }
 
 const TmaContext = createContext<Ctx | null>(null);
@@ -37,6 +39,7 @@ const TABS = [
   { href: "/tma", key: "tabCatalog", icon: IconCompass },
   { href: "/tma/saved", key: "tabSaved", icon: IconBookmark },
   { href: "/tma/portfolio", key: "tabPortfolio", icon: IconOlympiad },
+  { href: "/tma/profile", key: "tabProfile", icon: IconUser },
 ] as const;
 
 export function TmaRoot({ children, bot }: { children: ReactNode; bot: string | null }) {
@@ -108,7 +111,7 @@ export function TmaRoot({ children, bot }: { children: ReactNode; bot: string | 
   const [backHandler, setBackHandlerState] = useState<(() => void) | null>(null);
   const setBackHandler = useCallback((h: (() => void) | null) => setBackHandlerState(() => h), []);
 
-  const ctx = useMemo<Ctx | null>(() => (me ? { me, api, setLanguage, setBackHandler } : null), [me, api, setLanguage, setBackHandler]);
+  const ctx = useMemo<Ctx | null>(() => (me ? { me, api, setLanguage, setBackHandler, setMe } : null), [me, api, setLanguage, setBackHandler]);
 
   if (phase === "outside") return <Outside bot={bot} />;
   if (phase === "init" || (phase === "ready" && (!ctx || !messages))) return <Splash />;

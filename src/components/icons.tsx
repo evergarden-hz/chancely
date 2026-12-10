@@ -57,6 +57,7 @@ export const IconFile = icon("File", <><path d="M14 3.5H7.5A1.5 1.5 0 0 0 6 5v14
 export const IconCompass = icon("Compass", <><circle cx="12" cy="12" r="8.25" /><path d="m15.3 8.7-1.9 4.7-4.7 1.9 1.9-4.7z" /></>);
 export const IconBookmark = icon("Bookmark", <path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-3.8L6 20V5.5a1 1 0 0 1 1-1z" />);
 export const IconUser = icon("User", <><circle cx="12" cy="8.5" r="3.75" /><path d="M5 19.5c1.2-3.3 3.8-5 7-5s5.8 1.7 7 5" /></>);
+export const IconMedal = icon("Medal", <><path d="M8 3h8l-2.5 6h-3z" /><circle cx="12" cy="15" r="6" /><path d="m12 12.4.8 1.6 1.8.3-1.3 1.2.3 1.8-1.6-.85-1.6.85.3-1.8-1.3-1.2 1.8-.3z" /></>);
 
 /* Opportunity types */
 export const IconOlympiad = icon("Olympiad", <><path d="M8 3.5 10.5 9M16 3.5 13.5 9" /><circle cx="12" cy="14.5" r="5.5" /><path d="m12 12 .9 1.7 1.8.3-1.3 1.3.3 1.8-1.7-.9-1.7.9.3-1.8L9.3 14l1.8-.3z" /></>);

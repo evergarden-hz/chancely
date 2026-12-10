@@ -269,7 +269,7 @@ export default function CatalogScreen() {
         <Skeleton />
       ) : page.items.length === 0 ? (
         <Empty
-          icon="🔍"
+          icon={<IconSearch />}
           text={t("catalog.empty")}
           action={<button className="tg-btn bg-tg-button text-tg-button-text" onClick={() => update(clearFilters(filters))}>{t("catalog.reset")}</button>}
         />

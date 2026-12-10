@@ -221,6 +221,8 @@
     "search": "Qidirish: nomi yoki tashkilotchi",
     "filters": "Filtrlar",
     "all": "Hammasi",
+    "moreCountries": "Yana {count} ta davlat",
+    "proofAttached": "Fayl biriktirilgan",
     "type": "Turi",
     "subject": "Fan",
     "grade": "Sinf",
@@ -459,7 +461,11 @@
     "openOnSite": "Saytda ochish",
     "openApp": "📱 Ilovada ochish",
     "openTracker": "📱 Arizalarim ilovada",
-    "menuButton": "Ilova"
+    "menuButton": "Ilova",
+    "all": "Hammasi",
+    "moreCountries": "Yana {count} ta davlat",
+    "proofAttached": "Fayl biriktirilgan",
+    "tabProfile": "Profil"
   },
   "bot": {
     "chooseLanguage": "Tilni tanlang · Выберите язык · Choose your language",

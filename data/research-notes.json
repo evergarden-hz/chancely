@@ -294,6 +294,69 @@
       "reason": "Year-round online research programme, not a summer programme; summer deadline published only in January.",
       "source": "https://pioneeracademics.com/pioneer-research-institute/admission/",
       "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "Czech Government Scholarships – Developing Countries",
+      "reason": "Uzbekistan is not on the 2027/28 list of eligible countries (Ethiopia, Gabon, Mauritania, Zambia, plus master's tracks for a few others).",
+      "source": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "KNB Scholarship (Indonesia)",
+      "reason": "Postgraduate only: applicants must already hold a bachelor's degree.",
+      "source": "https://igts.kemdiktisaintek.go.id/scholarships/knb-scholarship",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "University of Westminster – Serum Institute Pathways to Excellence",
+      "reason": "Undergraduate full scholarship limited to a country list that does not include Uzbekistan.",
+      "source": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships/the-serum-institute-pathways-to-excellence-in-health-and-life-sciences-programme-for-international-students",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "Chinese Government Scholarship (CSC)",
+      "reason": "Open to undergraduates, but the Uzbekistan channel, dates and benefits could not be confirmed on an official page (campuschina.org returned 412). Re-check next cycle.",
+      "source": "https://www.campuschina.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "KAIST international undergraduate scholarship",
+      "reason": "Official pages found describe graduate scholarships and general rules only; undergraduate terms for international applicants not confirmed.",
+      "source": "https://www.kaist.ac.kr/en/html/edu/03100502.html",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "HKU entrance scholarships / Belt and Road Scholarship",
+      "reason": "Scholarship exists for non-local students, but the round dates and the Belt and Road country list could not be read (page timeout). Re-check next cycle.",
+      "source": "https://admissions.hku.hk/fees-and-scholarships/scholarships",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "NTU Nanyang Global Scholarship",
+      "reason": "Open to international students, but the closing date for 'other international qualifications' (Uzbek school certificate) is not published on the page read.",
+      "source": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/nanyang-scholarship",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "Emory University / Vassar College",
+      "reason": "International need-based aid policy not confirmed on an official page during this check.",
+      "source": "https://apply.emory.edu/apply/plans-deadlines",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "Russian Government quota (Rossotrudnichestvo)",
+      "reason": "Official portal education-in-russia.com unreachable and rs.gov.ru behind a browser check; dates for Uzbekistan not confirmed.",
+      "source": "https://rs.gov.ru/en/service/obrazovanie-v-rossii/",
+      "checked_at": "2026-12-10"
     }
   ],
   "unreachable": [
@@ -463,6 +526,76 @@
       "used_for": "awesomemath-summer-program",
       "error": "Intermittent 502",
       "note": "Page was read successfully earlier the same day.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://admission.stanford.edu/apply/international/index.html",
+      "used_for": "stanford-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Read through a search index snapshot of the official page.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://undergrad.admissions.columbia.edu/apply/international/aid",
+      "used_for": "columbia-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Read earlier the same day.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://afa.colby.edu/apply/requirements/international-applicants/",
+      "used_for": "colby-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Read through a search index snapshot of the official page.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
+      "used_for": "wellesley-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Read through a search index snapshot of the official page.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.williams.edu/admission-aid/tuition-aid/requirements-and-deadlines/",
+      "used_for": "williams-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Read through a search index snapshot of the official page.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://srfs.upenn.edu/financial-aid/international",
+      "used_for": "penn-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Second source; admissions.upenn.edu pages load.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford",
+      "used_for": "reach-oxford-scholarship",
+      "error": "403 to automated checks",
+      "note": "Read earlier the same day.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.mae.ro/en/node/10251",
+      "used_for": "romania-mfa-scholarship",
+      "error": "Timeout / 503 from this network",
+      "note": "Page and programme .docx read through Firecrawl the same day.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.studyinkorea.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000304613&fileSn=1",
+      "used_for": "gks-undergraduate",
+      "error": "Connect timeout",
+      "note": "Benefit table read through a search index snapshot.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://education-in-russia.com/",
+      "used_for": "excluded: Russian Government quota",
+      "error": "No response",
+      "note": "Could not confirm the quota programme for Uzbekistan.",
       "checked_at": "2026-12-10"
     }
   ]

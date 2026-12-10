@@ -1,8 +1,8 @@
-# chancely
+# GoChance
 
 Платформа для старшеклассников Узбекистана (9–11 класс): олимпиады, конкурсы и гранты, летние школы, стипендии за рубежом. Подбор под профиль, напоминания о дедлайнах, трекер заявок и портфолио. Работает как сайт, Telegram-бот и Telegram Mini App.
 
-> Название продукта ещё выбирается; `chancely` — техническое имя репозитория.
+> Название продукта — **GoChance**; `chancely` — техническое имя репозитория.
 
 ## Статус
 
@@ -11,12 +11,12 @@
 | 0. План | ✅ [docs/STAGE0_PLAN.md](docs/STAGE0_PLAN.md) |
 | 1. База данных | ✅ [docs/DATABASE.md](docs/DATABASE.md) |
 | 2. Сбор данных | ✅ 159 записей: олимпиады (36), конкурсы/гранты (30), летние программы (41), стипендии (52) ([data/REPORT.md](data/REPORT.md)) |
-| 3. Сайт | — |
+| 3. Сайт | ✅ каталог, календарь, карточки, профиль и подбор, трекер, портфолио с PDF, админка ([docs/SITE.md](docs/SITE.md), деплой — [docs/DEPLOY_VERCEL.md](docs/DEPLOY_VERCEL.md)) |
 | 4. Бот | — |
 | 5. Mini App | — |
 | 6. Актуализация и запуск | — |
 
-## Быстрый старт (пока только база и данные)
+## Быстрый старт (локально, Windows)
 
 Нужны: Node.js 20.9+ и Docker Desktop (для локального Supabase).
 
@@ -29,24 +29,46 @@ npm run db:start
 ```
 
 ```bash
-npm run db:test
+npm run seed:import
+```
+
+Создайте `.env` из примера (в PowerShell или cmd):
+
+```bash
+copy .env.example .env
+```
+
+Заполните в `.env`:
+
+- `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` — значения `API URL`, `anon key` и `service_role key` из вывода `npx supabase status`;
+- `SESSION_SECRET` — любая случайная строка от 32 символов;
+- `ALLOW_DEV_LOGIN=true` — тогда на странице входа появится форма «Dev login» и можно войти без Telegram (работает только в `npm run dev`).
+
+```bash
+npm run dev
+```
+
+Сайт откроется на http://localhost:3000. Чтобы получить админку локально, впишите в `ADMIN_TELEGRAM_IDS` тот же id, что вводите в Dev login (по умолчанию `1000001`), и войдите заново.
+
+Проверки:
+
+```bash
+npm run typecheck
 ```
 
 ```bash
 npm test
 ```
 
-Загрузить данные в локальную базу:
-
 ```bash
-npm run seed:validate
+npm run db:test
 ```
 
 ```bash
-npm run seed:import
+npm run build
 ```
 
-Полная инструкция по деплою для Windows появится на Этапе 6.
+Деплой на Vercel и настройка Telegram-входа — [docs/DEPLOY_VERCEL.md](docs/DEPLOY_VERCEL.md).
 
 ## Данные
 

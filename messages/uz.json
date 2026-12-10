@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "tagline": "Olimpiadalar, tanlovlar, yozgi maktablar va stipendiyalar — bir joyda",
+    "description": "9–11-sinf oʻquvchilari uchun imkoniyatlar radari: profilingizga mos dasturlar, muddatlar taqvimi va eslatmalar."
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "catalog": "Katalog",
+    "calendar": "Taqvim",
+    "tracker": "Arizalarim",
+    "portfolio": "Portfolio",
+    "profile": "Profil",
+    "admin": "Admin",
+    "login": "Kirish",
+    "logout": "Chiqish",
+    "suggest": "Imkoniyat taklif qilish",
+    "privacy": "Maxfiylik",
+    "menu": "Menyu",
+    "language": "Til",
+    "openTelegram": "Telegramda ochish"
+  },
+  "type": {
+    "olympiad": "Olimpiada",
+    "contest_grant": "Tanlov va grant",
+    "summer_program": "Yozgi dastur",
+    "scholarship": "Stipendiya"
+  },
+  "typePlural": {
+    "olympiad": "Olimpiadalar",
+    "contest_grant": "Tanlovlar va grantlar",
+    "summer_program": "Yozgi dasturlar",
+    "scholarship": "Stipendiyalar"
+  },
+  "subject": {
+    "math": "Matematika",
+    "physics": "Fizika",
+    "chemistry": "Kimyo",
+    "biology": "Biologiya",
+    "computer_science": "Informatika",
+    "astronomy": "Astronomiya",
+    "geography": "Geografiya",
+    "history": "Tarix",
+    "economics": "Iqtisodiyot",
+    "business": "Biznes",
+    "social_sciences": "Ijtimoiy fanlar",
+    "law": "Huquq",
+    "languages": "Tillar",
+    "literature": "Adabiyot",
+    "art": "Sanʼat",
+    "music": "Musiqa",
+    "engineering": "Muhandislik",
+    "robotics": "Robototexnika",
+    "environment": "Ekologiya",
+    "medicine": "Tibbiyot",
+    "general": "Umumiy"
+  },
+  "format": {
+    "online": "Onlayn",
+    "offline": "Oflayn",
+    "hybrid": "Aralash"
+  },
+  "level": {
+    "school": "Maktab",
+    "regional": "Viloyat",
+    "national": "Respublika",
+    "international": "Xalqaro"
+  },
+  "funding": {
+    "full": "Toʻliq moliyalashtiriladi",
+    "partial": "Qisman moliyalashtiriladi",
+    "none": "Moliyalashtirilmaydi"
+  },
+  "cost": {
+    "free": "Bepul",
+    "paid": "Pullik"
+  },
+  "mode": {
+    "direct": "Oʻzingiz ariza berasiz",
+    "national_selection": "Oʻzbekiston terma jamoasi tanlovi orqali",
+    "school_nomination": "Maktab tavsiyasi orqali"
+  },
+  "deadline": {
+    "open": "Qabul ochiq",
+    "closing_soon": "Tez orada yopiladi",
+    "awaiting_next_cycle": "Keyingi qabul kutilmoqda",
+    "closed": "Yopilgan",
+    "no_deadline": "Muddat yoʻq",
+    "rolling": "Joy borligicha — saytda tekshiring",
+    "daysLeft": "{days, plural, =0 {bugun oxirgi kun} one {# kun qoldi} other {# kun qoldi}}",
+    "usually": "Odatda {month} oyida",
+    "label": "Ariza muddati",
+    "none": "Muddat eʼlon qilinmagan"
+  },
+  "verification": {
+    "verified": "Tekshirilgan",
+    "needs_check": "Sanalarni tekshiring",
+    "outdated": "Eskirgan",
+    "lastChecked": "Oxirgi tekshiruv: {date}",
+    "needsCheckHint": "Keyingi tur sanalari hali eʼlon qilinmagan yoki qayta tekshirilmoqda. Rasmiy saytni koʻring."
+  },
+  "status": {
+    "interested": "Qiziqaman",
+    "preparing": "Tayyorlanyapman",
+    "submitted": "Topshirdim",
+    "result_received": "Natija bor"
+  },
+  "achievementType": {
+    "olympiad": "Olimpiada",
+    "contest": "Tanlov",
+    "project": "Loyiha",
+    "volunteering": "Volontyorlik",
+    "course": "Kurs",
+    "other": "Boshqa"
+  },
+  "region": {
+    "andijan": "Andijon viloyati",
+    "bukhara": "Buxoro viloyati",
+    "fergana": "Fargʻona viloyati",
+    "jizzakh": "Jizzax viloyati",
+    "kashkadarya": "Qashqadaryo viloyati",
+    "khorezm": "Xorazm viloyati",
+    "namangan": "Namangan viloyati",
+    "navoi": "Navoiy viloyati",
+    "samarkand": "Samarqand viloyati",
+    "surkhandarya": "Surxondaryo viloyati",
+    "syrdarya": "Sirdaryo viloyati",
+    "tashkent_region": "Toshkent viloyati",
+    "tashkent_city": "Toshkent shahri",
+    "karakalpakstan": "Qoraqalpogʻiston Respublikasi"
+  },
+  "goal": {
+    "olympiads": "Olimpiadalar",
+    "study_abroad": "Chet elda oʻqish",
+    "summer_schools": "Yozgi maktablar",
+    "grants": "Tanlov va grantlar"
+  },
+  "budget": {
+    "free_only": "Faqat bepul yoki toʻliq moliyalashtirilgan",
+    "any": "Har qanday"
+  },
+  "english": {
+    "none": "Bilmayman",
+    "a1": "A1",
+    "a2": "A2",
+    "b1": "B1",
+    "b2": "B2",
+    "c1": "C1",
+    "c2": "C2"
+  },
+  "reason": {
+    "grade": "Sinfingizga mos",
+    "subject": "Sizning faningiz — {subject}",
+    "goal": "Maqsadingizga mos",
+    "country": "Siz tanlagan davlatda",
+    "free": "Bepul",
+    "fullFunding": "Toʻliq moliyalashtiriladi",
+    "partialFunding": "Moliyaviy yordam bor",
+    "english": "Ingliz tili darajangiz yetarli",
+    "deadline": "Tayyorlanishga vaqt yetarli",
+    "match": "{score}% mos"
+  },
+  "home": {
+    "title": "Imkoniyatni boy bermang",
+    "lead": "Olimpiadalar, tanlovlar, yozgi maktablar va xorijda oʻqish uchun stipendiyalar. Barchasi rasmiy manbalardan tekshirilgan, muddatlari bilan.",
+    "browse": "Katalogni ochish",
+    "upcoming": "Yaqin muddatlar",
+    "seeCalendar": "Butun taqvim",
+    "categories": "Boʻlimlar",
+    "count": "{count} ta",
+    "forYou": "Siz uchun tanlov",
+    "fillProfile": "Profilni toʻldiring — imkoniyatlarni sinfingiz va qiziqishlaringizga qarab tanlab beramiz.",
+    "toProfile": "Profilni toʻldirish",
+    "telegramTitle": "Eslatmalar Telegramda",
+    "telegramText": "Botimiz saqlangan imkoniyatlar muddati haqida 30, 14, 7, 3 va 1 kun oldin eslatadi.",
+    "how1": "Rasmiy saytlardan tekshirilgan maʼlumot",
+    "how2": "Sinf va qiziqishlarga qarab tanlov",
+    "how3": "Arizalar trekeri va portfolio"
+  },
+  "catalog": {
+    "title": "Imkoniyatlar katalogi",
+    "search": "Qidirish: nomi yoki tashkilotchi",
+    "filters": "Filtrlar",
+    "all": "Hammasi",
+    "type": "Turi",
+    "subject": "Fan",
+    "grade": "Sinf",
+    "gradeN": "{grade}-sinf",
+    "country": "Davlat",
+    "format": "Format",
+    "budget": "Moliyalashtirish",
+    "budgetFree": "Bepul",
+    "budgetFull": "Toʻliq moliyalashtirilgan",
+    "deadline": "Muddat",
+    "deadlineMonth": "Shu oyda",
+    "deadline3": "3 oy ichida",
+    "sort": "Saralash",
+    "sortDeadline": "Muddat boʻyicha",
+    "sortMatch": "Moslik boʻyicha",
+    "sortMatchLogin": "Moslik boʻyicha saralash uchun kiring va profilni toʻldiring",
+    "apply": "Koʻrsatish",
+    "reset": "Tozalash",
+    "results": "{count, plural, one {# ta natija} other {# ta natija}}",
+    "empty": "Hech narsa topilmadi. Filtrlarni oʻzgartirib koʻring.",
+    "online": "Onlayn / turli davlatlar"
+  },
+  "opp": {
+    "official": "Rasmiy sayt",
+    "apply": "Ariza berish",
+    "save": "Saqlash",
+    "saved": "Saqlangan",
+    "remind": "Eslatish",
+    "reminding": "Eslatma yoqilgan",
+    "loginToSave": "Saqlash va eslatma uchun Telegram orqali kiring",
+    "organizer": "Tashkilotchi",
+    "where": "Qayerda",
+    "who": "Kimlar uchun",
+    "grades": "{min}–{max}-sinf",
+    "gradeOne": "{grade}-sinf",
+    "ages": "{min}–{max} yosh",
+    "ageMax": "{max} yoshgacha",
+    "ageMin": "{min} yoshdan",
+    "dates": "Oʻtkazilish sanalari",
+    "cost": "Narxi",
+    "funding": "Moliyalashtirish",
+    "howToApply": "Qanday qatnashiladi",
+    "language": "Til talablari",
+    "minEnglish": "Ingliz tili: kamida {level}",
+    "eligibility": "Shartlar",
+    "subjects": "Fanlar",
+    "sources": "Manbalar",
+    "notSpecified": "Koʻrsatilmagan",
+    "countdown": "{days} kun {hours} soat",
+    "backToCatalog": "Katalogga qaytish",
+    "online": "Onlayn",
+    "reportIssue": "Xatolik topdingizmi? Bizga yozing",
+    "similar": "Oʻxshash imkoniyatlar"
+  },
+  "calendar": {
+    "title": "Muddatlar taqvimi",
+    "lead": "Aniq sanalar va har yili odatda shu oyda yopiladigan dasturlar.",
+    "usually": "Odatda shu oyda (sana hali eʼlon qilinmagan)",
+    "empty": "Bu oyda muddatlar yoʻq"
+  },
+  "login": {
+    "title": "Telegram orqali kirish",
+    "lead": "Bitta akkaunt sayt, bot va Mini App uchun. Biz faqat Telegram ID va ismingizni olamiz — telefon raqamingiz bizga koʻrinmaydi.",
+    "notConfigured": "Telegram orqali kirish hali sozlanmagan (TELEGRAM_BOT_USERNAME).",
+    "failed": "Kirish amalga oshmadi. Qaytadan urinib koʻring.",
+    "tooMany": "Urinishlar juda koʻp. Birozdan soʻng qayta urinib koʻring.",
+    "dev": "Lokal test kirish (faqat ishlab chiqish uchun)",
+    "required": "Bu sahifa uchun kirish kerak"
+  },
+  "profile": {
+    "title": "Profil",
+    "lead": "Bu maʼlumotlar faqat imkoniyatlarni tanlash uchun kerak. Pasport, telefon yoki manzil soʻramaymiz.",
+    "grade": "Sinf",
+    "region": "Hudud",
+    "interests": "Qiziqtirgan fanlar",
+    "goals": "Maqsadlar",
+    "countries": "Qaysi davlatlarda oʻqish/qatnashishni xohlaysiz",
+    "countriesHint": "Hech birini tanlamasangiz — har qanday davlat",
+    "budget": "Byudjet",
+    "english": "Ingliz tili darajasi",
+    "language": "Interfeys tili",
+    "notifications": "Telegramda eslatmalar",
+    "digest": "Haftalik dayjest",
+    "save": "Saqlash",
+    "saved": "Saqlandi",
+    "notSet": "Tanlanmagan",
+    "danger": "Akkauntni oʻchirish",
+    "dangerText": "Profil, arizalar, portfolio va yuklangan fayllar butunlay oʻchiriladi. Buni qaytarib boʻlmaydi.",
+    "deleteConfirm": "Tasdiqlash uchun DELETE deb yozing",
+    "delete": "Hammasini oʻchirish",
+    "telegram": "Telegram akkaunt"
+  },
+  "tracker": {
+    "title": "Arizalarim",
+    "lead": "Saqlangan imkoniyatlar va ularning holati.",
+    "empty": "Hali hech narsa saqlanmagan. Katalogdan imkoniyat tanlab, «Saqlash» tugmasini bosing.",
+    "result": "Natija",
+    "resultPh": "Masalan: 2-oʻrin, qabul qilindim",
+    "notes": "Eslatmalar",
+    "remove": "Olib tashlash",
+    "update": "Yangilash",
+    "toPortfolio": "Portfolioga qoʻshish"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "lead": "Yutuqlaringizni saqlang va universitetga ariza uchun PDF rezyume yuklab oling.",
+    "add": "Yutuq qoʻshish",
+    "edit": "Tahrirlash",
+    "titleField": "Nomi",
+    "type": "Turi",
+    "level": "Darajasi",
+    "date": "Sana",
+    "result": "Natija",
+    "description": "Tavsif",
+    "proof": "Tasdiqlovchi fayl (PDF, JPG, PNG, WebP, 5 MB gacha)",
+    "viewProof": "Faylni ochish",
+    "removeProof": "Faylni oʻchirish",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "delete": "Oʻchirish",
+    "empty": "Hali yutuqlar yoʻq.",
+    "pdf": "PDF yuklab olish",
+    "pdfTitle": "Yutuqlar",
+    "pdfGenerated": "{brand} orqali {date} da yaratildi",
+    "fileTooBig": "Fayl 5 MB dan katta",
+    "fileType": "Faqat PDF, JPG, PNG yoki WebP"
+  },
+  "suggest": {
+    "title": "Imkoniyat taklif qilish",
+    "lead": "Katalogda yoʻq olimpiada, tanlov yoki stipendiyani bilasizmi? Havolani yuboring — tekshirib, qoʻshamiz.",
+    "name": "Nomi",
+    "url": "Rasmiy sayt havolasi",
+    "comment": "Izoh (ixtiyoriy)",
+    "send": "Yuborish",
+    "thanks": "Rahmat! Taklifingiz moderatsiyaga yuborildi."
+  },
+  "privacy": {
+    "title": "Maxfiylik siyosati"
+  },
+  "errors": {
+    "invalid": "Maʼlumotlarni tekshiring",
+    "rate": "Juda koʻp soʻrov. Bir daqiqadan soʻng urinib koʻring.",
+    "generic": "Nimadir xato ketdi. Qayta urinib koʻring.",
+    "notFound": "Sahifa topilmadi",
+    "forbidden": "Bu sahifa faqat administratorlar uchun"
+  },
+  "footer": {
+    "about": "{brand} — notijorat loyiha. Maʼlumotlar rasmiy saytlardan olinadi; ariza berishdan oldin sanalarni tashkilotchi saytida tekshiring."
+  }
+}

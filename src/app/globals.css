@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9eaff;
+  --color-brand-200: #bcdbff;
+  --color-brand-500: #2f7bf5;
+  --color-brand-600: #1f63e0;
+  --color-brand-700: #1a4fb8;
+  --color-brand-900: #142f63;
+  --color-accent-400: #ffb020;
+  --color-accent-500: #f59500;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    color-scheme: light;
+  }
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-500;
+  }
+}
+
+@utility container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+
+@utility btn {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition-colors disabled:opacity-50;
+  }
+
+@utility btn-primary {
+    @apply btn bg-brand-600 text-white hover:bg-brand-700;
+  }
+
+@utility btn-secondary {
+    @apply btn border border-slate-300 bg-white text-slate-800 hover:bg-slate-100;
+  }
+
+@utility btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700;
+  }
+
+@utility card {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-sm;
+  }
+
+@utility chip {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+
+@utility input {
+    @apply block w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm placeholder:text-slate-400 focus:border-brand-500 focus:outline-none;
+  }
+
+@utility label {
+    @apply mb-1 block text-sm font-medium text-slate-700;
+  }
+
+@utility h1 {
+    @apply text-2xl font-bold tracking-tight sm:text-3xl;
+  }
+
+@utility h2 {
+    @apply text-lg font-semibold sm:text-xl;
+  }
+
+@utility prose-text {
+    @apply whitespace-pre-line leading-relaxed text-slate-700;
+  }

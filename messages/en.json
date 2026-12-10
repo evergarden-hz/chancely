@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "tagline": "Olympiads, contests, summer schools and scholarships in one place",
+    "description": "An opportunity radar for grade 9–11 students in Uzbekistan: matches for your profile, a deadline calendar and reminders."
+  },
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "calendar": "Calendar",
+    "tracker": "My applications",
+    "portfolio": "Portfolio",
+    "profile": "Profile",
+    "admin": "Admin",
+    "login": "Log in",
+    "logout": "Log out",
+    "suggest": "Suggest an opportunity",
+    "privacy": "Privacy",
+    "menu": "Menu",
+    "language": "Language",
+    "openTelegram": "Open in Telegram"
+  },
+  "type": {
+    "olympiad": "Olympiad",
+    "contest_grant": "Contest & grant",
+    "summer_program": "Summer programme",
+    "scholarship": "Scholarship"
+  },
+  "typePlural": {
+    "olympiad": "Olympiads",
+    "contest_grant": "Contests & grants",
+    "summer_program": "Summer programmes",
+    "scholarship": "Scholarships"
+  },
+  "subject": {
+    "math": "Mathematics",
+    "physics": "Physics",
+    "chemistry": "Chemistry",
+    "biology": "Biology",
+    "computer_science": "Computer science",
+    "astronomy": "Astronomy",
+    "geography": "Geography",
+    "history": "History",
+    "economics": "Economics",
+    "business": "Business",
+    "social_sciences": "Social sciences",
+    "law": "Law",
+    "languages": "Languages",
+    "literature": "Literature",
+    "art": "Art",
+    "music": "Music",
+    "engineering": "Engineering",
+    "robotics": "Robotics",
+    "environment": "Environment",
+    "medicine": "Medicine",
+    "general": "General"
+  },
+  "format": {
+    "online": "Online",
+    "offline": "In person",
+    "hybrid": "Hybrid"
+  },
+  "level": {
+    "school": "School",
+    "regional": "Regional",
+    "national": "National",
+    "international": "International"
+  },
+  "funding": {
+    "full": "Fully funded",
+    "partial": "Partly funded",
+    "none": "No funding"
+  },
+  "cost": {
+    "free": "Free",
+    "paid": "Paid"
+  },
+  "mode": {
+    "direct": "You apply yourself",
+    "national_selection": "Through Uzbekistan's national team selection",
+    "school_nomination": "Through a school nomination"
+  },
+  "deadline": {
+    "open": "Open",
+    "closing_soon": "Closing soon",
+    "awaiting_next_cycle": "Next round expected",
+    "closed": "Closed",
+    "no_deadline": "No deadline",
+    "rolling": "Until places fill — check the website",
+    "daysLeft": "{days, plural, =0 {last day today} one {# day left} other {# days left}}",
+    "usually": "Usually in {month}",
+    "label": "Deadline",
+    "none": "Date not announced"
+  },
+  "verification": {
+    "verified": "Verified",
+    "needs_check": "Check the dates",
+    "outdated": "Outdated",
+    "lastChecked": "Last checked: {date}",
+    "needsCheckHint": "The next round's dates are not announced yet or are being re-checked. See the official website."
+  },
+  "status": {
+    "interested": "Interested",
+    "preparing": "Preparing",
+    "submitted": "Submitted",
+    "result_received": "Result received"
+  },
+  "achievementType": {
+    "olympiad": "Olympiad",
+    "contest": "Contest",
+    "project": "Project",
+    "volunteering": "Volunteering",
+    "course": "Course",
+    "other": "Other"
+  },
+  "region": {
+    "andijan": "Andijan Region",
+    "bukhara": "Bukhara Region",
+    "fergana": "Fergana Region",
+    "jizzakh": "Jizzakh Region",
+    "kashkadarya": "Kashkadarya Region",
+    "khorezm": "Khorezm Region",
+    "namangan": "Namangan Region",
+    "navoi": "Navoi Region",
+    "samarkand": "Samarkand Region",
+    "surkhandarya": "Surkhandarya Region",
+    "syrdarya": "Syrdarya Region",
+    "tashkent_region": "Tashkent Region",
+    "tashkent_city": "Tashkent City",
+    "karakalpakstan": "Republic of Karakalpakstan"
+  },
+  "goal": {
+    "olympiads": "Olympiads",
+    "study_abroad": "Study abroad",
+    "summer_schools": "Summer schools",
+    "grants": "Contests & grants"
+  },
+  "budget": {
+    "free_only": "Only free or fully funded",
+    "any": "Any"
+  },
+  "english": {
+    "none": "None",
+    "a1": "A1",
+    "a2": "A2",
+    "b1": "B1",
+    "b2": "B2",
+    "c1": "C1",
+    "c2": "C2"
+  },
+  "reason": {
+    "grade": "Fits your grade",
+    "subject": "Your subject: {subject}",
+    "goal": "Matches your goal",
+    "country": "In a country you chose",
+    "free": "Free",
+    "fullFunding": "Fully funded",
+    "partialFunding": "Financial aid available",
+    "english": "Your English level is enough",
+    "deadline": "Enough time to prepare",
+    "match": "{score}% match"
+  },
+  "home": {
+    "title": "Don't miss your chance",
+    "lead": "Olympiads, contests, summer schools and scholarships to study abroad, all checked against official sources and listed with their deadlines.",
+    "browse": "Browse the catalog",
+    "upcoming": "Upcoming deadlines",
+    "seeCalendar": "Full calendar",
+    "categories": "Categories",
+    "count": "{count}",
+    "forYou": "Picked for you",
+    "fillProfile": "Fill in your profile and we will pick opportunities for your grade and interests.",
+    "toProfile": "Fill in profile",
+    "telegramTitle": "Reminders in Telegram",
+    "telegramText": "Our bot reminds you about saved deadlines 30, 14, 7, 3 and 1 day before.",
+    "how1": "Data checked on official websites",
+    "how2": "Matches for your grade and interests",
+    "how3": "Application tracker and portfolio"
+  },
+  "catalog": {
+    "title": "Opportunity catalog",
+    "search": "Search by name or organiser",
+    "filters": "Filters",
+    "all": "All",
+    "type": "Type",
+    "subject": "Subject",
+    "grade": "Grade",
+    "gradeN": "Grade {grade}",
+    "country": "Country",
+    "format": "Format",
+    "budget": "Cost",
+    "budgetFree": "Free",
+    "budgetFull": "Fully funded",
+    "deadline": "Deadline",
+    "deadlineMonth": "This month",
+    "deadline3": "Within 3 months",
+    "sort": "Sort",
+    "sortDeadline": "By deadline",
+    "sortMatch": "By match",
+    "sortMatchLogin": "Log in and fill in your profile to sort by match",
+    "apply": "Show",
+    "reset": "Reset",
+    "results": "{count, plural, one {# result} other {# results}}",
+    "empty": "Nothing found. Try changing the filters.",
+    "online": "Online / several countries"
+  },
+  "opp": {
+    "official": "Official website",
+    "apply": "Apply",
+    "save": "Save",
+    "saved": "Saved",
+    "remind": "Remind me",
+    "reminding": "Reminder on",
+    "loginToSave": "Log in with Telegram to save and get reminders",
+    "organizer": "Organiser",
+    "where": "Where",
+    "who": "Who can apply",
+    "grades": "Grades {min}–{max}",
+    "gradeOne": "Grade {grade}",
+    "ages": "Ages {min}–{max}",
+    "ageMax": "Up to age {max}",
+    "ageMin": "From age {min}",
+    "dates": "Dates",
+    "cost": "Cost",
+    "funding": "Funding",
+    "howToApply": "How to take part",
+    "language": "Language requirements",
+    "minEnglish": "English: at least {level}",
+    "eligibility": "Eligibility",
+    "subjects": "Subjects",
+    "sources": "Sources",
+    "notSpecified": "Not specified",
+    "countdown": "{days}d {hours}h",
+    "backToCatalog": "Back to catalog",
+    "online": "Online",
+    "reportIssue": "Found a mistake? Tell us",
+    "similar": "Similar opportunities"
+  },
+  "calendar": {
+    "title": "Deadline calendar",
+    "lead": "Exact dates, plus yearly programmes that usually close in that month.",
+    "usually": "Usually this month (date not announced yet)",
+    "empty": "No deadlines this month"
+  },
+  "login": {
+    "title": "Log in with Telegram",
+    "lead": "One account for the site, the bot and the Mini App. We only receive your Telegram ID and name; we never see your phone number.",
+    "notConfigured": "Telegram login is not configured yet (TELEGRAM_BOT_USERNAME).",
+    "failed": "Login failed. Please try again.",
+    "tooMany": "Too many attempts. Please try again later.",
+    "dev": "Local test login (development only)",
+    "required": "You need to log in to see this page"
+  },
+  "profile": {
+    "title": "Profile",
+    "lead": "We use this only to pick opportunities for you. We never ask for passport data, phone or address.",
+    "grade": "Grade",
+    "region": "Region",
+    "interests": "Subjects you like",
+    "goals": "Goals",
+    "countries": "Countries you are interested in",
+    "countriesHint": "Leave empty for any country",
+    "budget": "Budget",
+    "english": "English level",
+    "language": "Interface language",
+    "notifications": "Reminders in Telegram",
+    "digest": "Weekly digest",
+    "save": "Save",
+    "saved": "Saved",
+    "notSet": "Not set",
+    "danger": "Delete account",
+    "dangerText": "Your profile, applications, portfolio and uploaded files will be deleted for good. This cannot be undone.",
+    "deleteConfirm": "Type DELETE to confirm",
+    "delete": "Delete everything",
+    "telegram": "Telegram account"
+  },
+  "tracker": {
+    "title": "My applications",
+    "lead": "Saved opportunities and where you are with each.",
+    "empty": "Nothing saved yet. Pick something in the catalog and press Save.",
+    "result": "Result",
+    "resultPh": "E.g. 2nd place, accepted",
+    "notes": "Notes",
+    "remove": "Remove",
+    "update": "Update",
+    "toPortfolio": "Add to portfolio"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "lead": "Keep your achievements here and download a PDF summary for university applications.",
+    "add": "Add achievement",
+    "edit": "Edit",
+    "titleField": "Title",
+    "type": "Type",
+    "level": "Level",
+    "date": "Date",
+    "result": "Result",
+    "description": "Description",
+    "proof": "Proof file (PDF, JPG, PNG, WebP, up to 5 MB)",
+    "viewProof": "Open file",
+    "removeProof": "Remove file",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "empty": "No achievements yet.",
+    "pdf": "Download PDF",
+    "pdfTitle": "Achievements",
+    "pdfGenerated": "Generated with {brand} on {date}",
+    "fileTooBig": "The file is larger than 5 MB",
+    "fileType": "Only PDF, JPG, PNG or WebP"
+  },
+  "suggest": {
+    "title": "Suggest an opportunity",
+    "lead": "Know an olympiad, contest or scholarship that is missing? Send us the link and we will check and add it.",
+    "name": "Name",
+    "url": "Official website link",
+    "comment": "Comment (optional)",
+    "send": "Send",
+    "thanks": "Thank you! Your suggestion was sent for review."
+  },
+  "privacy": {
+    "title": "Privacy policy"
+  },
+  "errors": {
+    "invalid": "Please check the form",
+    "rate": "Too many requests. Try again in a minute.",
+    "generic": "Something went wrong. Please try again.",
+    "notFound": "Page not found",
+    "forbidden": "This page is for administrators only"
+  },
+  "footer": {
+    "about": "{brand} is a non-profit project. Data comes from official websites; check dates on the organiser's site before you apply."
+  }
+}

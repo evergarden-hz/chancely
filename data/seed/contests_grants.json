@@ -1,0 +1,1825 @@
+[
+  {
+    "slug": "earth-prize",
+    "type": "contest_grant",
+    "title": {
+      "uz": "The Earth Prize — ekologik loyihalar tanlovi",
+      "ru": "The Earth Prize — конкурс экологических проектов",
+      "en": "The Earth Prize"
+    },
+    "short_description": {
+      "uz": "13–19 yoshli oʻquvchilar uchun dunyodagi eng yirik ekologik barqarorlik tanlovi.",
+      "ru": "Крупнейший в мире конкурс экологических проектов для школьников 13–19 лет.",
+      "en": "The world's largest environmental sustainability competition for students aged 13–19."
+    },
+    "description": {
+      "uz": "Oʻquvchilar yakka yoki beshtagacha kishilik jamoada atrof-muhit muammosini hal qiluvchi loyiha taklif qiladi. Ishtirok bepul, ariza istalgan tilda topshirilishi mumkin. Yetti mintaqaviy gʻolib loyihani amalga oshirish uchun 10 000 AQSh dollaridan oladi.",
+      "ru": "Школьники в одиночку или командой до пяти человек предлагают проект, который решает экологическую проблему. Участие бесплатное, подать заявку можно на любом языке. Семь региональных победителей получают по 10 000 долларов США на реализацию проекта.",
+      "en": "Students, alone or in teams of up to five, propose a project that tackles an environmental problem. Entry is free and you can apply in any language. Seven regional winners each receive USD 10,000 to implement their project."
+    },
+    "organizer": "The Earth Foundation",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "environment"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 13,
+    "age_max": 19,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-10",
+    "deadline_note": {
+      "uz": "Roʻyxatdan oʻtish 10-yanvargacha, loyiha 31-yanvargacha topshiriladi.",
+      "ru": "Регистрация до 10 января, проект нужно сдать до 31 января.",
+      "en": "Register by 10 January; submit the project by 31 January."
+    },
+    "event_start": "2027-01-31",
+    "event_end": "2027-05-28",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.theearthprize.org/competition",
+    "application_url": "https://www.theearthprize.org/onboarding",
+    "sources": [
+      "https://www.theearthprize.org/competition",
+      "https://www.theearthprize.org/rules"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "team",
+      "prize-money"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "diamond-challenge",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Diamond Challenge — oʻquvchilar tadbirkorlik tanlovi",
+      "ru": "Diamond Challenge — конкурс предпринимательства для школьников",
+      "en": "Diamond Challenge"
+    },
+    "short_description": {
+      "uz": "14–18 yoshli oʻquvchilar jamoalari uchun xalqaro biznes va ijtimoiy gʻoyalar tanlovi.",
+      "ru": "Международный конкурс бизнес- и социальных идей для команд школьников 14–18 лет.",
+      "en": "An international business and social venture competition for high school teams aged 14–18."
+    },
+    "description": {
+      "uz": "Tanlovni Delaver universiteti (AQSh) oʻtkazadi, mukofot jamgʻarmasi 100 ming dollardan ortiq. 2–4 kishilik jamoa kattalardan bir maslahatchi bilan biznes yoki ijtimoiy innovatsiya yoʻnalishini tanlaydi. Pitching jonli tadbirda yoki videoyozuv orqali oʻtadi, final aprel oxirida boʻladi.",
+      "ru": "Конкурс проводит Делавэрский университет (США), призовой фонд — более 100 тысяч долларов. Команда из 2–4 человек со взрослым наставником выбирает трек: бизнес- или социальная инновация. Питч проходит вживую или в записи, финал — в конце апреля.",
+      "en": "Run by the University of Delaware, the challenge has a prize pool of over USD 100,000. Teams of 2–4 students with an adult advisor choose a business or social innovation track. Pitches are live or pre-recorded, and the finals are at the end of April."
+    },
+    "organizer": "Horn Entrepreneurship, University of Delaware",
+    "country": null,
+    "city": null,
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "business"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Jamoada 2–4 oʻquvchi va 21 yoshdan katta bitta maslahatchi boʻlishi shart.",
+      "ru": "В команде 2–4 школьника и обязательно один наставник старше 21 года.",
+      "en": "Teams need 2–4 students and one adult advisor aged 21 or older."
+    },
+    "application_deadline": "2027-01-14",
+    "deadline_note": null,
+    "event_start": "2027-04-29",
+    "event_end": "2027-04-30",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://diamondchallenge.org/competition/",
+    "application_url": null,
+    "sources": [
+      "https://diamondchallenge.org/competition/",
+      "https://diamondchallenge.org/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "team",
+      "entrepreneurship"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "blue-ocean-competition",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Blue Ocean — oʻquvchilar tadbirkorlik pitching tanlovi",
+      "ru": "Blue Ocean — онлайн-конкурс стартап-питчей для школьников",
+      "en": "Blue Ocean Student Entrepreneur Competition"
+    },
+    "short_description": {
+      "uz": "Butun dunyodagi yuqori sinf oʻquvchilari uchun virtual biznes-pitching tanlovi.",
+      "ru": "Виртуальный конкурс бизнес-питчей для старшеклассников со всего мира.",
+      "en": "A virtual pitch competition for high school students anywhere in the world."
+    },
+    "description": {
+      "uz": "Oʻquvchi yakka oʻzi yoki doʻstlari bilan jamoa boʻlib yangi biznes gʻoyasini video-pitch shaklida taqdim etadi. Tanlov toʻliq onlayn oʻtadi. Gʻoliblar 2027-yil 13-mayda onlayn finalda eʼlon qilinadi.",
+      "ru": "Школьник в одиночку или с командой друзей представляет новую бизнес-идею в виде видео-питча. Конкурс полностью онлайн. Победителей объявят на онлайн-финале 13 мая 2027 года.",
+      "en": "Students compete solo or as a team, presenting a new business idea as a video pitch. The competition is fully online. Winners are announced at an online finale on 13 May 2027."
+    },
+    "organizer": "Blue Ocean Student Entrepreneurs Corporation",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "business"
+    ],
+    "grade_min": 9,
+    "grade_max": 12,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-21",
+    "deadline_note": null,
+    "event_start": "2027-05-13",
+    "event_end": "2027-05-13",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://blueoceancompetition.org/",
+    "application_url": null,
+    "sources": [
+      "https://blueoceancompetition.org/",
+      "https://blueoceancompetition.org/compete/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "entrepreneurship"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "technovation-challenge",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Technovation Challenge — texnologiya va SI loyihalari",
+      "ru": "Technovation Challenge — проекты на технологиях и ИИ",
+      "en": "Technovation Challenge"
+    },
+    "short_description": {
+      "uz": "8–18 yoshli oʻquvchilar jamoasi mentor bilan jamiyat muammosini hal qiluvchi ilova yoki SI loyiha yaratadi.",
+      "ru": "Команды 8–18 лет с наставником создают приложение или ИИ-проект для решения проблемы своего сообщества.",
+      "en": "Teams aged 8–18 work with a mentor to build an app or AI project that solves a community problem."
+    },
+    "description": {
+      "uz": "Mavsum oktabrdan mayga qadar davom etadi: jamoa muammo tanlaydi, yechim ishlab chiqadi va loyihani topshiradi. Qizlar treki boʻyicha dunyo boʻylab 15 ta finalist tanlanadi, 2027-yildan aralash jamoalar treki ham ochildi.",
+      "ru": "Сезон длится с октября по май: команда выбирает проблему, разрабатывает решение и сдаёт проект. В треке для девушек выбирают 15 финалистов со всего мира, с 2027 года открыт и смешанный трек.",
+      "en": "The season runs from October to May: teams pick a problem, build a solution and submit their project. The girls track selects 15 global finalists, and a co-ed track opens in 2027."
+    },
+    "organizer": "Technovation",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 8,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-03-11",
+    "deadline_note": {
+      "uz": "Roʻyxatdan oʻtish 11-martgacha, loyiha 5-maygacha topshiriladi.",
+      "ru": "Регистрация до 11 марта, проект сдаётся до 5 мая.",
+      "en": "Register by 11 March; submit the project by 5 May."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://technovationchallenge.org/competition/",
+    "application_url": "https://my.technovation.org/register",
+    "sources": [
+      "https://technovationchallenge.org/competition/",
+      "https://technovationchallenge.org/get-involved/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "team",
+      "girls",
+      "ai"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "sony-world-photography-youth",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Sony World Photography Awards — yoshlar tanlovi",
+      "ru": "Sony World Photography Awards — молодёжный конкурс",
+      "en": "Sony World Photography Awards — Youth Competition"
+    },
+    "short_description": {
+      "uz": "19 yoshgacha boʻlgan fotograflar uchun bepul xalqaro fototanlov.",
+      "ru": "Бесплатный международный фотоконкурс для авторов до 19 лет.",
+      "en": "A free international photography competition for photographers aged 19 and under."
+    },
+    "description": {
+      "uz": "Ishtirokchi belgilangan mavzu boʻyicha uchtagacha surat yuboradi. Hakamlar 10 nafargacha fotografni qisqa roʻyxatga kiritadi. Gʻolib Sony texnikasi bilan taqdirlanadi, ishlari Londondagi koʻrgazmada va yillik kitobda chop etiladi.",
+      "ru": "Участник присылает до трёх снимков на заданную тему. Жюри отбирает в шорт-лист до 10 фотографов. Победитель получает технику Sony, его работы показывают на выставке в Лондоне и публикуют в ежегодной книге.",
+      "en": "Entrants submit up to three images on a set theme. Judges shortlist up to 10 photographers. The winner receives Sony imaging kit, with work shown at the London exhibition and in the annual book."
+    },
+    "organizer": "World Photography Organisation",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "art"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": 19,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-05",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.worldphoto.org/sony-world-photography-awards/youth",
+    "application_url": null,
+    "sources": [
+      "https://www.worldphoto.org/sony-world-photography-awards/youth"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "photography"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ted-summer-school-learning-to-be-heard",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Learning to Be Heard — notiqlik video-tanlovi (Immerse)",
+      "ru": "Learning to Be Heard — конкурс видеовыступлений (Immerse)",
+      "en": "Learning to Be Heard Challenge (Immerse Education)"
+    },
+    "short_description": {
+      "uz": "14–18 yoshlilar uchun bepul notiqlik tanlovi: bir daqiqalik video uchun TED Summer School stipendiyasi.",
+      "ru": "Бесплатный конкурс выступлений для 14–18 лет: минутное видео за стипендию на TED Summer School.",
+      "en": "A free public speaking challenge for ages 14–18: a one-minute video for a TED Summer School scholarship."
+    },
+    "description": {
+      "uz": "Ishtirokchi berilgan savolga bir daqiqagacha boʻlgan videoda javob beradi. Eng yaxshi javoblar TED Summer School 2027 ga toʻliq yoki qisman stipendiya oladi. Dastur London, Nyu-York, Singapur, Sidneyda (15–18 yosh) yoki onlayn (14–18 yosh) oʻtadi.",
+      "ru": "Участник отвечает на вопрос в видео длиной до одной минуты. Лучшие ответы получают полную или частичную стипендию на TED Summer School 2027. Программа проходит в Лондоне, Нью-Йорке, Сингапуре, Сиднее (15–18 лет) или онлайн (14–18 лет).",
+      "en": "Answer one question in a video of up to one minute. The best responses win full or partial scholarships to TED Summer School 2027. The programme runs in London, New York, Singapore or Sydney (ages 15–18) or online (ages 14–18)."
+    },
+    "organizer": "Immerse Education",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Ish ingliz tilida topshiriladi.",
+      "ru": "Работа подаётся на английском языке.",
+      "en": "Entries must be in English."
+    },
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-10",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.immerse.education/about/programmes/immerse-essay-competition",
+    "application_url": null,
+    "sources": [
+      "https://www.immerse.education/about/programmes/immerse-essay-competition"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "public-speaking",
+      "scholarship"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "young-eco-hero-awards",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Xalqaro yosh eko-qahramon mukofoti",
+      "ru": "Международная премия юным экогероям",
+      "en": "International Young Eco-Hero Awards"
+    },
+    "short_description": {
+      "uz": "Ekologik loyihani amalga oshirgan 8–16 yoshli yoshlar uchun xalqaro mukofot.",
+      "ru": "Международная премия для ребят 8–16 лет, которые уже реализовали экологический проект.",
+      "en": "An international award for young people aged 8–16 who have completed an environmental project."
+    },
+    "description": {
+      "uz": "Mukofotni 2003-yildan beri AQShdagi Action For Nature tashkiloti beradi. Ariza ingliz tilida onlayn toʻldiriladi va oʻz ekologik loyihangiz haqida hikoya qilinadi. Gʻoliblar 1000 dollargacha pul mukofoti va sertifikat oladi.",
+      "ru": "Премию с 2003 года вручает американская организация Action For Nature. Заявка заполняется онлайн на английском и рассказывает о вашем собственном экологическом проекте. Победители получают до 1000 долларов и сертификат.",
+      "en": "Action For Nature, a US non-profit, has given these awards since 2003. You apply online in English, describing your own environmental project. Winners receive up to USD 1,000 and a certificate."
+    },
+    "organizer": "Action For Nature",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "environment"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 8,
+    "age_max": 16,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Ish ingliz tilida topshiriladi.",
+      "ru": "Работа подаётся на английском языке.",
+      "en": "Entries must be in English."
+    },
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-28",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://actionfornature.org/eco-hero-awards/apply",
+    "application_url": null,
+    "sources": [
+      "https://actionfornature.org/eco-hero-awards/apply",
+      "https://actionfornature.org/eco-hero-awards/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "prize-money"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "blue-planet-awareness-contest",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Blue Planet Awareness — okean haqida ijodiy tanlov (Bow Seat)",
+      "ru": "Blue Planet Awareness — творческий конкурс об океане (Bow Seat)",
+      "en": "Blue Planet Awareness Contest (Bow Seat)"
+    },
+    "short_description": {
+      "uz": "11–18 yoshli oʻquvchilar uchun atrof-muhit mavzusidagi xalqaro ijodiy tanlov.",
+      "ru": "Международный творческий конкурс на экологическую тему для школьников 11–18 лет.",
+      "en": "An international creative arts contest on environmental themes for students aged 11–18."
+    },
+    "description": {
+      "uz": "Bow Seat tashkilotining tanlovi — yoshlar uchun ekologik ijod boʻyicha dunyodagi eng yirik dastur. 2027-yil mavzusi — «Nature of Truth»: ekologiya haqidagi dezinformatsiya. 11–14 va 15–18 yoshlilar alohida guruhlarda baholanadi.",
+      "ru": "Конкурс Bow Seat — крупнейшая в мире молодёжная программа экологического творчества. Тема 2027 года — «Nature of Truth»: дезинформация об экологии. Участников 11–14 и 15–18 лет оценивают в разных группах.",
+      "en": "Bow Seat's contest is the world's largest youth programme for environmental creative arts. The 2027 theme, \"Nature of Truth\", is about environmental disinformation. Ages 11–14 and 15–18 are judged in separate divisions."
+    },
+    "organizer": "Bow Seat Creative Action for Conservation",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "environment",
+      "art"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 11,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-06-07",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/",
+    "application_url": null,
+    "sources": [
+      "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/",
+      "https://bowseat.org/programs/blue-planet-awareness-contest/rules-eligibility/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [],
+    "status": "published"
+  },
+  {
+    "slug": "wharton-data-science-competition",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Wharton maktab oʻquvchilari data science tanlovi",
+      "ru": "Конкурс Wharton по data science для школьников",
+      "en": "Wharton High School Data Science Competition"
+    },
+    "short_description": {
+      "uz": "Sport maʼlumotlari asosida bepul jamoaviy data science tanlovi; butun dunyo oʻquvchilari uchun.",
+      "ru": "Бесплатный командный конкурс по анализу спортивных данных для школьников со всего мира.",
+      "en": "A free team data science competition using sports data, open to high school students worldwide."
+    },
+    "description": {
+      "uz": "Pensilvaniya universitetining Wharton biznes maktabi oʻtkazadigan tanlovda jamoalar modellashtirilgan sport maʼlumotlari asosida bashorat qiladi. Jamoada bir maktabdan 3–5 oʻquvchi va maktab xodimi boʻlgan maslahatchi boʻladi. Maʼlumotlar fevralda beriladi, virtual final 2027-yil 14-aprelda.",
+      "ru": "В конкурсе бизнес-школы Wharton Пенсильванского университета команды строят прогнозы на смоделированных спортивных данных. В команде 3–5 учеников одной школы и наставник — сотрудник школы. Данные выдают в феврале, виртуальный финал — 14 апреля 2027 года.",
+      "en": "Run by the Wharton School of the University of Pennsylvania, teams make predictions from simulated sports data. Each team has 3–5 students from one school and an advisor who works at the school. Data is released in February and the virtual finals are on 14 April 2027."
+    },
+    "organizer": "Wharton Sports Analytics and Business Initiative, Wharton Global Youth Program",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "computer_science",
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Jamoani maslahatchi (oʻqituvchi) roʻyxatdan oʻtkazadi; jamoa sardori kamida 16 yoshda boʻlishi kerak.",
+      "ru": "Команду регистрирует наставник (учитель); капитану команды должно быть не меньше 16 лет.",
+      "en": "The advisor (a teacher) registers the team; the student team leader must be at least 16."
+    },
+    "application_deadline": "2027-01-26",
+    "deadline_note": null,
+    "event_start": "2027-02-01",
+    "event_end": "2027-04-14",
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": null,
+    "official_url": "https://wsb.wharton.upenn.edu/wharton-data-competition/",
+    "application_url": null,
+    "sources": [
+      "https://wsb.wharton.upenn.edu/wharton-data-competition/",
+      "https://globalyouth.wharton.upenn.edu/competitions/data-science/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "team",
+      "data-science"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "cemc-pascal-cayley-fermat",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Paskal, Keli va Ferma matematika tanlovlari (CEMC)",
+      "ru": "Математические конкурсы Pascal, Cayley и Fermat (CEMC)",
+      "en": "Pascal, Cayley and Fermat Contests (CEMC)"
+    },
+    "short_description": {
+      "uz": "9, 10 va 11-sinflar uchun Vaterloo universitetining xalqaro matematika tanlovlari.",
+      "ru": "Международные математические конкурсы Университета Ватерлоо для 9, 10 и 11 классов.",
+      "en": "University of Waterloo mathematics contests for grades 9, 10 and 11."
+    },
+    "description": {
+      "uz": "Pascal 9-sinf, Cayley 10-sinf, Fermat 11-sinf uchun moʻljallangan; quyi sinf oʻquvchilari ham qatnasha oladi. Tanlov 60 daqiqa davom etadi va maktabda qogʻozda yoki onlayn yoziladi. Amerikadan tashqarida 2027-yil 24 va 25-fevralda oʻtadi.",
+      "ru": "Pascal рассчитан на 9 класс, Cayley — на 10-й, Fermat — на 11-й; младшие тоже могут участвовать. Конкурс длится 60 минут и пишется в школе на бумаге или онлайн. За пределами Америки он пройдёт 24 и 25 февраля 2027 года.",
+      "en": "Pascal is for grade 9, Cayley for grade 10 and Fermat for grade 11; younger students may also enter. The 60-minute contest is written at school on paper or online. Outside the Americas it runs on 24 and 25 February 2027."
+    },
+    "organizer": "Centre for Education in Mathematics and Computing (CEMC), University of Waterloo",
+    "country": "CA",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 6,
+    "fee_currency": "CAD",
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Buyurtmani maktab yoki oʻqituvchi CEMC portalida beradi; tanlov maktabda nazorat ostida yoziladi.",
+      "ru": "Заказ оформляет школа или учитель на портале CEMC; работа пишется в школе под наблюдением.",
+      "en": "A school or teacher orders the contest on the CEMC portal; students write it at school under supervision."
+    },
+    "application_deadline": "2027-02-02",
+    "deadline_note": {
+      "uz": "2-fevral — Kanada va Hindistondan tashqaridagi maktablar uchun buyurtma muddati.",
+      "ru": "2 февраля — срок заказа для школ вне Канады и Индии.",
+      "en": "2 February is the ordering deadline for schools outside Canada and India."
+    },
+    "event_start": "2027-02-24",
+    "event_end": "2027-02-25",
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 2,
+    "official_url": "https://cemc.uwaterloo.ca/contests/pcf",
+    "application_url": null,
+    "sources": [
+      "https://cemc.uwaterloo.ca/contests/pcf"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [],
+    "status": "published"
+  },
+  {
+    "slug": "cemc-fryer-galois-hypatia",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Frayer, Galua va Gipatiya matematika tanlovlari (CEMC)",
+      "ru": "Математические конкурсы Fryer, Galois и Hypatia (CEMC)",
+      "en": "Fryer, Galois and Hypatia Contests (CEMC)"
+    },
+    "short_description": {
+      "uz": "9–11-sinflar uchun toʻliq yechim yoziladigan matematika tanlovlari.",
+      "ru": "Математические конкурсы с полными решениями для 9–11 классов.",
+      "en": "Full-solution mathematics contests for grades 9–11."
+    },
+    "description": {
+      "uz": "Fryer 9-sinf, Galois 10-sinf, Hypatia 11-sinf uchun. Javobning toʻgʻriligi bilan birga yechimning toʻliqligi va bayon aniqligi ham baholanadi. Amerikadan tashqarida 2027-yil 8-aprelda maktabda qogʻozda yoziladi.",
+      "ru": "Fryer — для 9 класса, Galois — для 10-го, Hypatia — для 11-го. Оценивают не только ответ, но и полноту и ясность решения. За пределами Америки конкурс пишут в школе на бумаге 8 апреля 2027 года.",
+      "en": "Fryer is for grade 9, Galois for grade 10 and Hypatia for grade 11. Solutions are marked for completeness and clarity, not just the answer. Outside the Americas they are written on paper at school on 8 April 2027."
+    },
+    "organizer": "Centre for Education in Mathematics and Computing (CEMC), University of Waterloo",
+    "country": "CA",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 12,
+    "fee_currency": "CAD",
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Buyurtmani maktab yoki oʻqituvchi CEMC portalida beradi; tanlov maktabda nazorat ostida yoziladi.",
+      "ru": "Заказ оформляет школа или учитель на портале CEMC; работа пишется в школе под наблюдением.",
+      "en": "A school or teacher orders the contest on the CEMC portal; students write it at school under supervision."
+    },
+    "application_deadline": "2027-03-11",
+    "deadline_note": null,
+    "event_start": "2027-04-08",
+    "event_end": "2027-04-08",
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 3,
+    "official_url": "https://cemc.uwaterloo.ca/contests/fgh",
+    "application_url": null,
+    "sources": [
+      "https://cemc.uwaterloo.ca/contests/fgh"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [],
+    "status": "published"
+  },
+  {
+    "slug": "cemc-canadian-computing-competition",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Kanada dasturlash tanlovi (CCC)",
+      "ru": "Канадский конкурс по программированию (CCC)",
+      "en": "Canadian Computing Competition (CCC)"
+    },
+    "short_description": {
+      "uz": "Dasturlashga qiziquvchi oʻquvchilar uchun Junior va Senior darajadagi onlayn tanlov.",
+      "ru": "Онлайн-конкурс по программированию уровней Junior и Senior.",
+      "en": "An online programming contest at Junior and Senior levels."
+    },
+    "description": {
+      "uz": "Har bir ishtirokchi darajani sinfiga emas, dasturlash tajribasiga qarab tanlaydi. Tanlov maktabda onlayn, yakka tartibda yoziladi. Amerikadan tashqarida 2027-yil 18-fevralda oʻtadi.",
+      "ru": "Уровень участник выбирает по опыту программирования, а не по классу. Конкурс пишется в школе онлайн, индивидуально. За пределами Америки он пройдёт 18 февраля 2027 года.",
+      "en": "Participants choose the level by programming experience, not by grade. The contest is written online, individually, at school. Outside the Americas it runs on 18 February 2027."
+    },
+    "organizer": "Centre for Education in Mathematics and Computing (CEMC), University of Waterloo",
+    "country": "CA",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 10,
+    "fee_currency": "CAD",
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Buyurtmani maktab yoki oʻqituvchi CEMC portalida beradi; tanlov maktabda nazorat ostida yoziladi.",
+      "ru": "Заказ оформляет школа или учитель на портале CEMC; работа пишется в школе под наблюдением.",
+      "en": "A school or teacher orders the contest on the CEMC portal; students write it at school under supervision."
+    },
+    "application_deadline": "2027-02-11",
+    "deadline_note": null,
+    "event_start": "2027-02-18",
+    "event_end": "2027-02-18",
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 2,
+    "official_url": "https://cemc.uwaterloo.ca/contests/ccc",
+    "application_url": null,
+    "sources": [
+      "https://cemc.uwaterloo.ca/contests/ccc"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "programming"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "cemc-canadian-senior-intermediate-math",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Kanada oʻrta va katta sinflar matematika tanlovlari (CIMC/CSMC)",
+      "ru": "Канадские математические конкурсы CIMC и CSMC",
+      "en": "Canadian Intermediate and Senior Mathematics Contests (CIMC/CSMC)"
+    },
+    "short_description": {
+      "uz": "CIMC — 9–10-sinflar, CSMC — 11–12-sinflar uchun kuzgi matematika tanlovlari.",
+      "ru": "Осенние математические конкурсы: CIMC для 9–10 классов, CSMC для 11–12.",
+      "en": "Autumn mathematics contests: CIMC for grades 9–10 and CSMC for grades 11–12."
+    },
+    "description": {
+      "uz": "Har bir tanlov 9 ta masaladan iborat: 6 tasida faqat javob, 3 tasida toʻliq yechim yoziladi. Tanlovlar odatda noyabrda oʻtadi; 2026-yilgisi yakunlangan, keyingi sanalar keyinroq eʼlon qilinadi.",
+      "ru": "В каждом конкурсе 9 задач: в 6 нужен только ответ, в 3 — полное решение. Конкурсы обычно проходят в ноябре; цикл 2026 года завершён, следующие даты объявят позже.",
+      "en": "Each contest has 9 problems: 6 answer-only and 3 full-solution. They are usually held in November; the 2026 round is over and the next dates will be announced later."
+    },
+    "organizer": "Centre for Education in Mathematics and Computing (CEMC), University of Waterloo",
+    "country": "CA",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 14,
+    "fee_currency": "CAD",
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Buyurtmani maktab yoki oʻqituvchi CEMC portalida beradi; tanlov maktabda nazorat ostida yoziladi.",
+      "ru": "Заказ оформляет школа или учитель на портале CEMC; работа пишется в школе под наблюдением.",
+      "en": "A school or teacher orders the contest on the CEMC portal; students write it at school under supervision."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 11,
+    "official_url": "https://cemc.uwaterloo.ca/contests/csimc",
+    "application_url": null,
+    "sources": [
+      "https://cemc.uwaterloo.ca/contests/csimc"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [],
+    "status": "published"
+  },
+  {
+    "slug": "cemc-beaver-computing-challenge",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Beaver Computing Challenge (CEMC)",
+      "ru": "Beaver Computing Challenge (CEMC)",
+      "en": "Beaver Computing Challenge (CEMC)"
+    },
+    "short_description": {
+      "uz": "Informatika va algoritmik fikrlash boʻyicha onlayn test; 9/10-sinflar guruhi bor.",
+      "ru": "Онлайн-тест по информатике и вычислительному мышлению; есть группа для 9–10 классов.",
+      "en": "An online computer science and computational thinking challenge with a grade 9/10 division."
+    },
+    "description": {
+      "uz": "Tanlov dasturlash bilimini talab qilmaydi: test savollari informatika tushunchalari va mantiqiy masalalarga asoslangan. 9/10 guruhida 10-sinfgacha boʻlgan oʻquvchilar qatnashadi. Odatda noyabrda oʻtadi, keyingi sanalar 2027-yil iyunida eʼlon qilinadi.",
+      "ru": "Знание программирования не требуется: тест построен на понятиях информатики и логических задачах. В группе 9/10 участвуют ученики до 10 класса включительно. Обычно проходит в ноябре, следующие даты объявят в июне 2027 года.",
+      "en": "No programming knowledge is required: the multiple-choice tasks are built on computer science ideas and logic. The grade 9/10 division is open to students in grade 10 or below. It is usually held in November; the next dates will be posted in June 2027."
+    },
+    "organizer": "Centre for Education in Mathematics and Computing (CEMC), University of Waterloo",
+    "country": "CA",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": 9,
+    "grade_max": 10,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 3,
+    "fee_currency": "CAD",
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Buyurtmani maktab yoki oʻqituvchi CEMC portalida beradi; tanlov maktabda nazorat ostida yoziladi.",
+      "ru": "Заказ оформляет школа или учитель на портале CEMC; работа пишется в школе под наблюдением.",
+      "en": "A school or teacher orders the contest on the CEMC portal; students write it at school under supervision."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 11,
+    "official_url": "https://cemc.uwaterloo.ca/contests/bcc",
+    "application_url": null,
+    "sources": [
+      "https://cemc.uwaterloo.ca/contests/bcc"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [],
+    "status": "published"
+  },
+  {
+    "slug": "breakthrough-junior-challenge",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Breakthrough Junior Challenge — ilmiy video tanlovi",
+      "ru": "Breakthrough Junior Challenge — конкурс научных видео",
+      "en": "Breakthrough Junior Challenge"
+    },
+    "short_description": {
+      "uz": "13–18 yoshlilar uchun ilmiy gʻoyani qisqa videoda tushuntirish tanlovi: asosiy mukofot 250 ming dollarlik stipendiya.",
+      "ru": "Конкурс научных видео для 13–18 лет: главный приз — стипендия 250 тысяч долларов.",
+      "en": "A science video competition for ages 13–18; the top prize is a USD 250,000 scholarship."
+    },
+    "description": {
+      "uz": "Ishtirokchi fizika, hayot fanlari yoki matematikadagi murakkab gʻoyani ingliz tilidagi qisqa videoda tushuntiradi. Gʻolib oliy taʼlim uchun 250 ming dollar oladi, uning oʻqituvchisi 50 ming, maktabi esa 100 ming dollarlik laboratoriya oladi. 2026-yilda arizalar 11-maydan 15-sentabrgacha qabul qilingan.",
+      "ru": "Участник объясняет сложную идею из физики, наук о жизни или математики в коротком видео на английском. Победитель получает 250 тысяч долларов на учёбу, его учитель — 50 тысяч, а школа — научную лабораторию на 100 тысяч. В 2026 году заявки принимали с 11 мая по 15 сентября.",
+      "en": "Entrants explain a big idea in physics, life sciences or mathematics in a short English-language video. The winner receives a USD 250,000 post-secondary scholarship, their teacher USD 50,000 and their school a USD 100,000 science lab. In 2026 entries were open from 11 May to 15 September."
+    },
+    "organizer": "Breakthrough Prize Foundation",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "physics",
+      "biology",
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 13,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Ish ingliz tilida topshiriladi.",
+      "ru": "Работа подаётся на английском языке.",
+      "en": "Entries must be in English."
+    },
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 9,
+    "official_url": "https://breakthroughjuniorchallenge.org/",
+    "application_url": null,
+    "sources": [
+      "https://breakthroughjuniorchallenge.org/",
+      "https://breakthroughjuniorchallenge.org/rules"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "scholarship",
+      "video"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "john-locke-essay-prize",
+    "type": "contest_grant",
+    "title": {
+      "uz": "John Locke Institute global esse tanlovi",
+      "ru": "Международный конкурс эссе John Locke Institute",
+      "en": "John Locke Institute Global Essay Prize"
+    },
+    "short_description": {
+      "uz": "19 yoshgacha boʻlganlar uchun 10 yoʻnalish boʻyicha bepul xalqaro esse tanlovi.",
+      "ru": "Бесплатный международный конкурс эссе по 10 направлениям для участников до 19 лет.",
+      "en": "A free international essay competition in 10 subjects for students under 19."
+    },
+    "description": {
+      "uz": "Esse iqtisodiyot, tarix, xalqaro munosabatlar, huquq, falsafa, siyosat, psixologiya va boshqa yoʻnalishlardagi savollardan biriga 2000 soʻzgacha yoziladi. 15 yoshgacha boʻlganlar alohida Junior toifasida baholanadi. 2026-yilda roʻyxatdan oʻtish 31-mart, esse topshirish esa 31-mayda yakunlangan.",
+      "ru": "Эссе до 2000 слов пишется на один из вопросов по экономике, истории, международным отношениям, праву, философии, политике, психологии и другим темам. Участники младше 15 лет оцениваются отдельно в категории Junior. В 2026 году регистрация закончилась 31 марта, а приём эссе — 31 мая.",
+      "en": "Essays of up to 2,000 words answer one question in economics, history, international relations, law, philosophy, politics, psychology and other subjects. Students under 15 are judged separately in the Junior category. In 2026, registration closed on 31 March and essays were due on 31 May."
+    },
+    "organizer": "John Locke Institute",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "economics",
+      "history",
+      "law",
+      "social_sciences"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Ish ingliz tilida topshiriladi.",
+      "ru": "Работа подаётся на английском языке.",
+      "en": "Entries must be in English."
+    },
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 3,
+    "official_url": "https://www.johnlockeinstitute.com/essay-competition",
+    "application_url": null,
+    "sources": [
+      "https://www.johnlockeinstitute.com/essay-competition"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "essay"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "genius-olympiad",
+    "type": "contest_grant",
+    "title": {
+      "uz": "GENIUS Olympiad — ekologik loyihalar koʻrgazmasi",
+      "ru": "GENIUS Olympiad — международная выставка экологических проектов",
+      "en": "GENIUS Olympiad"
+    },
+    "short_description": {
+      "uz": "8–12-sinflar uchun ekologiya va barqarorlikka oid loyihalarning xalqaro tanlovi (AQSh).",
+      "ru": "Международный конкурс проектов об экологии и устойчивом развитии для 8–12 классов (США).",
+      "en": "An international competition of environment and sustainability projects for grades 8–12 (USA)."
+    },
+    "description": {
+      "uz": "Loyihani bir yoki ikki oʻquvchi fan, tadbirkorlik, dasturlash, SI yoki qisqa film yoʻnalishida taqdim etadi. Final 2027-yil 7–12-iyun kunlari Nyu-Yorkning Rochester shahrida oʻtadi. Arizalar 2026-yil dekabrida ochiladi, ishtirok va kuzatuvchi uchun toʻlovlar bor.",
+      "ru": "Проект представляют один или два ученика по направлениям: наука, предпринимательство, программирование, ИИ или короткометражный фильм. Финал пройдёт 7–12 июня 2027 года в Рочестере (Нью-Йорк). Приём заявок откроется в декабре 2026 года, участие платное.",
+      "en": "Projects are presented by one or two students in science, entrepreneurship, coding, AI or short film. The finals take place on 7–12 June 2027 in Rochester, New York. Applications open in December 2026, and there are participation fees."
+    },
+    "organizer": "Terra Science and Education",
+    "country": "US",
+    "city": "Rochester",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "environment",
+      "engineering"
+    ],
+    "grade_min": 8,
+    "grade_max": 12,
+    "age_min": 13,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026-yilda ariza muddati 7-martgacha uzaytirilgan edi; 2027-yil muddati hali eʼlon qilinmagan.",
+      "ru": "В 2026 году срок подачи продлили до 7 марта; срок 2027 года ещё не объявлен.",
+      "en": "In 2026 the deadline was extended to 7 March; the 2027 deadline has not been announced yet."
+    },
+    "event_start": "2027-06-07",
+    "event_end": "2027-06-12",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 3,
+    "official_url": "https://geniusolympiad.org/",
+    "application_url": null,
+    "sources": [
+      "https://geniusolympiad.org/",
+      "https://geniuscountries.s3.us-east-2.amazonaws.com/GENIUS_Rules.pdf"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "science-fair"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "wharton-investment-competition",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Wharton maktab oʻquvchilari investitsiya tanlovi",
+      "ru": "Инвестиционный конкурс Wharton для школьников",
+      "en": "Wharton Global High School Investment Competition"
+    },
+    "short_description": {
+      "uz": "9–12-sinflar uchun bepul jamoaviy investitsiya simulyatsiyasi tanlovi.",
+      "ru": "Бесплатный командный конкурс-симуляция инвестиций для 9–12 классов.",
+      "en": "A free team investment simulation competition for grades 9–12."
+    },
+    "description": {
+      "uz": "4–6 kishilik jamoa oʻqituvchi-maslahatchi bilan onlayn birja simulyatorida portfel boshqaradi va investitsiya strategiyasini himoya qiladi. 2026–2027 mavsumiga roʻyxatdan oʻtish 10-avgustdan 11-sentabrgacha boʻlgan va yopilgan. Keyingi mavsum sanalari yozda eʼlon qilinadi.",
+      "ru": "Команда из 4–6 человек с учителем-наставником ведёт портфель в онлайн-симуляторе биржи и защищает инвестиционную стратегию. Регистрация на сезон 2026–2027 шла с 10 августа по 11 сентября и уже закрыта. Даты следующего сезона объявят летом.",
+      "en": "Teams of 4–6 students with a teacher advisor manage a portfolio in an online stock market simulator and defend their strategy. Registration for 2026–27 ran from 10 August to 11 September and is closed. Next season's dates are posted over the summer."
+    },
+    "organizer": "Wharton Global Youth Program, University of Pennsylvania",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "economics",
+      "business"
+    ],
+    "grade_min": 9,
+    "grade_max": 12,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 9,
+    "official_url": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/",
+    "application_url": null,
+    "sources": [
+      "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "team",
+      "finance"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "himcm",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Maktab oʻquvchilari matematik modellashtirish tanlovi (HiMCM)",
+      "ru": "Конкурс математического моделирования для школьников (HiMCM)",
+      "en": "High School Mathematical Contest in Modeling (HiMCM)"
+    },
+    "short_description": {
+      "uz": "Jamoalar real muammoni matematik model orqali hal qiladigan xalqaro tanlov.",
+      "ru": "Международный конкурс, где команды решают реальную задачу с помощью математической модели.",
+      "en": "An international contest where teams solve a real-world problem with a mathematical model."
+    },
+    "description": {
+      "uz": "COMAP tashkilotining tanlovida jamoa ikki hafta ichida masalani tanlaydi, model quradi va hisobot yozadi. 2026-yilda tanlov 4–17-noyabr kunlari oʻtgan, roʻyxatdan oʻtish 4-noyabrda yopilgan. Jamoa uchun roʻyxatdan oʻtish badali — 100 AQSh dollari.",
+      "ru": "В конкурсе COMAP команда за две недели выбирает задачу, строит модель и пишет отчёт. В 2026 году конкурс прошёл 4–17 ноября, регистрация закрылась 4 ноября. Регистрационный взнос — 100 долларов США за команду.",
+      "en": "In COMAP's contest, teams pick a problem, build a model and write a report over two weeks. In 2026 it ran on 4–17 November, with registration closing on 4 November. Registration costs USD 100 per team."
+    },
+    "organizer": "COMAP",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 100,
+    "fee_currency": "USD",
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 11,
+    "official_url": "https://www.contest.comap.com/highschool/contests/himcm/",
+    "application_url": null,
+    "sources": [
+      "https://www.contest.comap.com/highschool/contests/himcm/",
+      "https://www.contest.comap.com/highschool/contests/himcm/instructions.html"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "team",
+      "modeling"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "iymc",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Xalqaro yoshlar matematika challenji (IYMC)",
+      "ru": "Международный молодёжный математический челлендж (IYMC)",
+      "en": "International Youth Math Challenge (IYMC)"
+    },
+    "short_description": {
+      "uz": "Maktab oʻquvchilari va talabalar uchun uch bosqichli onlayn matematika musobaqasi.",
+      "ru": "Трёхэтапное онлайн-соревнование по математике для школьников и студентов.",
+      "en": "A three-round online mathematics competition for school and university students."
+    },
+    "description": {
+      "uz": "Saralash bosqichida beshta masala uyda yechilib, yechim fayli yuklanadi. Keyin nazorat ostidagi yarim final va qisqa onlayn final boʻladi. 10-sinfgacha (16 yoshgacha) va 11-sinfdan yuqori oʻquvchilar alohida guruhlarda baholanadi; 2026-yilda saralash muddati 27-sentabr edi.",
+      "ru": "В отборочном туре пять задач решают дома и загружают файл с решениями. Затем идут полуфинал под наблюдением и короткий онлайн-финал. Ученики до 10 класса (младше 16 лет) и старше оцениваются в разных группах; в 2026 году отбор закончился 27 сентября.",
+      "en": "In the qualification round you solve five problems at home and upload your solutions. A supervised pre-final and a short online final follow. Students up to grade 10 (under 16) and older students are judged in separate groups; the 2026 qualification deadline was 27 September."
+    },
+    "organizer": "International Youth Math Challenge",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Yarim final uchun roʻyxatdan oʻtish pullik.",
+      "ru": "Регистрация на полуфинал платная.",
+      "en": "Registration for the pre-final round is paid."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 9,
+    "official_url": "https://www.iymc.info/en/rounds",
+    "application_url": null,
+    "sources": [
+      "https://www.iymc.info/en/rounds",
+      "https://www.iymc.info/en/age-groups"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [],
+    "status": "published"
+  },
+  {
+    "slug": "nasa-space-apps-challenge",
+    "type": "contest_grant",
+    "title": {
+      "uz": "NASA Space Apps Challenge — Toshkentdagi xakaton",
+      "ru": "NASA Space Apps Challenge — хакатон в Ташкенте",
+      "en": "NASA Space Apps Challenge (Tashkent local event)"
+    },
+    "short_description": {
+      "uz": "NASA maʼlumotlari bilan ishlaydigan dunyodagi eng yirik yillik xakaton; Toshkentda ham oʻtadi.",
+      "ru": "Крупнейший ежегодный хакатон на данных NASA; есть площадка в Ташкенте.",
+      "en": "The world's largest annual hackathon using NASA data, with a local event in Tashkent."
+    },
+    "description": {
+      "uz": "Jamoalar ikki kun davomida NASA va hamkorlarning ochiq maʼlumotlari asosida loyiha yaratadi. 2026-yilda xakaton 14–15-noyabr kunlari oʻtdi, Toshkent maydoni Inno texnoparkida boʻldi. 18 yoshgacha boʻlganlarni ota-ona roʻyxatdan oʻtkazadi va tadbirda ular bilan birga boʻladi.",
+      "ru": "За два дня команды создают проекты на открытых данных NASA и партнёров. В 2026 году хакатон прошёл 14–15 ноября, ташкентская площадка работала в технопарке Inno. Участников младше 18 лет регистрирует родитель, и он же сопровождает их на мероприятии.",
+      "en": "Over two days, teams build projects using open data from NASA and partners. In 2026 it ran on 14–15 November, with the Tashkent event at Inno technopark. Under-18s must be registered and accompanied by a parent or guardian."
+    },
+    "organizer": "NASA Earth Science Division",
+    "country": "UZ",
+    "city": "Tashkent",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "computer_science",
+      "astronomy"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "18 yoshgacha boʻlganlar faqat ota-ona yoki vasiy bilan qatnashadi.",
+      "ru": "Участники младше 18 лет — только с родителем или опекуном.",
+      "en": "Participants under 18 must be accompanied by a parent or legal guardian."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 11,
+    "official_url": "https://www.spaceappschallenge.org/",
+    "application_url": null,
+    "sources": [
+      "https://www.spaceappschallenge.org/2026/local-events/tashkent/",
+      "https://www.spaceappschallenge.org/legal/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "hackathon",
+      "team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "bebras-challenge-uzbekistan",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Bebras — informatika va algoritmik fikrlash tanlovi",
+      "ru": "Bebras — конкурс по информатике и вычислительному мышлению",
+      "en": "Bebras Computational Thinking Challenge"
+    },
+    "short_description": {
+      "uz": "1–11-sinflar uchun informatika boʻyicha xalqaro onlayn tanlov; Oʻzbekiston aʼzo davlat.",
+      "ru": "Международный онлайн-конкурс по информатике для 1–11 классов; Узбекистан — страна-участник.",
+      "en": "An international online informatics challenge for grades 1–11; Uzbekistan is a member country."
+    },
+    "description": {
+      "uz": "Bebras topshiriqlari maxsus bilimni talab qilmaydi va algoritmik fikrlashni rivojlantiradi. 2026-yilda Oʻzbekistondan 26 mingdan ortiq oʻquvchi qatnashgan. Xalqaro Bebras haftasi har yili noyabrning ikkinchi haftasida oʻtadi.",
+      "ru": "Задания Bebras не требуют специальных знаний и развивают вычислительное мышление. В 2026 году из Узбекистана участвовали более 26 тысяч школьников. Международная неделя Bebras проходит каждый год во вторую неделю ноября.",
+      "en": "Bebras tasks need no special knowledge and build computational thinking. More than 26,000 students from Uzbekistan took part in 2026. The international Bebras week is the second week of November each year."
+    },
+    "organizer": "Bebras International; national organiser: Competencies Development Centre (uzbcdc.uz)",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": 1,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 11,
+    "official_url": "https://www.uzbcdc.uz/contests/bebras",
+    "application_url": null,
+    "sources": [
+      "https://www.uzbcdc.uz/contests/bebras",
+      "https://www.bebras.org/countries",
+      "https://www.bebras.org/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [],
+    "status": "published"
+  },
+  {
+    "slug": "kidsrights-childrens-peace-prize",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Xalqaro bolalar tinchlik mukofoti (KidsRights)",
+      "ru": "Международная детская премия мира (KidsRights)",
+      "en": "International Children's Peace Prize (KidsRights)"
+    },
+    "short_description": {
+      "uz": "Bolalar huquqlarini himoya qilishda real natijaga erishgan 12–17 yoshli yoshlar uchun xalqaro mukofot.",
+      "ru": "Международная премия для подростков 12–17 лет, которые добились реальных результатов в защите прав детей.",
+      "en": "An international prize for 12–17-year-olds whose work for children's rights has made a real impact."
+    },
+    "description": {
+      "uz": "Nomzodni istalgan shaxs yoki tashkilot taklif qiladi; nomzod 12 yoshdan katta va nominatsiya paytida 17 yoshdan oshmagan boʻlishi kerak. Gʻolib taʼlim uchun Desmond Tutu jamgʻarmasidan yordam va oʻz loyihasi uchun 50 ming yevro oladi. 2026-yilgi nominatsiyalar yopilgan.",
+      "ru": "Кандидата может выдвинуть любой человек или организация; ему должно быть больше 12 лет и не больше 17 на момент выдвижения. Победитель получает поддержку на обучение от фонда Десмонда Туту и 50 тысяч евро на свой проект. Выдвижение на 2026 год закрыто.",
+      "en": "Any person or organisation can nominate a child older than 12 and no older than 17 at nomination. The winner receives education support from the Desmond Tutu Study and Care Fund and EUR 50,000 for their project. Nominations for 2026 are closed."
+    },
+    "organizer": "KidsRights Foundation",
+    "country": "NL",
+    "city": null,
+    "format": null,
+    "level": "international",
+    "subjects": [
+      "social_sciences"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 12,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Oʻzini oʻzi taklif qilib boʻlmaydi: nomzodni boshqa shaxs yoki tashkilot koʻrsatadi.",
+      "ru": "Нужен номинатор: кандидата выдвигает другой человек или организация.",
+      "en": "A nominator is needed: another person or organisation puts the child forward."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": null,
+    "official_url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/",
+    "application_url": null,
+    "sources": [
+      "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/who-can-be-nominated/",
+      "https://files.kidsrights.org/wp-content/uploads/2025/12/08162625/Nominations-guidance-booklet-2026.pdf"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "award",
+      "human-rights"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "concord-review",
+    "type": "contest_grant",
+    "title": {
+      "uz": "The Concord Review — maktab oʻquvchilarining tarixiy tadqiqotlari jurnali",
+      "ru": "The Concord Review — журнал исторических исследований школьников",
+      "en": "The Concord Review"
+    },
+    "short_description": {
+      "uz": "Oʻrta maktab oʻquvchilarining tarix boʻyicha ilmiy maqolalarini nashr etadigan jurnal; arizalar yil davomida.",
+      "ru": "Журнал, публикующий исторические исследования школьников; работы принимают круглый год.",
+      "en": "A journal that publishes history research papers by secondary school students; submissions are accepted year-round."
+    },
+    "description": {
+      "uz": "Ingliz tilida 5 000–10 000 soʻzli, Chikago uslubidagi izohlar bilan tarixiy maqola yuboriladi. Maqola maktabni tugatishdan oldin yozilgan va faqat sizning ishingiz boʻlishi kerak. Jurnal kelgan ishlarning taxminan 5 foizini chop etadi.",
+      "ru": "Принимается историческая статья на английском объёмом 5 000–10 000 слов с примечаниями в чикагском стиле. Работа должна быть написана до окончания школы и только вами. Журнал публикует около 5% присланных статей.",
+      "en": "Submit an English-language history paper of 5,000–10,000 words with Chicago-style endnotes. It must be written before you finish secondary school and be solely your own work. The journal publishes about 5% of submissions."
+    },
+    "organizer": "The Concord Review",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "history"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Ish ingliz tilida topshiriladi.",
+      "ru": "Работа подаётся на английском языке.",
+      "en": "Entries must be in English."
+    },
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Muddat yoʻq: maqolalar doimiy qabul qilinadi.",
+      "ru": "Срока нет: статьи принимают постоянно.",
+      "en": "No deadline: papers are accepted on a rolling basis."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": false,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.tcr.org/submit",
+    "application_url": null,
+    "sources": [
+      "https://www.tcr.org/submit"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "research",
+      "essay",
+      "rolling"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "emergent-ventures",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Emergent Ventures — gʻoyalar uchun grantlar",
+      "ru": "Emergent Ventures — гранты на смелые идеи",
+      "en": "Emergent Ventures"
+    },
+    "short_description": {
+      "uz": "Butun dunyodagi gʻoyali va tashabbuskor odamlarga beriladigan grant va fellowship dasturi.",
+      "ru": "Гранты и стипендии для инициативных людей с сильными идеями со всего мира.",
+      "en": "A fellowship and grant programme for thinkers and doers worldwide."
+    },
+    "description": {
+      "uz": "Dasturni Jorj Meyson universitetining Mercatus markazida iqtisodchi Tayler Kouen boshqaradi. Arizalar yil davomida qabul qilinadi, yosh boʻyicha rasmiy cheklov koʻrsatilmagan. Sunʼiy intellekt yozgan arizalar rad etiladi.",
+      "ru": "Программой руководит экономист Тайлер Коуэн в центре Mercatus Университета Джорджа Мейсона. Заявки принимаются круглый год, возрастных ограничений на сайте не указано. Заявки, написанные ИИ, отклоняются.",
+      "en": "The programme is run by economist Tyler Cowen at the Mercatus Center, George Mason University. Applications are accepted year-round, and the site states no age limit. Applications written by AI are rejected."
+    },
+    "organizer": "Mercatus Center, George Mason University",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Ish ingliz tilida topshiriladi.",
+      "ru": "Работа подаётся на английском языке.",
+      "en": "Entries must be in English."
+    },
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Muddat yoʻq: arizalar doimiy qabul qilinadi.",
+      "ru": "Срока нет: заявки принимают постоянно.",
+      "en": "No deadline: applications are accepted on a rolling basis."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": false,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.mercatus.org/emergent-ventures",
+    "application_url": "https://mercatus.tfaforms.net/5099527",
+    "sources": [
+      "https://www.mercatus.org/emergent-ventures"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "grant",
+      "rolling"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "mirzo-ulugbek-vorislari",
+    "type": "contest_grant",
+    "title": {
+      "uz": "«Mirzo Ulugʻbek vorislari» respublika tanlovi",
+      "ru": "Республиканский конкурс «Mirzo Ulugʻbek vorislari»",
+      "en": "Mirzo Ulugbek's Successors national contest"
+    },
+    "short_description": {
+      "uz": "16–25 yoshli Oʻzbekiston fuqarolari uchun gʻoya va loyihalar tanlovi.",
+      "ru": "Конкурс идей и проектов для граждан Узбекистана 16–25 лет.",
+      "en": "A national contest of ideas and projects for citizens of Uzbekistan aged 16–25."
+    },
+    "description": {
+      "uz": "Tanlovda IT, qishloq xoʻjaligi, muhandislik, tibbiyot va boshqa istalgan sohadagi gʻoya bilan qatnashish mumkin. Tuman bosqichiga kirish uchun IQ test natijasi kamida 110 ball boʻlishi kerak. Bosqichlar: tuman (fevral–mart), viloyat (aprel) va respublika (may); gʻoliblar bazaviy hisoblash miqdorining 5, 10 va 20 baravari miqdorida mukofot oladi.",
+      "ru": "Участвовать можно с идеей из любой сферы: IT, сельское хозяйство, инженерия, медицина и другие. Для районного этапа нужен результат IQ-теста не ниже 110 баллов. Этапы: районный (февраль–март), областной (апрель) и республиканский (май); победители получают 5, 10 и 20 базовых расчётных величин.",
+      "en": "Ideas from any field are welcome: IT, agriculture, engineering, medicine and more. Entry to the district stage requires an IQ test score of at least 110. Stages run district (February–March), regional (April) and national (May); winners receive 5, 10 and 20 times the base calculation amount."
+    },
+    "organizer": "Mirzo Ulugbek Foundation",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 16,
+    "age_max": 25,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Faqat Oʻzbekiston fuqarolari uchun.",
+      "ru": "Только для граждан Узбекистана.",
+      "en": "Citizens of Uzbekistan only."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Hujjatlar har yili 28-fevral soat 13:00 gacha qabul qilinadi.",
+      "ru": "Документы принимают до 28 февраля, 13:00.",
+      "en": "Applications close on 28 February at 13:00."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 2,
+    "official_url": "https://vorislar.uz/",
+    "application_url": null,
+    "sources": [
+      "https://vorislar.uz/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national",
+      "prize-money"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uz-step-into-invention",
+    "type": "contest_grant",
+    "title": {
+      "uz": "«Ixtirochilikka qadam» startap tanlovi",
+      "ru": "Конкурс стартапов «Шаг в изобретательство»",
+      "en": "Step into Invention startup contest"
+    },
+    "short_description": {
+      "uz": "5–11-sinflar uchun startap va prototip loyihalari tanlovi: gʻoliblarga moliyaviy yordam va mentorlik.",
+      "ru": "Конкурс стартапов и прототипов для 5–11 классов: победителям — финансирование и наставничество.",
+      "en": "A startup and prototype contest for grades 5–11, with funding and mentoring for winners."
+    },
+    "description": {
+      "uz": "Oʻquvchilar taʼlim, IT, yashil energetika, ekologiya, iqlim oʻzgarishi yoki qishloq xoʻjaligi boʻyicha loyiha va prototipni himoya qiladi. Bosqichlar: maktab (oktabr), tuman (dekabr), viloyat (yanvar) va respublika finali (iyul). Respublikada 10 nafar gʻolib startapni moliyalashtirish, mentorlik va joriy etish grantlarini oladi.",
+      "ru": "Школьники защищают проект и прототип в сферах образования, IT, зелёной энергетики, экологии, климата или сельского хозяйства. Этапы: школьный (октябрь), районный (декабрь), областной (январь) и республиканский финал (июль). 10 победителей получают финансирование стартапа, наставничество и гранты на внедрение.",
+      "en": "Students defend a project and prototype in education, IT, green energy, ecology, climate change or agriculture. Stages: school (October), district (December), regional (January) and national final (July). The 10 national winners get startup funding, mentoring and implementation grants."
+    },
+    "organizer": "Ministry of Preschool and School Education of Uzbekistan — Science Olympiad Center",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "engineering",
+      "environment",
+      "computer_science"
+    ],
+    "grade_min": 5,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 10,
+    "official_url": "https://olympcenter.uz/en/olympiads/local",
+    "application_url": null,
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/local"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national",
+      "startup"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uz-advanced-engineering-school-contest",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Ilgʻor muhandislik maktabi respublika jamoaviy tanlovi",
+      "ru": "Республиканский командный конкурс «Передовая инженерная школа»",
+      "en": "Advanced Engineering School national team contest"
+    },
+    "short_description": {
+      "uz": "8–10-sinf oʻquvchilari va fizika oʻqituvchisidan iborat maktab jamoalari uchun muhandislik tanlovi.",
+      "ru": "Инженерный конкурс для школьных команд: ученики 8–10 классов и учитель физики.",
+      "en": "An engineering contest for school teams of grade 8–10 students and a physics teacher."
+    },
+    "description": {
+      "uz": "Har bir maktabdan 5 oʻquvchi va 1 fizika oʻqituvchisidan iborat jamoa qatnashadi. Topshiriqlar test, loyiha himoyasi, yozma ish va laboratoriya ishidan iborat. Bosqichlar: tuman (mart), viloyat (iyun) va respublika finali (iyul–oktabr); 3 gʻolib jamoa xorijga oʻquv safari va maktab laboratoriyasi uchun grant oladi.",
+      "ru": "От каждой школы участвует команда из 5 учеников и 1 учителя физики. Задания: тест, защита проекта, письменная и лабораторная работа. Этапы: районный (март), областной (июнь) и республиканский финал (июль–октябрь); 3 команды-победителя получают учебную поездку за рубеж и грант на школьную лабораторию.",
+      "en": "Each school sends a team of 5 students and 1 physics teacher. Tasks include a test, project defence, written work and a lab practical. Stages: district (March), regional (June) and national final (July–October); the 3 winning teams get a study tour abroad and grants for school labs."
+    },
+    "organizer": "Ministry of Preschool and School Education of Uzbekistan — Science Olympiad Center",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "engineering",
+      "physics",
+      "math"
+    ],
+    "grade_min": 8,
+    "grade_max": 10,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 3,
+    "official_url": "https://olympcenter.uz/en/olympiads/local",
+    "application_url": null,
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/local"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national",
+      "team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "zulfiya-state-prize",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Zulfiya nomidagi Davlat mukofoti",
+      "ru": "Государственная премия имени Зульфии",
+      "en": "Zulfiya State Prize"
+    },
+    "short_description": {
+      "uz": "14–30 yoshli iqtidorli qizlar uchun davlat mukofoti: har yili 28 nafar sovrindor.",
+      "ru": "Государственная премия для одарённых девушек 14–30 лет: 28 лауреатов в год.",
+      "en": "A state prize for talented young women aged 14–30, with 28 laureates each year."
+    },
+    "description": {
+      "uz": "Talabgorlar fan, taʼlim, adabiyot, madaniyat, sanʼat, sport, axborot texnologiyalari va jamoatchilik faoliyati yoʻnalishlarida saralanadi. Nomzodlarni davlat organlari, tashkilotlar va nodavlat notijorat tashkilotlari taklif qiladi, tanlov tuman, viloyat va respublika bosqichlarida oʻtadi. Sovrindorlar diplom, koʻkrak nishoni va bazaviy hisoblash miqdorining 50 baravari miqdorida mukofot oladi.",
+      "ru": "Кандидаток отбирают по направлениям: наука, образование, литература, культура, искусство, спорт, IT и общественная деятельность. Кандидаток выдвигают госорганы, организации и ННО, отбор идёт на районном, областном и республиканском этапах. Лауреаты получают диплом, нагрудный знак и 50 базовых расчётных величин.",
+      "en": "Candidates are selected in science, education, literature, culture, art, sport, IT and public service. They are nominated by state bodies, organisations and NGOs, and selection runs at district, regional and national level. Laureates receive a diploma, a badge and 50 times the base calculation amount."
+    },
+    "organizer": "Committee for Family and Women of Uzbekistan",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 30,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Faqat qizlar uchun; nomzodni tashkilot koʻrsatadi.",
+      "ru": "Только для девушек; кандидатку выдвигает организация.",
+      "en": "For young women only; candidates are nominated by an organisation."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Tuman bosqichi har yili sentabr–oktabrda oʻtadi.",
+      "ru": "Районный этап проходит ежегодно в сентябре–октябре.",
+      "en": "The district stage runs every September–October."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 10,
+    "official_url": "https://lex.uz/docs/-7190311",
+    "application_url": null,
+    "sources": [
+      "https://lex.uz/docs/-7190311"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national",
+      "award",
+      "girls"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "mard-oglon-state-prize",
+    "type": "contest_grant",
+    "title": {
+      "uz": "«Mard oʻgʻlon» davlat mukofoti",
+      "ru": "Государственная премия «Mard oʻgʻlon»",
+      "en": "Mard O'g'lon State Prize"
+    },
+    "short_description": {
+      "uz": "14–30 yoshli iqtidorli yigitlar uchun davlat mukofoti: har yili 28 nafar sovrindor.",
+      "ru": "Государственная премия для одарённых юношей 14–30 лет: 28 лауреатов в год.",
+      "en": "A state prize for talented young men aged 14–30, with 28 laureates each year."
+    },
+    "description": {
+      "uz": "Mukofot oʻqish, ijtimoiy faollik va isteʼdodi bilan tengdoshlariga oʻrnak boʻlgan yigitlarga fan, taʼlim, madaniyat, sport va boshqa sohalardagi yutuqlari uchun beriladi. Har bir hududdan 2 nafardan, jami 28 nafar sovrindor «Yoshlar kuni» arafasida taqdirlanadi. Nomzodlarni Yoshlar ishlari agentligi taqdim etadi; sovrindorlar bazaviy hisoblash miqdorining 50 baravari miqdorida mukofot oladi.",
+      "ru": "Премию вручают юношам, которые служат примером для сверстников успехами в учёбе, общественной активностью и талантом в науке, образовании, культуре, спорте и других сферах. По 2 человека от каждого региона, всего 28 лауреатов, награждают накануне Дня молодёжи. Кандидатов представляет Агентство по делам молодёжи; лауреаты получают 50 базовых расчётных величин.",
+      "en": "The prize goes to young men who set an example through study, public activity and talent in science, education, culture, sport and other fields. Two from each region, 28 in total, are honoured on the eve of Youth Day. Candidates are put forward by the Youth Affairs Agency; laureates receive 50 times the base calculation amount."
+    },
+    "organizer": "Youth Affairs Agency of Uzbekistan",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 30,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "eligibility_notes": {
+      "uz": "Faqat yigitlar uchun; nomzodni Yoshlar ishlari agentligi taqdim etadi.",
+      "ru": "Только для юношей; кандидатов представляет Агентство по делам молодёжи.",
+      "en": "For young men only; candidates are put forward by the Youth Affairs Agency."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": null,
+    "official_url": "https://lex.uz/docs/-3418697",
+    "application_url": null,
+    "sources": [
+      "https://lex.uz/docs/-3418697"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national",
+      "award"
+    ],
+    "status": "published"
+  }
+]

@@ -549,16 +549,16 @@
       "en": "International Astronomy Olympiad (IAO)"
     },
     "short_description": {
-      "uz": "Maktab oʻquvchilari uchun astronomiya boʻyicha xalqaro olimpiada.",
-      "ru": "Международная олимпиада школьников по астрономии.",
-      "en": "An international astronomy olympiad for school students."
+      "uz": "Maktab oʻquvchilari uchun astronomiya boʻyicha xalqaro olimpiada; 2026-yilda Andijonda oʻtmoqda.",
+      "ru": "Международная олимпиада школьников по астрономии; в 2026 году проходит в Андижане.",
+      "en": "An international astronomy olympiad for school students; the 2026 edition is in Andijan."
     },
     "description": {
-      "uz": "IAO 1996-yildan beri har yili oʻtkaziladigan astronomiya olimpiadasi. Oʻzbekiston 2019-yildan qatnashadi. 2027-yilgi olimpiada mezboni hali aniqlanmagan.",
-      "ru": "IAO — ежегодная олимпиада по астрономии, которая проводится с 1996 года. Узбекистан участвует с 2019 года. Хозяйка олимпиады 2027 года пока не определена.",
-      "en": "IAO is an annual astronomy olympiad that has run since 1996. Uzbekistan has taken part since 2019. The 2027 host has not been decided yet."
+      "uz": "IAO 1996-yildan beri har yili oʻtkaziladi, 30-olimpiada 2026-yil 6–14-dekabr kunlari Andijonda boʻlmoqda. Jamoada oltitagacha oʻquvchi boʻladi, ular tugʻilgan yili boʻyicha yosh guruhlariga ajratiladi. Ishtirokchi maktab oʻquvchisi boʻlishi va maktab imtihonlarini hali tugatmagan boʻlishi kerak.",
+      "ru": "IAO проводится ежегодно с 1996 года; 30-я олимпиада проходит 6–14 декабря 2026 года в Андижане. В команде до шести школьников, их делят на возрастные группы по году рождения. Участник должен быть школьником и ещё не сдать выпускные экзамены.",
+      "en": "IAO has been held every year since 1996; the 30th edition runs on 6–14 December 2026 in Andijan. A team has up to six students, split into age groups by year of birth. Contestants must be school students who have not yet finished their school exams."
     },
-    "organizer": "International Astronomy Olympiad",
+    "organizer": "Euro-Asian Astronomical Society",
     "country": null,
     "city": null,
     "format": "offline",
@@ -569,8 +569,8 @@
     ],
     "grade_min": null,
     "grade_max": null,
-    "age_min": null,
-    "age_max": null,
+    "age_min": 14,
+    "age_max": 19,
     "open_to_uzbekistan": true,
     "cost_type": null,
     "eligibility_notes": {
@@ -590,6 +590,8 @@
     "application_mode": "national_selection",
     "official_url": "http://www.issp.ac.ru/iao/",
     "sources": [
+      "http://www.issp.ac.ru/iao/2026/",
+      "http://www.issp.ac.ru/iao/2026/ia26ag_e.html",
       "https://olympcenter.uz/en/olympiads/international"
     ],
     "last_verified_at": "2026-12-10",

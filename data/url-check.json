@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T06:18:39.727Z",
+  "checked_at": "2026-12-10T06:45:18.217Z",
   "results": [
     {
       "url": "https://www.imo-official.org/",
@@ -231,6 +231,26 @@
     },
     {
       "url": "http://www.issp.ac.ru/iao/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "ENOTFOUND",
+      "slugs": [
+        "iao-astronomy"
+      ]
+    },
+    {
+      "url": "http://www.issp.ac.ru/iao/2026/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "ENOTFOUND",
+      "slugs": [
+        "iao-astronomy"
+      ]
+    },
+    {
+      "url": "http://www.issp.ac.ru/iao/2026/ia26ag_e.html",
       "ok": false,
       "status": null,
       "final_url": null,
@@ -500,7 +520,9 @@
         "uz-robo-coding-olympiad",
         "uz-korean-language-olympiad",
         "uz-financial-literacy-olympiad",
-        "uz-stem-olympiad"
+        "uz-stem-olympiad",
+        "uz-step-into-invention",
+        "uz-advanced-engineering-school-contest"
       ]
     },
     {
@@ -541,6 +563,486 @@
       "error": null,
       "slugs": [
         "purple-comet-math-meet"
+      ]
+    },
+    {
+      "url": "https://www.theearthprize.org/competition",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.theearthprize.org/competition",
+      "error": null,
+      "slugs": [
+        "earth-prize"
+      ]
+    },
+    {
+      "url": "https://www.theearthprize.org/onboarding",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.theearthprize.org/onboarding",
+      "error": null,
+      "slugs": [
+        "earth-prize"
+      ]
+    },
+    {
+      "url": "https://www.theearthprize.org/rules",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.theearthprize.org/rules",
+      "error": null,
+      "slugs": [
+        "earth-prize"
+      ]
+    },
+    {
+      "url": "https://diamondchallenge.org/competition/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://diamondchallenge.org/competition/",
+      "error": null,
+      "slugs": [
+        "diamond-challenge"
+      ]
+    },
+    {
+      "url": "https://diamondchallenge.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://diamondchallenge.org/",
+      "error": null,
+      "slugs": [
+        "diamond-challenge"
+      ]
+    },
+    {
+      "url": "https://blueoceancompetition.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://blueoceancompetition.org/",
+      "error": null,
+      "slugs": [
+        "blue-ocean-competition"
+      ]
+    },
+    {
+      "url": "https://blueoceancompetition.org/compete/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://blueoceancompetition.org/compete/",
+      "error": null,
+      "slugs": [
+        "blue-ocean-competition"
+      ]
+    },
+    {
+      "url": "https://technovationchallenge.org/competition/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://technovationchallenge.org/competition/",
+      "error": null,
+      "slugs": [
+        "technovation-challenge"
+      ]
+    },
+    {
+      "url": "https://my.technovation.org/register",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://my.technovation.org/register",
+      "error": null,
+      "slugs": [
+        "technovation-challenge"
+      ]
+    },
+    {
+      "url": "https://technovationchallenge.org/get-involved/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://technovationchallenge.org/get-involved/",
+      "error": null,
+      "slugs": [
+        "technovation-challenge"
+      ]
+    },
+    {
+      "url": "https://www.worldphoto.org/sony-world-photography-awards/youth",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.worldphoto.org/sony-world-photography-awards/youth",
+      "error": null,
+      "slugs": [
+        "sony-world-photography-youth"
+      ]
+    },
+    {
+      "url": "https://www.immerse.education/about/programmes/immerse-essay-competition",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.immerse.education/about/programmes/immerse-essay-competition",
+      "error": null,
+      "slugs": [
+        "ted-summer-school-learning-to-be-heard"
+      ]
+    },
+    {
+      "url": "https://actionfornature.org/eco-hero-awards/apply",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://actionfornature.org/eco-hero-awards/apply",
+      "error": null,
+      "slugs": [
+        "young-eco-hero-awards"
+      ]
+    },
+    {
+      "url": "https://actionfornature.org/eco-hero-awards/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://actionfornature.org/eco-hero-awards/",
+      "error": null,
+      "slugs": [
+        "young-eco-hero-awards"
+      ]
+    },
+    {
+      "url": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/",
+      "error": null,
+      "slugs": [
+        "blue-planet-awareness-contest"
+      ]
+    },
+    {
+      "url": "https://bowseat.org/programs/blue-planet-awareness-contest/rules-eligibility/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://bowseat.org/programs/blue-planet-awareness-contest/rules-eligibility/",
+      "error": null,
+      "slugs": [
+        "blue-planet-awareness-contest"
+      ]
+    },
+    {
+      "url": "https://wsb.wharton.upenn.edu/wharton-data-competition/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://wsb.wharton.upenn.edu/wharton-data-competition/",
+      "error": null,
+      "slugs": [
+        "wharton-data-science-competition"
+      ]
+    },
+    {
+      "url": "https://globalyouth.wharton.upenn.edu/competitions/data-science/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalyouth.wharton.upenn.edu/competitions/data-science/",
+      "error": null,
+      "slugs": [
+        "wharton-data-science-competition"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/pcf",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/pcf",
+      "error": null,
+      "slugs": [
+        "cemc-pascal-cayley-fermat"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/fgh",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/fgh",
+      "error": null,
+      "slugs": [
+        "cemc-fryer-galois-hypatia"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/ccc",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/ccc",
+      "error": null,
+      "slugs": [
+        "cemc-canadian-computing-competition"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/csimc",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/csimc",
+      "error": null,
+      "slugs": [
+        "cemc-canadian-senior-intermediate-math"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/bcc",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/bcc",
+      "error": null,
+      "slugs": [
+        "cemc-beaver-computing-challenge"
+      ]
+    },
+    {
+      "url": "https://breakthroughjuniorchallenge.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://breakthroughjuniorchallenge.org/",
+      "error": null,
+      "slugs": [
+        "breakthrough-junior-challenge"
+      ]
+    },
+    {
+      "url": "https://breakthroughjuniorchallenge.org/rules",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://breakthroughjuniorchallenge.org/rules",
+      "error": null,
+      "slugs": [
+        "breakthrough-junior-challenge"
+      ]
+    },
+    {
+      "url": "https://www.johnlockeinstitute.com/essay-competition",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.johnlockeinstitute.com/essay-competition",
+      "error": null,
+      "slugs": [
+        "john-locke-essay-prize"
+      ]
+    },
+    {
+      "url": "https://geniusolympiad.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://geniusolympiad.org/",
+      "error": null,
+      "slugs": [
+        "genius-olympiad"
+      ]
+    },
+    {
+      "url": "https://geniuscountries.s3.us-east-2.amazonaws.com/GENIUS_Rules.pdf",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://geniuscountries.s3.us-east-2.amazonaws.com/GENIUS_Rules.pdf",
+      "error": null,
+      "slugs": [
+        "genius-olympiad"
+      ]
+    },
+    {
+      "url": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/",
+      "error": null,
+      "slugs": [
+        "wharton-investment-competition"
+      ]
+    },
+    {
+      "url": "https://www.contest.comap.com/highschool/contests/himcm/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.contest.comap.com/highschool/contests/himcm/",
+      "error": null,
+      "slugs": [
+        "himcm"
+      ]
+    },
+    {
+      "url": "https://www.contest.comap.com/highschool/contests/himcm/instructions.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.contest.comap.com/highschool/contests/himcm/instructions.html",
+      "error": null,
+      "slugs": [
+        "himcm"
+      ]
+    },
+    {
+      "url": "https://www.iymc.info/en/rounds",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.iymc.info/en/rounds",
+      "error": null,
+      "slugs": [
+        "iymc"
+      ]
+    },
+    {
+      "url": "https://www.iymc.info/en/age-groups",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.iymc.info/en/age-groups",
+      "error": null,
+      "slugs": [
+        "iymc"
+      ]
+    },
+    {
+      "url": "https://www.spaceappschallenge.org/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+      "slugs": [
+        "nasa-space-apps-challenge"
+      ]
+    },
+    {
+      "url": "https://www.spaceappschallenge.org/2026/local-events/tashkent/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+      "slugs": [
+        "nasa-space-apps-challenge"
+      ]
+    },
+    {
+      "url": "https://www.spaceappschallenge.org/legal/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+      "slugs": [
+        "nasa-space-apps-challenge"
+      ]
+    },
+    {
+      "url": "https://www.uzbcdc.uz/contests/bebras",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.uzbcdc.uz/contests/bebras",
+      "error": null,
+      "slugs": [
+        "bebras-challenge-uzbekistan"
+      ]
+    },
+    {
+      "url": "https://www.bebras.org/countries",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.bebras.org/countries",
+      "error": null,
+      "slugs": [
+        "bebras-challenge-uzbekistan"
+      ]
+    },
+    {
+      "url": "https://www.bebras.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.bebras.org/",
+      "error": null,
+      "slugs": [
+        "bebras-challenge-uzbekistan"
+      ]
+    },
+    {
+      "url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/",
+      "error": null,
+      "slugs": [
+        "kidsrights-childrens-peace-prize"
+      ]
+    },
+    {
+      "url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/who-can-be-nominated/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/who-can-be-nominated/",
+      "error": null,
+      "slugs": [
+        "kidsrights-childrens-peace-prize"
+      ]
+    },
+    {
+      "url": "https://files.kidsrights.org/wp-content/uploads/2025/12/08162625/Nominations-guidance-booklet-2026.pdf",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://files.kidsrights.org/wp-content/uploads/2025/12/08162625/Nominations-guidance-booklet-2026.pdf",
+      "error": null,
+      "slugs": [
+        "kidsrights-childrens-peace-prize"
+      ]
+    },
+    {
+      "url": "https://www.tcr.org/submit",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.tcr.org/submit",
+      "error": null,
+      "slugs": [
+        "concord-review"
+      ]
+    },
+    {
+      "url": "https://www.mercatus.org/emergent-ventures",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.mercatus.org/emergent-ventures",
+      "error": null,
+      "slugs": [
+        "emergent-ventures"
+      ]
+    },
+    {
+      "url": "https://mercatus.tfaforms.net/5099527",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://mercatus.tfaforms.net/5099527",
+      "error": null,
+      "slugs": [
+        "emergent-ventures"
+      ]
+    },
+    {
+      "url": "https://vorislar.uz/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://vorislar.uz/",
+      "error": null,
+      "slugs": [
+        "mirzo-ulugbek-vorislari"
+      ]
+    },
+    {
+      "url": "https://lex.uz/docs/-7190311",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://lex.uz/docs/-7190311",
+      "error": null,
+      "slugs": [
+        "zulfiya-state-prize"
+      ]
+    },
+    {
+      "url": "https://lex.uz/docs/-3418697",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://lex.uz/docs/-3418697",
+      "error": null,
+      "slugs": [
+        "mard-oglon-state-prize"
       ]
     }
   ]

@@ -53,7 +53,7 @@
     {
       "category": "olympiads",
       "name": "International Earth Science Olympiad (IESO)",
-      "reason": "The official domain ieso-info.org now serves unrelated spam, so nothing could be verified.",
+      "reason": "The old official domain ieso-info.org now serves unrelated spam and no new official site was found, so nothing could be verified. Not to be confused with iesolympiad.com (environmental science, see below).",
       "source": "https://ieso-info.org/",
       "checked_at": "2026-12-10"
     },
@@ -84,6 +84,90 @@
       "reason": "Not olympiads: moved to the contests & grants part.",
       "source": "https://olympcenter.uz/en/olympiads/local",
       "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Olympiad on Astronomy and Astrophysics (IOAA)",
+      "reason": "Not in the Science Olympiad Center's list of olympiads Uzbekistan takes part in, and no Uzbekistan team found in IOAA 2025–2026 reports. Will be added if participation is confirmed. Astronomy is covered by IAO, which Uzbekistan hosts in 2026.",
+      "source": "https://ioaastrophysics.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Environmental Science Olympiad (IESO, iesolympiad.com)",
+      "reason": "A private event (International Academic Competitions), not the Earth Science olympiad. The next edition is in July 2029, after current grade 9–11 students finish school.",
+      "source": "https://iesolympiad.com/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Goi Peace Foundation International Essay Contest",
+      "reason": "The contest series ended after 2024; no 2026/2027 call.",
+      "source": "https://www.goipeace.or.jp/en/work/essay-contest/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "World Scholar's Cup",
+      "reason": "No regional round in Uzbekistan; nearest rounds are Almaty (27–28 Feb 2027) and Bishkek (10–11 Mar 2027), which needs travel abroad and fees — revisit if a Tashkent round appears.",
+      "source": "https://www.scholarscup.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Rise (Schmidt Futures / Rhodes Trust)",
+      "reason": "No current application information found on the official site.",
+      "source": "https://www.risefortheworld.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Atlas Fellowship",
+      "reason": "Programme appears to have ended; no open call.",
+      "source": "https://www.atlasfellowship.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "NSS Space Settlement Contest",
+      "reason": "No current deadline or rules for the next cycle found.",
+      "source": "https://nss.org/settlement/nasa/Contest/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "CEMC Team Up Challenge",
+      "reason": "For grades 6–8 only, below the platform's grade range.",
+      "source": "https://cemc.uwaterloo.ca/contests/team-up-challenge",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Commercial contests on uzbcdc.uz (AMO/SIMCC, MathLeague, SASMO)",
+      "reason": "Paid commercial franchises with unclear international status; skipped in favour of free / official contests.",
+      "source": "https://www.uzbcdc.uz/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Jadidlar izidan contest",
+      "reason": "Only a 2024 edition found; not confirmed as recurring.",
+      "source": "https://lex.uz/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Immerse Education Essay Competition 2027",
+      "reason": "The 2027 essay round is closed and the next timeline is unknown; the open Learning to Be Heard challenge on the same page is included instead.",
+      "source": "https://www.immerse.education/about/programmes/immerse-essay-competition",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "FIRST Global Challenge / WRO Uzbekistan",
+      "reason": "No Uzbekistan national organiser or team selection page found.",
+      "source": "https://first.global/",
+      "checked_at": "2026-12-10"
     }
   ],
   "unreachable": [
@@ -91,13 +175,6 @@
       "url": "https://elo.international/",
       "used_for": "elo-english-olympiad",
       "error": "connection reset / no response from the container",
-      "note": "Facts taken from olympcenter.uz instead; record is needs_check.",
-      "checked_at": "2026-12-10"
-    },
-    {
-      "url": "http://www.issp.ac.ru/iao/",
-      "used_for": "iao-astronomy",
-      "error": "DNS / connection failure",
       "note": "Facts taken from olympcenter.uz instead; record is needs_check.",
       "checked_at": "2026-12-10"
     },
@@ -155,6 +232,48 @@
       "used_for": "apmo",
       "error": "connection failure",
       "note": "Used apmo.viasm.edu.vn (current coordinator site) instead.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "http://www.issp.ac.ru/iao/",
+      "used_for": "iao-astronomy",
+      "error": "does not open from the container (DNS / connection failure)",
+      "note": "Read through a web scraping service instead; 2026 page confirms Andijan, 6–14 December.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.conradchallenge.org/",
+      "used_for": "conrad-challenge (excluded)",
+      "error": "DNS/TLS failure from the container and from Firecrawl",
+      "note": "Could not verify, so not included.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://childrensclimateprize.se/",
+      "used_for": "childrens-climate-prize (excluded)",
+      "error": "DNS/TLS failure from the container and from Firecrawl",
+      "note": "Could not verify, so not included.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.cambridgerethink.org/",
+      "used_for": "cambridge-rethink-essay (excluded)",
+      "error": "DNS/TLS failure from the container and from Firecrawl",
+      "note": "Could not verify, so not included.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.nytimes.com/column/learning-student-contests",
+      "used_for": "nyt-student-contests (excluded)",
+      "error": "HTTP 403",
+      "note": "Could not verify, so not included.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.spaceappschallenge.org/",
+      "used_for": "nasa-space-apps-challenge",
+      "error": "TLS certificate chain not verifiable from the container",
+      "note": "Pages read via Firecrawl instead; record is needs_check.",
       "checked_at": "2026-12-10"
     }
   ]

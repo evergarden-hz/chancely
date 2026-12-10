@@ -3,6 +3,7 @@ import { cache } from "react";
 import { OPPORTUNITY_FORMATS, OPPORTUNITY_TYPES, SUBJECTS } from "./constants";
 import { db, must } from "./db/client";
 import { fitsGrade } from "./matching";
+import { searchOrFilter, searchPlan } from "./search";
 import { todayInTashkent } from "./schemas/common";
 import type { Opportunity, OpportunityType, PublicOpportunity, Subject } from "./types";
 
@@ -81,16 +82,8 @@ export async function listPublic(f: CatalogFilters): Promise<PublicOpportunity[]
     q = q.gte("application_deadline", today).lte("application_deadline", f.deadline === "month" ? endOfMonth(today) : addDays(today, 90));
   }
   if (f.q) {
-    // PostgREST filter syntax: strip characters that have a meaning there.
-    const s = f.q.replace(/[,()*%\\:"']/g, " ").trim();
-    if (s) {
-      const p = `*${s}*`;
-      q = q.or(
-        ["title->>uz", "title->>ru", "title->>en", "short_description->>uz", "short_description->>ru", "short_description->>en", "organizer"]
-          .map((c) => `${c}.ilike.${p}`)
-          .join(","),
-      );
-    }
+    const plan = searchPlan(f.q);
+    if (plan) q = q.or(searchOrFilter(plan));
   }
   let rows = must(await q) as PublicOpportunity[];
   if (f.grade) rows = rows.filter((o) => fitsGrade(o, f.grade!));

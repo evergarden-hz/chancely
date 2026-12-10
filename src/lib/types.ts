@@ -101,6 +101,7 @@ export interface AppUser {
   digest_frequency: (typeof DIGEST_FREQUENCIES)[number];
   role: (typeof USER_ROLES)[number];
   onboarding_completed_at: string | null;
+  bot_blocked_at: string | null;
   created_at: string;
 }
 

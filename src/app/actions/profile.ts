@@ -3,7 +3,8 @@
 import { redirect } from "next/navigation";
 import { requireUser } from "@/lib/auth/guard";
 import { clearSessionCookie } from "@/lib/auth/session";
-import { LOCALES, PROOF_BUCKET } from "@/lib/constants";
+import { deleteUserAndData } from "@/lib/account";
+import { LOCALES } from "@/lib/constants";
 import { db } from "@/lib/db/client";
 import { allow } from "@/lib/rate-limit";
 import { UserProfileUpdateSchema } from "@/lib/schemas";
@@ -51,18 +52,7 @@ export async function deleteAccount(_prev: FormState, formData: FormData): Promi
   if (formData.get("confirm") !== "DELETE") return { error: "invalid", fields: ["confirm"] };
   if (!(await allow(`delete:${user.id}`, 5, 600))) return { error: "rate" };
 
-  const bucket = db().storage.from(PROOF_BUCKET);
-  for (;;) {
-    const { data: files, error } = await bucket.list(user.id, { limit: 100 });
-    if (error) return { error: "generic" };
-    if (!files?.length) break;
-    const { error: rmError } = await bucket.remove(files.map((f) => `${user.id}/${f.name}`));
-    if (rmError) return { error: "generic" };
-  }
-  // saved_opportunities, achievements, notification_log, dismissed: ON DELETE CASCADE.
-  // submissions keep the suggested link but lose the author (ON DELETE SET NULL).
-  const { error } = await db().from("users").delete().eq("id", user.id);
-  if (error) return { error: "generic" };
+  if (!(await deleteUserAndData(user.id))) return { error: "generic" };
 
   await clearSessionCookie();
   const locale = String(formData.get("locale"));

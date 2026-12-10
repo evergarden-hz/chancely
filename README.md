@@ -11,14 +11,65 @@
 | 0. План | ✅ [docs/STAGE0_PLAN.md](docs/STAGE0_PLAN.md) |
 | 1. База данных | ✅ [docs/DATABASE.md](docs/DATABASE.md) |
 | 2. Сбор данных | ✅ 159 записей: олимпиады (36), конкурсы/гранты (30), летние программы (41), стипендии (52) ([data/REPORT.md](data/REPORT.md)) |
-| 3. Сайт | ✅ каталог, календарь, карточки, профиль и подбор, трекер, портфолио с PDF, админка ([docs/SITE.md](docs/SITE.md), деплой — [docs/DEPLOY_VERCEL.md](docs/DEPLOY_VERCEL.md)) |
-| 4. Бот | — |
+| 3. Сайт | ✅ каталог, календарь, карточки, профиль и подбор, трекер, портфолио с PDF, админка ([docs/SITE.md](docs/SITE.md), деплой — [docs/DEPLOY.md](docs/DEPLOY.md)) |
+| 4. Бот | ✅ онбординг кнопками, подборка топ-5, поиск, сохранённые, настройки, напоминания за 30/14/7/3/1 день, дайджест по понедельникам ([docs/BOT.md](docs/BOT.md)) |
 | 5. Mini App | — |
 | 6. Актуализация и запуск | — |
 
-## Быстрый старт (локально, Windows)
+## Установка и запуск на своём компьютере
 
-Нужны: Node.js 20.9+ и Docker Desktop (для локального Supabase).
+Нужны **Node.js 20.9+** (лучше LTS) и **Docker Desktop** — в нём работает локальная копия Supabase. Git нужен, чтобы скачать репозиторий.
+
+### Windows
+
+1. Установите [Node.js LTS](https://nodejs.org/) (установщик .msi), [Docker Desktop](https://www.docker.com/products/docker-desktop/) и [Git](https://git-scm.com/download/win). Запустите Docker Desktop и дождитесь статуса «Engine running».
+2. Откройте **PowerShell** и скачайте репозиторий:
+
+```bash
+git clone https://github.com/evergarden-hz/chancely.git
+```
+
+```bash
+cd chancely
+```
+
+3. Создайте файл настроек:
+
+```bash
+copy .env.example .env
+```
+
+### macOS
+
+1. Установите [Homebrew](https://brew.sh/), если его ещё нет, затем Node.js и Docker Desktop:
+
+```bash
+brew install node git
+```
+
+```bash
+brew install --cask docker
+```
+
+Откройте **Docker** из «Программ» и дождитесь, пока значок кита в строке меню перестанет мигать. Подходит и Apple Silicon (M1–M4), и Intel.
+
+2. В **Терминале** скачайте репозиторий:
+
+```bash
+git clone https://github.com/evergarden-hz/chancely.git
+```
+
+```bash
+cd chancely
+```
+
+3. Создайте файл настроек:
+
+```bash
+cp .env.example .env
+```
+
+### Дальше — одинаково на Windows и macOS
 
 ```bash
 npm install
@@ -32,25 +83,44 @@ npm run db:start
 npm run seed:import
 ```
 
-Создайте `.env` из примера (в PowerShell или cmd):
+Первый `db:start` скачивает образы Supabase и идёт несколько минут. Адреса и ключи локальной базы покажет команда:
 
 ```bash
-copy .env.example .env
+npx supabase status -o env
 ```
 
-Заполните в `.env`:
+Откройте `.env` в любом редакторе (Блокнот, TextEdit, VS Code) и заполните:
 
-- `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` — значения `API URL`, `anon key` и `service_role key` из вывода `npx supabase status`;
-- `SESSION_SECRET` — любая случайная строка от 32 символов;
-- `ALLOW_DEV_LOGIN=true` — тогда на странице входа появится форма «Dev login» и можно войти без Telegram (работает только в `npm run dev`).
+- `NEXT_PUBLIC_SUPABASE_URL` — значение `API_URL` (обычно `http://127.0.0.1:54321`);
+- `NEXT_PUBLIC_SUPABASE_ANON_KEY` — значение `ANON_KEY`;
+- `SUPABASE_SERVICE_ROLE_KEY` — значение `SERVICE_ROLE_KEY`;
+- `SESSION_SECRET` — случайная строка, получить её можно командой ниже;
+- `ALLOW_DEV_LOGIN=true` — на странице входа появится «Dev login», можно войти без Telegram (работает только в `npm run dev`);
+- `ADMIN_TELEGRAM_IDS=1000001` — тот же id, что в форме Dev login: так вы получите админку.
+
+```bash
+node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+```
+
+Запуск сайта:
 
 ```bash
 npm run dev
 ```
 
-Сайт откроется на http://localhost:3000. Чтобы получить админку локально, впишите в `ADMIN_TELEGRAM_IDS` тот же id, что вводите в Dev login (по умолчанию `1000001`), и войдите заново.
+Сайт откроется на http://localhost:3000.
 
-Проверки:
+### Бот на своём компьютере
+
+Нужен бот от [@BotFather](https://t.me/BotFather) (лучше отдельный тестовый, не тот, что на Vercel). Впишите в `.env` `TELEGRAM_BOT_TOKEN` и `TELEGRAM_BOT_USERNAME`, затем во втором окне терминала:
+
+```bash
+npm run bot:dev
+```
+
+Бот работает через long polling, публичный адрес не нужен. Напишите ему `/start` в Telegram. Подробнее — [docs/BOT.md](docs/BOT.md).
+
+### Проверки
 
 ```bash
 npm run typecheck
@@ -68,7 +138,9 @@ npm run db:test
 npm run build
 ```
 
-Деплой на Vercel и настройка Telegram-входа — [docs/DEPLOY_VERCEL.md](docs/DEPLOY_VERCEL.md).
+Остановить локальную базу: `npm run db:stop`.
+
+Деплой на Vercel, подключение бота и плановых задач — [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## Данные
 
@@ -104,5 +176,5 @@ npm run seed:validate -- --check-urls
 npm run seed:report
 ```
 
-4. Посмотрите diff и `data/REPORT.md`. Импорт в продакшен-базу: `npm run seed:import` с `DATABASE_URL` в `.env`.
+4. Посмотрите diff и `data/REPORT.md`. Импорт в продакшен-базу: `npx tsx --env-file=.env.production scripts/import-seed.ts` (`DATABASE_URL` продакшен-базы — в `.env.production`, см. [docs/DEPLOY.md](docs/DEPLOY.md)).
 

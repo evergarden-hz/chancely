@@ -45,7 +45,7 @@ export function AchievementForm({ initial, today, onDone }: { initial?: Achievem
         const fd = new FormData(e.currentTarget);
         start(() => submit(fd));
       }}
-      className="space-y-3"
+      className="space-y-4"
     >
       {initial?.id && <input type="hidden" name="id" value={initial.id} />}
       {initial?.opportunity_id && <input type="hidden" name="opportunity_id" value={initial.opportunity_id} />}
@@ -53,7 +53,7 @@ export function AchievementForm({ initial, today, onDone }: { initial?: Achievem
         <span className="label">{t("portfolio.titleField")}</span>
         <input name="title" required maxLength={200} defaultValue={initial?.title ?? ""} className="input" />
       </label>
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      <div className="grid grid-cols-2 gap-3">
         <label>
           <span className="label">{t("portfolio.type")}</span>
           <select name="type" defaultValue={initial?.type ?? "olympiad"} className="input">
@@ -67,7 +67,7 @@ export function AchievementForm({ initial, today, onDone }: { initial?: Achievem
             {OPPORTUNITY_LEVELS.map((l) => <option key={l} value={l}>{t(`level.${l}`)}</option>)}
           </select>
         </label>
-        <label className="col-span-2 sm:col-span-1">
+        <label className="col-span-2">
           <span className="label">{t("portfolio.date")}</span>
           <input type="date" name="date" max={today} defaultValue={initial?.date ?? ""} className="input" />
         </label>
@@ -82,12 +82,12 @@ export function AchievementForm({ initial, today, onDone }: { initial?: Achievem
       </label>
       <label className="block">
         <span className="label">{t("portfolio.proof")}</span>
-        <input type="file" name="file" accept={PROOF_MIME_TYPES.join(",")} className="block w-full text-sm file:mr-3 file:rounded-lg file:border-0 file:bg-slate-100 file:px-3 file:py-2 file:font-medium" />
+        <input type="file" name="file" accept={PROOF_MIME_TYPES.join(",")} className="block w-full rounded-[14px] border-2 border-dashed border-stone-900/10 p-2 text-[13px] text-muted file:mr-3 file:rounded-[10px] file:border-0 file:bg-brand-50 file:px-3 file:py-2 file:font-bold file:text-brand-700" />
       </label>
       <div className="flex items-center gap-3">
-        <button className="btn-primary" disabled={pending}>{t("portfolio.save")}</button>
+        <button className="btn-primary h-12 rounded-[14px] px-6" disabled={pending}>{t("portfolio.save")}</button>
         <span aria-live="polite" className="text-sm">
-          {state.ok && !pending && <span className="text-emerald-700">✓ {t("profile.saved")}</span>}
+          {state.ok && !pending && <span className="font-semibold text-open">{t("profile.saved")}</span>}
           {state.error && (
             <span className="text-red-700">
               {state.error === "fileTooBig" || state.error === "fileType" ? t(`portfolio.${state.error}`) : t(`errors.${state.error}`)}

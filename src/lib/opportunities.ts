@@ -1,50 +1,14 @@
 import "server-only";
 import { cache } from "react";
-import { OPPORTUNITY_FORMATS, OPPORTUNITY_TYPES, SUBJECTS } from "./constants";
+import type { CatalogFilters } from "./catalog-filters";
+import { OPPORTUNITY_TYPES } from "./constants";
 import { db, must } from "./db/client";
 import { fitsGrade } from "./matching";
 import { searchOrFilter, searchPlan } from "./search";
 import { todayInTashkent } from "./schemas/common";
 import type { Opportunity, OpportunityType, PublicOpportunity, Subject } from "./types";
 
-export interface CatalogFilters {
-  q?: string;
-  type?: OpportunityType;
-  subject?: Subject;
-  grade?: number;
-  country?: string;
-  format?: (typeof OPPORTUNITY_FORMATS)[number];
-  budget?: "free" | "full";
-  deadline?: "month" | "3months";
-  sort?: "deadline" | "match";
-}
-
-type Params = Record<string, string | string[] | undefined>;
-const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
-
-/** Parse URL search params into safe filters (unknown values are dropped). */
-export function parseFilters(sp: Params): CatalogFilters {
-  const f: CatalogFilters = {};
-  const q = one(sp.q)?.trim().slice(0, 100);
-  if (q) f.q = q;
-  const type = one(sp.type);
-  if (type && (OPPORTUNITY_TYPES as readonly string[]).includes(type)) f.type = type as OpportunityType;
-  const subject = one(sp.subject);
-  if (subject && (SUBJECTS as readonly string[]).includes(subject)) f.subject = subject as Subject;
-  const grade = Number(one(sp.grade));
-  if (Number.isInteger(grade) && grade >= 8 && grade <= 12) f.grade = grade;
-  const country = one(sp.country);
-  if (country && /^[A-Z]{2}$/.test(country)) f.country = country;
-  const format = one(sp.format);
-  if (format && (OPPORTUNITY_FORMATS as readonly string[]).includes(format)) f.format = format as CatalogFilters["format"];
-  const budget = one(sp.budget);
-  if (budget === "free" || budget === "full") f.budget = budget;
-  const deadline = one(sp.deadline);
-  if (deadline === "month" || deadline === "3months") f.deadline = deadline;
-  const sort = one(sp.sort);
-  if (sort === "deadline" || sort === "match") f.sort = sort;
-  return f;
-}
+export { parseFilters, type CatalogFilters } from "./catalog-filters";
 
 function addDays(iso: string, days: number): string {
   const d = new Date(`${iso}T00:00:00Z`);
@@ -71,10 +35,10 @@ export function byDeadline(a: PublicOpportunity, b: PublicOpportunity): number {
 
 export async function listPublic(f: CatalogFilters): Promise<PublicOpportunity[]> {
   let q = db().from("opportunities_public").select("*").limit(1000);
-  if (f.type) q = q.eq("type", f.type);
-  if (f.subject) q = q.contains("subjects", [f.subject]);
-  if (f.country) q = q.eq("country", f.country);
-  if (f.format) q = q.eq("format", f.format);
+  if (f.type?.length) q = q.in("type", f.type);
+  if (f.subject?.length) q = q.overlaps("subjects", f.subject);
+  if (f.country?.length) q = q.in("country", f.country);
+  if (f.format?.length) q = q.in("format", f.format);
   if (f.budget === "free") q = q.eq("cost_type", "free");
   if (f.budget === "full") q = q.eq("funding", "full");
   if (f.deadline) {

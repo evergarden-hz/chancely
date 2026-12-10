@@ -27,10 +27,10 @@ function registerFonts() {
 
 const styles = StyleSheet.create({
   page: { fontFamily: "DejaVu", fontSize: 10, padding: 40, color: "#0f172a" },
-  header: { borderBottomWidth: 2, borderBottomColor: "#1f63e0", paddingBottom: 10, marginBottom: 16 },
+  header: { borderBottomWidth: 2, borderBottomColor: "#18533f", paddingBottom: 10, marginBottom: 16 },
   name: { fontSize: 20, fontWeight: "bold" },
   sub: { fontSize: 10, color: "#475569", marginTop: 4 },
-  h2: { fontSize: 13, fontWeight: "bold", marginBottom: 8, color: "#1a4fb8" },
+  h2: { fontSize: 13, fontWeight: "bold", marginBottom: 8, color: "#18533f" },
   item: { marginBottom: 10, paddingBottom: 8, borderBottomWidth: 0.5, borderBottomColor: "#e2e8f0" },
   row: { flexDirection: "row", justifyContent: "space-between" },
   title: { fontSize: 11, fontWeight: "bold", maxWidth: "75%" },

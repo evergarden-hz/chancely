@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { IntlProvider, useTranslations } from "use-intl";
 import type { TmaMe } from "@/lib/tma/present";
+import { IconBookmark, IconCompass, IconOlympiad, IconUser } from "@/components/icons";
 import { applyTheme, haptic, tg } from "./telegram";
 
 type Messages = Record<string, unknown>;
@@ -22,6 +23,8 @@ interface Ctx {
   setLanguage: (language: string) => Promise<void>;
   /** A screen can take over the Back button (e.g. to close a form); null gives it back. */
   setBackHandler: (h: (() => void) | null) => void;
+  /** After a profile save: the new "me" (grade, hasProfile) for the other screens. */
+  setMe: (me: TmaMe) => void;
 }
 
 const TmaContext = createContext<Ctx | null>(null);
@@ -33,9 +36,10 @@ export function useTma(): Ctx {
 }
 
 const TABS = [
-  { href: "/tma", key: "tabCatalog", icon: "🧭" },
-  { href: "/tma/saved", key: "tabSaved", icon: "⭐" },
-  { href: "/tma/portfolio", key: "tabPortfolio", icon: "🏅" },
+  { href: "/tma", key: "tabCatalog", icon: IconCompass },
+  { href: "/tma/saved", key: "tabSaved", icon: IconBookmark },
+  { href: "/tma/portfolio", key: "tabPortfolio", icon: IconOlympiad },
+  { href: "/tma/profile", key: "tabProfile", icon: IconUser },
 ] as const;
 
 export function TmaRoot({ children, bot }: { children: ReactNode; bot: string | null }) {
@@ -107,7 +111,7 @@ export function TmaRoot({ children, bot }: { children: ReactNode; bot: string | 
   const [backHandler, setBackHandlerState] = useState<(() => void) | null>(null);
   const setBackHandler = useCallback((h: (() => void) | null) => setBackHandlerState(() => h), []);
 
-  const ctx = useMemo<Ctx | null>(() => (me ? { me, api, setLanguage, setBackHandler } : null), [me, api, setLanguage, setBackHandler]);
+  const ctx = useMemo<Ctx | null>(() => (me ? { me, api, setLanguage, setBackHandler, setMe } : null), [me, api, setLanguage, setBackHandler]);
 
   if (phase === "outside") return <Outside bot={bot} />;
   if (phase === "init" || (phase === "ready" && (!ctx || !messages))) return <Splash />;
@@ -117,7 +121,7 @@ export function TmaRoot({ children, bot }: { children: ReactNode; bot: string | 
     <IntlProvider locale={ctx.me.language} messages={messages} timeZone="Asia/Tashkent">
       <TmaContext.Provider value={ctx}>
         <BackButtonSync handler={backHandler} />
-        <main className="mx-auto min-h-screen max-w-xl px-3 pt-3 pb-24">{children}</main>
+        <main className="mx-auto min-h-screen max-w-xl px-4 pt-4 pb-28">{children}</main>
         <TabBar />
       </TmaContext.Provider>
     </IntlProvider>
@@ -198,10 +202,10 @@ function TabBar() {
   const pathname = usePathname();
   return (
     <nav
-      className="fixed inset-x-0 bottom-0 z-20 border-t border-tg-separator bg-tg-bg/95 backdrop-blur"
-      style={{ paddingBottom: "var(--tg-safe-area-inset-bottom, env(safe-area-inset-bottom))" }}
+      className="pointer-events-none fixed inset-x-0 z-20 flex justify-center px-4"
+      style={{ bottom: "calc(var(--tg-safe-area-inset-bottom, env(safe-area-inset-bottom)) + 10px)" }}
     >
-      <div className="mx-auto grid max-w-xl grid-cols-3">
+      <div className="pointer-events-auto flex gap-1 rounded-full border border-tg-separator/70 bg-tg-bg/90 p-1.5 shadow-[0_12px_32px_-12px_rgb(0_0_0/0.35)] backdrop-blur-xl">
         {TABS.map((tab) => {
           const active = tab.href === "/tma" ? pathname === "/tma" || pathname.startsWith("/tma/o/") : pathname.startsWith(tab.href);
           return (
@@ -209,11 +213,11 @@ function TabBar() {
               key={tab.href}
               href={tab.href}
               onClick={() => haptic.select()}
-              className={`flex flex-col items-center gap-0.5 py-2 text-[11px] font-medium ${active ? "text-tg-button" : "text-tg-hint"}`}
+              className={`flex items-center gap-1.5 rounded-full px-4 py-2.5 text-[13px] font-semibold transition-colors ${active ? "bg-tg-button text-tg-button-text" : "text-tg-hint"}`}
               aria-current={active ? "page" : undefined}
             >
-              <span className={`text-xl leading-none ${active ? "" : "opacity-60 grayscale"}`} aria-hidden>{tab.icon}</span>
-              {t(tab.key)}
+              <tab.icon className="size-5" strokeWidth={active ? 2 : 1.75} />
+              <span className={active ? "" : "sr-only"}>{t(tab.key)}</span>
             </Link>
           );
         })}
@@ -239,7 +243,7 @@ function Outside({ bot }: { bot: string | null }) {
   ];
   return (
     <div className="mx-auto flex min-h-screen max-w-md flex-col justify-center gap-5 p-6 text-center">
-      <div className="text-5xl" aria-hidden>🧭</div>
+      <IconCompass className="mx-auto size-14 text-tg-button" />
       {lines.map(([h, p]) => (
         <div key={h}>
           <p className="font-semibold">{h}</p>

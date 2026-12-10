@@ -32,7 +32,7 @@ export default async function AdminOpportunity({ params, searchParams }: { param
 
       {o && (
         <div className="card mt-4 space-y-3 p-4 text-sm">
-          <p className="text-slate-600">
+          <p className="text-stone-600">
             Статус: <b>{o.status}</b> · проверка: <b>{o.verification_status}</b> ({o.last_verified_at ?? "—"}) · ссылка: <b>{o.link_status}</b>
             {o.status === "published" && (
               <> · <Link href={`/opportunities/${o.slug}`} className="text-brand-700 underline">открыть на сайте</Link></>
@@ -51,7 +51,7 @@ export default async function AdminOpportunity({ params, searchParams }: { param
               <form action={setPublication}>{idField}<input type="hidden" name="status" value="draft" /><button className="btn-secondary">В черновики</button></form>
             )}
           </div>
-          <p className="text-xs text-slate-500">
+          <p className="text-xs text-stone-500">
             <a href={o.official_url} target="_blank" rel="noopener noreferrer" className="text-brand-700 underline">Официальный сайт ↗</a>
             {o.sources.filter((s) => s !== o.official_url).map((s) => (
               <span key={s}> · <a href={s} target="_blank" rel="noopener noreferrer" className="break-all text-brand-700 underline">{new URL(s).hostname}</a></span>
@@ -62,7 +62,7 @@ export default async function AdminOpportunity({ params, searchParams }: { param
 
       <section className="mt-6">
         <h2 className="h2">Данные (JSON)</h2>
-        <p className="mt-1 mb-3 text-xs text-slate-500">
+        <p className="mt-1 mb-3 text-xs text-stone-500">
           Те же поля и правила, что у seed-файлов (docs/DATABASE.md). Тексты — на трёх языках (uz, ru, en). Ошибки проверки показываются под полем.
         </p>
         <JsonEditor id={o?.id} initial={o ? editable(o) : newTemplate()} />
@@ -71,7 +71,7 @@ export default async function AdminOpportunity({ params, searchParams }: { param
       {o && (
         <section className="card mt-10 border-red-200 p-4">
           <h2 className="h2 text-red-800">Удалить запись</h2>
-          <p className="mt-1 text-sm text-slate-600">Обычно лучше «В архив». Удаление убирает запись и из трекеров пользователей. Введите slug для подтверждения.</p>
+          <p className="mt-1 text-sm text-stone-600">Обычно лучше «В архив». Удаление убирает запись и из трекеров пользователей. Введите slug для подтверждения.</p>
           <form action={deleteOpportunity} className="mt-3 flex gap-2">
             {idField}
             <input name="confirm" placeholder={o.slug} className="input max-w-xs" autoComplete="off" />

@@ -76,6 +76,6 @@ test("details: a web_app button opens the Mini App on a public site, nothing on 
 test("every Mini App text exists in all three languages", () => {
   for (const l of ["uz", "ru", "en"] as const) {
     const t = translator(l);
-    for (const key of Object.keys(uz.tma)) assert.ok(!t(`tma.${key}`, { brand: "B" }).startsWith("tma."), `${l}: tma.${key}`);
+    for (const key of Object.keys(uz.tma)) assert.ok(!t(`tma.${key}`, { brand: "B", name: "N", count: 2, em: (c: string) => c } as never).startsWith("tma."), `${l}: tma.${key}`);
   }
 });

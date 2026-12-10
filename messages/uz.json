@@ -160,7 +160,37 @@
     "match": "{score}% mos"
   },
   "home": {
-    "title": "Imkoniyatni boy bermang",
+    "title": "Imkoniyatni <em>boy bermang</em>.",
+    "badgeNew": "yangi",
+    "badge": "{count} ta tekshirilgan imkoniyat",
+    "categoriesEyebrow": "Boʻlimlar",
+    "categoriesTitle": "Grantga olib boradigan <em>toʻrt yoʻl</em>.",
+    "upcomingEyebrow": "Muddat yaqin",
+    "upcomingTitle": "Arizani <em>vaqtida</em> topshir.",
+    "pathEyebrow": "Qanday ishlaydi",
+    "pathTitle": "Gʻoyadan <em>arizagacha</em>.",
+    "s1t": "Top",
+    "s1d": "Sinf, fan, davlat va byudjet boʻyicha filtrlar. Har bir yozuvda rasmiy manba bor.",
+    "s2t": "Saqla",
+    "s2d": "Yulduzchani bos — imkoniyat saytda, botda va mini-ilovada «Arizalarim»ga tushadi.",
+    "s3t": "Oʻtkazib yuborma",
+    "s3d": "Bot muddatdan 30, 14, 7, 3 va 1 kun oldin eslatadi.",
+    "s4t": "Topshir va yoz",
+    "s4d": "Ariza holatini belgila, yutuqlarni PDF-rezyume bilan portfolioga yig.",
+    "ctaTitle": "Sen <em>nimani</em> qidiryapsan?",
+    "ctaNote": "Bepul. Telegram orqali bir daqiqada kirish, eslatmalar — botda.",
+    "boardTitle": "Muddatlar tablosi",
+    "boardToday": "bugun {date}",
+    "boardDays": "Kun",
+    "boardWhat": "Imkoniyat",
+    "boardStatus": "Holat",
+    "boardClosing": "Yopilmoqda",
+    "boardOpen": "Qabul ochiq",
+    "statTotal": "tekshirilgan imkoniyat",
+    "statCountries": "davlat",
+    "statFree": "bepul ishtirok",
+    "statSoon": "30 kunda yopiladi",
+    "stamp": "{days} kun qoldi",
     "lead": "Olimpiadalar, tanlovlar, yozgi maktablar va xorijda oʻqish uchun stipendiyalar. Barchasi rasmiy manbalardan tekshirilgan, muddatlari bilan.",
     "browse": "Katalogni ochish",
     "upcoming": "Yaqin muddatlar",
@@ -176,11 +206,23 @@
     "how2": "Sinf va qiziqishlarga qarab tanlov",
     "how3": "Arizalar trekeri va portfolio"
   },
+  "stub": {
+    "days": "{days, plural, =0 {bugun oxirgi} other {kun qoldi}}",
+    "closed": "yopilgan",
+    "usually": "odatda",
+    "rolling": "doimiy qabul",
+    "selection": "saralash orqali",
+    "none": "sana yoʻq"
+  },
   "catalog": {
     "title": "Imkoniyatlar katalogi",
+    "titleRich": "Imkoniyatlar <em>katalogi</em>.",
+    "eyebrow": "Katalog",
     "search": "Qidirish: nomi yoki tashkilotchi",
     "filters": "Filtrlar",
     "all": "Hammasi",
+    "moreCountries": "Yana {count} ta davlat",
+    "proofAttached": "Fayl biriktirilgan",
     "type": "Turi",
     "subject": "Fan",
     "grade": "Sinf",
@@ -195,13 +237,22 @@
     "deadline3": "3 oy ichida",
     "sort": "Saralash",
     "sortDeadline": "Muddat boʻyicha",
-    "sortMatch": "Moslik boʻyicha",
+    "sortMatch": "Menga mos",
     "sortMatchLogin": "Moslik boʻyicha saralash uchun kiring va profilni toʻldiring",
     "apply": "Koʻrsatish",
     "reset": "Tozalash",
     "results": "{count, plural, one {# ta natija} other {# ta natija}}",
     "empty": "Hech narsa topilmadi. Filtrlarni oʻzgartirib koʻring.",
-    "online": "Onlayn / turli davlatlar"
+    "online": "Onlayn / turli davlatlar",
+    "lead": "Olimpiadalar, tanlovlar, yozgi maktablar va stipendiyalar. Har bir yozuv rasmiy manba bilan tekshirilgan.",
+    "found": "{count, plural, one {# ta imkoniyat} other {# ta imkoniyat}}",
+    "anyDeadline": "Istalgan",
+    "clearAll": "Hammasini tozalash",
+    "show": "{count, plural, =0 {Hech narsa topilmadi} other {# tasini koʻrsatish}}",
+    "prev": "Oldingi",
+    "next": "Keyingi",
+    "removeFilter": "Filtrni olib tashlash",
+    "closeFilters": "Yopish"
   },
   "opp": {
     "official": "Rasmiy sayt",
@@ -233,10 +284,17 @@
     "backToCatalog": "Katalogga qaytish",
     "online": "Onlayn",
     "reportIssue": "Xatolik topdingizmi? Bizga yozing",
-    "similar": "Oʻxshash imkoniyatlar"
+    "similar": "Oʻxshash imkoniyatlar",
+    "similarEyebrow": "Yana koʻring",
+    "similarTitle": "Bunga <em>oʻxshash</em>.",
+    "about": "Tavsif",
+    "whyYou": "Nega aynan sen",
+    "remindHint": "Bot muddatdan 30, 14, 7, 3 va 1 kun oldin yozadi."
   },
   "calendar": {
     "title": "Muddatlar taqvimi",
+    "eyebrow": "Taqvim",
+    "titleRich": "Har bir <em>muddat</em> koʻz oldingda.",
     "lead": "Aniq sanalar va har yili odatda shu oyda yopiladigan dasturlar.",
     "usually": "Odatda shu oyda (sana hali eʼlon qilinmagan)",
     "empty": "Bu oyda muddatlar yoʻq"
@@ -248,7 +306,12 @@
     "failed": "Kirish amalga oshmadi. Qaytadan urinib koʻring.",
     "tooMany": "Urinishlar juda koʻp. Birozdan soʻng qayta urinib koʻring.",
     "dev": "Lokal test kirish (faqat ishlab chiqish uchun)",
-    "required": "Bu sahifa uchun kirish kerak"
+    "required": "Bu sahifa uchun kirish kerak",
+    "eyebrow": "Kirish",
+    "headline": "Bitta kirish — <em>uch joy</em>.",
+    "place_site": "Sayt: katalog, taqvim, arizalar va portfolio",
+    "place_bot": "Bot: muddatlar haqida eslatmalar",
+    "place_app": "Mini App: hammasi Telegram ichida"
   },
   "profile": {
     "title": "Profil",
@@ -271,7 +334,15 @@
     "dangerText": "Profil, arizalar, portfolio va yuklangan fayllar butunlay oʻchiriladi. Buni qaytarib boʻlmaydi.",
     "deleteConfirm": "Tasdiqlash uchun DELETE deb yozing",
     "delete": "Hammasini oʻchirish",
-    "telegram": "Telegram akkaunt"
+    "telegram": "Telegram akkaunt",
+    "titleRich": "Oʻzing haqingda <em>aytib ber</em>.",
+    "aboutMe": "Men haqimda",
+    "settings": "Sozlamalar",
+    "notificationsHint": "Muddatdan 30, 14, 7, 3 va 1 kun oldin",
+    "digestHint": "Har dushanba yangi imkoniyatlar",
+    "completeness": "Profil toʻldirilgan",
+    "completenessHint": "Qancha toʻliq boʻlsa, tanlov shuncha aniq.",
+    "completenessDone": "Ajoyib! Tanlov sen uchun moslangan."
   },
   "tracker": {
     "title": "Arizalarim",
@@ -282,7 +353,11 @@
     "notes": "Eslatmalar",
     "remove": "Olib tashlash",
     "update": "Yangilash",
-    "toPortfolio": "Portfolioga qoʻshish"
+    "toPortfolio": "Portfolioga qoʻshish",
+    "eyebrow": "Trekker",
+    "titleRich": "Arizadan <em>natijagacha</em>.",
+    "columnEmpty": "Hozircha boʻsh",
+    "status": "Holat"
   },
   "portfolio": {
     "title": "Portfolio",
@@ -303,6 +378,11 @@
     "delete": "Oʻchirish",
     "empty": "Hali yutuqlar yoʻq.",
     "pdf": "PDF yuklab olish",
+    "titleRich": "Sening <em>gʻalabalaring</em>.",
+    "statAll": "yutuq",
+    "statProof": "tasdiqlangan",
+    "statIntl": "xalqaro",
+    "emptyLong": "Hali yutuqlar yoʻq. Birinchisini oʻng tomondagi shakl orqali qoʻsh.",
     "pdfTitle": "Yutuqlar",
     "pdfGenerated": "{brand} orqali {date} da yaratildi",
     "fileTooBig": "Fayl 5 MB dan katta",
@@ -315,16 +395,28 @@
     "url": "Rasmiy sayt havolasi",
     "comment": "Izoh (ixtiyoriy)",
     "send": "Yuborish",
-    "thanks": "Rahmat! Taklifingiz moderatsiyaga yuborildi."
+    "thanks": "Rahmat! Taklifingiz moderatsiyaga yuborildi.",
+    "eyebrow": "Taklif",
+    "titleRich": "Katalogda yoʻq <em>imkoniyat</em> bilasanmi?",
+    "step1t": "Havolani yubor",
+    "step1d": "Nomi va rasmiy sayt yetarli.",
+    "step2t": "Biz tekshiramiz",
+    "step2d": "Muddat, shartlar va narxni rasmiy manbadan.",
+    "step3t": "Katalogga qoʻshamiz",
+    "step3d": "Uni saytda, botda va Mini Appda koʻrishadi."
   },
   "privacy": {
-    "title": "Maxfiylik siyosati"
+    "title": "Maxfiylik siyosati",
+    "eyebrow": "Hujjatlar",
+    "updated": "Yangilangan: {date}"
   },
   "errors": {
     "invalid": "Maʼlumotlarni tekshiring",
     "rate": "Juda koʻp soʻrov. Bir daqiqadan soʻng urinib koʻring.",
     "generic": "Nimadir xato ketdi. Qayta urinib koʻring.",
     "notFound": "Sahifa topilmadi",
+    "notFoundEyebrow": "Bu reys bekor qilindi",
+    "notFoundHint": "Havola eskirgan yoki xato yozilgan. Katalogda yangi imkoniyatlar kutmoqda.",
     "forbidden": "Bu sahifa faqat administratorlar uchun"
   },
   "tma": {
@@ -339,6 +431,9 @@
     "tabCatalog": "Katalog",
     "tabSaved": "Arizalarim",
     "tabPortfolio": "Portfolio",
+    "hello": "Salom, {name}",
+    "helloAnon": "Salom",
+    "headline": "Imkoniyatingni <em>top</em>.",
     "forYou": "Siz uchun",
     "byDeadline": "Muddat boʻyicha",
     "profileHint": "Shaxsiy tanlov uchun botda profilni toʻldiring: /settings",
@@ -366,7 +461,11 @@
     "openOnSite": "Saytda ochish",
     "openApp": "📱 Ilovada ochish",
     "openTracker": "📱 Arizalarim ilovada",
-    "menuButton": "Ilova"
+    "menuButton": "Ilova",
+    "all": "Hammasi",
+    "moreCountries": "Yana {count} ta davlat",
+    "proofAttached": "Fayl biriktirilgan",
+    "tabProfile": "Profil"
   },
   "bot": {
     "chooseLanguage": "Tilni tanlang · Выберите язык · Choose your language",
@@ -438,6 +537,10 @@
     "fallback": "Tushunmadim. /help — buyruqlar roʻyxati."
   },
   "footer": {
+    "service": "Servis",
+    "you": "Sen uchun",
+    "project": "Loyiha",
+    "bot": "Telegram-bot",
     "about": "{brand} — notijorat loyiha. Maʼlumotlar rasmiy saytlardan olinadi; ariza berishdan oldin sanalarni tashkilotchi saytida tekshiring."
   }
 }

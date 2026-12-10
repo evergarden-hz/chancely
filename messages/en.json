@@ -160,7 +160,37 @@
     "match": "{score}% match"
   },
   "home": {
-    "title": "Don't miss your chance",
+    "title": "Don't miss your <em>chance</em>.",
+    "badgeNew": "new",
+    "badge": "{count} verified opportunities",
+    "categoriesEyebrow": "Categories",
+    "categoriesTitle": "Four roads to a <em>grant</em>.",
+    "upcomingEyebrow": "Closing soon",
+    "upcomingTitle": "Apply <em>in time</em>.",
+    "pathEyebrow": "How it works",
+    "pathTitle": "From idea to <em>application</em>.",
+    "s1t": "Find",
+    "s1d": "Filter by grade, subject, country and budget. Every entry links to an official source.",
+    "s2t": "Save",
+    "s2d": "Tap the star: it shows up in My applications on the site, in the bot and in the Mini App.",
+    "s3t": "Don't miss it",
+    "s3d": "The bot reminds you 30, 14, 7, 3 and 1 day before the deadline.",
+    "s4t": "Apply and record",
+    "s4d": "Track each application and collect achievements in a portfolio with a PDF résumé.",
+    "ctaTitle": "What are you <em>looking</em> for?",
+    "ctaNote": "Free. Log in with Telegram in a minute; reminders arrive in the bot.",
+    "boardTitle": "Deadline board",
+    "boardToday": "today, {date}",
+    "boardDays": "Days",
+    "boardWhat": "Opportunity",
+    "boardStatus": "Status",
+    "boardClosing": "Closing",
+    "boardOpen": "Open",
+    "statTotal": "verified opportunities",
+    "statCountries": "countries",
+    "statFree": "free to enter",
+    "statSoon": "close within 30 days",
+    "stamp": "{days} days left",
     "lead": "Olympiads, contests, summer schools and scholarships to study abroad, all checked against official sources and listed with their deadlines.",
     "browse": "Browse the catalog",
     "upcoming": "Upcoming deadlines",
@@ -176,11 +206,23 @@
     "how2": "Matches for your grade and interests",
     "how3": "Application tracker and portfolio"
   },
+  "stub": {
+    "days": "{days, plural, =0 {last day} one {day left} other {days left}}",
+    "closed": "closed",
+    "usually": "usually",
+    "rolling": "rolling",
+    "selection": "by selection",
+    "none": "no date"
+  },
   "catalog": {
     "title": "Opportunity catalog",
+    "titleRich": "Opportunity <em>catalog</em>.",
+    "eyebrow": "Catalog",
     "search": "Search by name or organiser",
     "filters": "Filters",
     "all": "All",
+    "moreCountries": "{count} more countries",
+    "proofAttached": "File attached",
     "type": "Type",
     "subject": "Subject",
     "grade": "Grade",
@@ -195,13 +237,22 @@
     "deadline3": "Within 3 months",
     "sort": "Sort",
     "sortDeadline": "By deadline",
-    "sortMatch": "By match",
+    "sortMatch": "For me",
     "sortMatchLogin": "Log in and fill in your profile to sort by match",
     "apply": "Show",
     "reset": "Reset",
     "results": "{count, plural, one {# result} other {# results}}",
     "empty": "Nothing found. Try changing the filters.",
-    "online": "Online / several countries"
+    "online": "Online / several countries",
+    "lead": "Olympiads, contests, summer schools and scholarships. Every entry is checked against an official source.",
+    "found": "{count, plural, one {# opportunity} other {# opportunities}}",
+    "anyDeadline": "Any",
+    "clearAll": "Clear all",
+    "show": "{count, plural, =0 {Nothing found} one {Show #} other {Show #}}",
+    "prev": "Previous",
+    "next": "Next",
+    "removeFilter": "Remove filter",
+    "closeFilters": "Close"
   },
   "opp": {
     "official": "Official website",
@@ -233,10 +284,17 @@
     "backToCatalog": "Back to catalog",
     "online": "Online",
     "reportIssue": "Found a mistake? Tell us",
-    "similar": "Similar opportunities"
+    "similar": "Similar opportunities",
+    "similarEyebrow": "See also",
+    "similarTitle": "More <em>like this</em>.",
+    "about": "About",
+    "whyYou": "Why it fits you",
+    "remindHint": "The bot writes 30, 14, 7, 3 and 1 day before the deadline."
   },
   "calendar": {
     "title": "Deadline calendar",
+    "eyebrow": "Calendar",
+    "titleRich": "Every <em>deadline</em> in sight.",
     "lead": "Exact dates, plus yearly programmes that usually close in that month.",
     "usually": "Usually this month (date not announced yet)",
     "empty": "No deadlines this month"
@@ -248,7 +306,12 @@
     "failed": "Login failed. Please try again.",
     "tooMany": "Too many attempts. Please try again later.",
     "dev": "Local test login (development only)",
-    "required": "You need to log in to see this page"
+    "required": "You need to log in to see this page",
+    "eyebrow": "Log in",
+    "headline": "One login, <em>three places</em>.",
+    "place_site": "Website: catalog, calendar, applications and portfolio",
+    "place_bot": "Bot: deadline reminders",
+    "place_app": "Mini App: everything inside Telegram"
   },
   "profile": {
     "title": "Profile",
@@ -271,7 +334,15 @@
     "dangerText": "Your profile, applications, portfolio and uploaded files will be deleted for good. This cannot be undone.",
     "deleteConfirm": "Type DELETE to confirm",
     "delete": "Delete everything",
-    "telegram": "Telegram account"
+    "telegram": "Telegram account",
+    "titleRich": "Tell us <em>about you</em>.",
+    "aboutMe": "About me",
+    "settings": "Settings",
+    "notificationsHint": "30, 14, 7, 3 and 1 day before a deadline",
+    "digestHint": "New opportunities every Monday",
+    "completeness": "Profile complete",
+    "completenessHint": "The fuller your profile, the better the picks.",
+    "completenessDone": "Great! Your picks are tuned to you."
   },
   "tracker": {
     "title": "My applications",
@@ -282,7 +353,11 @@
     "notes": "Notes",
     "remove": "Remove",
     "update": "Update",
-    "toPortfolio": "Add to portfolio"
+    "toPortfolio": "Add to portfolio",
+    "eyebrow": "Tracker",
+    "titleRich": "From application to <em>result</em>.",
+    "columnEmpty": "Nothing here yet",
+    "status": "Status"
   },
   "portfolio": {
     "title": "Portfolio",
@@ -303,6 +378,11 @@
     "delete": "Delete",
     "empty": "No achievements yet.",
     "pdf": "Download PDF",
+    "titleRich": "Your <em>wins</em>.",
+    "statAll": "achievements",
+    "statProof": "with proof",
+    "statIntl": "international",
+    "emptyLong": "Nothing yet. Add your first achievement with the form alongside.",
     "pdfTitle": "Achievements",
     "pdfGenerated": "Generated with {brand} on {date}",
     "fileTooBig": "The file is larger than 5 MB",
@@ -315,16 +395,28 @@
     "url": "Official website link",
     "comment": "Comment (optional)",
     "send": "Send",
-    "thanks": "Thank you! Your suggestion was sent for review."
+    "thanks": "Thank you! Your suggestion was sent for review.",
+    "eyebrow": "Suggest",
+    "titleRich": "Know a <em>chance</em> we're missing?",
+    "step1t": "Send the link",
+    "step1d": "A name and the official website are enough.",
+    "step2t": "We check it",
+    "step2d": "Dates, rules and cost against the official source.",
+    "step3t": "We add it",
+    "step3d": "It shows up on the site, in the bot and in the Mini App."
   },
   "privacy": {
-    "title": "Privacy policy"
+    "title": "Privacy policy",
+    "eyebrow": "Legal",
+    "updated": "Updated {date}"
   },
   "errors": {
     "invalid": "Please check the form",
     "rate": "Too many requests. Try again in a minute.",
     "generic": "Something went wrong. Please try again.",
     "notFound": "Page not found",
+    "notFoundEyebrow": "This flight was cancelled",
+    "notFoundHint": "The link is out of date or mistyped. New opportunities are waiting in the catalog.",
     "forbidden": "This page is for administrators only"
   },
   "tma": {
@@ -339,6 +431,9 @@
     "tabCatalog": "Catalog",
     "tabSaved": "Applications",
     "tabPortfolio": "Portfolio",
+    "hello": "Hi, {name}",
+    "helloAnon": "Hi",
+    "headline": "Find your <em>chance</em>.",
     "forYou": "For you",
     "byDeadline": "By deadline",
     "profileHint": "Fill in your profile in the bot to get personal picks: /settings",
@@ -366,7 +461,11 @@
     "openOnSite": "Open on the website",
     "openApp": "📱 Open in the app",
     "openTracker": "📱 My applications in the app",
-    "menuButton": "App"
+    "menuButton": "App",
+    "all": "All",
+    "moreCountries": "{count} more countries",
+    "proofAttached": "File attached",
+    "tabProfile": "Profile"
   },
   "bot": {
     "chooseLanguage": "Tilni tanlang · Выберите язык · Choose your language",
@@ -438,6 +537,10 @@
     "fallback": "I didn't get that. /help lists the commands."
   },
   "footer": {
+    "service": "Service",
+    "you": "For you",
+    "project": "Project",
+    "bot": "Telegram bot",
     "about": "{brand} is a non-profit project. Data comes from official websites; check dates on the organiser's site before you apply."
   }
 }

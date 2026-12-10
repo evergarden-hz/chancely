@@ -5,7 +5,7 @@ import { requireUser } from "@/lib/auth/guard";
 import { clearSessionCookie } from "@/lib/auth/session";
 import { deleteUserAndData } from "@/lib/account";
 import { LOCALES } from "@/lib/constants";
-import { db } from "@/lib/db/client";
+import { saveProfile } from "@/lib/profile-update";
 import { allow } from "@/lib/rate-limit";
 import { UserProfileUpdateSchema } from "@/lib/schemas";
 
@@ -36,13 +36,7 @@ export async function updateProfile(_prev: FormState, formData: FormData): Promi
   });
   if (!parsed.success) return { error: "invalid", fields: parsed.error.issues.map((i) => String(i.path[0])) };
 
-  const p = parsed.data;
-  const row: Record<string, unknown> = { ...p };
-  if (!user.onboarding_completed_at && p.grade && p.region && p.interests?.length && p.goals?.length) {
-    row.onboarding_completed_at = new Date().toISOString();
-  }
-  const { error } = await db().from("users").update(row).eq("id", user.id);
-  if (error) return { error: "generic" };
+  if (!(await saveProfile(user, parsed.data))) return { error: "generic" };
   return { ok: true };
 }
 

@@ -88,7 +88,7 @@ export function SearchBox({ label }: { label: string }) {
         placeholder={label}
         maxLength={100}
         enterKeyHint="search"
-        className="h-12 w-full rounded-2xl sm:h-14 border border-stone-300/80 bg-white pr-4 pl-13 text-[16px] shadow-[0_1px_0_rgb(28_31_28/0.04)] outline-none placeholder:text-stone-400 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/10"
+        className="h-14 w-full rounded-[18px] bg-white pr-4 pl-13 text-[16px] shadow-[0_1px_2px_rgb(15_31_25/0.05),0_12px_32px_-18px_rgb(15_31_25/0.2)] ring-1 ring-stone-900/[0.06] outline-none placeholder:text-stone-400 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/10"
       />
     </label>
   );
@@ -115,7 +115,7 @@ export function TypeSwitches({ options }: { options: Option[] }) {
             data-on={on.has(v)}
             aria-pressed={on.has(v)}
             onClick={() => go(toggleValue(filters, "type", v))}
-            className={`inline-flex shrink-0 items-center gap-2 rounded-full border border-stone-300/80 bg-white py-2 pr-4 pl-3 text-sm font-semibold text-stone-800 transition-colors hover:border-stone-400 data-[on=true]:text-white ${tone[v] ?? ""}`}
+            className={`inline-flex shrink-0 items-center gap-2 rounded-[14px] border border-transparent bg-white py-2.5 pr-4 pl-3 text-sm font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)] transition-colors hover:bg-stone-50 data-[on=true]:text-white data-[on=true]:shadow-none ${tone[v] ?? ""}`}
           >
             {Icon && <Icon className="size-[18px]" />}
             {label}
@@ -134,8 +134,8 @@ function Group({ group }: { group: FilterGroup }) {
   // Keep picked values visible even when folded.
   const shown = open || group.options.length <= fold ? group.options : group.options.filter(([v], i) => i < fold || picked.has(v));
   return (
-    <fieldset className="border-t border-stone-200 py-5 first:border-t-0 first:pt-0">
-      <legend className="float-left mb-3 w-full text-[11px] font-semibold tracking-[0.1em] text-stone-500 uppercase">{group.title}</legend>
+    <fieldset className="border-t border-stone-100 py-4 first:border-t-0 first:pt-0 last:pb-0">
+      <legend className="float-left mb-3 w-full text-[12px] font-extrabold text-ink">{group.title}</legend>
       <div className="clear-left flex flex-wrap gap-1.5">
         {shown.map(([v, label]) => {
           const on = picked.has(v);
@@ -145,8 +145,8 @@ function Group({ group }: { group: FilterGroup }) {
               type="button"
               aria-pressed={on}
               onClick={() => go(toggleValue(filters, group.key, v))}
-              className={`rounded-full border px-3 py-1.5 text-[13px] font-medium transition-colors ${
-                on ? "border-brand-700 bg-brand-700 text-white" : "border-stone-300/80 bg-white text-stone-700 hover:border-stone-400"
+              className={`rounded-[10px] border px-3 py-1.5 text-[13px] font-semibold transition-colors ${
+                on ? "border-brand-700 bg-brand-700 text-white" : "border-stone-200 bg-stone-50 text-stone-700 hover:border-stone-300 hover:bg-white"
               }`}
             >
               {label}
@@ -182,7 +182,7 @@ export function FilterSheet({ groups, labels, total }: { groups: FilterGroup[]; 
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="inline-flex h-11 items-center gap-2 rounded-full border border-stone-300/80 bg-white px-4 text-sm font-semibold text-stone-800 lg:hidden"
+        className="inline-flex h-11 items-center gap-2 rounded-[14px] bg-white px-4 text-sm font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)] lg:hidden"
       >
         <IconFilters className="size-[18px]" />
         {labels.filters}
@@ -194,7 +194,7 @@ export function FilterSheet({ groups, labels, total }: { groups: FilterGroup[]; 
           <div className="absolute inset-x-0 bottom-0 flex max-h-[88dvh] flex-col rounded-t-[28px] bg-paper shadow-2xl">
             <span className="mx-auto mt-2.5 mb-2 block h-1 w-10 rounded-full bg-stone-300" aria-hidden />
             <div className="flex items-center justify-between px-5 pb-3">
-              <h2 className="font-display text-2xl font-semibold">{labels.filters}</h2>
+              <h2 className="text-2xl font-extrabold tracking-[-0.03em]">{labels.filters}</h2>
               <button type="button" onClick={() => setOpen(false)} className="grid size-10 place-items-center rounded-full bg-stone-200/70" aria-label={labels.close}>
                 <IconClose className="size-5" />
               </button>
@@ -253,15 +253,15 @@ export function SortSwitch({ labels, canMatch }: { labels: ControlLabels; canMat
       title={disabled ? labels.sortMatchHint : undefined}
       aria-pressed={sort === v}
       onClick={() => go({ ...filters, sort: v === "deadline" ? undefined : v })}
-      className={`rounded-full px-3 py-1.5 text-[13px] font-semibold whitespace-nowrap sm:px-3.5 transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${
-        sort === v ? "bg-white text-ink shadow-[0_1px_3px_rgb(28_31_28/0.12)]" : "text-stone-500 hover:text-ink"
+      className={`rounded-[10px] px-3 py-1.5 text-[13px] font-bold whitespace-nowrap sm:px-3.5 transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${
+        sort === v ? "bg-brand-700 text-white" : "text-stone-500 hover:text-ink"
       }`}
     >
       {label}
     </button>
   );
   return (
-    <div className="inline-flex rounded-full bg-stone-200/70 p-1">
+    <div className="inline-flex rounded-[14px] bg-white p-1 shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)]">
       {item("deadline", labels.sortDeadline)}
       {item("match", labels.sortMatch, !canMatch)}
     </div>

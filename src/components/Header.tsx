@@ -25,22 +25,24 @@ export async function Header({ locale }: { locale: string }) {
     : [];
 
   return (
-    <header className="sticky top-0 z-30 border-b border-stone-200 bg-white/90 backdrop-blur">
-      <div className="container-page flex h-14 items-center gap-3">
-        <Link href="/" className="flex items-center gap-2 font-bold text-stone-900" aria-label={BRAND}>
-          <Logo className="h-7 w-7" />
-          <span className="text-lg tracking-tight">{BRAND}</span>
+    <header className="sticky top-0 z-30 px-3 pt-3 sm:px-4">
+      <div className="mx-auto flex h-[60px] max-w-6xl items-center gap-3 rounded-[20px] bg-white/85 px-3 shadow-[0_1px_2px_rgb(15_31_25/0.05),0_12px_32px_-18px_rgb(15_31_25/0.25)] ring-1 ring-stone-900/[0.04] backdrop-blur-xl sm:px-4">
+        <Link href="/" className="flex items-center gap-2 text-ink" aria-label={BRAND}>
+          <Logo className="h-8 w-8" />
+          <span className="text-[17px] font-extrabold tracking-[-0.02em]">
+            Go<span className="text-brand-600">Chance</span>
+          </span>
         </Link>
 
-        <nav className="ml-4 hidden items-center gap-1 md:flex" aria-label="main">
+        <nav className="mx-auto hidden items-center gap-0.5 md:flex" aria-label="main">
           {[...main, ...personal].map((i) => (
-            <Link key={i.href} href={i.href} className="rounded-lg px-3 py-2 text-sm font-medium text-stone-700 hover:bg-stone-100">
+            <Link key={i.href} href={i.href} className="rounded-[10px] px-3 py-2 text-[14px] font-semibold text-stone-600 transition-colors hover:bg-stone-100 hover:text-ink">
               {i.label}
             </Link>
           ))}
         </nav>
 
-        <div className="ml-auto flex items-center gap-2">
+        <div className="ml-auto flex items-center gap-2 md:ml-0">
           <Suspense>
             <LanguageSwitcher />
           </Suspense>
@@ -50,21 +52,21 @@ export async function Header({ locale }: { locale: string }) {
               <button className="btn-secondary min-h-9 py-1">{t("logout")}</button>
             </form>
           ) : (
-            <Link href="/login" className="btn-primary hidden min-h-9 py-1 md:inline-flex">
+            <Link href="/login" className="btn-primary hidden min-h-10 px-4 md:inline-flex">
               {t("login")}
             </Link>
           )}
 
           <details className="group relative md:hidden">
-            <summary className="flex min-h-9 cursor-pointer list-none items-center rounded-lg border border-stone-300 px-3 text-sm font-medium [&::-webkit-details-marker]:hidden">
+            <summary className="grid size-10 cursor-pointer list-none place-items-center rounded-[12px] bg-stone-100 [&::-webkit-details-marker]:hidden">
               <span className="sr-only">{t("menu")}</span>
               <svg aria-hidden viewBox="0 0 20 20" className="h-5 w-5" fill="currentColor">
-                <path d="M3 5h14v2H3zM3 9h14v2H3zM3 13h14v2H3z" />
+                <path d="M3 6h14v1.6H3zM3 12.4h14V14H3z" />
               </svg>
             </summary>
-            <div className="absolute right-0 mt-2 w-60 rounded-2xl border border-stone-200 bg-white p-2 shadow-lg">
+            <div className="absolute right-0 mt-3 w-64 rounded-[20px] bg-white p-2 shadow-[0_24px_48px_-16px_rgb(15_31_25/0.3)] ring-1 ring-stone-900/5">
               {[{ href: "/", label: t("home") }, ...main, ...personal, { href: "/suggest", label: t("suggest") }].map((i) => (
-                <Link key={i.href} href={i.href} className="block rounded-lg px-3 py-2.5 text-sm font-medium hover:bg-stone-100">
+                <Link key={i.href} href={i.href} className="block rounded-[12px] px-3 py-2.5 text-[15px] font-semibold text-ink hover:bg-stone-100">
                   {i.label}
                 </Link>
               ))}
@@ -72,7 +74,7 @@ export async function Header({ locale }: { locale: string }) {
                 {user ? (
                   <form action={logout}>
                     <input type="hidden" name="locale" value={locale} />
-                    <button className="w-full rounded-lg px-3 py-2.5 text-left text-sm font-medium text-stone-600 hover:bg-stone-100">{t("logout")}</button>
+                    <button className="w-full rounded-[12px] px-3 py-2.5 text-left text-[15px] font-semibold text-stone-500 hover:bg-stone-100">{t("logout")}</button>
                   </form>
                 ) : (
                   <Link href="/login" className="btn-primary w-full">

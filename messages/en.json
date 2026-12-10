@@ -160,7 +160,27 @@
     "match": "{score}% match"
   },
   "home": {
-    "title": "Don't miss your chance",
+    "title": "Don't miss your <em>chance</em>.",
+    "badgeNew": "new",
+    "badge": "{count} verified opportunities",
+    "categoriesEyebrow": "Categories",
+    "categoriesTitle": "Four roads to a <em>grant</em>.",
+    "upcomingEyebrow": "Closing soon",
+    "upcomingTitle": "Apply <em>in time</em>.",
+    "pathEyebrow": "How it works",
+    "pathTitle": "From idea to <em>application</em>.",
+    "s1t": "Find",
+    "s1d": "Filter by grade, subject, country and budget. Every entry links to an official source.",
+    "s2t": "Save",
+    "s2d": "Tap the star: it shows up in My applications on the site, in the bot and in the Mini App.",
+    "s3t": "Don't miss it",
+    "s3d": "The bot reminds you 30, 14, 7, 3 and 1 day before the deadline.",
+    "s4t": "Apply and record",
+    "s4d": "Track each application and collect achievements in a portfolio with a PDF résumé.",
+    "ctaTitle": "What are you <em>looking</em> for?",
+    "ctaNote": "Free. Log in with Telegram in a minute; reminders arrive in the bot.",
+    "orbitCenter": "Your profile at the centre",
+    "stamp": "{days} days left",
     "lead": "Olympiads, contests, summer schools and scholarships to study abroad, all checked against official sources and listed with their deadlines.",
     "browse": "Browse the catalog",
     "upcoming": "Upcoming deadlines",
@@ -186,6 +206,8 @@
   },
   "catalog": {
     "title": "Opportunity catalog",
+    "titleRich": "Opportunity <em>catalog</em>.",
+    "eyebrow": "Catalog",
     "search": "Search by name or organiser",
     "filters": "Filters",
     "all": "All",
@@ -358,7 +380,7 @@
     "tabPortfolio": "Portfolio",
     "hello": "Hi, {name}",
     "helloAnon": "Hi",
-    "headline": "Find your chance",
+    "headline": "Find your <em>chance</em>.",
     "forYou": "For you",
     "byDeadline": "By deadline",
     "profileHint": "Fill in your profile in the bot to get personal picks: /settings",
@@ -458,6 +480,10 @@
     "fallback": "I didn't get that. /help lists the commands."
   },
   "footer": {
+    "service": "Service",
+    "you": "For you",
+    "project": "Project",
+    "bot": "Telegram bot",
     "about": "{brand} is a non-profit project. Data comes from official websites; check dates on the organiser's site before you apply."
   }
 }

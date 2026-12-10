@@ -160,7 +160,27 @@
     "match": "{score}% mos"
   },
   "home": {
-    "title": "Imkoniyatni boy bermang",
+    "title": "Imkoniyatni <em>boy bermang</em>.",
+    "badgeNew": "yangi",
+    "badge": "{count} ta tekshirilgan imkoniyat",
+    "categoriesEyebrow": "Boʻlimlar",
+    "categoriesTitle": "Grantga olib boradigan <em>toʻrt yoʻl</em>.",
+    "upcomingEyebrow": "Muddat yaqin",
+    "upcomingTitle": "Arizani <em>vaqtida</em> topshir.",
+    "pathEyebrow": "Qanday ishlaydi",
+    "pathTitle": "Gʻoyadan <em>arizagacha</em>.",
+    "s1t": "Top",
+    "s1d": "Sinf, fan, davlat va byudjet boʻyicha filtrlar. Har bir yozuvda rasmiy manba bor.",
+    "s2t": "Saqla",
+    "s2d": "Yulduzchani bos — imkoniyat saytda, botda va mini-ilovada «Arizalarim»ga tushadi.",
+    "s3t": "Oʻtkazib yuborma",
+    "s3d": "Bot muddatdan 30, 14, 7, 3 va 1 kun oldin eslatadi.",
+    "s4t": "Topshir va yoz",
+    "s4d": "Ariza holatini belgila, yutuqlarni PDF-rezyume bilan portfolioga yig.",
+    "ctaTitle": "Sen <em>nimani</em> qidiryapsan?",
+    "ctaNote": "Bepul. Telegram orqali bir daqiqada kirish, eslatmalar — botda.",
+    "orbitCenter": "Sening profiling markazda",
+    "stamp": "{days} kun qoldi",
     "lead": "Olimpiadalar, tanlovlar, yozgi maktablar va xorijda oʻqish uchun stipendiyalar. Barchasi rasmiy manbalardan tekshirilgan, muddatlari bilan.",
     "browse": "Katalogni ochish",
     "upcoming": "Yaqin muddatlar",
@@ -186,6 +206,8 @@
   },
   "catalog": {
     "title": "Imkoniyatlar katalogi",
+    "titleRich": "Imkoniyatlar <em>katalogi</em>.",
+    "eyebrow": "Katalog",
     "search": "Qidirish: nomi yoki tashkilotchi",
     "filters": "Filtrlar",
     "all": "Hammasi",
@@ -358,7 +380,7 @@
     "tabPortfolio": "Portfolio",
     "hello": "Salom, {name}",
     "helloAnon": "Salom",
-    "headline": "Imkoniyatingni top",
+    "headline": "Imkoniyatingni <em>top</em>.",
     "forYou": "Siz uchun",
     "byDeadline": "Muddat boʻyicha",
     "profileHint": "Shaxsiy tanlov uchun botda profilni toʻldiring: /settings",
@@ -458,6 +480,10 @@
     "fallback": "Tushunmadim. /help — buyruqlar roʻyxati."
   },
   "footer": {
+    "service": "Servis",
+    "you": "Sen uchun",
+    "project": "Loyiha",
+    "bot": "Telegram-bot",
     "about": "{brand} — notijorat loyiha. Maʼlumotlar rasmiy saytlardan olinadi; ariza berishdan oldin sanalarni tashkilotchi saytida tekshiring."
   }
 }

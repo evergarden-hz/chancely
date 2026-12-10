@@ -5,8 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { LOCALES } from "@/lib/constants";
 
-const LABEL: Record<string, string> = { uz: "Oʻzb", ru: "Рус", en: "Eng" };
-
+/** UZ · RU · EN segmented switch. */
 export function LanguageSwitcher() {
   const locale = useLocale();
   const t = useTranslations("nav");
@@ -15,23 +14,24 @@ export function LanguageSwitcher() {
   const search = useSearchParams();
 
   return (
-    <label className="relative inline-flex items-center">
-      <span className="sr-only">{t("language")}</span>
-      <select
-        className="min-h-9 cursor-pointer appearance-none rounded-lg border border-stone-300 bg-white py-1 pr-7 pl-2.5 text-sm font-medium"
-        value={locale}
-        onChange={(e) => {
-          const qs = search.toString();
-          router.replace(qs ? `${pathname}?${qs}` : pathname, { locale: e.target.value });
-        }}
-      >
-        {LOCALES.map((l) => (
-          <option key={l} value={l}>
-            {LABEL[l]}
-          </option>
-        ))}
-      </select>
-      <span aria-hidden className="pointer-events-none absolute right-2 text-xs text-stone-500">▾</span>
-    </label>
+    <div role="group" aria-label={t("language")} className="flex rounded-[11px] bg-stone-100 p-[3px]">
+      {LOCALES.map((l) => (
+        <button
+          key={l}
+          type="button"
+          aria-pressed={l === locale}
+          onClick={() => {
+            if (l === locale) return;
+            const qs = search.toString();
+            router.replace(qs ? `${pathname}?${qs}` : pathname, { locale: l });
+          }}
+          className={`rounded-[8px] px-2 py-1 text-[11px] font-extrabold tracking-wide uppercase transition-colors ${
+            l === locale ? "bg-brand-700 text-white shadow-sm" : "text-stone-500 hover:text-ink"
+          }`}
+        >
+          {l}
+        </button>
+      ))}
+    </div>
   );
 }

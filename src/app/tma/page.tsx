@@ -182,7 +182,7 @@ export default function CatalogScreen() {
           <option value="en">EN</option>
         </select>
         <p className="text-[15px] text-tg-hint">{hello}</p>
-        <h1 className="mt-0.5 font-display text-[32px] leading-[1.05] font-semibold tracking-[-0.02em]">{t("tma.headline")}</h1>
+        <h1 className="mt-1 text-[36px] leading-[1] font-extrabold tracking-[-0.045em] [&_em]:font-display [&_em]:font-medium [&_em]:tracking-[-0.02em] [&_em]:text-tg-accent [&_em]:italic">{t.rich("tma.headline", { em: (c) => <em>{c}</em> })}</h1>
       </header>
 
       <div className="flex gap-2">
@@ -224,10 +224,10 @@ export default function CatalogScreen() {
               type="button"
               aria-pressed={on}
               onClick={() => update(toggleValue(filters, "type", ty))}
-              className={`flex flex-col items-start gap-4 rounded-2xl p-3 text-left transition-colors ${on ? TYPE_ON[ty] : "bg-tg-section text-tg-text"}`}
+              className={`flex flex-col items-start gap-6 rounded-[20px] p-3.5 text-left transition-colors ${on ? TYPE_ON[ty] : "bg-tg-section text-tg-text"}`}
             >
               <Icon className={`size-6 ${on ? "" : TYPE_TEXT[ty]}`} />
-              <span className="text-[13px] leading-tight font-semibold">{t(`typePlural.${ty}`)}</span>
+              <span className="text-[14px] leading-tight font-bold tracking-[-0.01em]">{t(`typePlural.${ty}`)}</span>
             </button>
           );
         })}
@@ -275,7 +275,7 @@ export default function CatalogScreen() {
         />
       ) : (
         <>
-          <p className="px-1 font-display text-[17px] text-tg-subtitle">{t("catalog.found", { count: page.total })}</p>
+          <p className="px-1 text-[13px] font-bold tracking-[0.08em] text-tg-hint uppercase">{t("catalog.found", { count: page.total })}</p>
           <div className="space-y-2.5">
             {page.items.map((c) => (
               <OpportunityCard key={c.id} card={c} onToggleSave={() => void toggleSave(c)} />
@@ -443,7 +443,7 @@ function FilterSheet({
       <div className="absolute inset-x-0 bottom-0 flex max-h-[90dvh] flex-col rounded-t-[26px] bg-tg-secondary">
         <span className="mx-auto mt-2.5 block h-1 w-10 rounded-full bg-tg-hint/40" aria-hidden />
         <div className="flex items-center justify-between px-4 pt-3 pb-2">
-          <h2 className="font-display text-[24px] font-semibold">{t("catalog.filters")}</h2>
+          <h2 className="text-[26px] font-extrabold tracking-[-0.035em]">{t("catalog.filters")}</h2>
           <button type="button" onClick={() => setDraft(clearFilters(draft))} className="px-2 py-1 text-[15px] font-medium text-tg-link">
             {t("catalog.reset")}
           </button>

@@ -24,8 +24,9 @@
   --color-accent-400: #f2a052;
   --color-accent-500: #e3822c;
   --color-accent-600: #c2661a;
-  --color-paper: #f7f4ee;
-  --color-ink: #1c1f1c;
+  --color-paper: #f5f5f0;
+  --color-ink: #0f1f19;
+  --color-muted: #55635c;
   --font-sans: var(--font-onest), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-display: var(--font-literata), Georgia, "Times New Roman", serif;
 }
@@ -48,15 +49,15 @@
   }
 
 @utility btn {
-    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition-colors disabled:opacity-50;
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-[12px] px-4 py-2 text-sm font-semibold transition-colors disabled:opacity-50;
   }
 
 @utility btn-primary {
-    @apply btn bg-brand-700 text-white hover:bg-brand-800;
+    @apply btn bg-brand-700 text-white shadow-[0_8px_20px_-8px_rgb(24_83_63/0.6)] hover:bg-brand-800;
   }
 
 @utility btn-secondary {
-    @apply btn border border-stone-300 bg-white text-stone-800 hover:bg-stone-100;
+    @apply btn bg-white text-ink shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.08)] hover:bg-stone-50;
   }
 
 @utility btn-danger {
@@ -64,7 +65,7 @@
   }
 
 @utility card {
-    @apply rounded-2xl border border-stone-200/80 bg-white shadow-[0_1px_2px_rgb(28_31_28/0.04)];
+    @apply rounded-[22px] bg-white shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-18px_rgb(15_31_25/0.16)];
   }
 
 @utility chip {
@@ -80,12 +81,56 @@
   }
 
 @utility h1 {
-    @apply font-display text-[28px] leading-tight font-semibold tracking-[-0.01em] sm:text-4xl;
+    @apply text-[34px] leading-[1.02] font-extrabold tracking-[-0.035em] text-ink sm:text-5xl;
   }
 
 @utility h2 {
-    @apply font-display text-xl font-semibold tracking-[-0.005em] sm:text-2xl;
+    @apply text-2xl leading-tight font-extrabold tracking-[-0.025em] text-ink sm:text-3xl;
   }
+
+/* Big type, after the reference: heavy grotesque, one word in italic serif. */
+@utility display-1 {
+    @apply text-[46px] leading-[0.98] font-extrabold tracking-[-0.045em] text-ink sm:text-7xl lg:text-[84px];
+  }
+
+@utility display-2 {
+    @apply text-[34px] leading-[1.02] font-extrabold tracking-[-0.04em] text-ink sm:text-5xl lg:text-[56px];
+  }
+
+@utility eyebrow {
+    @apply text-[11px] font-bold tracking-[0.14em] text-accent-600 uppercase;
+  }
+
+@utility surface {
+    @apply rounded-[24px] bg-white shadow-[0_1px_2px_rgb(15_31_25/0.04),0_14px_36px_-18px_rgb(15_31_25/0.16)];
+  }
+
+@layer components {
+  /* <em> inside display headings: italic serif accent */
+  .display-1 em,
+  .display-2 em,
+  .h1 em,
+  .h2 em,
+  .accent-em em {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: var(--color-brand-600);
+  }
+  .em-warm em {
+    color: var(--color-accent-500);
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@utility animate-marquee {
+  animation: marquee 40s linear infinite;
+}
 
 @utility prose-text {
     @apply whitespace-pre-line leading-relaxed text-stone-700;

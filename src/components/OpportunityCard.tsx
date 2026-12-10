@@ -18,14 +18,14 @@ export async function OpportunityCard({ o, locale, match }: { o: PublicOpportuni
     <Ticket
       stub={d.stub}
       pageBg="bg-paper"
-      edge="border-stone-200"
-      className="h-full border-stone-200 bg-white transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-0.5 hover:border-stone-300 hover:shadow-[0_10px_30px_-14px_rgb(13_46_35/0.35)]"
+      edge="border-transparent"
+      className="h-full border-transparent bg-white shadow-[0_1px_2px_rgb(15_31_25/0.04),0_14px_36px_-20px_rgb(15_31_25/0.18)] transition-[box-shadow,transform] duration-300 hover:-translate-y-1 hover:shadow-[0_2px_4px_rgb(15_31_25/0.04),0_24px_48px_-20px_rgb(15_31_25/0.28)]"
     >
       <div className="flex items-start justify-between gap-2">
         <TypeLabel type={o.type} label={t(`type.${o.type}`)} />
         {match && <MatchBadge score={match.score} label={t("reason.match", { score: match.score })} />}
       </div>
-      <h3 className="text-[17px] leading-snug font-semibold tracking-[-0.01em] text-ink">
+      <h3 className="text-[17px] leading-snug font-bold tracking-[-0.015em] text-ink">
         <Link href={`/opportunities/${o.slug}`} className="after:absolute after:inset-0 group-hover:text-brand-700">
           {tr(o.title, locale)}
         </Link>

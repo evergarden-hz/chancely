@@ -8,7 +8,7 @@ import { TmaRoot } from "./TmaRoot";
 import "./tma.css";
 
 const onest = Onest({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-onest", display: "swap" });
-const literata = Literata({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-literata", display: "swap", weight: ["500", "600", "700"] });
+const literata = Literata({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-literata", display: "swap", weight: ["500", "600", "700"], style: ["normal", "italic"] });
 
 /** Telegram Mini App: its own root layout (no site header/footer, Telegram theme, no locale prefix). */
 export const metadata: Metadata = {

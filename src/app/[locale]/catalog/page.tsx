@@ -99,18 +99,21 @@ export default async function Catalog({ params, searchParams }: { params: Promis
 
   return (
     <CatalogNav filters={f}>
-      <section className="border-b border-stone-200/70">
-        <div className="container-page pt-6 pb-5 sm:pt-12 sm:pb-6">
+      <section className="relative overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute -top-48 -left-32 size-[480px] rounded-full bg-brand-200/40 blur-[110px]" />
+        <div aria-hidden className="pointer-events-none absolute -top-20 right-0 size-[380px] rounded-full bg-accent-300/25 blur-[110px]" />
+        <div className="container-page relative pt-8 pb-6 sm:pt-14">
           <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
             <div>
-              <h1 className="font-display text-[34px] leading-none font-semibold tracking-[-0.025em] sm:text-6xl">{t("catalog.title")}</h1>
-              <p className="mt-3 hidden max-w-xl text-[15px] leading-relaxed text-stone-600 sm:block">{t("catalog.lead")}</p>
+              <p className="eyebrow">{t("catalog.eyebrow")}</p>
+              <h1 className="display-2 mt-3">{t.rich("catalog.titleRich", { em: (c) => <em>{c}</em> })}</h1>
+              <p className="mt-4 hidden max-w-xl text-[16px] leading-relaxed text-muted sm:block">{t("catalog.lead")}</p>
             </div>
-            <p className="font-display text-lg text-stone-500 tabular-nums sm:text-xl" aria-live="polite">
+            <p className="rounded-full bg-white px-4 py-2 text-[14px] font-bold text-ink tabular-nums shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)]" aria-live="polite">
               {t("catalog.found", { count: items.length })}
             </p>
           </div>
-          <div className="mt-5 space-y-3 sm:mt-6">
+          <div className="mt-6 space-y-3 sm:mt-8">
             <SearchBox label={labels.search} />
             <TypeSwitches options={typeOptions} />
           </div>
@@ -119,7 +122,7 @@ export default async function Catalog({ params, searchParams }: { params: Promis
 
       <div className="container-page grid gap-8 pt-6 pb-16 lg:grid-cols-[260px_minmax(0,1fr)]">
         <aside className="hidden lg:block">
-          <div className="sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto pr-2 pb-6 [scrollbar-width:thin]">
+          <div className="surface sticky top-24 max-h-[calc(100dvh-7.5rem)] overflow-y-auto p-5 [scrollbar-width:thin]">
             <FilterPanel groups={groups} />
           </div>
         </aside>
@@ -137,8 +140,8 @@ export default async function Catalog({ params, searchParams }: { params: Promis
 
           <Results>
             {shown.length === 0 ? (
-              <div className="rounded-[20px] border border-dashed border-stone-300 px-6 py-16 text-center">
-                <p className="font-display text-2xl font-semibold">{t("catalog.empty")}</p>
+              <div className="surface px-6 py-16 text-center">
+                <p className="text-2xl font-extrabold tracking-[-0.02em]">{t("catalog.empty")}</p>
               </div>
             ) : (
               <div className="grid gap-3 xl:grid-cols-2">
@@ -159,7 +162,7 @@ export default async function Catalog({ params, searchParams }: { params: Promis
                       key={n}
                       href={href(f, n)}
                       aria-current={n === page ? "page" : undefined}
-                      className={`grid size-10 place-items-center rounded-full text-sm font-semibold tabular-nums ${n === page ? "bg-ink text-white" : "text-stone-700 hover:bg-stone-200/60"}`}
+                      className={`grid size-10 place-items-center rounded-full text-sm font-semibold tabular-nums ${n === page ? "bg-brand-700 text-white" : "text-stone-700 hover:bg-stone-200/60"}`}
                     >
                       {n}
                     </Link>

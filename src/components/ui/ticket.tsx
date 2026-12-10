@@ -34,7 +34,7 @@ export function Ticket({
   return (
     <article className={`group relative flex min-w-0 overflow-hidden rounded-[20px] border ${className}`}>
       <div className={`relative flex shrink-0 flex-col items-center justify-center px-2 text-center ${compact ? "w-[76px] py-3" : "w-[78px] py-4 sm:w-[92px]"} ${STUB_TONE[stub.tone]}`}>
-        <span className={`font-display leading-none font-semibold tracking-[-0.03em] tabular-nums ${stub.value.length > 3 ? "text-[22px]" : compact ? "text-[30px]" : "text-[30px] sm:text-[36px]"}`}>
+        <span className={`leading-none font-extrabold tracking-[-0.05em] tabular-nums ${stub.value.length > 3 ? "text-[22px]" : compact ? "text-[30px]" : "text-[30px] sm:text-[36px]"}`}>
           {stub.value}
         </span>
         <span className="mt-1.5 text-[11px] leading-tight font-medium">{stub.unit}</span>

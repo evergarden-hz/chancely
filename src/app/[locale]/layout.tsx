@@ -11,7 +11,7 @@ import { BRAND } from "@/lib/brand";
 import { siteUrl } from "@/lib/site";
 
 const onest = Onest({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-onest", display: "swap" });
-const literata = Literata({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-literata", display: "swap", weight: ["500", "600", "700"] });
+const literata = Literata({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-literata", display: "swap", weight: ["500", "600", "700"], style: ["normal", "italic"] });
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));

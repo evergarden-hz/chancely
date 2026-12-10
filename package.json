@@ -13,10 +13,13 @@
     "db:reset": "supabase db reset",
     "db:test": "supabase test db",
     "db:push": "supabase db push",
-    "db:types": "supabase gen types typescript --local --schema public > src/lib/db/database.types.ts",
+    "db:types": "supabase gen types typescript --schema public > src/lib/db/database.types.ts",
     "db:check-enums": "tsx scripts/check-enums.ts",
     "test": "node --import tsx --test \"tests/**/*.test.ts\"",
-    "check": "npm run typecheck && npm test"
+    "check": "npm run typecheck && npm test",
+    "seed:validate": "tsx scripts/validate-seed.ts",
+    "seed:import": "tsx scripts/import-seed.ts",
+    "seed:report": "tsx scripts/seed-report.ts"
   },
   "dependencies": {
     "zod": "^4.6.7"
@@ -27,6 +30,7 @@
     "pg": "^8.23.1",
     "supabase": "^3.5.0",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "undici": "^8.14.1"
   }
 }

@@ -1,5 +1,6 @@
 import { z } from "zod";
 import {
+  APPLICATION_MODES,
   COST_TYPES,
   ENGLISH_LEVELS,
   FUNDING_TYPES,
@@ -36,46 +37,47 @@ const opportunityBase = z.strictObject({
   description: localizedText(1500),
 
   organizer: nonEmpty(200).min(2),
-  country: countryCode.nullable(),
-  city: nonEmpty(100).nullable(),
-  format: z.enum(OPPORTUNITY_FORMATS),
+  country: countryCode.nullable().default(null),
+  city: nonEmpty(100).nullable().default(null),
+  format: z.enum(OPPORTUNITY_FORMATS).nullable().default(null),
   level: z.enum(OPPORTUNITY_LEVELS),
-  subjects: z.array(z.enum(SUBJECTS)).max(10),
+  subjects: z.array(z.enum(SUBJECTS)).max(10).default([]),
 
-  grade_min: z.int().min(1).max(12).nullable(),
-  grade_max: z.int().min(1).max(12).nullable(),
-  age_min: z.int().min(5).max(30).nullable(),
-  age_max: z.int().min(5).max(30).nullable(),
+  grade_min: z.int().min(1).max(12).nullable().default(null),
+  grade_max: z.int().min(1).max(12).nullable().default(null),
+  age_min: z.int().min(5).max(30).nullable().default(null),
+  age_max: z.int().min(5).max(30).nullable().default(null),
   open_to_uzbekistan: z.boolean(),
 
-  cost_type: z.enum(COST_TYPES),
-  fee_amount: z.number().nonnegative().nullable(),
-  fee_currency: currencyCode.nullable(),
-  funding: z.enum(FUNDING_TYPES).nullable(),
+  cost_type: z.enum(COST_TYPES).nullable().default(null),
+  fee_amount: z.number().nonnegative().nullable().default(null),
+  fee_currency: currencyCode.nullable().default(null),
+  funding: z.enum(FUNDING_TYPES).nullable().default(null),
 
-  language_requirements: localizedText(500).nullable(),
-  min_english_level: z.enum(ENGLISH_LEVELS).nullable(),
-  eligibility_notes: localizedText(1000).nullable(),
+  language_requirements: localizedText(500).nullable().default(null),
+  min_english_level: z.enum(ENGLISH_LEVELS).nullable().default(null),
+  eligibility_notes: localizedText(1000).nullable().default(null),
 
-  application_deadline: isoDate.nullable(),
-  deadline_note: localizedText(300).nullable(),
-  event_start: isoDate.nullable(),
-  event_end: isoDate.nullable(),
+  application_deadline: isoDate.nullable().default(null),
+  deadline_note: localizedText(300).nullable().default(null),
+  event_start: isoDate.nullable().default(null),
+  event_end: isoDate.nullable().default(null),
   is_recurring: z.boolean(),
-  typical_deadline_month: z.int().min(1).max(12).nullable(),
+  application_mode: z.enum(APPLICATION_MODES).default("direct"),
+  typical_deadline_month: z.int().min(1).max(12).nullable().default(null),
 
   official_url: httpUrl,
-  application_url: httpUrl.nullable(),
+  application_url: httpUrl.nullable().default(null),
   sources: z.array(httpUrl).min(1, "At least one source URL is required"),
 
-  last_verified_at: isoDate.nullable(),
+  last_verified_at: isoDate.nullable().default(null),
   verification_status: z.enum(VERIFICATION_STATUSES),
 
-  tags: z.array(slug).max(15),
+  tags: z.array(slug).max(15).default([]),
   status: z.enum(PUBLICATION_STATUSES),
 });
 
-type Base = z.infer<typeof opportunityBase>;
+type Base = z.output<typeof opportunityBase>;
 
 function crossFieldRules(o: Base, ctx: z.RefinementCtx) {
   const issue = (path: string, message: string) => ctx.addIssue({ code: "custom", path: [path], message });
@@ -92,10 +94,14 @@ function crossFieldRules(o: Base, ctx: z.RefinementCtx) {
     issue("fee_currency", "fee_currency is required when fee_amount is set");
 
   // Spec rule 3: recurring programme without an exact date -> typical month + needs_check.
+  // (For national-team olympiads there is no personal deadline, so no month is required.)
   if (o.application_deadline === null && o.is_recurring) {
-    if (o.typical_deadline_month === null)
+    if (o.typical_deadline_month === null && o.application_mode === "direct")
       issue("typical_deadline_month", "recurring programme without a deadline needs typical_deadline_month");
-    if (o.verification_status === "verified")
+    // Without a personal deadline a record can still be "verified" when nobody applies
+    // directly (national team / school entry) and the dates of the next edition are confirmed.
+    const datesConfirmed = o.application_mode !== "direct" && o.event_start !== null;
+    if (o.verification_status === "verified" && !datesConfirmed)
       issue("verification_status", "no current deadline -> verification_status must be needs_check");
   }
 
@@ -115,11 +121,20 @@ function crossFieldRules(o: Base, ctx: z.RefinementCtx) {
 }
 
 export const OpportunityInputSchema = opportunityBase.superRefine(crossFieldRules);
-export type OpportunityInput = z.infer<typeof OpportunityInputSchema>;
+export type OpportunityInput = z.output<typeof OpportunityInputSchema>;
+/** What a seed file / form may contain: nullable fields can be omitted. */
+export type OpportunityInputRaw = z.input<typeof OpportunityInputSchema>;
 
-/** Partial update from the admin panel; cross-field rules are re-checked on the merged record. */
-export const OpportunityPatchSchema = opportunityBase.partial();
-export type OpportunityPatch = z.infer<typeof OpportunityPatchSchema>;
+/**
+ * Partial update from the admin panel. Only the key set is checked here
+ * (`.partial()` would fill omitted fields with their null defaults and wipe data);
+ * values are validated by mergeAndValidate on the merged record.
+ */
+const OPPORTUNITY_KEYS = new Set(Object.keys(opportunityBase.shape));
+export const OpportunityPatchSchema = z
+  .record(z.string(), z.unknown())
+  .refine((o) => Object.keys(o).every((k) => OPPORTUNITY_KEYS.has(k)), "unknown field");
+export type OpportunityPatch = Partial<OpportunityInputRaw>;
 
 export function mergeAndValidate(current: OpportunityInput, patch: OpportunityPatch) {
   return OpportunityInputSchema.safeParse({ ...current, ...patch });

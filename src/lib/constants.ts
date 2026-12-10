@@ -15,6 +15,7 @@ export const FUNDING_TYPES = ["full", "partial", "none"] as const;
 export const VERIFICATION_STATUSES = ["verified", "needs_check", "outdated"] as const;
 export const PUBLICATION_STATUSES = ["draft", "published", "archived"] as const;
 export const LINK_STATUSES = ["ok", "broken", "unknown"] as const;
+export const APPLICATION_MODES = ["direct", "national_selection", "school_nomination"] as const;
 export const DEADLINE_STATES = ["open", "closing_soon", "awaiting_next_cycle", "closed", "no_deadline"] as const;
 
 export const SUBJECTS = [
@@ -79,6 +80,7 @@ export const DB_ENUMS: Record<string, readonly string[]> = {
   verification_status: VERIFICATION_STATUSES,
   publication_status: PUBLICATION_STATUSES,
   link_status: LINK_STATUSES,
+  application_mode: APPLICATION_MODES,
   deadline_state: DEADLINE_STATES,
   subject: SUBJECTS,
   uz_region: UZ_REGIONS,

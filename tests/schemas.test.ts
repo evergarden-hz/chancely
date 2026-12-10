@@ -4,6 +4,8 @@ import {
   AchievementInputSchema,
   OnboardingSchema,
   OpportunityInputSchema,
+  OpportunityPatchSchema,
+  mergeAndValidate,
   SeedFileSchema,
   UserProfileUpdateSchema,
   daysBetween,
@@ -41,6 +43,7 @@ const valid: OpportunityInput = {
   event_start: null,
   event_end: null,
   is_recurring: true,
+  application_mode: "direct",
   typical_deadline_month: null,
   official_url: "https://example.org",
   application_url: null,
@@ -105,6 +108,35 @@ describe("OpportunityInputSchema", () => {
   it("rejects bad dates and slugs", () => {
     assert.ok(issues({ ...valid, application_deadline: "2027-02-30" }).includes("application_deadline"));
     assert.ok(issues({ ...valid, slug: "Bad Slug" }).includes("slug"));
+  });
+});
+
+describe("defaults and patches", () => {
+  it("nullable fields may be omitted in seed records", () => {
+    const { city, fee_amount, deadline_note, ...rest } = valid;
+    const r = OpportunityInputSchema.parse(rest);
+    assert.equal(r.city, null);
+    assert.equal(r.deadline_note, null);
+  });
+
+  it("national-team olympiads need no typical deadline month", () => {
+    assert.deepEqual(
+      issues({ ...valid, application_deadline: null, application_mode: "national_selection", verification_status: "needs_check" }),
+      [],
+    );
+  });
+
+  it("national-team olympiads are verified only with confirmed event dates", () => {
+    const team = { ...valid, application_deadline: null, application_mode: "national_selection" as const };
+    assert.ok(issues({ ...team, event_start: null, event_end: null }).includes("verification_status"));
+    assert.deepEqual(issues({ ...team, event_start: "2027-07-16", event_end: "2027-07-26" }), []);
+  });
+
+  it("a patch does not wipe omitted fields", () => {
+    const r = mergeAndValidate(valid, { organizer: "New Org" });
+    assert.ok(r.success);
+    assert.equal(r.data.application_deadline, valid.application_deadline);
+    assert.equal(OpportunityPatchSchema.safeParse({ hacker: 1 }).success, false);
   });
 });
 

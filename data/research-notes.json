@@ -1,0 +1,161 @@
+{
+  "$comment": "Hand-kept research log. scripts/seed-report.ts merges it into data/REPORT.md. Dates are when the check was made.",
+  "excluded": [
+    {
+      "category": "olympiads",
+      "name": "International French Language Olympiad (IFLO)",
+      "reason": "Uzbekistan has never taken part (olympcenter.uz: \"Has not participated\"); no way in for Uzbek students.",
+      "source": "https://olympcenter.uz/en/olympiads/international",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "European Physics Olympiad (EuPhO)",
+      "reason": "Uzbekistan has never taken part (olympcenter.uz: \"Has not participated\").",
+      "source": "https://olympcenter.uz/en/olympiads/mintaqaviy",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Mathematics Competition (IMC, Kaohsiung)",
+      "reason": "Aimed mainly at primary and lower-secondary students; does not fit grades 9–11.",
+      "source": "https://olympcenter.uz/en/olympiads/mintaqaviy",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "Al-Khwarizmi Junior Talent Olympiad",
+      "reason": "For grades 7–8 only.",
+      "source": "https://olympcenter.uz/en/olympiads/local",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "Olympiad for teachers (olympcenter local #11)",
+      "reason": "For teachers, not students.",
+      "source": "https://olympcenter.uz/en/olympiads/local",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Linguistics Olympiad (IOL)",
+      "reason": "Uzbekistan last took part in 2016; no current national selection found.",
+      "source": "https://ioling.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "European Junior Olympiad in Informatics (EJOI)",
+      "reason": "Uzbekistan is not among the member countries.",
+      "source": "https://ejoi.org/data/countries.json",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Earth Science Olympiad (IESO)",
+      "reason": "The official domain ieso-info.org now serves unrelated spam, so nothing could be verified.",
+      "source": "https://ieso-info.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "Physics Cup",
+      "reason": "No new rounds since 2023.",
+      "source": "https://physicscup.ee/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "USA Computing Olympiad (USACO)",
+      "reason": "2026–27 contest schedule not published yet; will be added once it is.",
+      "source": "https://usaco.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "Russian university olympiads (HSE, Phystech, Lomonosov, Innopolis, Tuymaada, Open Olympiad in Informatics)",
+      "reason": "Could not confirm on official pages that citizens of Uzbekistan may take part in the 2026–27 cycle; left out rather than guessed.",
+      "source": "https://olimpiada.ru/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "Step into Invention startup contest; Advanced Engineering School team contest (olympcenter local #5, #6)",
+      "reason": "Not olympiads: moved to the contests & grants part.",
+      "source": "https://olympcenter.uz/en/olympiads/local",
+      "checked_at": "2026-12-10"
+    }
+  ],
+  "unreachable": [
+    {
+      "url": "https://elo.international/",
+      "used_for": "elo-english-olympiad",
+      "error": "connection reset / no response from the container",
+      "note": "Facts taken from olympcenter.uz instead; record is needs_check.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "http://www.issp.ac.ru/iao/",
+      "used_for": "iao-astronomy",
+      "error": "DNS / connection failure",
+      "note": "Facts taken from olympcenter.uz instead; record is needs_check.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.goethe.de/en/spr/sbp/ind.html",
+      "used_for": "ido-german-olympiad",
+      "error": "HTTP 403 to scripted requests",
+      "note": "Opens in a browser; facts taken from olympcenter.uz.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.ipho-new.org/",
+      "used_for": "ipho",
+      "error": "HTTP/2 stream error in the Node URL checker",
+      "note": "Opens with curl (HTTP 200); statutes read from there.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.ibo-info.org/en/info/members.html",
+      "used_for": "ibo",
+      "error": "page content not readable (rendered list)",
+      "note": "Participation confirmed via olympcenter.uz instead.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://opho.org/",
+      "used_for": "(candidate) Online Physics Olympiad",
+      "error": "connection failure",
+      "note": "Not added: eligibility and dates could not be checked.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://olympiadofmetropolises.ru/",
+      "used_for": "(candidate) Olympiad of Metropolises",
+      "error": "connection failure",
+      "note": "Not added.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://tuymaada-olympiad.ru/",
+      "used_for": "(candidate) Tuymaada olympiad",
+      "error": "connection failure",
+      "note": "Not added.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://inf-open.ru/",
+      "used_for": "(candidate) Open Olympiad in Informatics",
+      "error": "HTTP 502",
+      "note": "Not added.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.apmo-official.org/",
+      "used_for": "apmo",
+      "error": "connection failure",
+      "note": "Used apmo.viasm.edu.vn (current coordinator site) instead.",
+      "checked_at": "2026-12-10"
+    }
+  ]
+}

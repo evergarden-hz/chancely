@@ -2,7 +2,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 
-select plan(47);
+select plan(49);
 
 -- -----------------------------------------------------------------------------
 -- Fixtures (as postgres)
@@ -77,6 +77,18 @@ select throws_ok(
   $$insert into public.opportunities (slug, type, title, short_description, description, organizer, format, level, cost_type, official_url, is_recurring, status)
     select 'recurring-no-month', 'olympiad', j, j, j, 'Org', 'online', 'national', 'free', 'https://e.org', true, 'draft' from t_loc$$,
   '23514', null, 'recurring without deadline requires typical_deadline_month');
+
+select lives_ok(
+  $$insert into public.opportunities (slug, type, title, short_description, description, organizer, format, level, cost_type, official_url, is_recurring, application_mode, status)
+    select 'team-olympiad', 'olympiad', j, j, j, 'Org', 'offline', 'international', 'free', 'https://e.org', true, 'national_selection', 'draft' from t_loc$$,
+  'national-team olympiad needs no typical_deadline_month');
+delete from public.opportunities where slug = 'team-olympiad';
+
+select lives_ok(
+  $$insert into public.opportunities (slug, type, title, short_description, description, organizer, level, official_url, status)
+    select 'unknown-cost-format', 'olympiad', j, j, j, 'Org', 'international', 'https://e.org', 'draft' from t_loc$$,
+  'cost_type and format may be unknown (null)');
+delete from public.opportunities where slug = 'unknown-cost-format';
 
 select throws_ok(
   $$insert into public.opportunities (slug, type, title, short_description, description, organizer, format, level, cost_type, official_url, status)

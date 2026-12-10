@@ -5,3 +5,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Explicit Next.js runtime: deploys uploaded from the CLI skip Netlify's auto-install,
+# which left the site without its server function (every page returned 404).
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

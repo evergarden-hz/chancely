@@ -1,13 +1,8 @@
 import { type NextRequest, NextResponse } from "next/server";
-import { getTranslations } from "next-intl/server";
 import { getCurrentUser } from "@/lib/auth/session";
-import { BRAND } from "@/lib/brand";
 import { LOCALES } from "@/lib/constants";
-import { formatDate } from "@/lib/format";
-import { renderPortfolioPdf } from "@/lib/pdf/portfolio";
-import { achievementsOf } from "@/lib/portfolio";
+import { portfolioPdfFor } from "@/lib/pdf/portfolio";
 import { allow } from "@/lib/rate-limit";
-import { todayInTashkent } from "@/lib/schemas/common";
 import type { Locale } from "@/lib/types";
 
 export const runtime = "nodejs";
@@ -19,15 +14,7 @@ export async function GET(req: NextRequest) {
 
   const raw = req.nextUrl.searchParams.get("locale") ?? user.language;
   const locale = ((LOCALES as readonly string[]).includes(raw) ? raw : "uz") as Locale;
-  const t = await getTranslations({ locale });
-  const items = await achievementsOf(user.id);
-
-  const pdf = await renderPortfolioPdf(user, items, {
-    heading: t("portfolio.pdfTitle"),
-    subtitle: [user.grade ? t("catalog.gradeN", { grade: user.grade }) : null, user.region ? t(`region.${user.region}`) : null].filter(Boolean).join(" · "),
-    footer: t("portfolio.pdfGenerated", { brand: BRAND, date: formatDate(todayInTashkent(), locale) }),
-    meta: (a) => [t(`achievementType.${a.type}`), a.level ? t(`level.${a.level}`) : null, a.date ? formatDate(a.date, locale) : null].filter(Boolean).join(" · "),
-  });
+  const pdf = await portfolioPdfFor(user, locale);
 
   return new NextResponse(new Uint8Array(pdf), {
     headers: {

@@ -27,6 +27,8 @@ export async function readSessionToken(token: string | undefined): Promise<strin
   if (!token) return null;
   try {
     const { payload } = await jwtVerify(token, secret(), { algorithms: ["HS256"] });
+    // Mini App tokens carry an audience and are not valid as a site cookie.
+    if (payload.aud !== undefined) return null;
     return typeof payload.sub === "string" ? payload.sub : null;
   } catch {
     return null;

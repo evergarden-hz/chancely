@@ -2,6 +2,7 @@ import { db, must } from "../lib/db/client";
 import { rankOpportunities, type MatchResult } from "../lib/matching";
 import { getPublicBySlug, listPublic } from "../lib/opportunities";
 import { matchProfileOf } from "../lib/profile";
+import { toggleRemindFor, toggleSavedFor } from "../lib/tracker";
 import type { AppUser, PublicOpportunity } from "../lib/types";
 
 export async function savedMap(userId: string): Promise<Map<string, { remind: boolean; status: string }>> {
@@ -37,21 +38,12 @@ export async function publicById(id: string): Promise<PublicOpportunity | null> 
 export { getPublicBySlug };
 
 /** Save or unsave. Returns the new state. Saving from the bot turns reminders on. */
-export async function toggleSave(userId: string, opportunityId: string): Promise<boolean> {
-  const { data } = await db().from("saved_opportunities").select("id").eq("user_id", userId).eq("opportunity_id", opportunityId).maybeSingle();
-  if (data) {
-    await db().from("saved_opportunities").delete().eq("id", data.id).eq("user_id", userId);
-    return false;
-  }
-  await db().from("saved_opportunities").insert({ user_id: userId, opportunity_id: opportunityId, remind: true });
-  return true;
+export function toggleSave(userId: string, opportunityId: string): Promise<boolean> {
+  return toggleSavedFor(userId, opportunityId, true);
 }
 
-export async function toggleRemind(userId: string, opportunityId: string): Promise<boolean | null> {
-  const { data } = await db().from("saved_opportunities").select("id, remind").eq("user_id", userId).eq("opportunity_id", opportunityId).maybeSingle();
-  if (!data) return null;
-  await db().from("saved_opportunities").update({ remind: !data.remind }).eq("id", data.id).eq("user_id", userId);
-  return !data.remind;
+export function toggleRemind(userId: string, opportunityId: string): Promise<boolean | null> {
+  return toggleRemindFor(userId, opportunityId, false);
 }
 
 export async function dismiss(userId: string, opportunityId: string): Promise<void> {

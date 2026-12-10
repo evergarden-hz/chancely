@@ -7,10 +7,12 @@ import { DeadlineLine, MatchBadge, MatchReasons, TypeChip } from "@/components/O
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { Link } from "@/i18n/navigation";
 import { getCurrentUser } from "@/lib/auth/session";
-import { countryName, formatDate, formatDateRange, formatMoney } from "@/lib/format";
+import { formatDate } from "@/lib/format";
 import { pageLocale } from "@/lib/locale";
 import { matchOpportunity } from "@/lib/matching";
+import { opportunityFacts } from "@/lib/opportunity-facts";
 import { getPublicBySlug, listPublic } from "@/lib/opportunities";
+import type { T } from "@/lib/translator";
 import { matchProfileOf } from "@/lib/profile";
 import { alternates } from "@/lib/site";
 import { savedFor } from "@/lib/tracker";
@@ -49,29 +51,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
     .filter((x) => x.id !== o.id && x.subjects.some((s) => o.subjects.includes(s)) && x.deadline_state !== "closed")
     .slice(0, 3);
 
-  const who = [
-    o.grade_min !== null && o.grade_max !== null
-      ? o.grade_min === o.grade_max ? t("opp.gradeOne", { grade: o.grade_min }) : t("opp.grades", { min: o.grade_min, max: o.grade_max })
-      : null,
-    o.age_min !== null && o.age_max !== null
-      ? t("opp.ages", { min: o.age_min, max: o.age_max })
-      : o.age_max !== null ? t("opp.ageMax", { max: o.age_max }) : o.age_min !== null ? t("opp.ageMin", { min: o.age_min }) : null,
-  ].filter(Boolean).join(" · ");
-
-  const where = [o.format ? t(`format.${o.format}`) : null, o.city, o.country ? countryName(o.country, locale) : null].filter(Boolean).join(", ");
-  const cost = o.cost_type === "free" ? t("cost.free") : o.cost_type === "paid" ? (o.fee_amount ? formatMoney(o.fee_amount, o.fee_currency ?? "USD", locale) : t("cost.paid")) : null;
-
-  const facts: [string, string | null][] = [
-    [t("opp.organizer"), o.organizer],
-    [t("opp.who"), who || null],
-    [t("opp.where"), where || null],
-    [t("opp.dates"), o.event_start || o.event_end ? formatDateRange(o.event_start, o.event_end, locale) : null],
-    [t("opp.cost"), cost],
-    [t("opp.funding"), o.funding ? t(`funding.${o.funding}`) : null],
-    [t("opp.howToApply"), t(`mode.${o.application_mode}`)],
-    [t("opp.language"), [o.min_english_level && o.min_english_level !== "none" ? t("opp.minEnglish", { level: o.min_english_level.toUpperCase() }) : null, tr(o.language_requirements, locale) || null].filter(Boolean).join(". ") || null],
-    [t("opp.subjects"), o.subjects.map((s) => t(`subject.${s}`)).join(", ") || null],
-  ];
+  const facts = opportunityFacts(o, t as unknown as T, locale);
 
   const hiddenId = <input type="hidden" name="opportunity_id" value={o.id} />;
 
@@ -98,7 +78,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
           )}
 
           <dl className="card mt-6 divide-y divide-slate-100">
-            {facts.filter(([, v]) => v).map(([k, v]) => (
+            {facts.map(([k, v]) => (
               <div key={k} className="grid gap-1 px-4 py-3 sm:grid-cols-[180px_1fr]">
                 <dt className="text-sm text-slate-500">{k}</dt>
                 <dd className="text-sm font-medium">{v}</dd>

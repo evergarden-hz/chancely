@@ -4,9 +4,9 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { requireUser } from "@/lib/auth/guard";
 import { APPLICATION_STATUSES } from "@/lib/constants";
-import { db } from "@/lib/db/client";
 import { allow } from "@/lib/rate-limit";
 import { SavedOpportunityUpsertSchema } from "@/lib/schemas";
+import { toggleRemindFor, toggleSavedFor, updateSavedFor } from "@/lib/tracker";
 
 const Id = z.uuid();
 
@@ -16,11 +16,6 @@ async function guard() {
   return user;
 }
 
-async function opportunityIsPublic(id: string): Promise<boolean> {
-  const { data } = await db().from("opportunities_public").select("id").eq("id", id).maybeSingle();
-  return !!data;
-}
-
 function refresh() {
   revalidatePath("/[locale]", "layout");
 }
@@ -28,26 +23,14 @@ function refresh() {
 /** Save / unsave (the button toggles). */
 export async function toggleSaved(formData: FormData) {
   const user = await guard();
-  const id = Id.parse(formData.get("opportunity_id"));
-  const { data: existing } = await db().from("saved_opportunities").select("id").eq("user_id", user.id).eq("opportunity_id", id).maybeSingle();
-  if (existing) {
-    await db().from("saved_opportunities").delete().eq("id", existing.id).eq("user_id", user.id);
-  } else if (await opportunityIsPublic(id)) {
-    await db().from("saved_opportunities").insert({ user_id: user.id, opportunity_id: id, remind: false });
-  }
+  await toggleSavedFor(user.id, Id.parse(formData.get("opportunity_id")), false);
   refresh();
 }
 
 /** Turn deadline reminders on/off (saving the opportunity if needed). */
 export async function toggleRemind(formData: FormData) {
   const user = await guard();
-  const id = Id.parse(formData.get("opportunity_id"));
-  const { data: existing } = await db().from("saved_opportunities").select("id, remind").eq("user_id", user.id).eq("opportunity_id", id).maybeSingle();
-  if (existing) {
-    await db().from("saved_opportunities").update({ remind: !existing.remind }).eq("id", existing.id).eq("user_id", user.id);
-  } else if (await opportunityIsPublic(id)) {
-    await db().from("saved_opportunities").insert({ user_id: user.id, opportunity_id: id, remind: true });
-  }
+  await toggleRemindFor(user.id, Id.parse(formData.get("opportunity_id")), true);
   refresh();
 }
 
@@ -60,7 +43,6 @@ export async function updateTrackerItem(formData: FormData) {
     result: String(formData.get("result") ?? "").trim() || null,
     notes: String(formData.get("notes") ?? "").trim() || null,
   });
-  const { opportunity_id, ...patch } = parsed;
-  await db().from("saved_opportunities").update(patch).eq("user_id", user.id).eq("opportunity_id", opportunity_id);
+  await updateSavedFor(user.id, parsed);
   refresh();
 }

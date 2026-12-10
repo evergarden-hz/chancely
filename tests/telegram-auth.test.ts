@@ -23,6 +23,21 @@ test("login widget: tampered field, wrong token or old auth_date is rejected", (
 test("mini app initData: valid signature is accepted, tampered rejected", () => {
   const f = { auth_date: String(now), query_id: "AAE", user: JSON.stringify({ id: 7, first_name: "Malika" }) };
   const qs = new URLSearchParams({ ...f, hash: signInitData(f, TOKEN) }).toString();
-  assert.deepEqual(verifyInitData(qs, TOKEN, now), { id: 7, first_name: "Malika", username: null });
+  assert.deepEqual(verifyInitData(qs, TOKEN, now), { id: 7, first_name: "Malika", username: null, language_code: null });
   assert.equal(verifyInitData(qs.replace("Malika", "Hacker"), TOKEN, now), null);
+});
+
+test("mini app initData: language code, missing hash, expiry, wrong token, bad user", () => {
+  const user = JSON.stringify({ id: 8, first_name: "Aziz", username: "aziz_uz", language_code: "ru" });
+  const f = { auth_date: String(now), user };
+  const sign = (x: Record<string, string>, token = TOKEN) => new URLSearchParams({ ...x, hash: signInitData(x, token) }).toString();
+  assert.deepEqual(verifyInitData(sign(f), TOKEN, now), { id: 8, first_name: "Aziz", username: "aziz_uz", language_code: "ru" });
+  assert.equal(verifyInitData(new URLSearchParams(f).toString(), TOKEN, now), null);
+  assert.equal(verifyInitData(sign({ ...f, auth_date: String(now - 25 * 3600) }), TOKEN, now), null);
+  assert.equal(verifyInitData(sign(f, "other:token"), TOKEN, now), null);
+  // An extra field added after signing breaks the signature.
+  assert.equal(verifyInitData(`${sign(f)}&start_param=x`, TOKEN, now), null);
+  assert.equal(verifyInitData(sign({ auth_date: String(now), user: "not json" }), TOKEN, now), null);
+  assert.equal(verifyInitData(sign({ auth_date: String(now), user: JSON.stringify({ id: -1 }) }), TOKEN, now), null);
+  assert.equal(verifyInitData("", TOKEN, now), null);
 });

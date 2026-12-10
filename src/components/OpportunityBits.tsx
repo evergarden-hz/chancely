@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
-import { formatDate, monthName } from "@/lib/format";
+import { deadlineSummary } from "@/lib/deadline";
+import type { T } from "@/lib/translator";
 import type { MatchResult } from "@/lib/matching";
 import type { Locale, PublicOpportunity } from "@/lib/types";
 
@@ -26,22 +27,7 @@ const STATE_STYLE: Record<string, string> = {
 /** One-line deadline summary: exact date + days left, rolling, usual month, or selection route. */
 export async function DeadlineLine({ o, locale, compact = false }: { o: PublicOpportunity; locale: Locale; compact?: boolean }) {
   const t = await getTranslations();
-  let main: string;
-  let extra: string | null = null;
-  if (o.application_deadline && o.days_left !== null && o.days_left >= 0) {
-    main = formatDate(o.application_deadline, locale);
-    extra = t("deadline.daysLeft", { days: o.days_left });
-  } else if (o.application_deadline) {
-    main = `${formatDate(o.application_deadline, locale)} · ${t("deadline.closed")}`;
-  } else if (o.tags.includes("rolling")) {
-    main = t("deadline.rolling");
-  } else if (o.typical_deadline_month) {
-    main = t("deadline.usually", { month: monthName(o.typical_deadline_month, locale, "inText") });
-  } else if (o.application_mode !== "direct") {
-    main = t(`mode.${o.application_mode}`);
-  } else {
-    main = t("deadline.none");
-  }
+  const { main, extra } = deadlineSummary(o, t as unknown as T, locale);
   return (
     <p className={`text-sm ${STATE_STYLE[o.deadline_state] ?? ""}`}>
       {!compact && <span className="text-slate-500">{t("deadline.label")}: </span>}

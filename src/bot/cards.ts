@@ -1,6 +1,7 @@
 /** How opportunities look in chat: short card, full details, keyboards, deadline line. */
 import { InlineKeyboard } from "grammy";
-import { countryName, formatDate, monthName } from "../lib/format";
+import { deadlineSummary } from "../lib/deadline";
+import { countryName, formatDate } from "../lib/format";
 import type { MatchResult } from "../lib/matching";
 import { siteUrl } from "../lib/site";
 import { tr, type Locale, type PublicOpportunity } from "../lib/types";
@@ -17,14 +18,14 @@ export function sitePage(locale: Locale, slug: string): string | null {
   return publicUrl(`${siteUrl()}/${locale}/opportunities/${slug}`);
 }
 
+/** A Mini App screen (web_app buttons need a public https URL too). */
+export function miniAppUrl(path = ""): string | null {
+  return publicUrl(`${siteUrl()}/tma${path}`);
+}
+
 export function deadlineText(o: PublicOpportunity, t: T, locale: Locale): string {
-  if (o.application_deadline && o.days_left !== null && o.days_left >= 0)
-    return `📅 ${formatDate(o.application_deadline, locale)} · ${t("deadline.daysLeft", { days: o.days_left })}`;
-  if (o.application_deadline) return `📅 ${formatDate(o.application_deadline, locale)} · ${t("deadline.closed")}`;
-  if (o.tags.includes("rolling")) return `📅 ${t("deadline.rolling")}`;
-  if (o.typical_deadline_month) return `📅 ${t("deadline.usually", { month: monthName(o.typical_deadline_month, locale, "inText") })}`;
-  if (o.application_mode !== "direct") return `📅 ${t(`mode.${o.application_mode}`)}`;
-  return `📅 ${t("deadline.none")}`;
+  const d = deadlineSummary(o, t, locale);
+  return `📅 ${d.main}${d.extra ? ` · ${d.extra}` : ""}`;
 }
 
 function where(o: PublicOpportunity, t: T, locale: Locale): string {
@@ -93,8 +94,11 @@ export function detailsKeyboard(o: PublicOpportunity, t: T, locale: Locale, save
   const kb = new InlineKeyboard().text(saved ? t("bot.unsave") : t("bot.save"), `d:s:${o.id}`);
   if (saved) kb.text(saved.remind ? t("bot.remindOff") : t("bot.remindOn"), `d:r:${o.id}`);
   kb.row();
+  // Inside Telegram the Mini App is the better "more": same data, saved state, no login.
+  const app = miniAppUrl(`/o/${o.slug}`);
   const site = sitePage(locale, o.slug);
-  if (site) kb.url(t("bot.openSite"), site);
+  if (app) kb.webApp(t("tma.openApp"), app);
+  else if (site) kb.url(t("bot.openSite"), site);
   const official = publicUrl(o.application_url ?? o.official_url);
   if (official) kb.url(t("bot.official"), official);
   return kb;

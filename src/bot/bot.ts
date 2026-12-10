@@ -6,7 +6,7 @@ import { allow } from "../lib/rate-limit";
 import type { Locale } from "../lib/types";
 import { localeFromTelegram, upsertTelegramUser, userByTelegramId } from "../lib/users";
 import { db } from "../lib/db/client";
-import { cardKeyboard, cardText, detailsKeyboard, detailsText, listMessage } from "./cards";
+import { cardKeyboard, cardText, detailsKeyboard, detailsText, listMessage, miniAppUrl } from "./cards";
 import type { BotContext, SessionData } from "./context";
 import { dismiss, picksFor, publicById, savedList, savedMap, toggleRemind, toggleSave } from "./data";
 import { esc, translator } from "./i18n";
@@ -85,6 +85,8 @@ export function createBot(token: string, opts: { apiRoot?: string } = {}): Bot<B
         return s ? `${line} · ${esc(ctx.t(`status.${s.status}`))}${s.remind ? " 🔔" : ""}` : line;
       })
       .join("\n");
+    const app = miniAppUrl("/saved");
+    if (app) keyboard.row().webApp(ctx.t("tma.openTracker"), app);
     await ctx.reply(withStatus, { parse_mode: "HTML", reply_markup: keyboard, link_preview_options: { is_disabled: true } });
   });
 

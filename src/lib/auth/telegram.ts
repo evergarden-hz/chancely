@@ -14,6 +14,8 @@ export interface TelegramIdentity {
   id: number;
   first_name: string | null;
   username: string | null;
+  /** Mini App only: the Telegram app's language, used for a brand-new user. */
+  language_code?: string | null;
 }
 
 function dataCheckString(fields: Record<string, string>): string {
@@ -65,9 +67,14 @@ export function verifyInitData(
   const expected = createHmac("sha256", secret).update(dataCheckString(fields)).digest("hex");
   if (!safeEqualHex(expected, hash)) return null;
   try {
-    const user = JSON.parse(fields.user ?? "null") as { id?: number; first_name?: string; username?: string } | null;
+    const user = JSON.parse(fields.user ?? "null") as { id?: number; first_name?: string; username?: string; language_code?: string } | null;
     if (!user || !Number.isSafeInteger(user.id) || (user.id ?? 0) <= 0) return null;
-    return { id: user.id!, first_name: user.first_name ?? null, username: user.username ?? null };
+    return {
+      id: user.id!,
+      first_name: typeof user.first_name === "string" ? user.first_name : null,
+      username: typeof user.username === "string" ? user.username : null,
+      language_code: typeof user.language_code === "string" ? user.language_code : null,
+    };
   } catch {
     return null;
   }

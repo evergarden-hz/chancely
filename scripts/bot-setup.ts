@@ -2,7 +2,7 @@
  * Registers the bot with Telegram after a deploy:
  *   - webhook  -> <site>/api/telegram/webhook (with TELEGRAM_WEBHOOK_SECRET)
  *   - command menu in uz / ru / en
- *   - menu button that opens the website inside Telegram (the Mini App replaces it in Stage 5)
+ *   - menu button that opens the Mini App (<site>/tma)
  *
  *   npm run bot:setup -- --env .env.production   (recommended: production values in a separate file)
  *   npm run bot:setup                            (values from .env)
@@ -42,9 +42,9 @@ await api.setWebhook(`${site}/api/telegram/webhook`, {
 });
 await api.setMyCommands(botCommands("uz"));
 for (const l of LOCALES) await api.setMyCommands(botCommands(l), { language_code: l });
-await api.setChatMenuButton({ menu_button: { type: "web_app", text: "GoChance", web_app: { url: `${site}/uz` } } });
+await api.setChatMenuButton({ menu_button: { type: "web_app", text: "GoChance", web_app: { url: `${site}/tma` } } });
 
 const info = await api.getWebhookInfo();
 console.log(`@${me.username}: webhook ${info.url}`);
 console.log(`pending updates: ${info.pending_update_count}${info.last_error_message ? `, last error: ${info.last_error_message}` : ""}`);
-console.log("Commands and menu button set. Open the bot in Telegram and send /start.");
+console.log(`Commands set; menu button opens ${site}/tma. Open the bot in Telegram and send /start.`);

@@ -1,7 +1,12 @@
 import "server-only";
 import path from "node:path";
 import { Document, Font, Page, renderToBuffer, StyleSheet, Text, View } from "@react-pdf/renderer";
-import type { Achievement, AppUser } from "../types";
+import { BRAND } from "../brand";
+import { formatDate } from "../format";
+import { achievementsOf } from "../portfolio";
+import { todayInTashkent } from "../schemas/common";
+import { translator } from "../translator";
+import type { Achievement, AppUser, Locale } from "../types";
 
 // DejaVu Sans covers Latin (incl. Uzbek oʻ/gʻ), Cyrillic and common symbols. Bundled with the app
 // (see next.config.ts outputFileTracingIncludes) so the PDF works offline and on Vercel.
@@ -67,4 +72,16 @@ export async function renderPortfolioPdf(user: AppUser, items: Achievement[], la
     </Document>
   );
   return renderToBuffer(doc);
+}
+
+/** The user's portfolio as a PDF in the given language (site download and the Mini App's "send to chat"). */
+export async function portfolioPdfFor(user: AppUser, locale: Locale): Promise<Buffer> {
+  const t = translator(locale);
+  const items = await achievementsOf(user.id);
+  return renderPortfolioPdf(user, items, {
+    heading: t("portfolio.pdfTitle"),
+    subtitle: [user.grade ? t("catalog.gradeN", { grade: user.grade }) : null, user.region ? t(`region.${user.region}`) : null].filter(Boolean).join(" · "),
+    footer: t("portfolio.pdfGenerated", { brand: BRAND, date: formatDate(todayInTashkent(), locale) }),
+    meta: (a) => [t(`achievementType.${a.type}`), a.level ? t(`level.${a.level}`) : null, a.date ? formatDate(a.date, locale) : null].filter(Boolean).join(" · "),
+  });
 }

@@ -1,0 +1,33 @@
+# Scheduled jobs for hosts without built-in cron (e.g. Netlify).
+# On Vercel they run from vercel.json, so this workflow stays off unless the repository
+# variable CRON_VIA_GITHUB is "true". Settings: see docs/DEPLOY.md, "If Vercel is unavailable".
+name: Cron
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # daily: reminders + DB maintenance (08:00 Tashkent)
+    - cron: "0 4 * * 1" # Monday digest (09:00 Tashkent)
+  workflow_dispatch:
+    inputs:
+      job:
+        description: Which job to run
+        type: choice
+        options: [daily, weekly-digest]
+        default: daily
+
+permissions: {}
+
+jobs:
+  call:
+    if: vars.CRON_VIA_GITHUB == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Call the cron endpoint
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          JOB: ${{ github.event_name == 'workflow_dispatch' && inputs.job || (github.event.schedule == '0 4 * * 1' && 'weekly-digest' || 'daily') }}
+        run: |
+          test -n "$SITE_URL" -a -n "$CRON_SECRET" || { echo "Set the SITE_URL variable and the CRON_SECRET secret"; exit 1; }
+          curl --fail-with-body -sS -m 300 -H "Authorization: Bearer $CRON_SECRET" "${SITE_URL%/}/api/cron/$JOB"

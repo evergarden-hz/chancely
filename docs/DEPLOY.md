@@ -1,4 +1,6 @@
-# Деплой на Vercel: сайт, бот, плановые задачи (Windows и macOS)
+# Деплой: сайт, бот, Mini App, плановые задачи (Windows и macOS)
+
+Основной вариант — Vercel (шаги 1–6). Если Vercel недоступен — раздел [«Если Vercel недоступен: Netlify»](#если-vercel-недоступен-netlify) в конце.
 
 Понадобятся аккаунты: GitHub (репозиторий уже там), [Supabase](https://supabase.com), [Vercel](https://vercel.com) и Telegram. Всё бесплатно: Supabase Free и Vercel Hobby. Ключи вводятся только в `.env` на вашем компьютере и в настройках Vercel; в репозиторий и в чат их не кладите.
 
@@ -52,7 +54,6 @@ npx tsx --env-file=.env.production scripts/import-seed.ts
 | `SESSION_SECRET` | случайная строка от 32 символов, см. ниже |
 | `ADMIN_TELEGRAM_IDS` | ваш Telegram id |
 | `NEXT_PUBLIC_SITE_URL` | адрес сайта, например `https://gochance.vercel.app` |
-
 | `TELEGRAM_WEBHOOK_SECRET` | случайная строка (только буквы, цифры, `_`, `-`), см. ниже |
 | `CRON_SECRET` | ещё одна случайная строка |
 
@@ -91,7 +92,7 @@ NEXT_PUBLIC_SITE_URL=https://gochance.vercel.app
 npm run bot:setup -- --env .env.production
 ```
 
-Скрипт напечатает адрес webhook. Откройте бота в Telegram → `/start`: должен прийти выбор языка, затем вопросы кнопками и подборка.
+Скрипт напечатает адрес webhook. Откройте бота в Telegram → `/start`: должен прийти выбор языка, затем вопросы кнопками и подборка. Кнопка меню **GoChance** слева от поля ввода открывает Mini App (`/tma`) — подробнее в [TMA.md](TMA.md).
 
 3. Плановые задачи Vercel подхватит сам из `vercel.json` (Settings → Cron Jobs): напоминания и обслуживание базы — каждый день в 08:00 по Ташкенту, дайджест — по понедельникам в 09:00. На тарифе Hobby задача срабатывает в пределах часа от указанного времени.
 
@@ -114,3 +115,27 @@ npm run bot:setup -- --env .env.production
 - Вход через Telegram работает; в профиле сохраняются данные; в каталоге доступна сортировка «по соответствию».
 - Портфолио: загрузка файла и «Скачать PDF».
 - Бот отвечает на `/start`, `/picks`, `/saved`, `/settings`; `/test_reminder` присылает напоминание.
+- Mini App: кнопка меню бота → каталог в цветах вашей темы Telegram; вкладка «Мои заявки» показывает сохранённое в боте; на странице возможности внизу синяя кнопка «★ Сохранено»; в «Портфолио» кнопка «Прислать PDF в чат» присылает файл от бота.
+
+## Если Vercel недоступен: Netlify
+
+Например, Vercel временно не пускает из-за проверки телефона. Тогда два пути:
+
+1. **Подождать** окончания блокировки и продолжить с шага 3 — код под Vercel готов.
+2. **Netlify** — бесплатный тариф, вход через GitHub, Next.js 16 поддерживается официально. Отличия от Vercel:
+   - лимиты бесплатного тарифа считаются в кредитах (300 в месяц, хватает примерно на 15 ГБ трафика или около 20 деплоев); когда они кончаются, сайт ставится на паузу до следующего месяца — для старта этого достаточно;
+   - встроенного cron в формате `vercel.json` нет — плановые задачи запускает GitHub Actions (файл `.github/workflows/cron.yml` уже в репозитории);
+   - на Netlify проект пока не разворачивали: если что-то из списка «Проверка после деплоя» не работает (вероятнее всего — PDF портфолио), текст ошибки ищите в **Logs → Functions**.
+
+Шаги:
+
+1. [app.netlify.com](https://app.netlify.com) → войти через GitHub → **Add new project → Import an existing project → GitHub** → `chancely`. Настройки сборки подтянутся из `netlify.toml` (`npm run build`, Node 22).
+2. **Site configuration → Environment variables** — те же переменные, что в таблице шага 3. `NEXT_PUBLIC_SITE_URL` — адрес вида `https://<имя>.netlify.app` (имя можно поменять в **Site configuration → Change site name**, затем **Deploys → Trigger deploy**).
+3. Шаги 4 и 5 — как для Vercel, только с адресом `netlify.app` (в `/setdomain`, в `.env.production`).
+4. Плановые задачи через GitHub: репозиторий на GitHub → **Settings → Secrets and variables → Actions**:
+   - вкладка **Secrets** → **New repository secret**: `CRON_SECRET` — то же значение, что в Netlify;
+   - вкладка **Variables** → **New repository variable**: `SITE_URL` = `https://<имя>.netlify.app` и `CRON_VIA_GITHUB` = `true`.
+   
+   Проверка: вкладка **Actions** → **Cron** → **Run workflow** → `daily`. В логе шага будет ответ задачи, например `{"ok":true,...}`. По расписанию GitHub запускает задачи с опозданием до получаса — для напоминаний «за N дней» это не важно.
+
+Если позже переедете на Vercel, удалите переменную `CRON_VIA_GITHUB` (иначе задачи будут вызываться дважды; повторных сообщений не будет — их отсекает `notification_log`, но это лишняя нагрузка).

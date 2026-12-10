@@ -9,7 +9,10 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ["@react-pdf/renderer"],
   poweredByHeader: false,
   // Fonts for the portfolio PDF are read from disk at runtime.
-  outputFileTracingIncludes: { "/api/portfolio/pdf": ["./assets/fonts/**"] },
+  outputFileTracingIncludes: {
+    "/api/portfolio/pdf": ["./assets/fonts/**"],
+    "/api/tma/portfolio/pdf": ["./assets/fonts/**"],
+  },
   async headers() {
     return [
       {
@@ -24,6 +27,15 @@ const nextConfig: NextConfig = {
         // The Mini App (/tma) is shown inside Telegram's iframe; everything else must not be framed.
         source: "/((?!tma).*)",
         headers: [{ key: "X-Frame-Options", value: "SAMEORIGIN" }],
+      },
+      {
+        // Telegram's mobile and desktop apps open it in a WebView (not a frame); only Telegram Web frames it.
+        source: "/tma/:path*",
+        headers: [{ key: "Content-Security-Policy", value: "frame-ancestors 'self' https://web.telegram.org" }],
+      },
+      {
+        source: "/tma",
+        headers: [{ key: "Content-Security-Policy", value: "frame-ancestors 'self' https://web.telegram.org" }],
       },
     ];
   },

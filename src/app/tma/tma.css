@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* Dark styles follow Telegram's colour scheme (set by TmaRoot), not the OS. */
+@custom-variant dark (&:where([data-scheme="dark"], [data-scheme="dark"] *));
+
+/* Fallbacks for when the page is opened outside Telegram (Telegram sets --tg-theme-* itself). */
+:root {
+  --fb-bg: #ffffff;
+  --fb-text: #000000;
+  --fb-hint: #707579;
+  --fb-link: #2481cc;
+  --fb-button: #2481cc;
+  --fb-button-text: #ffffff;
+  --fb-secondary-bg: #efeff4;
+  --fb-separator: #e0e0e5;
+  --fb-destructive: #e53935;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fb-bg: #212121;
+    --fb-text: #ffffff;
+    --fb-hint: #aaaaaa;
+    --fb-link: #8774e1;
+    --fb-button: #8774e1;
+    --fb-button-text: #ffffff;
+    --fb-secondary-bg: #181818;
+    --fb-separator: #303030;
+    --fb-destructive: #ee686f;
+  }
+}
+
+@theme inline {
+  --color-tg-bg: var(--tg-theme-bg-color, var(--fb-bg));
+  --color-tg-text: var(--tg-theme-text-color, var(--fb-text));
+  --color-tg-hint: var(--tg-theme-hint-color, var(--fb-hint));
+  --color-tg-link: var(--tg-theme-link-color, var(--fb-link));
+  --color-tg-button: var(--tg-theme-button-color, var(--fb-button));
+  --color-tg-button-text: var(--tg-theme-button-text-color, var(--fb-button-text));
+  --color-tg-secondary: var(--tg-theme-secondary-bg-color, var(--fb-secondary-bg));
+  --color-tg-section: var(--tg-theme-section-bg-color, var(--tg-theme-bg-color, var(--fb-bg)));
+  --color-tg-accent: var(--tg-theme-accent-text-color, var(--tg-theme-link-color, var(--fb-link)));
+  --color-tg-subtitle: var(--tg-theme-subtitle-text-color, var(--tg-theme-hint-color, var(--fb-hint)));
+  --color-tg-destructive: var(--tg-theme-destructive-text-color, var(--fb-destructive));
+  --color-tg-separator: var(--tg-theme-section-separator-color, var(--fb-separator));
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+html,
+body {
+  background: var(--color-tg-secondary);
+  color: var(--color-tg-text);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+@utility section {
+  @apply rounded-2xl bg-tg-section;
+}
+@utility field {
+  @apply w-full rounded-xl border border-tg-separator bg-tg-bg px-3 py-2.5 text-[15px] text-tg-text outline-none placeholder:text-tg-hint focus:border-tg-button;
+}
+@utility pill {
+  @apply inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-colors;
+}
+@utility tg-btn {
+  @apply inline-flex items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-[15px] font-semibold transition-opacity active:opacity-70 disabled:opacity-50;
+}
+@utility hint {
+  @apply text-sm text-tg-hint;
+}

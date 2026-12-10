@@ -1,7 +1,8 @@
 import { LOCALES } from "./constants";
 
 export function siteUrl(): string {
-  const u = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "http://localhost:3000");
+  // NEXT_PUBLIC_SITE_URL wins; then the host's own variable (Vercel: VERCEL_URL, Netlify: URL).
+  const u = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : process.env.URL || "http://localhost:3000");
   return u.replace(/\/$/, "");
 }
 

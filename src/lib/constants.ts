@@ -68,6 +68,10 @@ export const APPLICATION_STATUSES = ["interested", "preparing", "submitted", "re
 export const ACHIEVEMENT_TYPES = ["olympiad", "contest", "project", "volunteering", "course", "other"] as const;
 export const SUBMISSION_STATUSES = ["pending", "approved", "rejected"] as const;
 export const NOTIFICATION_STATUSES = ["sent", "failed"] as const;
+export const TEST_KINDS = ["ielts", "toefl", "duolingo", "sat", "act", "topik", "jlpt", "hsk", "yos", "dtm", "other"] as const;
+export const ESSAY_TAGS = ["about_me", "why_major", "challenge", "goals", "community", "other"] as const;
+export const RECOMMENDER_STATUSES = ["planned", "asked", "received"] as const;
+export const DOCUMENT_KINDS = ["transcript", "certificate", "diploma", "recommendation", "translation", "passport", "other"] as const;
 
 /** Postgres enum name -> TS values. Used by scripts/check-enums.ts. */
 export const DB_ENUMS: Record<string, readonly string[]> = {
@@ -93,6 +97,10 @@ export const DB_ENUMS: Record<string, readonly string[]> = {
   achievement_type: ACHIEVEMENT_TYPES,
   submission_status: SUBMISSION_STATUSES,
   notification_status: NOTIFICATION_STATUSES,
+  test_kind: TEST_KINDS,
+  essay_tag: ESSAY_TAGS,
+  recommender_status: RECOMMENDER_STATUSES,
+  document_kind: DOCUMENT_KINDS,
 };
 
 /** Days before a deadline when reminders are sent. */
@@ -105,6 +113,11 @@ export const VERIFICATION_TTL_DAYS = 90;
 export const PROOF_BUCKET = "proofs";
 export const PROOF_MAX_BYTES = 5 * 1024 * 1024;
 export const PROOF_MIME_TYPES = ["application/pdf", "image/jpeg", "image/png", "image/webp"] as const;
+
+/** Application documents (v2): private bucket, 10 MB per file, 50 MB per student (also enforced in the DB). */
+export const DOCS_BUCKET = "applicant-docs";
+export const DOC_MAX_BYTES = 10 * 1024 * 1024;
+export const DOC_QUOTA_BYTES = 50 * 1024 * 1024;
 
 /** Business timezone: deadlines and "today" are evaluated in Tashkent. */
 export const APP_TIMEZONE = "Asia/Tashkent";

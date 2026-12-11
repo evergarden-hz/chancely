@@ -1,0 +1,119 @@
+"use server";
+
+import { revalidatePath } from "next/cache";
+import {
+  type ApplicantError,
+  deleteAllDocumentsFor,
+  deleteDocumentFor,
+  deleteEssayFor,
+  deleteRecommenderFor,
+  deleteTestScoreFor,
+  prepareDocumentUploadFor,
+  saveApplicantProfileFor,
+  saveDocumentFor,
+  saveEssayFor,
+  saveRecommenderFor,
+  saveTestScoreFor,
+} from "@/lib/applicant";
+import { requireUser } from "@/lib/auth/guard";
+import { allow } from "@/lib/rate-limit";
+import { GRADE_SUBJECTS, GRADE_YEARS } from "@/lib/schemas/applicant";
+
+export interface ApplicantState {
+  ok?: boolean;
+  error?: ApplicantError;
+}
+
+const s = (fd: FormData, k: string) => {
+  const v = fd.get(k);
+  return v === null ? null : String(v).trim() || null;
+};
+const n = (fd: FormData, k: string) => {
+  const v = s(fd, k)?.replace(",", ".");
+  return v ? Number(v) : null;
+};
+
+async function guarded(fn: (userId: string) => Promise<{ ok: true } | { error: ApplicantError } | void>): Promise<ApplicantState> {
+  const user = await requireUser();
+  if (!(await allow(`act:${user.id}`, 120, 60))) return { error: "rate" };
+  const res = await fn(user.id);
+  revalidatePath("/[locale]/apply-profile", "page");
+  return res && "error" in res ? { error: res.error } : { ok: true };
+}
+
+export async function saveApplicantProfile(_prev: ApplicantState, fd: FormData): Promise<ApplicantState> {
+  const grades: Record<string, Record<string, number>> = {};
+  for (const y of GRADE_YEARS) {
+    for (const sub of GRADE_SUBJECTS) {
+      const v = n(fd, `g_${y}_${sub}`);
+      if (v !== null) (grades[y] ??= {})[sub] = v;
+    }
+  }
+  return guarded((uid) =>
+    saveApplicantProfileFor(uid, {
+      legal_first_name: s(fd, "legal_first_name"),
+      legal_last_name: s(fd, "legal_last_name"),
+      citizenship: s(fd, "citizenship")?.toUpperCase() ?? null,
+      city: s(fd, "city"),
+      contact_email: s(fd, "contact_email"),
+      contact_phone: s(fd, "contact_phone"),
+      school_name: s(fd, "school_name"),
+      grade_avg: n(fd, "grade_avg"),
+      grades,
+    }),
+  );
+}
+
+export async function saveTestScore(_prev: ApplicantState, fd: FormData): Promise<ApplicantState> {
+  return guarded((uid) =>
+    saveTestScoreFor(uid, s(fd, "id"), {
+      test: s(fd, "test"),
+      test_name: s(fd, "test_name"),
+      score: n(fd, "score"),
+      sub_scores: s(fd, "sub_scores"),
+      taken_on: s(fd, "taken_on"),
+      valid_until: s(fd, "valid_until"),
+    }),
+  );
+}
+
+export async function saveEssay(_prev: ApplicantState, fd: FormData): Promise<ApplicantState> {
+  return guarded((uid) =>
+    saveEssayFor(uid, s(fd, "id"), { title: s(fd, "title") ?? "", tags: fd.getAll("tags").map(String), body: String(fd.get("body") ?? "") }),
+  );
+}
+
+export async function saveRecommender(_prev: ApplicantState, fd: FormData): Promise<ApplicantState> {
+  return guarded((uid) =>
+    saveRecommenderFor(uid, s(fd, "id"), {
+      name: s(fd, "name") ?? "",
+      position: s(fd, "position"),
+      contact: s(fd, "contact"),
+      status: s(fd, "status"),
+      note: s(fd, "note"),
+    }),
+  );
+}
+
+/** One delete action for every list on the page: `what` picks the table. */
+export async function deleteApplicantItem(fd: FormData): Promise<void> {
+  const del = { test: deleteTestScoreFor, essay: deleteEssayFor, recommender: deleteRecommenderFor, document: deleteDocumentFor }[String(fd.get("what"))];
+  if (del) await guarded((uid) => del(uid, fd.get("id")));
+}
+
+export async function deleteAllDocuments(_prev: ApplicantState, fd: FormData): Promise<ApplicantState> {
+  if (fd.get("confirm") !== "DELETE") return { error: "invalid" };
+  return guarded(async (uid) => ((await deleteAllDocumentsFor(uid)) ? { ok: true } : { error: "generic" }));
+}
+
+/** Step 1 of a document upload: a one-time signed URL in the user's own folder. */
+export async function prepareDocumentUpload(input: { file_name: string; mime_type: string; size: number }) {
+  const user = await requireUser();
+  if (!(await allow(`upload:${user.id}`, 20, 600))) return { error: "rate" as const };
+  return prepareDocumentUploadFor(user.id, input);
+}
+
+/** Step 2: record the uploaded file. */
+export async function saveDocument(input: { kind: string; title: string; path: string; file_name: string }): Promise<ApplicantState> {
+  return guarded((uid) => saveDocumentFor(uid, input));
+}

@@ -32,9 +32,9 @@ function Toggle({ name, checked, label, hint }: { name: string; checked: boolean
   );
 }
 
-function Block({ n, title, hint, children }: { n: string; title: string; hint?: string; children: React.ReactNode }) {
+export function Block({ n, title, hint, id, children }: { n: string; title: string; hint?: string; id?: string; children: React.ReactNode }) {
   return (
-    <section className="surface p-5 sm:p-7">
+    <section id={id} className="surface scroll-mt-24 p-5 sm:p-7">
       <div className="flex items-baseline gap-3">
         <span className="text-[13px] font-extrabold text-accent-500 tabular-nums">{n}</span>
         <div>

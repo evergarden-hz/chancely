@@ -3,6 +3,8 @@ import { reviewSubmission } from "@/app/actions/admin";
 import { examAdmin } from "@/app/actions/exams";
 import { allSessions, examsToCheck } from "@/lib/exams-view";
 import { allTrajectories } from "@/lib/trajectories-view";
+import { moderationQueue } from "@/lib/stories";
+import { moderateAction } from "@/app/actions/stories";
 import { TrajectoryEditor } from "@/components/admin/TrajectoryEditor";
 import { Link } from "@/i18n/navigation";
 import { adminStats, allOpportunities, needsCheckQueue, pendingSubmissions, type QueueReason } from "@/lib/admin";
@@ -28,7 +30,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
   const locale = await pageLocale(params);
   await requireAdmin();
   const sp = await searchParams;
-  const tab = sp.tab === "all" || sp.tab === "submissions" || sp.tab === "exams" || sp.tab === "trajectories" ? sp.tab : "queue";
+  const tab = sp.tab === "all" || sp.tab === "submissions" || sp.tab === "exams" || sp.tab === "trajectories" || sp.tab === "stories" ? sp.tab : "queue";
   const q = typeof sp.q === "string" ? sp.q.slice(0, 100) : "";
   const [stats, toCheck] = await Promise.all([adminStats(), examsToCheck()]);
 
@@ -38,6 +40,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
     ["submissions", `Предложения (${stats.pendingSubmissions})`],
     ["exams", `Экзамены${toCheck.length ? ` (${toCheck.length})` : ""}`],
     ["trajectories", "Траектории"],
+    ["stories", "Истории"],
   ] as const;
 
   return (
@@ -65,6 +68,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
         {tab === "submissions" && <Submissions />}
         {tab === "exams" && <Exams toCheck={toCheck} />}
         {tab === "trajectories" && <Trajectories />}
+        {tab === "stories" && <StoriesQueue />}
       </div>
     </div>
   );
@@ -214,6 +218,47 @@ async function Trajectories() {
       <p className="text-sm text-stone-600">Шаги: <code>{"{term, opp: slug}"}</code>, <code>{"{term, exam: test}"}</code> или <code>{"{term, note: {uz, ru, en}}"}</code>; term — 10_1, 10_2, 11_1, 11_2. В заметках только советы, без дат и цифр: факты берутся из записей.</p>
       {rows.map(({ id: _, ...r }) => <TrajectoryEditor key={r.slug} title={`${r.sort}. ${r.title.ru} (${r.status})`} json={JSON.stringify(r, null, 2)} />)}
       <TrajectoryEditor title="+ Новая траектория" json={JSON.stringify(blank, null, 2)} />
+    </div>
+  );
+}
+
+/** Stories and questions/answers waiting for moderation. Check there is no personal data before approving. */
+async function StoriesQueue() {
+  const q = await moderationQueue();
+  const btns = (kind: string, id: string, withNote = false) => (
+    <div className="mt-2 flex flex-wrap items-center gap-2">
+      {[["1", "Одобрить", "btn-primary"], ["0", "Отклонить", "btn-secondary"]].map(([v, label, cls]) => (
+        <form key={v} action={moderateAction} className="flex gap-2">
+          <input type="hidden" name="kind" value={kind} /><input type="hidden" name="id" value={id} /><input type="hidden" name="approve" value={v} />
+          {withNote && v === "0" && <input name="note" placeholder="Причина (увидит автор)" className="input h-9" />}
+          <button className={`${cls} h-9 text-sm`}>{label}</button>
+        </form>
+      ))}
+    </div>
+  );
+  return (
+    <div className="space-y-6 text-sm">
+      <section>
+        <h2 className="mb-2 font-bold">Истории ({q.stories.length})</h2>
+        {q.stories.length === 0 && <p className="text-stone-600">Нет новых историй.</p>}
+        {q.stories.map((s) => (
+          <div key={String(s.id)} className="card mb-2 space-y-1 p-3">
+            <p><b>{String(s.outcome)} · {String(s.year)}</b> · {s.show_name ? `имя: ${String(s.display_name)}` : "без имени"}</p>
+            {(["scores", "essay", "mistakes", "advice"] as const).map((k) => s[k] && <p key={k} className="whitespace-pre-line"><b>{k}:</b> {String(s[k])}</p>)}
+            {btns("story", String(s.id), true)}
+          </div>
+        ))}
+      </section>
+      <section>
+        <h2 className="mb-2 font-bold">Вопросы и ответы ({q.questions.length})</h2>
+        {q.questions.map((x) => (
+          <div key={x.id} className="card mb-2 p-3">
+            <p><b>{x.status === "pending" ? "Вопрос" : "Ответ автора"}:</b> {x.question}</p>
+            {x.answer && <p className="mt-1 whitespace-pre-line">{x.answer}</p>}
+            {btns("question", x.id)}
+          </div>
+        ))}
+      </section>
     </div>
   );
 }

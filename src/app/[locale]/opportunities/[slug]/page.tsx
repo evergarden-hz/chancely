@@ -13,6 +13,8 @@ import { deadlineSummary } from "@/lib/deadline";
 import { formatDate } from "@/lib/format";
 import { pageLocale } from "@/lib/locale";
 import { requirementLines } from "@/lib/prepare-view";
+import { storiesFor } from "@/lib/stories";
+import { StoryCard } from "@/components/StoryCard";
 import { matchOpportunity } from "@/lib/matching";
 import { opportunityFacts } from "@/lib/opportunity-facts";
 import { getPublicBySlug, listPublic } from "@/lib/opportunities";
@@ -55,6 +57,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
     .filter((x) => x.id !== o.id && x.subjects.some((s) => o.subjects.includes(s)) && x.deadline_state !== "closed")
     .slice(0, 3);
 
+  const stories = await storiesFor(o.id);
   const facts = opportunityFacts(o, t as unknown as T, locale);
 
   const hiddenId = <input type="hidden" name="opportunity_id" value={o.id} />;
@@ -181,6 +184,14 @@ export default async function OpportunityPage({ params }: { params: Params }) {
                 {o.last_verified_at && <span>{t("verification.lastChecked", { date: formatDate(o.last_verified_at, locale) })}</span>}
                 <Link href={`/suggest?about=${o.slug}`} className="font-semibold underline decoration-stone-300 underline-offset-4 hover:text-ink">{t("opp.reportIssue")}</Link>
               </div>
+            </section>
+
+            <section className="space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("stories.onOpp")}</h2>
+                <Link href={user ? `/stories/new?o=${o.slug}` : `/login?next=/${locale}/stories/new?o=${o.slug}`} className="text-[14px] font-bold text-brand-700 hover:underline dark:text-brand-300">{t("stories.share")}</Link>
+              </div>
+              {stories.length === 0 ? <p className="text-[14px] text-muted">{t("stories.empty")}</p> : stories.map((s) => <StoryCard key={s.id} s={s} back={user ? `/${locale}/opportunities/${o.slug}` : null} />)}
             </section>
           </article>
 

@@ -2,7 +2,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 
-select plan(80);
+select plan(83);
 
 -- -----------------------------------------------------------------------------
 -- Fixtures (as postgres)
@@ -329,6 +329,22 @@ set local role authenticated;
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}';
 select is((select count(*)::int from public.trajectory_enrollments), 0, 'users do not see others'' trajectory choices');
 select throws_ok($$update public.trajectories set sort = 1$$, '42501', null, 'users cannot edit trajectories');
+reset role;
+
+-- 13. Graduate stories (v2 stage 6)
+insert into public.stories (user_id, opportunity_id, outcome, year, advice, consent_at, status)
+  select '10000000-0000-0000-0000-00000000000b', id, 'admitted', 2026, 'Start early, ask for recommendations in September.', now(), 'approved' from public.opportunities limit 1;
+select throws_ok(
+  $$insert into public.stories (user_id, opportunity_id, outcome, year, advice, consent_at, show_name)
+    select '10000000-0000-0000-0000-00000000000a', id, 'won', 2026, 'Long enough advice text here.', now(), true from public.opportunities limit 1$$,
+  '23514', null, 'a shown name must be given');
+set local role authenticated;
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}';
+select is((select count(*)::int from public.stories), 0, 'users do not read others'' stories directly');
+select throws_ok(
+  $$insert into public.stories (user_id, opportunity_id, outcome, year, advice, consent_at, status)
+    select '10000000-0000-0000-0000-00000000000a', id, 'won', 2026, 'Long enough advice text here.', now(), 'approved' from public.opportunities limit 1$$,
+  '42501', null, 'authors cannot publish their own story');
 reset role;
 
 select * from finish();

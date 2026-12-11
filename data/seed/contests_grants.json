@@ -2179,5 +2179,210 @@
       "russian-language"
     ],
     "status": "published"
+  },
+  {
+    "slug": "yris-essay-prize",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Yale Review of International Studies esse tanlovi",
+      "ru": "Конкурс эссе Yale Review of International Studies",
+      "en": "Yale Review of International Studies Essay Prize"
+    },
+    "short_description": {
+      "uz": "Istalgan mamlakatdagi maktab oʻquvchilari uchun xalqaro munosabatlar boʻyicha bepul esse tanlovi.",
+      "ru": "Бесплатный конкурс эссе по международным отношениям для школьников из любой страны.",
+      "en": "A free international relations essay contest for high school students from any country."
+    },
+    "description": {
+      "uz": "Tanlovni Yale universitetining talabalar jurnali YRIS oʻtkazadi. Ingliz tilida xalqaro munosabatlar mavzusida yakka esse yoziladi, ishlar anonim baholanadi. Eng yaxshi esselar jurnalda chop etiladi, bosh sovrin 3990 AQSh dollarigacha. Roʻyxat, topshirish va yozish boʻyicha seminarlar bepul.",
+      "ru": "Конкурс проводит студенческий журнал Йельского университета YRIS. Пишется индивидуальное эссе на английском на тему международных отношений, работы оцениваются анонимно. Лучшие эссе публикуются в журнале, главный приз — до 3990 долларов США. Регистрация, подача и писательские семинары бесплатные.",
+      "en": "The contest is run by YRIS, Yale's undergraduate journal of international affairs. You write an individual essay in English on international relations, judged anonymously. The best essays are published in the journal and the top prize is up to USD 3,990. Registration, submission and writing workshops are free."
+    },
+    "organizer": "Yale Review of International Studies",
+    "country": "US",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "social_sciences",
+      "history"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Esse ingliz tilida.",
+      "ru": "Эссе на английском.",
+      "en": "Essays are in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-31",
+    "deadline_note": {
+      "uz": "Roʻyxat va topshirish 2027-yil 31-yanvar, 23:59 (AQSh sharqiy vaqti)gacha. 27-dekabrgacha topshirsangiz, yutuqqa 100 dollar qoʻshiladi.",
+      "ru": "Регистрация и подача — до 31 января 2027 года, 23:59 по восточному времени США. При подаче до 27 декабря к выигрышу добавят 100 долларов.",
+      "en": "Register and submit by 31 January 2027, 11:59 PM ET. Submitting by 27 December adds USD 100 to any prize."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://highschoolessaycomp.org/",
+    "application_url": null,
+    "sources": [
+      "https://highschoolessaycomp.org/",
+      "https://highschoolessaycomp.org/faq",
+      "https://yris.yira.org/yris-essay-prize/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "essay",
+      "free",
+      "online"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "never-such-innocence-competition",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Never Such Innocence xalqaro tanlovi",
+      "ru": "Международный конкурс Never Such Innocence",
+      "en": "Never Such Innocence International Competition"
+    },
+    "short_description": {
+      "uz": "9–18 yoshlilar uchun bepul she'r, rasm va qisqa film tanlovi; 2026/27 mavzusi — «Mening koʻzim bilan».",
+      "ru": "Бесплатный конкурс стихов, рисунков и короткометражек для 9–18 лет; тема 2026/27 — «Моими глазами».",
+      "en": "A free poetry, art and short film competition for ages 9–18; the 2026/27 theme is 'Through My Eyes'."
+    },
+    "description": {
+      "uz": "Tanlovni Buyuk Britaniyadagi Never Such Innocence xayriya tashkiloti oʻtkazadi. Ishtirokchilar urush va mojarolarga oʻz nigohini sheʼr, rasm yoki 3 daqiqagacha boʻlgan film orqali ifodalaydi. Sheʼrni istalgan tilda yozish mumkin; ingliz tilida boʻlmasa, matn va ovozli yozuv qoʻshiladi. Har bir toifaga bittadan ish yuborish mumkin, sunʼiy intellekt bilan yaratilgan ishlar qabul qilinmaydi.",
+      "ru": "Конкурс проводит британская благотворительная организация Never Such Innocence. Участники показывают свой взгляд на войну и конфликты через стихи, рисунки или фильм до 3 минут. Стихи можно писать на любом языке; если не на английском, прикладывают текст и аудиозапись. В каждую категорию можно подать одну работу, работы с ИИ не принимаются.",
+      "en": "The competition is run by the UK charity Never Such Innocence. Entrants share their own view of war and conflict through poetry, art or a film of up to 3 minutes. Poems can be in any language; if not in English, include the text and a voice recording. One entry per category is allowed, and AI-made work is not accepted."
+    },
+    "organizer": "Never Such Innocence",
+    "country": "GB",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "art",
+      "literature",
+      "history"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 9,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "15 yosh va undan kichiklarning ishini kattalar (ota-ona yoki oʻqituvchi) yuboradi.",
+      "ru": "Работы участников 15 лет и младше подаёт взрослый (родитель или учитель).",
+      "en": "Entries from those aged 15 and under must be submitted by an adult, such as a parent or teacher."
+    },
+    "application_deadline": "2027-02-26",
+    "deadline_note": {
+      "uz": "Ishlar 2027-yil 26-fevralgacha qabul qilinadi. Gʻoliblar 5-maygacha xabardor qilinadi.",
+      "ru": "Работы принимают до 26 февраля 2027 года. Победителей уведомят до 5 мая.",
+      "en": "Entries close on 26 February 2027. Winners are notified by 5 May."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.neversuchinnocence.com/programmes/conversations-on-conflict/international-competition",
+    "application_url": null,
+    "sources": [
+      "https://www.neversuchinnocence.com/programmes/conversations-on-conflict/international-competition",
+      "https://www.neversuchinnocence.com/programmes/conversations-on-conflict/international-competition/full-competition-rules"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "free",
+      "online",
+      "creative"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "world-wildlife-day-youth-art-contest",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Butunjahon yovvoyi tabiat kuni xalqaro yoshlar rasm tanlovi",
+      "ru": "Международный молодёжный конкурс рисунков ко Всемирному дню дикой природы",
+      "en": "World Wildlife Day International Youth Art Contest"
+    },
+    "short_description": {
+      "uz": "4–18 yoshlilar uchun bepul rasm tanlovi; gʻoliblar BMT tadbirida 2027-yil 3-martda eʼlon qilinadi.",
+      "ru": "Бесплатный конкурс рисунков для 4–18 лет; победителей объявят на мероприятии ООН 3 марта 2027 года.",
+      "en": "A free art contest for ages 4–18; winners are announced at the UN celebration on 3 March 2027."
+    },
+    "description": {
+      "uz": "Tanlovni IFAW CITES kotibiyati va BMT Taraqqiyot dasturi bilan birga 9-marta oʻtkazmoqda. 2027-yil mavzusi — odamlar va yovvoyi hayvonlarning birga yashashi. Ish qoʻlda chiziladi (marker, qalam, boʻyoq) va IFAW saytiga yuklanadi. 2026-yilda 117 mamlakatdan 4200 dan ortiq ish keldi; gʻolib ishlar xalqaro tadbirlarda koʻrgazmaga qoʻyiladi.",
+      "ru": "Конкурс в девятый раз проводит IFAW вместе с секретариатом CITES и ПРООН. Тема 2027 года — сосуществование людей и диких животных. Работа рисуется вручную (маркеры, карандаши, краски) и загружается на сайт IFAW. В 2026 году прислали более 4200 работ из 117 стран; работы победителей выставляют на международных мероприятиях.",
+      "en": "IFAW runs the contest for the ninth time with the CITES Secretariat and UNDP. The 2027 theme is how people and wildlife can share spaces. Artwork must be hand-made with markers, pencils or paint and uploaded to IFAW's website. In 2026 more than 4,200 works came from 117 countries, and winning art is shown at international events."
+    },
+    "organizer": "IFAW (International Fund for Animal Welfare)",
+    "country": "US",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "art",
+      "environment"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-07",
+    "deadline_note": {
+      "uz": "Ishlar 2027-yil 7-fevral, 23:59 GMT gacha. Gʻoliblar 3-martda eʼlon qilinadi.",
+      "ru": "Работы — до 7 февраля 2027 года, 23:59 GMT. Победителей объявят 3 марта.",
+      "en": "Entries close on 7 February 2027, 23:59 GMT. Winners are announced on 3 March."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.ifaw.org/wwd-art-contest",
+    "application_url": null,
+    "sources": [
+      "https://www.ifaw.org/press-releases/launch-wwd-youth-art-contest-2027",
+      "https://wildlifeday.org/en/get-involved"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "free",
+      "online",
+      "creative"
+    ],
+    "status": "published"
   }
 ]

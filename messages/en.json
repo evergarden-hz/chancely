@@ -304,7 +304,8 @@
   },
   "login": {
     "title": "Log in",
-    "lead": "Log in with Telegram, Google or email. With Telegram you also get bot reminders and the Mini App. We never see your phone number.",
+    "lead": "Log in or sign up with your email and password. Google or Telegram work too.",
+    "orSocial": "or continue with",
     "google": "Continue with Google",
     "orEmail": "or with email",
     "signinTab": "Log in",

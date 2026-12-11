@@ -16,12 +16,15 @@ export function TelegramLogin({
   locale,
   next,
   labels,
+  compact = false,
 }: {
   bot: string;
   botId: string | null;
   locale: string;
   next: string;
   labels: { button: string; fallback: string };
+  /** Secondary placement (under the email form): the fallback link is a plain outlined button. */
+  compact?: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [authHref, setAuthHref] = useState<string | null>(null);
@@ -59,6 +62,8 @@ export function TelegramLogin({
         lang: locale,
       });
       setAuthHref(`https://oauth.telegram.org/auth?${qs}`);
+      // Compact: one plain button to Telegram's full-page login, no widget iframe.
+      if (compact) return;
     }
 
     const el = ref.current;
@@ -74,12 +79,26 @@ export function TelegramLogin({
     s.setAttribute("data-auth-url", authUrl);
     el.replaceChildren(s);
     return () => el.replaceChildren();
-  }, [bot, botId, locale, next]);
+  }, [bot, botId, locale, next, compact]);
 
   return (
     <div className="space-y-4">
-      <div ref={ref} className="flex min-h-12 justify-center" />
-      {authHref && (
+      {compact && botId ? (
+        <a
+          href={authHref ?? "#"}
+          aria-disabled={!authHref}
+          className="inline-flex w-full items-center justify-center gap-3 rounded-[14px] bg-white px-5 py-3 text-[15px] font-bold text-ink shadow-[0_0_0_1px_rgb(15_31_25/0.15)] transition-colors hover:bg-stone-50"
+        >
+          <svg aria-hidden viewBox="0 0 24 24" className="size-5">
+            <circle cx="12" cy="12" r="12" fill="#2AABEE" />
+            <path fill="#fff" d="M5.4 11.8 16.9 7.4c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1 .5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.4-.1l-6.9 4.3-3-.9c-.6-.2-.7-.6.2-1z" />
+          </svg>
+          {labels.button}
+        </a>
+      ) : (
+        <div ref={ref} className="flex min-h-12 justify-center" />
+      )}
+      {authHref && !compact && (
         <div className="space-y-2">
           <p className="text-[13px] text-muted">{labels.fallback}</p>
           <a href={authHref} className="btn-primary inline-flex rounded-[14px] px-5 py-3 text-[15px] font-bold">

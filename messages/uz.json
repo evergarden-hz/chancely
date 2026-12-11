@@ -304,7 +304,8 @@
   },
   "login": {
     "title": "Kirish",
-    "lead": "Telegram, Google yoki pochta orqali kiring. Telegram bilan bot eslatmalari va Mini App ham ishlaydi. Telefon raqamingiz bizga koʻrinmaydi.",
+    "lead": "Pochta va parol bilan kiring yoki roʻyxatdan oʻting. Google yoki Telegram orqali ham mumkin.",
+    "orSocial": "yoki",
     "google": "Google orqali kirish",
     "orEmail": "yoki pochta orqali",
     "signinTab": "Kirish",

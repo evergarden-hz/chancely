@@ -15,7 +15,9 @@ import {
   saveRecommenderFor,
   saveTestScoreFor,
 } from "@/lib/applicant";
+import { z } from "zod";
 import { requireUser } from "@/lib/auth/guard";
+import { createExtensionToken, revokeExtensionToken } from "@/lib/extension";
 import { allow } from "@/lib/rate-limit";
 import { GRADE_SUBJECTS, GRADE_YEARS } from "@/lib/schemas/applicant";
 
@@ -116,4 +118,25 @@ export async function prepareDocumentUpload(input: { file_name: string; mime_typ
 /** Step 2: record the uploaded file. */
 export async function saveDocument(input: { kind: string; title: string; path: string; file_name: string }): Promise<ApplicantState> {
   return guarded((uid) => saveDocumentFor(uid, input));
+}
+
+export interface ExtensionKeyState {
+  token?: string;
+  error?: "tooMany" | "rate";
+}
+
+/** Chrome extension: a new read-only key, returned once. */
+export async function createExtensionKey(_prev: ExtensionKeyState): Promise<ExtensionKeyState> {
+  const user = await requireUser();
+  if (!(await allow(`extkey:${user.id}`, 10, 3600))) return { error: "rate" };
+  const res = await createExtensionToken(user.id);
+  revalidatePath("/[locale]/apply-profile", "page");
+  return res;
+}
+
+export async function revokeExtensionKey(fd: FormData): Promise<void> {
+  const user = await requireUser();
+  const id = z.uuid().safeParse(fd.get("id"));
+  if (id.success) await revokeExtensionToken(user.id, id.data);
+  revalidatePath("/[locale]/apply-profile", "page");
 }

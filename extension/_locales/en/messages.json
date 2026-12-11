@@ -1,0 +1,55 @@
+{
+  "name": {
+    "message": "GoChance — application autofill"
+  },
+  "description": {
+    "message": "Fills empty application form fields from your GoChance profile. Never submits on its own."
+  },
+  "pasteKey": {
+    "message": "Paste the key from the GoChance site (Application data → Chrome extension)."
+  },
+  "saveKey": {
+    "message": "Save"
+  },
+  "whereKey": {
+    "message": "Where do I get a key?"
+  },
+  "badKey": {
+    "message": "This does not look like a GoChance key."
+  },
+  "lead": {
+    "message": "Open the application form and press the button."
+  },
+  "fill": {
+    "message": "Fill this page"
+  },
+  "loading": {
+    "message": "Loading…"
+  },
+  "filled": {
+    "message": "Fields filled: $N$ (outlined in green).",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "notFilled": {
+    "message": "Not filled, please type these yourself:"
+  },
+  "never": {
+    "message": "The extension never submits and never touches password or payment fields. Check everything before you submit."
+  },
+  "changeKey": {
+    "message": "Change key"
+  },
+  "network": {
+    "message": "Could not reach the site. Try again later."
+  },
+  "keyRevoked": {
+    "message": "The key no longer works: create a new one on the site."
+  },
+  "cantFill": {
+    "message": "This page cannot be filled."
+  }
+}

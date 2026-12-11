@@ -38,7 +38,7 @@ Mini App — часть того же Next.js-приложения по адре
 | `GET /api/tma/opportunities` | каталог: `q`, `type`, `subject`, `budget`, `deadline`, `mine=1`, `sort=match\|deadline`, `offset` |
 | `GET /api/tma/opportunities/<slug>` | карточка целиком, совпадение, состояние сохранения |
 | `GET /api/tma/saved` | «Мои заявки» |
-| `POST /api/tma/saved` | `{ action: toggle \| remind \| remove \| update, opportunity_id, status?, result?, notes? }` |
+| `POST /api/tma/saved` | `{ action: toggle \| remind \| remove \| update, opportunity_id, status?, result?, notes?, submitted_on?, interview_on?, results_on?, outcome? }` |
 | `GET / POST / DELETE /api/tma/portfolio` | список, добавить, удалить (`?id=`) |
 | `POST /api/tma/portfolio/upload` | одноразовая ссылка для загрузки файла напрямую в Supabase Storage |
 | `POST /api/tma/portfolio/pdf` | бот присылает PDF портфолио в чат пользователя |

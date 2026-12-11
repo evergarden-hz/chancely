@@ -2,6 +2,7 @@ import type { Requirements } from "./schemas/requirements";
 import type {
   ACHIEVEMENT_TYPES,
   APPLICATION_MODES,
+  APPLICATION_OUTCOMES,
   APPLICATION_STATUSES,
   BUDGET_PREFERENCES,
   COST_TYPES,
@@ -30,6 +31,7 @@ export type DeadlineState = (typeof DEADLINE_STATES)[number];
 export type EnglishLevel = (typeof ENGLISH_LEVELS)[number];
 export type UserGoal = (typeof USER_GOALS)[number];
 export type ApplicationStatus = (typeof APPLICATION_STATUSES)[number];
+export type ApplicationOutcome = (typeof APPLICATION_OUTCOMES)[number];
 export type AchievementType = (typeof ACHIEVEMENT_TYPES)[number];
 
 /** A row of the `opportunities` table. */
@@ -120,6 +122,10 @@ export interface SavedOpportunity {
   remind: boolean;
   result: string | null;
   notes: string | null;
+  submitted_on: string | null;
+  interview_on: string | null;
+  results_on: string | null;
+  outcome: ApplicationOutcome | null;
   created_at: string;
   updated_at: string;
 }

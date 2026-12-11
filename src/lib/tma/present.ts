@@ -5,7 +5,7 @@ import type { MatchResult } from "../matching";
 import { opportunityFacts } from "../opportunity-facts";
 import { siteUrl } from "../site";
 import { MESSAGES, translator, type T } from "../translator";
-import { tr, type Achievement, type AppUser, type Locale, type PublicOpportunity } from "../types";
+import { tr, type Achievement, type AppUser, type Locale, type PublicOpportunity, type SavedOpportunity } from "../types";
 
 /**
  * What the Mini App receives: already localized, only the fields a screen shows
@@ -17,6 +17,16 @@ export interface TmaSaved {
   remind: boolean;
   result: string | null;
   notes: string | null;
+  // Only "My applications" sends these.
+  submitted_on?: string | null;
+  interview_on?: string | null;
+  results_on?: string | null;
+  outcome?: string | null;
+}
+
+export function savedView(s: SavedOpportunity): TmaSaved {
+  const { status, remind, result, notes, submitted_on, interview_on, results_on, outcome } = s;
+  return { status, remind, result, notes, submitted_on, interview_on, results_on, outcome };
 }
 
 export interface TmaCard {
@@ -121,7 +131,7 @@ export function meOf(user: AppUser, hasProfile: boolean): TmaMe {
 const CLIENT_NAMESPACES = [
   "tma", "nav", "type", "typePlural", "subject", "format", "level", "funding", "cost", "mode", "deadline",
   "verification", "status", "achievementType", "reason", "catalog", "opp", "tracker", "portfolio", "errors",
-  "profile", "goal", "region", "budget", "english", "prepare", "prepStatus",
+  "profile", "outcome", "goal", "region", "budget", "english", "prepare", "prepStatus",
   "applicant", "testKind", "essayTag", "recommenderStatus", "documentKind",
 ] as const;
 

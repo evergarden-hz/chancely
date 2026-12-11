@@ -1,8 +1,8 @@
 import { z } from "zod";
-import { APPLICATION_STATUSES } from "@/lib/constants";
 import { db, must } from "@/lib/db/client";
 import { byDeadline } from "@/lib/opportunities";
-import { toCard } from "@/lib/tma/present";
+import { SavedOpportunityUpsertSchema } from "@/lib/schemas";
+import { savedView, toCard } from "@/lib/tma/present";
 import { fail, json, readJson, withTmaUser } from "@/lib/tma/route";
 import { removeSavedFor, savedFor, toggleRemindFor, toggleSavedFor, trackerItems, updateSavedFor } from "@/lib/tracker";
 import { tr, type LocalizedText } from "@/lib/types";
@@ -23,7 +23,7 @@ export async function GET(req: Request) {
     const sorted = [...items].sort((a, b) => (a.opportunity && b.opportunity ? byDeadline(a.opportunity, b.opportunity) : a.opportunity ? -1 : b.opportunity ? 1 : 0));
     return json({
       items: sorted.map((i) => {
-        const saved = { status: i.status, remind: i.remind, result: i.result, notes: i.notes };
+        const saved = savedView(i);
         return {
           opportunityId: i.opportunity_id,
           saved,
@@ -39,13 +39,7 @@ const Body = z.discriminatedUnion("action", [
   z.strictObject({ action: z.literal("toggle"), opportunity_id: z.uuid() }),
   z.strictObject({ action: z.literal("remind"), opportunity_id: z.uuid() }),
   z.strictObject({ action: z.literal("remove"), opportunity_id: z.uuid() }),
-  z.strictObject({
-    action: z.literal("update"),
-    opportunity_id: z.uuid(),
-    status: z.enum(APPLICATION_STATUSES).optional(),
-    result: z.string().trim().max(500).nullable().optional(),
-    notes: z.string().trim().max(5000).nullable().optional(),
-  }),
+  SavedOpportunityUpsertSchema.omit({ remind: true }).extend({ action: z.literal("update") }),
 ]);
 
 export async function POST(req: Request) {
@@ -66,7 +60,7 @@ export async function POST(req: Request) {
         await updateSavedFor(user.id, patch);
       }
       const s = await savedFor(user.id, b.opportunity_id);
-      return json({ saved: s ? { status: s.status, remind: s.remind, result: s.result, notes: s.notes } : null });
+      return json({ saved: s ? savedView(s) : null });
     },
     60,
   );

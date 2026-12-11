@@ -2,7 +2,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 
-select plan(61);
+select plan(66);
 
 -- -----------------------------------------------------------------------------
 -- Fixtures (as postgres)
@@ -258,6 +258,25 @@ select lives_ok(
   'requirements with a source and a date are accepted');
 select is((select requirements->'documents'->>0 from public.opportunities_public where slug = 'published-one'), 'transcript',
   'the public view exposes requirements');
+
+-- 9. Tracker outcome + Chrome extension keys (v2 stage 1c)
+select lives_ok(
+  $$update public.saved_opportunities set interview_on = current_date + 1, outcome = 'waitlisted'
+     where user_id = '10000000-0000-0000-0000-00000000000a' and opportunity_id = '20000000-0000-0000-0000-000000000001'$$,
+  'tracker takes interview date and outcome');
+select throws_ok(
+  $$insert into public.extension_tokens (user_id, token_hash) values ('10000000-0000-0000-0000-00000000000a', 'plain-token')$$,
+  '23514', null, 'only a sha-256 hex hash is stored, never the key itself');
+insert into public.extension_tokens (user_id, token_hash) values
+  ('10000000-0000-0000-0000-00000000000a', repeat('a', 64)),
+  ('10000000-0000-0000-0000-00000000000b', repeat('b', 64));
+set local role authenticated;
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}';
+select is((select count(*)::int from public.extension_tokens), 1, 'user sees only own extension keys');
+select is((select token_hash from public.extension_tokens), repeat('a', 64), 'and it is their key');
+select is((select outcome::text from public.saved_opportunities where opportunity_id = '20000000-0000-0000-0000-000000000001'), 'waitlisted',
+  'user reads own outcome');
+reset role;
 
 select * from finish();
 rollback;

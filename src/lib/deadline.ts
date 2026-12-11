@@ -1,3 +1,4 @@
+import { daysBetween } from "./schemas/common";
 import { formatDate, INTL_LOCALE, monthName } from "./format";
 import type { T } from "./translator";
 import type { Locale, PublicOpportunity } from "./types";
@@ -46,4 +47,12 @@ function deadlineText(o: PublicOpportunity, t: T, locale: Locale): Omit<Deadline
   if (o.typical_deadline_month) return { main: t("deadline.usually", { month: monthName(o.typical_deadline_month, locale, "inText") }), extra: null };
   if (o.application_mode !== "direct") return { main: t(`mode.${o.application_mode}`), extra: null };
   return { main: t("deadline.none"), extra: null };
+}
+
+/** Tracker reminders due today: the day before an interview and on results day (only while there is no outcome). */
+export function trackerRemindersDue(row: { interview_on: string | null; results_on: string | null }, today: string): { kind: "interview" | "results"; date: string }[] {
+  const due: { kind: "interview" | "results"; date: string }[] = [];
+  if (row.interview_on && daysBetween(today, row.interview_on) === 1) due.push({ kind: "interview", date: row.interview_on });
+  if (row.results_on && row.results_on === today) due.push({ kind: "results", date: row.results_on });
+  return due;
 }

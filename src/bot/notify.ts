@@ -8,6 +8,7 @@ import { db, must } from "../lib/db/client";
 import { formatDate } from "../lib/format";
 import { listPublic } from "../lib/opportunities";
 import { isoWeek, todayInTashkent } from "../lib/schemas/common";
+import { trackerRemindersDue } from "../lib/deadline";
 import { tr, type AppUser, type Locale, type PublicOpportunity } from "../lib/types";
 import { publicUrl, sitePage } from "./cards";
 import { picksFor, savedList, savedMap } from "./data";
@@ -105,6 +106,71 @@ export async function sendDeadlineReminders(api: Api, today = todayInTashkent())
     await settle(logId, d.user_id, r);
     stats[r.result]++;
     await sleep(GAP_MS);
+  }
+  return stats;
+}
+
+interface TrackerRow {
+  id: string;
+  user_id: string;
+  opportunity_id: string;
+  interview_on: string | null;
+  results_on: string | null;
+}
+
+function trackerText(locale: Locale, kind: "interview" | "results", title: PublicOpportunity["title"], date: string): string {
+  const t = translator(locale);
+  const lines = kind === "interview"
+    ? [`<b>${esc(t("bot.interviewSoon"))}</b>`, "", esc(tr(title, locale)), esc(t("bot.interviewDate", { date: formatDate(date, locale) }))]
+    : [`<b>${esc(t("bot.resultsToday"))}</b>`, "", esc(tr(title, locale)), esc(t("bot.resultsHint"))];
+  return lines.join("\n");
+}
+
+/** Daily: interview tomorrow / results today, from the dates the user put in the tracker. Telegram only. */
+export async function sendTrackerReminders(api: Api, today = todayInTashkent()) {
+  const tomorrow = new Date(Date.parse(`${today}T00:00:00Z`) + 86_400_000).toISOString().slice(0, 10);
+  const rows = must(
+    await db()
+      .from("saved_opportunities")
+      .select("id, user_id, opportunity_id, interview_on, results_on")
+      .is("outcome", null)
+      .or(`interview_on.eq.${tomorrow},results_on.eq.${today}`)
+      .limit(500),
+  ) as TrackerRow[];
+  const stats = { due: 0, sent: 0, failed: 0, blocked: 0, skipped: 0 };
+  if (!rows.length) return stats;
+  const users = new Map(
+    (must(await db().from("users").select("id, telegram_id, language, notifications_enabled, bot_blocked_at").in("id", [...new Set(rows.map((r) => r.user_id))])) as Pick<
+      AppUser,
+      "id" | "telegram_id" | "language" | "notifications_enabled" | "bot_blocked_at"
+    >[]).map((u) => [u.id, u]),
+  );
+  const opps = new Map(
+    (must(await db().from("opportunities").select("id, slug, title, official_url, application_url").in("id", [...new Set(rows.map((r) => r.opportunity_id))])) as Pick<
+      PublicOpportunity,
+      "id" | "slug" | "title" | "official_url" | "application_url"
+    >[]).map((o) => [o.id, o]),
+  );
+  for (const row of rows) {
+    const u = users.get(row.user_id);
+    const o = opps.get(row.opportunity_id);
+    for (const d of trackerRemindersDue(row, today)) {
+      stats.due++;
+      // shortcut: email reminders for users without Telegram come with the email channel (plan, decision 5).
+      if (!u || !o || u.telegram_id === null || !u.notifications_enabled || u.bot_blocked_at) {
+        stats.skipped++;
+        continue;
+      }
+      const logId = await claim(row.user_id, row.opportunity_id, d.kind, `${d.kind}:${row.id}:${d.date}`);
+      if (logId === null) {
+        stats.skipped++;
+        continue;
+      }
+      const r = await send(api, u.telegram_id, trackerText(u.language, d.kind, o.title, d.date), reminderKeyboard(u.language, o.id, o.slug, o.application_url ?? o.official_url));
+      await settle(logId, row.user_id, r);
+      stats[r.result]++;
+      await sleep(GAP_MS);
+    }
   }
   return stats;
 }

@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { requireUser } from "@/lib/auth/guard";
-import { APPLICATION_STATUSES } from "@/lib/constants";
+import { APPLICATION_OUTCOMES, APPLICATION_STATUSES } from "@/lib/constants";
 import { allow } from "@/lib/rate-limit";
 import { SavedOpportunityUpsertSchema } from "@/lib/schemas";
 import { toggleRemindFor, toggleSavedFor, updateSavedFor } from "@/lib/tracker";
@@ -36,12 +36,18 @@ export async function toggleRemind(formData: FormData) {
 
 export async function updateTrackerItem(formData: FormData) {
   const user = await guard();
-  const status = String(formData.get("status") ?? "");
+  const text = (k: string) => String(formData.get(k) ?? "").trim() || null;
+  const status = text("status");
+  const outcome = text("outcome");
   const parsed = SavedOpportunityUpsertSchema.parse({
     opportunity_id: formData.get("opportunity_id"),
-    status: (APPLICATION_STATUSES as readonly string[]).includes(status) ? status : undefined,
-    result: String(formData.get("result") ?? "").trim() || null,
-    notes: String(formData.get("notes") ?? "").trim() || null,
+    status: status && (APPLICATION_STATUSES as readonly string[]).includes(status) ? status : undefined,
+    result: text("result"),
+    notes: text("notes"),
+    submitted_on: text("submitted_on"),
+    interview_on: text("interview_on"),
+    results_on: text("results_on"),
+    outcome: outcome && (APPLICATION_OUTCOMES as readonly string[]).includes(outcome) ? outcome : null,
   });
   await updateSavedFor(user.id, parsed);
   refresh();

@@ -396,7 +396,21 @@
     "eyebrow": "Tracker",
     "titleRich": "From application to <em>result</em>.",
     "columnEmpty": "Nothing here yet",
-    "status": "Status"
+    "status": "Status",
+    "submittedOn": "Submitted on",
+    "interviewOn": "Interview date",
+    "resultsOn": "Results date",
+    "outcome": "Outcome",
+    "outcomeNone": "Not known yet",
+    "datesHint": "The bot reminds you the day before the interview and on results day.",
+    "submittedChip": "Sent {date}",
+    "interviewChip": "Interview {date}",
+    "resultsChip": "Results {date}"
+  },
+  "outcome": {
+    "accepted": "Accepted",
+    "waitlisted": "Waitlisted",
+    "rejected": "Not accepted"
   },
   "portfolio": {
     "title": "Portfolio",
@@ -679,6 +693,10 @@
     "help": "Commands:\n/picks — picks for you\n/search — search (or just type a word)\n/saved — saved items\n/settings — language, profile, notifications\n/start — start over",
     "reminder": "⏰ {days, plural, one {# day until the deadline} other {# days until the deadline}}",
     "reminderDate": "Deadline: {date}",
+    "interviewSoon": "🗓 Interview tomorrow",
+    "interviewDate": "Interview: {date}",
+    "resultsToday": "📬 Results are due today",
+    "resultsHint": "Check your email and the programme portal, then mark the outcome in My applications.",
     "digestTitle": "📬 Weekly digest",
     "digestLead": "New opportunities that fit you:",
     "digestFooter": "Turn off the digest: /settings",
@@ -731,6 +749,25 @@
     "recsHave": "Received {received}, asked {asked}",
     "achievements": "Achievements from your portfolio",
     "pdf": "PDF résumé"
+  },
+  "extension": {
+    "title": "Chrome extension",
+    "lead": "Fills the empty fields of an application form with the data from this page. It never submits anything: check everything and press Submit yourself.",
+    "limits": "Works only in Chrome on a computer. Never touches password or payment fields.",
+    "download": "Download the extension (.zip)",
+    "step1": "Unzip the archive into a folder.",
+    "step2": "Open chrome://extensions in Chrome and turn on Developer mode.",
+    "step3": "Press Load unpacked and pick that folder.",
+    "step4": "Create a key below and paste it into the extension.",
+    "create": "Create a key",
+    "once": "Copy the key now: it is shown only once.",
+    "keys": "Active keys",
+    "created": "Created: {date}",
+    "used": "Last used: {date}",
+    "unused": "Not used yet",
+    "revoke": "Revoke",
+    "tooMany": "Too many active keys. Revoke one first.",
+    "readOnly": "The key can only read the data on this page, it cannot change it."
   },
   "prepStatus": {
     "ok": "Done",

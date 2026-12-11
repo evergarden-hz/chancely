@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { DocumentsBlock, EssaysBlock, PersonalForm, RecommendersBlock, TestsBlock } from "@/components/ApplicantForms";
+import { ExtensionBlock } from "@/components/ExtensionBlock";
 import { IconArrowRight, IconMedal } from "@/components/icons";
 import { Block } from "@/components/ProfileForm";
 import { Link } from "@/i18n/navigation";
 import { applicantDataOf, citizenshipOptions } from "@/lib/applicant";
 import { requireUser } from "@/lib/auth/guard";
+import { extensionTokensOf } from "@/lib/extension";
 import { formatDate } from "@/lib/format";
 import { pageLocale } from "@/lib/locale";
 import { achievementsOf } from "@/lib/portfolio";
@@ -21,7 +23,7 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
   const locale = await pageLocale(params);
   const user = await requireUser(`/${locale}/apply-profile`);
   const t = await getTranslations("applicant");
-  const [data, achievements] = await Promise.all([applicantDataOf(user.id), achievementsOf(user.id)]);
+  const [data, achievements, extKeys] = await Promise.all([applicantDataOf(user.id), achievementsOf(user.id), extensionTokensOf(user.id)]);
   const today = todayInTashkent();
   const p = data.profile;
 
@@ -41,6 +43,8 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
     ["achievements", t("achievements"), achievements.length > 0],
   ] as const;
   const pct = Math.round((sections.filter((s) => s[2]).length / sections.length) * 100);
+  const tx = await getTranslations("extension");
+  const nav = [...sections, ["extension", tx("title"), extKeys.length > 0] as const];
 
   return (
     <div className="relative overflow-x-clip">
@@ -64,7 +68,7 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
               <p className="relative mt-4 text-[12px] leading-snug text-white/75">{t("private")}</p>
             </div>
             <nav aria-label={t("sections")} className="hidden rounded-[22px] bg-surface p-2 shadow-[0_1px_2px_rgb(15_31_25/0.04)] lg:block">
-              {sections.map(([id, label, done]) => (
+              {nav.map(([id, label, done]) => (
                 <a key={id} href={`#${id}`} className="flex items-center gap-2 rounded-[12px] px-3 py-2 text-[14px] font-semibold text-stone-600 hover:bg-stone-50 hover:text-ink">
                   <span className={`size-2 rounded-full ${done ? "bg-open" : "bg-stone-300"}`} />
                   {label}
@@ -86,6 +90,10 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
                 <Link href="/portfolio" className="btn-secondary rounded-[14px]">{t("toPortfolio")} <IconArrowRight className="size-4" /></Link>
               </div>
             </Block>
+            <ExtensionBlock
+              n="08"
+              keys={extKeys.map((k) => ({ id: k.id, created: formatDate(k.created_at, locale), used: k.last_used_at && formatDate(k.last_used_at, locale) }))}
+            />
           </div>
         </div>
       </div>

@@ -5,8 +5,9 @@ import { IconArrowRight, IconBell, IconBellOff, IconChevronDown, IconChevronRigh
 import { TypeLabel } from "@/components/ui/ticket";
 import { Link } from "@/i18n/navigation";
 import { requireUser } from "@/lib/auth/guard";
-import { APPLICATION_STATUSES } from "@/lib/constants";
+import { APPLICATION_OUTCOMES, APPLICATION_STATUSES } from "@/lib/constants";
 import { deadlineSummary } from "@/lib/deadline";
+import { formatDate } from "@/lib/format";
 import { pageLocale } from "@/lib/locale";
 import type { T } from "@/lib/translator";
 import { byDeadline } from "@/lib/opportunities";
@@ -113,6 +114,15 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
         <p className="text-sm text-stone-500">—</p>
       )}
 
+      {(item.outcome || item.submitted_on || item.interview_on || item.results_on) && (
+        <div className="mt-3 flex flex-wrap gap-1.5 text-[11px] font-bold">
+          {item.outcome && <span className={`rounded-full px-2 py-0.5 ${OUTCOME[item.outcome]}`}>{t(`outcome.${item.outcome}`)}</span>}
+          {item.submitted_on && <span className="rounded-full bg-stone-100 px-2 py-0.5 text-stone-600">{t("tracker.submittedChip", { date: formatDate(item.submitted_on, locale) })}</span>}
+          {item.interview_on && !item.outcome && <span className="rounded-full bg-accent-100 px-2 py-0.5 text-accent-600">{t("tracker.interviewChip", { date: formatDate(item.interview_on, locale) })}</span>}
+          {item.results_on && !item.outcome && <span className="rounded-full bg-brand-50 px-2 py-0.5 text-brand-700 dark:text-brand-300">{t("tracker.resultsChip", { date: formatDate(item.results_on, locale) })}</span>}
+        </div>
+      )}
+
       {item.result && (
         <p className="mt-3 rounded-[10px] bg-open-soft px-2.5 py-1.5 text-[12px] text-open"><span className="font-bold">{t("tracker.result")}:</span> {item.result}</p>
       )}
@@ -126,6 +136,22 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
           <select name="status" defaultValue={item.status} className="input" aria-label={t("tracker.status")}>
             {APPLICATION_STATUSES.map((s) => <option key={s} value={s}>{t(`status.${s}`)}</option>)}
           </select>
+          <div className="grid grid-cols-[minmax(0,1fr)] gap-2">
+            {(["submitted_on", "interview_on", "results_on"] as const).map((k) => (
+              <label key={k} className="block text-[12px] font-bold text-muted">
+                {t(`tracker.${DATE_LABEL[k]}`)}
+                <input type="date" name={k} defaultValue={item[k] ?? ""} className="input mt-1" />
+              </label>
+            ))}
+            <label className="block text-[12px] font-bold text-muted">
+              {t("tracker.outcome")}
+              <select name="outcome" defaultValue={item.outcome ?? ""} className="input mt-1">
+                <option value="">{t("tracker.outcomeNone")}</option>
+                {APPLICATION_OUTCOMES.map((o) => <option key={o} value={o}>{t(`outcome.${o}`)}</option>)}
+              </select>
+            </label>
+            <p className="text-[11px] leading-snug text-muted">{t("tracker.datesHint")}</p>
+          </div>
           <input name="result" defaultValue={item.result ?? ""} maxLength={500} placeholder={t("tracker.resultPh")} aria-label={t("tracker.result")} className="input" />
           <textarea name="notes" defaultValue={item.notes ?? ""} maxLength={5000} rows={2} placeholder={t("tracker.notes")} aria-label={t("tracker.notes")} className="input" />
           <button className="btn-primary w-full">{t("profile.save")}</button>
@@ -140,7 +166,7 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
             {item.remind ? t("opp.reminding") : t("opp.remind")}
           </button>
         </form>
-        {item.status === "result_received" && (
+        {(item.status === "result_received" || item.outcome === "accepted") && (
           <Link href={`/portfolio?from=${item.opportunity_id}`} className="inline-flex items-center gap-1 rounded-full bg-open-soft px-2.5 py-1 text-open">
             <IconPlus className="size-3.5" /> {t("tracker.toPortfolio")}
           </Link>
@@ -155,6 +181,14 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
     </li>
   );
 }
+
+const DATE_LABEL = { submitted_on: "submittedOn", interview_on: "interviewOn", results_on: "resultsOn" } as const;
+
+const OUTCOME: Record<string, string> = {
+  accepted: "bg-open-soft text-open",
+  waitlisted: "bg-accent-100 text-accent-600",
+  rejected: "bg-stone-100 text-stone-600",
+};
 
 const STUB: Record<string, string> = {
   urgent: "bg-urgent-soft text-urgent",

@@ -5,8 +5,10 @@ import { listPublic } from "../lib/opportunities";
 import { allow } from "../lib/rate-limit";
 import type { Locale } from "../lib/types";
 import { localeFromTelegram, upsertTelegramUser, userByTelegramId } from "../lib/users";
+import { createBotLoginToken, BOT_LOGIN_MINUTES } from "../lib/auth/bot-login";
 import { db } from "../lib/db/client";
-import { cardKeyboard, cardText, detailsKeyboard, detailsText, listMessage, miniAppUrl } from "./cards";
+import { siteUrl } from "../lib/site";
+import { cardKeyboard, cardText, detailsKeyboard, detailsText, listMessage, miniAppUrl, publicUrl } from "./cards";
 import type { BotContext, SessionData } from "./context";
 import { dismiss, picksFor, publicById, savedList, savedMap, toggleRemind, toggleSave } from "./data";
 import { esc, translator } from "./i18n";
@@ -52,8 +54,11 @@ export function createBot(token: string, opts: { apiRoot?: string } = {}): Bot<B
 
   // ---------- commands ----------
   bot.command("start", async (ctx) => {
+    if (ctx.match.trim() === "login") return sendLoginLink(ctx);
     await ctx.reply(esc(ctx.t("bot.chooseLanguage")), { parse_mode: "HTML", reply_markup: languageKeyboard("lang:") });
   });
+
+  bot.command("login", sendLoginLink);
 
   bot.command("help", (ctx) => ctx.reply(ctx.t("bot.help")));
 
@@ -245,6 +250,16 @@ async function search(ctx: BotContext, q: string, page: number, edit: boolean) {
   const opts = { parse_mode: "HTML" as const, reply_markup: keyboard, link_preview_options: { is_disabled: true } };
   if (edit) await ctx.editMessageText(text, opts).catch(() => undefined);
   else await ctx.reply(text, opts);
+}
+
+/** "Log in via the bot" on the site: a one-tap, short-lived login link (/api/auth/bot). */
+async function sendLoginLink(ctx: BotContext) {
+  const url = publicUrl(`${siteUrl()}/api/auth/bot?t=${await createBotLoginToken(ctx.user.id)}`);
+  if (!url) return void (await ctx.reply(ctx.t("bot.loginUnavailable")));
+  await ctx.reply(ctx.t("bot.loginText", { minutes: BOT_LOGIN_MINUTES }), {
+    reply_markup: new InlineKeyboard().url(ctx.t("bot.loginButton"), url),
+    link_preview_options: { is_disabled: true },
+  });
 }
 
 async function showSettings(ctx: BotContext, edit: boolean) {

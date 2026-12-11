@@ -312,6 +312,12 @@ M = {
     "place_site": ("Sayt: katalog, taqvim, arizalar va portfolio", "Сайт: каталог, календарь, заявки и портфолио", "Website: catalog, calendar, applications and portfolio"),
     "place_bot": ("Bot: muddatlar haqida eslatmalar", "Бот: напоминания о дедлайнах", "Bot: deadline reminders"),
     "place_app": ("Mini App: hammasi Telegram ichida", "Mini App: всё внутри Telegram", "Mini App: everything inside Telegram"),
+    "button": ("Telegram orqali kirish", "Войти через Telegram", "Log in with Telegram"),
+    "fallback": ("Tugma chiqmadimi? Havola orqali kiring:", "Кнопка не появилась? Войдите по ссылке:", "Button not showing? Log in via the link:"),
+    "or": ("yoki", "или", "or"),
+    "viaBot": ("Bot orqali kirish", "Войти через бота", "Log in via the bot"),
+    "viaBotHint": ("Telegramdan tasdiqlash xabari kelmasa: bot sizga kirish havolasini yuboradi.", "Если не приходит подтверждение от Telegram: бот пришлёт вам ссылку для входа.", "If Telegram's confirmation message doesn't arrive, the bot will send you a login link."),
+    "expired": ("Kirish havolasi eskirgan. Botdan yangisini oling.", "Ссылка для входа устарела. Получите новую в боте.", "The login link has expired. Get a new one from the bot."),
   },
   "profile": {
     "title": ("Profil", "Профиль", "Profile"),
@@ -468,6 +474,9 @@ M = {
     "tabProfile": ("Profil", "Профиль", "Profile"),
   },
   "bot": {
+    "loginText": ("Saytga kirish uchun tugmani bosing. Havola {minutes} daqiqa ishlaydi, uni hech kimga yubormang.", "Нажмите кнопку, чтобы войти на сайт. Ссылка работает {minutes} минут, никому её не пересылайте.", "Tap the button to log in to the site. The link works for {minutes} minutes; don't forward it to anyone."),
+    "loginButton": ("Saytga kirish", "Войти на сайт", "Log in to the site"),
+    "loginUnavailable": ("Saytga kirish hozircha mavjud emas.", "Вход на сайт пока недоступен.", "Logging in to the site is not available yet."),
     "chooseLanguage": ("Tilni tanlang · Выберите язык · Choose your language", "Tilni tanlang · Выберите язык · Choose your language", "Tilni tanlang · Выберите язык · Choose your language"),
     "welcome": ("Salom, {name}! Men {brand} botiman: olimpiadalar, tanlovlar, yozgi maktablar va stipendiyalarni topishga yordam beraman.\n\nBir nechta savolga tugmalar bilan javob bering — sizga mos imkoniyatlarni tanlab beraman. Telefon, pasport yoki manzilni soʻramayman.", "Привет, {name}! Я бот {brand}: помогаю находить олимпиады, конкурсы, летние школы и стипендии.\n\nОтветь на несколько вопросов кнопками — и я подберу подходящие возможности. Телефон, паспорт или адрес я не спрашиваю.", "Hi, {name}! I am the {brand} bot: I help you find olympiads, contests, summer schools and scholarships.\n\nAnswer a few questions with the buttons and I will pick opportunities for you. I never ask for your phone, passport or address."),
     "step": ("{n}/{total}-qadam", "Шаг {n} из {total}", "Step {n} of {total}"),

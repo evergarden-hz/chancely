@@ -16,9 +16,11 @@ export const runtime = "nodejs";
 export async function POST(req: Request) {
   return withTmaUser(req, async (user) => {
     if (!(await allow(`pdf:${user.id}`, 10, 600))) return fail("rate", 429);
+    if (user.telegram_id === null) return fail("invalid", 400);
+    const chatId = user.telegram_id;
     const pdf = await portfolioPdfFor(user, user.language);
     try {
-      await getBot().api.sendDocument(user.telegram_id, new InputFile(new Uint8Array(pdf), "portfolio.pdf"), {
+      await getBot().api.sendDocument(chatId, new InputFile(new Uint8Array(pdf), "portfolio.pdf"), {
         caption: translator(user.language)("tma.pdfCaption", { brand: BRAND }),
       });
     } catch (e) {

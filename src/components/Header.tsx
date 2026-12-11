@@ -17,6 +17,7 @@ export async function Header({ locale }: { locale: string }) {
     { href: "/calendar", label: t("calendar") },
     { href: "/exams", label: t("exams") },
     { href: "/trajectories", label: t("trajectories") },
+    { href: "/stories", label: t("stories") },
   ];
   const personal = user
     ? [
@@ -39,7 +40,7 @@ export async function Header({ locale }: { locale: string }) {
           </span>
         </Link>
 
-        <nav className="mx-auto hidden items-center gap-0.5 md:flex" aria-label="main">
+        <nav className="mx-auto hidden items-center gap-0.5 xl:flex" aria-label="main">
           {[...main, ...personal.slice(0, 2)].map((i) => (
             <Link key={i.href} href={i.href} className="rounded-[10px] px-3 py-2 text-[14px] font-semibold whitespace-nowrap text-stone-600 transition-colors hover:bg-stone-100 hover:text-ink">
               {i.label}
@@ -63,23 +64,23 @@ export async function Header({ locale }: { locale: string }) {
           )}
         </nav>
 
-        <div className="ml-auto flex items-center gap-2 md:ml-0">
+        <div className="ml-auto flex items-center gap-2 xl:ml-0">
           <Suspense>
             <LanguageSwitcher />
           </Suspense>
           <ThemeToggle />
           {user ? (
-            <form action={logout} className="hidden md:block">
+            <form action={logout} className="hidden xl:block">
               <input type="hidden" name="locale" value={locale} />
               <button className="btn-secondary min-h-9 py-1">{t("logout")}</button>
             </form>
           ) : (
-            <Link href="/login" className="btn-primary hidden min-h-10 px-4 md:inline-flex">
+            <Link href="/login" className="btn-primary hidden min-h-10 px-4 xl:inline-flex">
               {t("login")}
             </Link>
           )}
 
-          <details className="group relative md:hidden">
+          <details className="group relative xl:hidden">
             <summary className="grid size-10 cursor-pointer list-none place-items-center rounded-[12px] bg-stone-100 [&::-webkit-details-marker]:hidden">
               <span className="sr-only">{t("menu")}</span>
               <svg aria-hidden viewBox="0 0 20 20" className="h-5 w-5" fill="currentColor">

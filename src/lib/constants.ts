@@ -75,6 +75,7 @@ export const PLAN_STEP_KINDS = [
   "book_test", "take_test", "ask_recommendation", "follow_recommendation",
   "write_essay", "documents", "final_check", "submit", "custom",
 ] as const;
+export const STORY_OUTCOMES = ["admitted", "won", "participated"] as const;
 export const EXAM_SCHEDULES = ["sessions", "on_demand", "annual"] as const;
 export const RECOMMENDER_STATUSES = ["planned", "asked", "received"] as const;
 /** Documents a programme may ask for (requirements.documents). Not a DB enum: lives inside jsonb. */
@@ -111,6 +112,7 @@ export const DB_ENUMS: Record<string, readonly string[]> = {
   application_outcome: APPLICATION_OUTCOMES,
   document_kind: DOCUMENT_KINDS,
   exam_schedule: EXAM_SCHEDULES,
+  story_outcome: STORY_OUTCOMES,
   plan_step_kind: PLAN_STEP_KINDS,
 };
 

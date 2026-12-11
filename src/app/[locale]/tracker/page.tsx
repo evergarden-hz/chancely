@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 const COLUMN: Record<string, { dot: string; num: string }> = {
   interested: { dot: "bg-stone-400", num: "text-stone-500" },
   preparing: { dot: "bg-accent-400", num: "text-accent-600" },
-  submitted: { dot: "bg-brand-500", num: "text-brand-700" },
+  submitted: { dot: "bg-brand-500", num: "text-brand-700 dark:text-brand-300" },
   result_received: { dot: "bg-open", num: "text-open" },
 };
 
@@ -43,7 +43,7 @@ export default async function TrackerPage({ params }: { params: Promise<{ locale
 
         {items.length === 0 ? (
           <div className="surface mt-10 grid place-items-center gap-4 p-10 text-center sm:p-14">
-            <span className="grid size-16 place-items-center rounded-full bg-brand-50 text-brand-700"><IconStar className="size-8" /></span>
+            <span className="grid size-16 place-items-center rounded-full bg-brand-50 text-brand-700 dark:text-brand-300"><IconStar className="size-8" /></span>
             <p className="max-w-md text-[16px] text-muted">{t("tracker.empty")}</p>
             <Link href="/catalog" className="btn-primary h-12 rounded-[14px] px-6">{t("home.browse")} <IconArrowRight className="size-4" /></Link>
           </div>
@@ -52,7 +52,7 @@ export default async function TrackerPage({ params }: { params: Promise<{ locale
             {/* journey */}
             <ol className="mt-10 grid grid-cols-2 gap-2 sm:grid-cols-4">
               {APPLICATION_STATUSES.map((status, i) => (
-                <li key={status} className="relative rounded-[20px] bg-white px-5 py-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.2)]">
+                <li key={status} className="relative rounded-[20px] bg-surface px-5 py-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.2)]">
                   <span className="text-[12px] font-bold text-muted">0{i + 1}</span>
                   <span className={`block text-[40px] leading-none font-extrabold tracking-[-0.05em] tabular-nums ${COLUMN[status]!.num}`}>{count(status)}</span>
                   <span className="mt-1 block text-[14px] font-bold text-ink">{t(`status.${status}`)}</span>
@@ -71,7 +71,7 @@ export default async function TrackerPage({ params }: { params: Promise<{ locale
                     <h2 className="flex items-center gap-2 px-2 pt-1 pb-3 text-[14px] font-extrabold text-ink">
                       <span className={`size-2 rounded-full ${COLUMN[status]!.dot}`} />
                       {t(`status.${status}`)}
-                      <span className="ml-auto rounded-full bg-white px-2 py-0.5 text-[12px] text-muted tabular-nums">{col.length}</span>
+                      <span className="ml-auto rounded-full bg-surface px-2 py-0.5 text-[12px] text-muted tabular-nums">{col.length}</span>
                     </h2>
                     {col.length === 0 ? (
                       <p className="rounded-[16px] border-2 border-dashed border-stone-900/[0.07] px-3 py-6 text-center text-[13px] text-stone-400">{t("tracker.columnEmpty")}</p>
@@ -97,7 +97,7 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
   const d = o ? deadlineSummary(o, t as unknown as T, locale) : null;
   const hiddenId = <input type="hidden" name="opportunity_id" value={item.opportunity_id} />;
   return (
-    <li className="rounded-[18px] bg-white p-3.5 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_24px_-18px_rgb(15_31_25/0.25)]">
+    <li className="rounded-[18px] bg-surface p-3.5 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_24px_-18px_rgb(15_31_25/0.25)]">
       {o && d ? (
         <div className="flex gap-3">
           <span className={`flex w-12 shrink-0 flex-col items-center justify-center rounded-[12px] py-2 text-center ${STUB[d.stub.tone]}`}>
@@ -106,7 +106,7 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
           </span>
           <div className="min-w-0">
             <TypeLabel type={o.type} label={t(`type.${o.type}`)} />
-            <Link href={`/opportunities/${o.slug}`} className="mt-0.5 line-clamp-2 block text-[14px] leading-snug font-bold text-ink hover:text-brand-700">{tr(o.title, locale)}</Link>
+            <Link href={`/opportunities/${o.slug}`} className="mt-0.5 line-clamp-2 block text-[14px] leading-snug font-bold text-ink hover:text-brand-700 dark:hover:text-brand-300">{tr(o.title, locale)}</Link>
           </div>
         </div>
       ) : (
@@ -118,7 +118,7 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
       )}
 
       <details className="group mt-3">
-        <summary className="flex cursor-pointer list-none items-center gap-1 text-[12px] font-bold text-brand-700 [&::-webkit-details-marker]:hidden">
+        <summary className="flex cursor-pointer list-none items-center gap-1 text-[12px] font-bold text-brand-700 dark:text-brand-300 [&::-webkit-details-marker]:hidden">
           {t("tracker.update")} <IconChevronDown className="size-3.5 transition-transform group-open:rotate-180" />
         </summary>
         <form action={updateTrackerItem} className="mt-2 space-y-2">

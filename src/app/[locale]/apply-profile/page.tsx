@@ -4,9 +4,9 @@ import { DocumentsBlock, EssaysBlock, PersonalForm, RecommendersBlock, TestsBloc
 import { IconArrowRight, IconMedal } from "@/components/icons";
 import { Block } from "@/components/ProfileForm";
 import { Link } from "@/i18n/navigation";
-import { applicantDataOf } from "@/lib/applicant";
+import { applicantDataOf, citizenshipOptions } from "@/lib/applicant";
 import { requireUser } from "@/lib/auth/guard";
-import { countryName, formatDate } from "@/lib/format";
+import { formatDate } from "@/lib/format";
 import { pageLocale } from "@/lib/locale";
 import { achievementsOf } from "@/lib/portfolio";
 import { todayInTashkent } from "@/lib/schemas/common";
@@ -17,9 +17,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return { title: t("title"), robots: { index: false } };
 }
 
-// The audience is in Uzbekistan; the rest of the world is rare enough for a short list.
-const CITIZENSHIPS = ["UZ", "KZ", "KG", "TJ", "TM", "AF", "AZ", "RU", "TR"];
-
 export default async function ApplyProfilePage({ params }: { params: Promise<{ locale: string }> }) {
   const locale = await pageLocale(params);
   const user = await requireUser(`/${locale}/apply-profile`);
@@ -28,8 +25,7 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
   const today = todayInTashkent();
   const p = data.profile;
 
-  const codes = new Set([...CITIZENSHIPS, ...(p.citizenship ? [p.citizenship] : [])]);
-  const countries = [...codes].map((c) => [c, countryName(c, locale)] as [string, string]);
+  const countries = citizenshipOptions(p.citizenship, locale);
 
   // Dates are formatted here so the client components stay locale-free.
   const isoDates = [...data.tests.flatMap((x) => [x.taken_on, x.valid_until]), ...data.essays.flatMap((e) => e.versions.map((v) => v.created_at))];
@@ -67,7 +63,7 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
               </div>
               <p className="relative mt-4 text-[12px] leading-snug text-white/75">{t("private")}</p>
             </div>
-            <nav aria-label={t("sections")} className="hidden rounded-[22px] bg-white p-2 shadow-[0_1px_2px_rgb(15_31_25/0.04)] lg:block">
+            <nav aria-label={t("sections")} className="hidden rounded-[22px] bg-surface p-2 shadow-[0_1px_2px_rgb(15_31_25/0.04)] lg:block">
               {sections.map(([id, label, done]) => (
                 <a key={id} href={`#${id}`} className="flex items-center gap-2 rounded-[12px] px-3 py-2 text-[14px] font-semibold text-stone-600 hover:bg-stone-50 hover:text-ink">
                   <span className={`size-2 rounded-full ${done ? "bg-open" : "bg-stone-300"}`} />

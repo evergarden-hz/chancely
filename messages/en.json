@@ -18,6 +18,7 @@
     "privacy": "Privacy",
     "menu": "Menu",
     "language": "Language",
+    "theme": "Light / dark theme",
     "openTelegram": "Open in Telegram"
   },
   "type": {
@@ -525,6 +526,11 @@
     "edit": "Edit",
     "delete": "Delete",
     "cancel": "Cancel",
+    "gradesOnSite": "The per-subject grades table is easier to fill in on the website.",
+    "openDoc": "Open",
+    "deleteAllConfirm": "All documents will be deleted right away and for good. Continue?",
+    "entry": "Application data",
+    "entryHint": "Latin name, tests, essays, recommenders and documents",
     "empty": "Nothing here yet"
   },
   "testKind": {

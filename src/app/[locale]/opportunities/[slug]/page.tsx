@@ -65,12 +65,12 @@ export default async function OpportunityPage({ params }: { params: Params }) {
     <div className="relative">
       <div aria-hidden className="pointer-events-none absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
       <div className="container-page relative py-6 sm:py-10">
-        <Link href="/catalog" className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-[13px] font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)] hover:bg-brand-50">
+        <Link href="/catalog" className="inline-flex items-center gap-1.5 rounded-full bg-surface px-3.5 py-1.5 text-[13px] font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)] hover:bg-brand-50">
           <IconArrowRight className="size-4 rotate-180" /> {t("opp.backToCatalog")}
         </Link>
 
         {/* ── boarding pass ── */}
-        <div className="relative mt-5 grid overflow-hidden rounded-[32px] bg-white shadow-[0_1px_2px_rgb(15_31_25/0.04),0_30px_60px_-30px_rgb(15_31_25/0.25)] lg:grid-cols-[minmax(0,1fr)_340px]">
+        <div className="relative mt-5 grid overflow-hidden rounded-[32px] bg-surface shadow-[0_1px_2px_rgb(15_31_25/0.04),0_30px_60px_-30px_rgb(15_31_25/0.25)] lg:grid-cols-[minmax(0,1fr)_340px]">
           <div className="relative p-6 sm:p-10">
             <TypeLabel type={o.type} label={t(`type.${o.type}`)} />
             <h1 className="mt-4 text-[32px] leading-[1.05] font-extrabold tracking-[-0.04em] text-ink sm:text-[48px]">{tr(o.title, locale)}</h1>
@@ -111,7 +111,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
               )}
             </div>
             <div className="grid gap-2">
-              <a href={applyHref} target="_blank" rel="noopener noreferrer" className="btn h-12 rounded-[14px] bg-white text-[15px] text-ink hover:bg-brand-50">
+              <a href={applyHref} target="_blank" rel="noopener noreferrer" className="btn h-12 rounded-[14px] bg-white text-[15px] text-brand-900 hover:bg-white/90">
                 {o.application_url ? t("opp.apply") : t("opp.official")} <IconExternal className="size-4" />
               </a>
               {o.application_url && (
@@ -127,7 +127,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
           <article className="min-w-0 space-y-6">
             <dl className="grid gap-2 sm:grid-cols-2">
               {facts.map(([k, v], i) => (
-                <div key={k} className={`rounded-[20px] bg-white px-5 py-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.2)] ${i === 0 || v.length > 60 ? "sm:col-span-2" : ""}`}>
+                <div key={k} className={`rounded-[20px] bg-surface px-5 py-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.2)] ${i === 0 || v.length > 60 ? "sm:col-span-2" : ""}`}>
                   <dt className="text-[12px] font-bold tracking-[0.06em] text-muted uppercase">{k}</dt>
                   <dd className="mt-1 text-[15px] font-semibold text-ink">{v}</dd>
                 </div>
@@ -150,7 +150,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
               <ul className="mt-3 space-y-2">
                 {o.sources.map((s) => (
                   <li key={s}>
-                    <a href={s} target="_blank" rel="noopener noreferrer nofollow" className="flex items-center gap-2 rounded-[12px] bg-stone-50 px-3 py-2.5 text-[14px] font-semibold text-brand-700 hover:bg-brand-50">
+                    <a href={s} target="_blank" rel="noopener noreferrer nofollow" className="flex items-center gap-2 rounded-[12px] bg-stone-50 px-3 py-2.5 text-[14px] font-semibold text-brand-700 dark:text-brand-300 hover:bg-brand-50">
                       <IconGlobe className="size-4 shrink-0" />
                       <span className="min-w-0 truncate">{s.replace(/^https?:\/\//, "")}</span>
                       <IconExternal className="ml-auto size-4 shrink-0 opacity-60" />

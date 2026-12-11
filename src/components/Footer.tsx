@@ -18,7 +18,7 @@ export async function Footer() {
         <div>
           <Link href="/" className="flex items-center gap-2 text-ink">
             <Logo className="h-8 w-8" />
-            <span className="text-[17px] font-extrabold tracking-[-0.02em]">Go<span className="text-brand-600">Chance</span></span>
+            <span className="text-[17px] font-extrabold tracking-[-0.02em]">Go<span className="text-brand-600 dark:text-brand-300">Chance</span></span>
           </Link>
           <p className="mt-3 max-w-xs text-[13px] leading-relaxed text-muted">{t("footer.about", { brand: BRAND })}</p>
         </div>

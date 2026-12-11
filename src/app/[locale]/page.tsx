@@ -66,7 +66,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
         <div aria-hidden className="pointer-events-none absolute top-20 -right-40 size-[520px] rounded-full bg-accent-300/30 blur-[120px]" />
         <div className="container-page relative grid items-center gap-8 pt-10 pb-10 sm:pt-16 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-6 lg:pt-20 lg:pb-16">
           <div>
-            <p className="inline-flex items-center gap-2 rounded-full bg-white py-1 pr-3.5 pl-1 text-[13px] font-semibold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)]">
+            <p className="inline-flex items-center gap-2 rounded-full bg-surface py-1 pr-3.5 pl-1 text-[13px] font-semibold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)]">
               <span className="rounded-full bg-accent-500 px-2 py-0.5 text-[11px] font-extrabold text-white">{t("home.badgeNew")}</span>
               {t("home.badge", { count: total })}
             </p>
@@ -107,7 +107,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
             type="contest_grant"
             count={counts.contest_grant}
             label={t("typePlural.contest_grant")}
-            className="bg-white shadow-[0_1px_2px_rgb(15_31_25/0.04),0_14px_36px_-18px_rgb(15_31_25/0.16)]"
+            className="bg-surface shadow-[0_1px_2px_rgb(15_31_25/0.04),0_14px_36px_-18px_rgb(15_31_25/0.16)]"
             numClass="text-contest"
           >
             <MiniTicket o={of("contest_grant")[0]} t={tt} locale={locale} />
@@ -116,10 +116,10 @@ export default async function Home({ params, searchParams }: { params: Promise<{
             type="summer_program"
             count={counts.summer_program}
             label={t("typePlural.summer_program")}
-            className="bg-gradient-to-br from-[#fde3cf] to-[#f7b98a]"
+            className="bg-gradient-to-br from-[#fde3cf] to-[#f7b98a] dark:from-[#3d2419] dark:to-[#6e3a20]"
             numClass="text-summer"
           >
-            <Chips items={topCountries(of("summer_program"), locale, 4)} tone="bg-white/60 text-ink" />
+            <Chips items={topCountries(of("summer_program"), locale, 4)} tone="bg-white/60 text-ink dark:bg-white/10" />
           </BentoCard>
           <BentoCard
             type="scholarship"
@@ -164,7 +164,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
       )}
 
       {/* ───────────── Path ───────────── */}
-      <section className="mt-24 bg-white py-20 sm:mt-32 sm:py-28">
+      <section className="mt-24 bg-surface py-20 sm:mt-32 sm:py-28">
         <div className="container-page">
           <div className="text-center">
             <p className="eyebrow">{t("home.pathEyebrow")}</p>
@@ -216,7 +216,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
             })}
           </div>
           <div className="relative mt-8 flex flex-wrap justify-center gap-3">
-            <Link href="/catalog" className="btn h-13 rounded-[14px] bg-white px-6 text-[15px] text-brand-800 hover:bg-brand-50">
+            <Link href="/catalog" className="btn h-13 rounded-[14px] bg-white px-6 text-[15px] text-brand-800 hover:bg-white/90">
               {t("home.browse")} <IconArrowRight className="size-[18px]" />
             </Link>
           </div>
@@ -234,7 +234,7 @@ function SectionHead({ eyebrow, title, href, more }: { eyebrow: string; title: R
         <p className="eyebrow">{eyebrow}</p>
         <h2 className="display-2 mt-3">{title}</h2>
       </div>
-      <Link href={href} className="inline-flex items-center gap-1.5 rounded-[12px] px-3 py-2 text-[14px] font-bold text-brand-700 hover:bg-brand-50">
+      <Link href={href} className="inline-flex items-center gap-1.5 rounded-[12px] px-3 py-2 text-[14px] font-bold text-brand-700 dark:text-brand-300 hover:bg-brand-50">
         {more} <IconArrowRight className="size-4" />
       </Link>
     </div>
@@ -413,11 +413,11 @@ function DepartureBoard({ t, locale, list }: { t: T; locale: Locale; list: Publi
 function StatsBand({ items }: { items: [number, string][] }) {
   return (
     <div className="container-page relative pb-4">
-      <dl className="grid grid-cols-2 overflow-hidden rounded-[24px] bg-white shadow-[0_1px_2px_rgb(15_31_25/0.04),0_14px_36px_-18px_rgb(15_31_25/0.16)] lg:grid-cols-4">
+      <dl className="grid grid-cols-2 overflow-hidden rounded-[24px] bg-surface shadow-[0_1px_2px_rgb(15_31_25/0.04),0_14px_36px_-18px_rgb(15_31_25/0.16)] lg:grid-cols-4">
         {items.map(([n, label], i) => (
           <div key={label} className={`px-5 py-5 sm:px-7 sm:py-6 ${i % 2 ? "border-l border-stone-900/[0.06]" : ""} ${i > 1 ? "border-t border-stone-900/[0.06] lg:border-t-0" : ""} ${i === 2 ? "lg:border-l" : ""}`}>
             <dt className="text-[13px] font-semibold text-muted">{label}</dt>
-            <dd className={`mt-1 text-[40px] leading-none font-extrabold tracking-[-0.05em] tabular-nums sm:text-[48px] ${i === 3 ? "text-accent-500" : "text-brand-700"}`}>{n}</dd>
+            <dd className={`mt-1 text-[40px] leading-none font-extrabold tracking-[-0.05em] tabular-nums sm:text-[48px] ${i === 3 ? "text-accent-500" : "text-brand-700 dark:text-brand-300"}`}>{n}</dd>
           </div>
         ))}
       </dl>

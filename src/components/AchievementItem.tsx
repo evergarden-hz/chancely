@@ -22,7 +22,7 @@ export function AchievementItem({ a, dateLabel, today }: { a: Achievement; dateL
 
   const tone = TONE[a.type] ?? TONE.other!;
   return (
-    <li className="group flex gap-4 rounded-[22px] bg-white p-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.25)] sm:p-5">
+    <li className="group flex gap-4 rounded-[22px] bg-surface p-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.25)] sm:p-5">
       <span className={`grid size-12 shrink-0 place-items-center rounded-[16px] ${tone}`}>
         <IconMedal className="size-6" />
       </span>
@@ -49,7 +49,7 @@ export function AchievementItem({ a, dateLabel, today }: { a: Achievement; dateL
               </form>
             </>
           )}
-          <button onClick={() => setEditing(true)} className="ml-auto rounded-full px-3 py-1 text-brand-700 hover:bg-brand-50">{t("portfolio.edit")}</button>
+          <button onClick={() => setEditing(true)} className="ml-auto rounded-full px-3 py-1 text-brand-700 dark:text-brand-300 hover:bg-brand-50">{t("portfolio.edit")}</button>
           <form action={deleteAchievement} onSubmit={(e) => { if (!confirm(t("portfolio.delete") + "?")) e.preventDefault(); }}>
             <input type="hidden" name="id" value={a.id} />
             <button className="grid size-7 place-items-center rounded-full text-stone-400 hover:bg-red-50 hover:text-red-700" aria-label={t("portfolio.delete")} title={t("portfolio.delete")}>
@@ -65,7 +65,7 @@ export function AchievementItem({ a, dateLabel, today }: { a: Achievement; dateL
 const TONE: Record<string, string> = {
   olympiad: "bg-olympiad-soft text-olympiad",
   contest: "bg-contest-soft text-contest",
-  project: "bg-brand-50 text-brand-700",
+  project: "bg-brand-50 text-brand-700 dark:text-brand-300",
   volunteering: "bg-open-soft text-open",
   course: "bg-summer-soft text-summer",
   other: "bg-stone-100 text-stone-500",

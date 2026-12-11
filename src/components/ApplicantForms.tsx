@@ -59,7 +59,7 @@ function AddPanel({ label, children }: { label: string; children: (close: () => 
   const ref = useRef<HTMLDetailsElement>(null);
   return (
     <details ref={ref} className="group mt-4 rounded-[18px] bg-stone-50 p-4">
-      <summary className="flex cursor-pointer list-none items-center gap-2 text-[14px] font-extrabold text-brand-700 [&::-webkit-details-marker]:hidden">
+      <summary className="flex cursor-pointer list-none items-center gap-2 text-[14px] font-extrabold text-brand-700 dark:text-brand-300 [&::-webkit-details-marker]:hidden">
         <span className="grid size-6 place-items-center rounded-full bg-brand-700 text-white"><IconPlus className="size-3.5" /></span>
         {label}
         <IconChevronDown className="ml-auto size-4 transition-transform group-open:rotate-180" />
@@ -154,7 +154,7 @@ export function PersonalForm({ profile, countries }: { profile: ApplicantData["p
         </div>
       </Block>
 
-      <div className="sticky bottom-3 z-10 flex items-center gap-3 rounded-[20px] bg-white/90 p-3 shadow-[0_20px_40px_-20px_rgb(15_31_25/0.35),0_0_0_1px_rgb(15_31_25/0.06)] backdrop-blur">
+      <div className="sticky bottom-3 z-10 flex items-center gap-3 rounded-[20px] bg-surface/90 p-3 shadow-[0_20px_40px_-20px_rgb(15_31_25/0.35),0_0_0_1px_rgb(15_31_25/0.06)] backdrop-blur">
         <button className="btn-primary h-12 rounded-[14px] px-7 text-[15px]" disabled={pending}>{t("applicant.save")}</button>
         <Status state={state} pending={pending} t={t} />
       </div>
@@ -212,7 +212,7 @@ export function TestsBlock({ tests, today, dates }: { tests: ApplicantData["test
             const expired = !!x.valid_until && x.valid_until < today;
             return (
               <li key={x.id} className="flex items-center gap-3 py-3">
-                <span className="grid h-12 min-w-14 place-items-center rounded-[14px] bg-brand-50 px-2 text-[18px] font-extrabold text-brand-700 tabular-nums">{x.score}</span>
+                <span className="grid h-12 min-w-14 place-items-center rounded-[14px] bg-brand-50 px-2 text-[18px] font-extrabold text-brand-700 dark:text-brand-300 tabular-nums">{x.score}</span>
                 <div className="min-w-0 flex-1">
                   <p className="font-extrabold text-ink">{x.test === "other" ? x.test_name : t(`testKind.${x.test}`)}</p>
                   <p className="text-[13px] text-muted">
@@ -247,7 +247,7 @@ function EssayForm({ essay, onDone }: { essay?: ApplicantData["essays"][number];
       </Field>
       <div className="flex flex-wrap gap-2">
         {ESSAY_TAGS.map((g) => (
-          <label key={g} className="inline-flex cursor-pointer items-center rounded-full bg-white px-3 py-1.5 text-[13px] font-semibold text-ink shadow-[0_0_0_1px_rgb(15_31_25/0.1)] select-none has-checked:bg-brand-700 has-checked:text-white has-focus-visible:ring-2 has-focus-visible:ring-brand-500">
+          <label key={g} className="inline-flex cursor-pointer items-center rounded-full bg-surface px-3 py-1.5 text-[13px] font-semibold text-ink shadow-[0_0_0_1px_rgb(15_31_25/0.1)] select-none has-checked:bg-brand-700 has-checked:text-white has-focus-visible:ring-2 has-focus-visible:ring-brand-500">
             <input type="checkbox" name="tags" value={g} defaultChecked={essay?.tags.includes(g)} className="sr-only" />
             {t(`essayTag.${g}`)}
           </label>
@@ -275,7 +275,7 @@ export function EssaysBlock({ essays, dates }: { essays: ApplicantData["essays"]
             <li key={e.id}>
               <details className="group rounded-[18px] ring-1 ring-stone-900/[0.08] open:bg-stone-50">
                 <summary className="flex cursor-pointer list-none items-center gap-3 p-3.5 [&::-webkit-details-marker]:hidden">
-                  <IconFile className="size-5 shrink-0 text-brand-700" />
+                  <IconFile className="size-5 shrink-0 text-brand-700 dark:text-brand-300" />
                   <span className="min-w-0 flex-1">
                     <span className="block truncate font-extrabold text-ink">{e.title}</span>
                     <span className="block text-[12px] text-muted">
@@ -288,10 +288,10 @@ export function EssaysBlock({ essays, dates }: { essays: ApplicantData["essays"]
                   <EssayForm essay={e} />
                   {e.versions.length > 1 && (
                     <details className="mt-4">
-                      <summary className="cursor-pointer text-[13px] font-bold text-brand-700">{t("applicant.history")}</summary>
+                      <summary className="cursor-pointer text-[13px] font-bold text-brand-700 dark:text-brand-300">{t("applicant.history")}</summary>
                       <ol className="mt-2 space-y-2">
                         {e.versions.slice(1).map((v) => (
-                          <li key={v.id} className="rounded-[14px] bg-white p-3 text-[13px]">
+                          <li key={v.id} className="rounded-[14px] bg-surface p-3 text-[13px]">
                             <p className="font-semibold text-muted">{dates[v.created_at]} · {t("applicant.words", { n: v.words })}</p>
                             <p className="prose-text mt-1 line-clamp-6">{v.body}</p>
                           </li>
@@ -351,7 +351,7 @@ function RecommenderItem({ r }: { r: ApplicantData["recommenders"][number] }) {
         <p className="text-[13px] text-muted">{[r.position, r.contact, r.note].filter(Boolean).join(" · ")}</p>
       </div>
       <span className={`rounded-full px-2.5 py-1 text-[12px] font-bold ${REC_TONE[r.status]}`}>{t(`recommenderStatus.${r.status}`)}</span>
-      <button onClick={() => setEditing(true)} className="rounded-full px-3 py-1 text-[13px] font-bold text-brand-700 hover:bg-brand-50">{t("applicant.edit")}</button>
+      <button onClick={() => setEditing(true)} className="rounded-full px-3 py-1 text-[13px] font-bold text-brand-700 dark:text-brand-300 hover:bg-brand-50">{t("applicant.edit")}</button>
       <DeleteButton what="recommender" id={r.id} t={t} />
     </li>
   );
@@ -416,7 +416,7 @@ function DocumentForm({ onDone }: { onDone: () => void }) {
       </Field>
       {kind === "passport" && <p className="rounded-[14px] bg-contest-soft px-3.5 py-2.5 text-[13px] font-semibold text-contest sm:col-span-2">{t("applicant.passportNote")}</p>}
       <Field label={t("applicant.file")} className="sm:col-span-2">
-        <input type="file" name="file" required accept={PROOF_MIME_TYPES.join(",")} className="block w-full rounded-[14px] border-2 border-dashed border-stone-900/10 bg-white p-2 text-[13px] text-muted file:mr-3 file:rounded-[10px] file:border-0 file:bg-brand-50 file:px-3 file:py-2 file:font-bold file:text-brand-700" />
+        <input type="file" name="file" required accept={PROOF_MIME_TYPES.join(",")} className="block w-full rounded-[14px] border-2 border-dashed border-stone-900/10 bg-surface p-2 text-[13px] text-muted file:mr-3 file:rounded-[10px] file:border-0 file:bg-brand-50 file:px-3 file:py-2 file:font-bold file:text-brand-700" />
       </Field>
       <div className="flex items-center gap-3 sm:col-span-2">
         <button className="btn-primary rounded-[14px]" disabled={pending}>{t("applicant.upload")}</button>

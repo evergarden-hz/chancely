@@ -88,7 +88,7 @@ export function SearchBox({ label }: { label: string }) {
         placeholder={label}
         maxLength={100}
         enterKeyHint="search"
-        className="h-14 w-full rounded-[18px] bg-white pr-4 pl-13 text-[16px] shadow-[0_1px_2px_rgb(15_31_25/0.05),0_12px_32px_-18px_rgb(15_31_25/0.2)] ring-1 ring-stone-900/[0.06] outline-none placeholder:text-stone-400 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/10"
+        className="h-14 w-full rounded-[18px] bg-surface pr-4 pl-13 text-[16px] shadow-[0_1px_2px_rgb(15_31_25/0.05),0_12px_32px_-18px_rgb(15_31_25/0.2)] ring-1 ring-stone-900/[0.06] outline-none placeholder:text-stone-400 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/10"
       />
     </label>
   );
@@ -115,7 +115,7 @@ export function TypeSwitches({ options }: { options: Option[] }) {
             data-on={on.has(v)}
             aria-pressed={on.has(v)}
             onClick={() => go(toggleValue(filters, "type", v))}
-            className={`inline-flex shrink-0 items-center gap-2 rounded-[14px] border border-transparent bg-white py-2.5 pr-4 pl-3 text-sm font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)] transition-colors hover:bg-stone-50 data-[on=true]:text-white data-[on=true]:shadow-none ${tone[v] ?? ""}`}
+            className={`inline-flex shrink-0 items-center gap-2 rounded-[14px] border border-transparent bg-surface py-2.5 pr-4 pl-3 text-sm font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)] transition-colors hover:bg-stone-50 data-[on=true]:text-white data-[on=true]:shadow-none ${tone[v] ?? ""}`}
           >
             {Icon && <Icon className="size-[18px]" />}
             {label}
@@ -146,7 +146,7 @@ function Group({ group }: { group: FilterGroup }) {
               aria-pressed={on}
               onClick={() => go(toggleValue(filters, group.key, v))}
               className={`rounded-[10px] border px-3 py-1.5 text-[13px] font-semibold transition-colors ${
-                on ? "border-brand-700 bg-brand-700 text-white" : "border-stone-200 bg-stone-50 text-stone-700 hover:border-stone-300 hover:bg-white"
+                on ? "border-brand-700 bg-brand-700 text-white" : "border-stone-200 bg-stone-50 text-stone-700 hover:border-stone-300 hover:bg-surface"
               }`}
             >
               {label}
@@ -155,7 +155,7 @@ function Group({ group }: { group: FilterGroup }) {
         })}
       </div>
       {group.options.length > fold && (
-        <button type="button" onClick={() => setOpen(!open)} className="mt-2 inline-flex items-center gap-1 text-[13px] font-semibold text-brand-700">
+        <button type="button" onClick={() => setOpen(!open)} className="mt-2 inline-flex items-center gap-1 text-[13px] font-semibold text-brand-700 dark:text-brand-300">
           {open ? "−" : `+${group.options.length - fold}`}
           <IconChevronDown className={`size-4 transition-transform ${open ? "rotate-180" : ""}`} />
         </button>
@@ -182,7 +182,7 @@ export function FilterSheet({ groups, labels, total }: { groups: FilterGroup[]; 
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="inline-flex h-11 items-center gap-2 rounded-[14px] bg-white px-4 text-sm font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)] lg:hidden"
+        className="inline-flex h-11 items-center gap-2 rounded-[14px] bg-surface px-4 text-sm font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)] lg:hidden"
       >
         <IconFilters className="size-[18px]" />
         {labels.filters}
@@ -190,7 +190,7 @@ export function FilterSheet({ groups, labels, total }: { groups: FilterGroup[]; 
       </button>
       {open && (
         <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label={labels.filters}>
-          <div className="absolute inset-0 bg-ink/40 backdrop-blur-[2px]" onClick={() => setOpen(false)} />
+          <div className="absolute inset-0 bg-black/50 backdrop-blur-[2px]" onClick={() => setOpen(false)} />
           <div className="absolute inset-x-0 bottom-0 flex max-h-[88dvh] flex-col rounded-t-[28px] bg-paper shadow-2xl">
             <span className="mx-auto mt-2.5 mb-2 block h-1 w-10 rounded-full bg-stone-300" aria-hidden />
             <div className="flex items-center justify-between px-5 pb-3">
@@ -229,7 +229,7 @@ export function ActiveChips({ labelOf, labels }: { labelOf: Record<string, strin
           key={`${key}:${value}`}
           type="button"
           onClick={() => go(removeValue(filters, key, value))}
-          className="inline-flex items-center gap-1 rounded-full bg-brand-50 py-1 pr-2 pl-3 text-[13px] font-medium text-brand-800 ring-1 ring-brand-200 hover:bg-brand-100"
+          className="inline-flex items-center gap-1 rounded-full bg-brand-50 py-1 pr-2 pl-3 text-[13px] font-medium text-brand-800 dark:text-brand-300 ring-1 ring-brand-200 hover:bg-brand-100"
           aria-label={`${labels.remove}: ${labelOf[`${key}:${value}`] ?? value}`}
         >
           {labelOf[`${key}:${value}`] ?? value}
@@ -261,7 +261,7 @@ export function SortSwitch({ labels, canMatch }: { labels: ControlLabels; canMat
     </button>
   );
   return (
-    <div className="inline-flex rounded-[14px] bg-white p-1 shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)]">
+    <div className="inline-flex rounded-[14px] bg-surface p-1 shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)]">
       {item("deadline", labels.sortDeadline)}
       {item("match", labels.sortMatch, !canMatch)}
     </div>

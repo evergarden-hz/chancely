@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { reviewSubmission } from "@/app/actions/admin";
+import { examAdmin } from "@/app/actions/exams";
+import { allSessions, examsToCheck } from "@/lib/exams-view";
 import { Link } from "@/i18n/navigation";
 import { adminStats, allOpportunities, needsCheckQueue, pendingSubmissions, type QueueReason } from "@/lib/admin";
 import { requireAdmin } from "@/lib/auth/guard";
@@ -24,14 +26,15 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
   const locale = await pageLocale(params);
   await requireAdmin();
   const sp = await searchParams;
-  const tab = sp.tab === "all" || sp.tab === "submissions" ? sp.tab : "queue";
+  const tab = sp.tab === "all" || sp.tab === "submissions" || sp.tab === "exams" ? sp.tab : "queue";
   const q = typeof sp.q === "string" ? sp.q.slice(0, 100) : "";
-  const stats = await adminStats();
+  const [stats, toCheck] = await Promise.all([adminStats(), examsToCheck()]);
 
   const tabs = [
     ["queue", "Очередь проверки"],
     ["all", "Все записи"],
     ["submissions", `Предложения (${stats.pendingSubmissions})`],
+    ["exams", `Экзамены${toCheck.length ? ` (${toCheck.length})` : ""}`],
   ] as const;
 
   return (
@@ -57,6 +60,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
         {tab === "queue" && <Queue locale={locale} />}
         {tab === "all" && <All locale={locale} q={q} />}
         {tab === "submissions" && <Submissions />}
+        {tab === "exams" && <Exams toCheck={toCheck} />}
       </div>
     </div>
   );
@@ -135,5 +139,64 @@ async function Submissions() {
         </li>
       ))}
     </ul>
+  );
+}
+
+const TESTS_WITH_CALENDAR = ["sat", "ielts", "duolingo", "dtm"] as const;
+
+/** Exam calendar: official pages that changed (weekly check), sessions ahead, add a session. */
+async function Exams({ toCheck }: { toCheck: Awaited<ReturnType<typeof examsToCheck>> }) {
+  const sessions = await allSessions();
+  return (
+    <div className="space-y-6">
+      <section>
+        <h2 className="mb-2 font-bold">Страница с датами изменилась — проверить</h2>
+        {toCheck.length === 0 ? (
+          <p className="text-sm text-stone-600">Изменений нет. Страницы проверяются автоматически раз в неделю.</p>
+        ) : (
+          <ul className="space-y-2">
+            {toCheck.map((e) => (
+              <li key={e.test} className="card flex flex-wrap items-center justify-between gap-2 p-3 text-sm">
+                <span><b className="uppercase">{e.test}</b> · изменилось {e.changed} · <a href={e.source} target="_blank" rel="noreferrer" className="text-brand-700 underline dark:text-brand-300">открыть источник</a></span>
+                <form action={examAdmin}>
+                  <input type="hidden" name="action" value="verified" />
+                  <input type="hidden" name="test" value={e.test} />
+                  <button className="btn-secondary h-9 text-sm">Проверено, даты верные</button>
+                </form>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
+      <section>
+        <h2 className="mb-2 font-bold">Добавить или обновить сессию</h2>
+        <form action={examAdmin} className="card flex flex-wrap items-end gap-2 p-3 text-sm">
+          <input type="hidden" name="action" value="add_session" />
+          <label>Экзамен<select name="test" className="input mt-1">{TESTS_WITH_CALENDAR.map((t) => <option key={t} value={t}>{t.toUpperCase()}</option>)}</select></label>
+          <label>Дата экзамена<input type="date" name="exam_date" required className="input mt-1" /></label>
+          <label>Регистрация до<input type="date" name="registration_deadline" className="input mt-1" /></label>
+          <label>Поздняя регистрация до<input type="date" name="late_deadline" className="input mt-1" /></label>
+          <button className="btn-primary h-11">Сохранить</button>
+        </form>
+        <p className="mt-1 text-xs text-stone-500">Только даты с официальной страницы. Без даты регистрации сессия считается «ожидаемой».</p>
+      </section>
+
+      <section>
+        <h2 className="mb-2 font-bold">Сессии впереди</h2>
+        <ul className="divide-y divide-stone-200 text-sm">
+          {sessions.map((s) => (
+            <li key={s.id} className="flex flex-wrap items-center justify-between gap-2 py-2">
+              <span><b className="uppercase">{s.test}</b> {s.exam_date} · регистрация {s.registration_deadline ?? "—"}{s.late_deadline ? `, поздняя ${s.late_deadline}` : ""}{s.anticipated ? " · ожидаемая" : ""}</span>
+              <form action={examAdmin}>
+                <input type="hidden" name="action" value="delete_session" />
+                <input type="hidden" name="id" value={s.id} />
+                <button className="text-red-700 hover:underline dark:text-red-400">Удалить</button>
+              </form>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
   );
 }

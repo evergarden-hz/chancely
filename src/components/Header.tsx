@@ -15,6 +15,7 @@ export async function Header({ locale }: { locale: string }) {
   const main = [
     { href: "/catalog", label: t("catalog") },
     { href: "/calendar", label: t("calendar") },
+    { href: "/exams", label: t("exams") },
   ];
   const personal = user
     ? [
@@ -38,11 +39,27 @@ export async function Header({ locale }: { locale: string }) {
         </Link>
 
         <nav className="mx-auto hidden items-center gap-0.5 md:flex" aria-label="main">
-          {[...main, ...personal].map((i) => (
-            <Link key={i.href} href={i.href} className="rounded-[10px] px-3 py-2 text-[14px] font-semibold text-stone-600 transition-colors hover:bg-stone-100 hover:text-ink">
+          {[...main, ...personal.slice(0, 2)].map((i) => (
+            <Link key={i.href} href={i.href} className="rounded-[10px] px-3 py-2 text-[14px] font-semibold whitespace-nowrap text-stone-600 transition-colors hover:bg-stone-100 hover:text-ink">
               {i.label}
             </Link>
           ))}
+          {/* The rest of the personal pages fold into one menu so the bar fits on one line. */}
+          {personal.length > 2 && (
+            <details className="group relative">
+              <summary className="flex cursor-pointer list-none items-center gap-1 rounded-[10px] px-3 py-2 text-[14px] font-semibold whitespace-nowrap text-stone-600 hover:bg-stone-100 hover:text-ink [&::-webkit-details-marker]:hidden">
+                {t("profile")}
+                <svg aria-hidden viewBox="0 0 20 20" className="size-3.5 transition-transform group-open:rotate-180" fill="currentColor"><path d="M5.2 7.5 10 12.3l4.8-4.8 1.1 1.1L10 14.5 4.1 8.6z" /></svg>
+              </summary>
+              <div className="absolute right-0 mt-3 w-60 rounded-[18px] bg-surface p-2 shadow-[0_24px_48px_-16px_rgb(15_31_25/0.3)] ring-1 ring-stone-900/5">
+                {personal.slice(2).map((i) => (
+                  <Link key={i.href} href={i.href} className="block rounded-[12px] px-3 py-2.5 text-[14px] font-semibold text-ink hover:bg-stone-100">
+                    {i.label}
+                  </Link>
+                ))}
+              </div>
+            </details>
+          )}
         </nav>
 
         <div className="ml-auto flex items-center gap-2 md:ml-0">

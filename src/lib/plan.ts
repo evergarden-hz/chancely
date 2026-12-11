@@ -1,3 +1,4 @@
+import { PLAN_STEP_KINDS } from "./constants";
 import type { PrepItem } from "./prepare";
 import { addDays } from "./schemas/common";
 
@@ -6,10 +7,7 @@ import { addDays } from "./schemas/common";
  * all go through here, and tests cover it (tests/plan.test.ts).
  */
 
-export const PLAN_STEP_KINDS = [
-  "book_test", "take_test", "ask_recommendation", "follow_recommendation",
-  "write_essay", "documents", "final_check", "submit", "custom",
-] as const;
+export { PLAN_STEP_KINDS };
 export type PlanStepKind = (typeof PLAN_STEP_KINDS)[number];
 
 /** Days before the deadline. Test booking 10 weeks ahead: IELTS/SAT slots in Tashkent fill up. */

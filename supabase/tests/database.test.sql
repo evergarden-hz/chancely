@@ -2,7 +2,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 
-select plan(77);
+select plan(80);
 
 -- -----------------------------------------------------------------------------
 -- Fixtures (as postgres)
@@ -318,6 +318,17 @@ set local role authenticated;
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}';
 select is((select count(*)::int from public.exam_plans), 1, 'user sees only own exam plans');
 select throws_ok($$update public.exams set verified_at = current_date$$, '42501', null, 'users cannot edit the calendar');
+reset role;
+
+-- 12. Trajectories (v2 stage 4)
+insert into public.trajectory_enrollments (user_id, trajectory_id) select '10000000-0000-0000-0000-00000000000b', id from public.trajectories limit 1;
+update public.trajectories set status = 'draft' where slug = (select slug from public.trajectories order by sort desc limit 1);
+set local role anon;
+select is((select count(*)::int from public.trajectories where status <> 'published'), 0, 'visitors see only published trajectories');
+set local role authenticated;
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}';
+select is((select count(*)::int from public.trajectory_enrollments), 0, 'users do not see others'' trajectory choices');
+select throws_ok($$update public.trajectories set sort = 1$$, '42501', null, 'users cannot edit trajectories');
 reset role;
 
 select * from finish();

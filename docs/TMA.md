@@ -45,6 +45,7 @@ Mini App — часть того же Next.js-приложения по адре
 | `GET / POST /api/tma/applicant` | данные для заявок (`?doc=<id>` — ссылка на документ); POST `{action, id?, data}`: profile, test, essay, recommender, upload, document, delete* |
 | `GET / POST /api/tma/plan` | «Мой план» (`/tma/plan`, вход с экрана «Мои заявки»); POST `{action: done \| move \| add \| delete, ...}` возвращает обновлённый план |
 | `GET / POST /api/tma/exams` | Календарь экзаменов (`/tma/exams`, вход с экрана «Мои заявки»); POST `{action: plan \| registered \| remove, test, ...}` возвращает обновлённые карточки |
+| `GET / POST /api/tma/trajectories` | Траектории (`/tma/trajectories`, вход с экрана «Мои заявки»); `?slug=` — одна траектория; POST `{slug, on}` — добавить в план / выйти |
 | `GET /api/tma/opportunities/<slug>/prepare` | «Подготовить заявку»: тот же вид, что на сайте (`prepareView`) |
 
 Ответы уже переведены на язык пользователя и содержат только нужные экрану поля. Код: `src/app/api/tma/*`, `src/lib/tma/*`, `src/lib/auth/tma.ts`, клиент — `src/app/tma/*`.

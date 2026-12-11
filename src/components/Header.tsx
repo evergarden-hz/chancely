@@ -16,6 +16,7 @@ export async function Header({ locale }: { locale: string }) {
     { href: "/catalog", label: t("catalog") },
     { href: "/calendar", label: t("calendar") },
     { href: "/exams", label: t("exams") },
+    { href: "/trajectories", label: t("trajectories") },
   ];
   const personal = user
     ? [

@@ -45,6 +45,11 @@ export function todayInTashkent(now: Date = new Date()): string {
   }).format(now);
 }
 
+/** YYYY-MM-DD plus a number of days (negative to go back). */
+export function addDays(iso: string, days: number): string {
+  return new Date(Date.parse(`${iso}T00:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
+}
+
 /** Days between two YYYY-MM-DD dates (b - a). */
 export function daysBetween(a: string, b: string): number {
   const ms = Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`);

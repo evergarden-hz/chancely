@@ -19,3 +19,12 @@ test("tracker update: dates and outcome are validated", () => {
   assert.ok(!SavedOpportunityUpsertSchema.safeParse({ opportunity_id: id, interview_on: "" }).success);
   assert.ok(!SavedOpportunityUpsertSchema.safeParse({ opportunity_id: id, outcome: "maybe" }).success);
 });
+
+test("plan message: today's steps and moved ones, grouped by application", async () => {
+  const { planText } = await import("../src/bot/plan-text");
+  const text = planText("ru", [{ opp: "Yale <YYGS>", step: "Сдать IELTS" }], [{ opp: "Yale <YYGS>", step: "Эссе 1", date: "2026-12-20" }]);
+  assert.match(text, /План на сегодня/);
+  assert.match(text, /<b>Yale &lt;YYGS&gt;<\/b>\n• Сдать IELTS/);
+  assert.match(text, /перенёс:\n\n<b>Yale &lt;YYGS&gt;<\/b>\n• Эссе 1 — до 20 декабря/);
+  assert.equal(planText("ru", [], []), "");
+});

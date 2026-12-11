@@ -7,7 +7,7 @@ import { APPLICATION_OUTCOMES, APPLICATION_STATUSES } from "@/lib/constants";
 import type { TmaCard, TmaSaved } from "@/lib/tma/present";
 import { confirmDialog, haptic } from "../telegram";
 import { useMainButton, useTma } from "../TmaRoot";
-import { IconBell, IconBellOff, IconCheck, IconChevronDown, IconStar, IconTrash } from "@/components/icons";
+import { IconBell, IconBellOff, IconCalendar, IconCheck, IconChevronDown, IconChevronRight, IconStar, IconTrash } from "@/components/icons";
 import { Empty, ErrorBox, OpportunityCard, ScreenTitle, Spinner, useApiData } from "../ui";
 
 interface Item {
@@ -48,6 +48,16 @@ export default function SavedScreen() {
   return (
     <div className="space-y-3">
       <ScreenTitle eyebrow={t("tracker.title")}>{t.rich("tracker.titleRich", { em: (c) => <em>{c}</em> })}</ScreenTitle>
+      {items.length > 0 && (
+        <Link href="/tma/plan" onClick={() => haptic.select()} className="section flex items-center gap-3 p-4">
+          <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-accent/15 text-accent"><IconCalendar className="size-[22px]" /></span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-[16px] font-extrabold tracking-[-0.02em]">{t("plan.entry")}</span>
+            <span className="hint block text-[12px]">{t("plan.entryHint")}</span>
+          </span>
+          <IconChevronRight className="size-5 shrink-0 text-tg-hint" />
+        </Link>
+      )}
       {items.length > 0 && (
         <div className="-mx-4 flex gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none]">
           {([null, ...APPLICATION_STATUSES] as const).map((st) => {

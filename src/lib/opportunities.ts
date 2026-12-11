@@ -5,16 +5,11 @@ import { OPPORTUNITY_TYPES } from "./constants";
 import { db, must } from "./db/client";
 import { fitsGrade } from "./matching";
 import { searchOrFilter, searchPlan } from "./search";
-import { todayInTashkent } from "./schemas/common";
+import { addDays, todayInTashkent } from "./schemas/common";
 import type { Opportunity, OpportunityType, PublicOpportunity, Subject } from "./types";
 
 export { parseFilters, type CatalogFilters } from "./catalog-filters";
 
-function addDays(iso: string, days: number): string {
-  const d = new Date(`${iso}T00:00:00Z`);
-  d.setUTCDate(d.getUTCDate() + days);
-  return d.toISOString().slice(0, 10);
-}
 
 function endOfMonth(iso: string): string {
   const d = new Date(`${iso}T00:00:00Z`);

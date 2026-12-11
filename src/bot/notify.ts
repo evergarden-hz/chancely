@@ -7,10 +7,13 @@ import { GrammyError, InlineKeyboard, type Api } from "grammy";
 import { db, must } from "../lib/db/client";
 import { formatDate } from "../lib/format";
 import { listPublic } from "../lib/opportunities";
-import { isoWeek, todayInTashkent } from "../lib/schemas/common";
+import { addDays, isoWeek, todayInTashkent } from "../lib/schemas/common";
 import { trackerRemindersDue } from "../lib/deadline";
 import { tr, type AppUser, type Locale, type PublicOpportunity } from "../lib/types";
-import { publicUrl, sitePage } from "./cards";
+import { miniAppUrl, publicUrl, sitePage } from "./cards";
+import { planText, type PlanLine } from "./plan-text";
+import { rescheduleOverdue, type PlanStep } from "../lib/plan";
+import { stepTitle, syncPlanFor } from "../lib/plan-view";
 import { picksFor, savedList, savedMap } from "./data";
 import { esc, translator } from "./i18n";
 
@@ -128,7 +131,7 @@ function trackerText(locale: Locale, kind: "interview" | "results", title: Publi
 
 /** Daily: interview tomorrow / results today, from the dates the user put in the tracker. Telegram only. */
 export async function sendTrackerReminders(api: Api, today = todayInTashkent()) {
-  const tomorrow = new Date(Date.parse(`${today}T00:00:00Z`) + 86_400_000).toISOString().slice(0, 10);
+  const tomorrow = addDays(today, 1);
   const rows = must(
     await db()
       .from("saved_opportunities")
@@ -171,6 +174,87 @@ export async function sendTrackerReminders(api: Api, today = todayInTashkent()) 
       stats[r.result]++;
       await sleep(GAP_MS);
     }
+  }
+  return stats;
+}
+
+interface DueStep {
+  id: string;
+  user_id: string;
+  saved_id: string;
+  kind: PlanStep["kind"];
+  title: string | null;
+  params: Record<string, unknown>;
+  due_on: string;
+}
+
+/**
+ * Daily: plan steps due today, and overdue ones moved 3 days ahead (never past the deadline),
+ * in one message per user. Steps are first regenerated for users with active applications,
+ * so a plan exists even if the student never opened it.
+ */
+export async function sendPlanReminders(api: Api, today = todayInTashkent()) {
+  const active = must(
+    await db().from("saved_opportunities").select("id, user_id, opportunity_id, remind").in("status", ["interested", "preparing"]).limit(2000),
+  ) as { id: string; user_id: string; opportunity_id: string; remind: boolean }[];
+  const stats = { users: 0, sent: 0, failed: 0, blocked: 0, skipped: 0, moved: 0 };
+  if (!active.length) return stats;
+  // shortcut: up to 100 users per run fit in the cron's 60 s; others are synced when they open the plan or tracker.
+  for (const userId of [...new Set(active.map((a) => a.user_id))].slice(0, 100)) await syncPlanFor(userId, today);
+
+  const savedById = new Map(active.map((a) => [a.id, a]));
+  const steps = (must(
+    await db().from("plan_steps").select("id, user_id, saved_id, kind, title, params, due_on").is("done_at", null).lte("due_on", today).limit(2000),
+  ) as DueStep[]).filter((s) => savedById.has(s.saved_id));
+  if (!steps.length) return stats;
+  const opps = new Map(
+    (must(await db().from("opportunities_public").select("*").in("id", [...new Set(steps.map((s) => savedById.get(s.saved_id)!.opportunity_id))])) as PublicOpportunity[]).map((o) => [o.id, o]),
+  );
+  const users = new Map(
+    (must(await db().from("users").select("id, telegram_id, language, notifications_enabled, bot_blocked_at").in("id", [...new Set(steps.map((s) => s.user_id))])) as Pick<
+      AppUser,
+      "id" | "telegram_id" | "language" | "notifications_enabled" | "bot_blocked_at"
+    >[]).map((u) => [u.id, u]),
+  );
+
+  const perUser = new Map<string, { today: PlanLine[]; moved: PlanLine[] }>();
+  for (const s of steps) {
+    const saved = savedById.get(s.saved_id)!;
+    const o = opps.get(saved.opportunity_id);
+    const u = users.get(s.user_id);
+    if (!o?.application_deadline || o.application_deadline < today || !u) continue;
+    const line = { opp: tr(o.title, u.language), step: stepTitle(s, o, u.language) };
+    const box = perUser.get(s.user_id) ?? { today: [], moved: [] };
+    if (s.due_on < today) {
+      const to = rescheduleOverdue(o.application_deadline, today);
+      await db().from("plan_steps").update({ due_on: to }).eq("id", s.id);
+      stats.moved++;
+      box.moved.push({ ...line, date: to });
+    } else box.today.push(line);
+    if (saved.remind) perUser.set(s.user_id, box);
+  }
+
+  for (const [userId, box] of perUser) {
+    const u = users.get(userId)!;
+    stats.users++;
+    // shortcut: email for users without Telegram comes with the email channel (plan, decision 5).
+    if (u.telegram_id === null || !u.notifications_enabled || u.bot_blocked_at) {
+      stats.skipped++;
+      continue;
+    }
+    const logId = await claim(userId, null, "plan", `plan:${today}`);
+    if (logId === null) {
+      stats.skipped++;
+      continue;
+    }
+    const t = translator(u.language);
+    const kb = new InlineKeyboard();
+    const app = miniAppUrl("/plan");
+    if (app) kb.webApp(t("bot.planOpen"), app);
+    const r = await send(api, u.telegram_id, planText(u.language, box.today.slice(0, 12), box.moved.slice(0, 12)), app ? kb : undefined);
+    await settle(logId, userId, r);
+    stats[r.result]++;
+    await sleep(GAP_MS);
   }
   return stats;
 }

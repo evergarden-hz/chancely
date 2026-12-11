@@ -7,7 +7,7 @@ import { TelegramLogin } from "@/components/TelegramLogin";
 import { devLoginEnabled } from "@/lib/auth/dev";
 import { getCurrentUser } from "@/lib/auth/session";
 import { pageLocale, type SearchParams } from "@/lib/locale";
-import { botId, botUsername, safeReturnPath } from "@/lib/site";
+import { botId, botUsername, safeReturnPath, telegramBotLink } from "@/lib/site";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -22,6 +22,7 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
   const next = safeReturnPath(typeof sp.next === "string" ? sp.next : undefined);
   if (await getCurrentUser()) redirect(next === "/" ? `/${locale}` : next);
   const bot = botUsername();
+  const botLogin = telegramBotLink("login");
 
   return (
     <div className="relative">
@@ -49,12 +50,19 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
             <p className="mt-3 text-[14px] leading-relaxed text-muted">{t("lead")}</p>
             {sp.error && (
               <p role="alert" className="mt-4 rounded-[14px] bg-red-50 px-4 py-3 text-sm text-red-800">
-                {sp.error === "rate" ? t("tooMany") : t("failed")}
+                {sp.error === "rate" ? t("tooMany") : sp.error === "expired" ? t("expired") : t("failed")}
               </p>
             )}
             <div className="mt-6">
               {bot ? <TelegramLogin bot={bot} botId={botId()} locale={locale} next={next} labels={{ button: t("button"), fallback: t("fallback") }} /> : <p className="text-sm text-amber-800">{t("notConfigured")}</p>}
             </div>
+            {botLogin && (
+              <div className="mt-6">
+                <p className="text-[12px] font-bold tracking-[0.12em] text-muted uppercase">{t("or")}</p>
+                <a href={botLogin} target="_blank" rel="noopener" className="btn-secondary mt-3 inline-flex w-full justify-center rounded-[14px]">{t("viaBot")}</a>
+                <p className="mt-2 text-[13px] leading-relaxed text-muted">{t("viaBotHint")}</p>
+              </div>
+            )}
           </div>
         </div>
 

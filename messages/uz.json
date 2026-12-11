@@ -313,7 +313,11 @@
     "place_bot": "Bot: muddatlar haqida eslatmalar",
     "place_app": "Mini App: hammasi Telegram ichida",
     "button": "Telegram orqali kirish",
-    "fallback": "Tugma chiqmadimi? Havola orqali kiring:"
+    "fallback": "Tugma chiqmadimi? Havola orqali kiring:",
+    "or": "yoki",
+    "viaBot": "Bot orqali kirish",
+    "viaBotHint": "Telegramdan tasdiqlash xabari kelmasa: bot sizga kirish havolasini yuboradi.",
+    "expired": "Kirish havolasi eskirgan. Botdan yangisini oling."
   },
   "profile": {
     "title": "Profil",
@@ -470,6 +474,9 @@
     "tabProfile": "Profil"
   },
   "bot": {
+    "loginText": "Saytga kirish uchun tugmani bosing. Havola {minutes} daqiqa ishlaydi, uni hech kimga yubormang.",
+    "loginButton": "Saytga kirish",
+    "loginUnavailable": "Saytga kirish hozircha mavjud emas.",
     "chooseLanguage": "Tilni tanlang · Выберите язык · Choose your language",
     "welcome": "Salom, {name}! Men {brand} botiman: olimpiadalar, tanlovlar, yozgi maktablar va stipendiyalarni topishga yordam beraman.\n\nBir nechta savolga tugmalar bilan javob bering — sizga mos imkoniyatlarni tanlab beraman. Telefon, pasport yoki manzilni soʻramayman.",
     "step": "{n}/{total}-qadam",

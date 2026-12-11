@@ -313,7 +313,11 @@
     "place_bot": "Bot: deadline reminders",
     "place_app": "Mini App: everything inside Telegram",
     "button": "Log in with Telegram",
-    "fallback": "Button not showing? Log in via the link:"
+    "fallback": "Button not showing? Log in via the link:",
+    "or": "or",
+    "viaBot": "Log in via the bot",
+    "viaBotHint": "If Telegram's confirmation message doesn't arrive, the bot will send you a login link.",
+    "expired": "The login link has expired. Get a new one from the bot."
   },
   "profile": {
     "title": "Profile",
@@ -470,6 +474,9 @@
     "tabProfile": "Profile"
   },
   "bot": {
+    "loginText": "Tap the button to log in to the site. The link works for {minutes} minutes; don't forward it to anyone.",
+    "loginButton": "Log in to the site",
+    "loginUnavailable": "Logging in to the site is not available yet.",
     "chooseLanguage": "Tilni tanlang · Выберите язык · Choose your language",
     "welcome": "Hi, {name}! I am the {brand} bot: I help you find olympiads, contests, summer schools and scholarships.\n\nAnswer a few questions with the buttons and I will pick opportunities for you. I never ask for your phone, passport or address.",
     "step": "Step {n} of {total}",

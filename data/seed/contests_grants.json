@@ -2107,5 +2107,77 @@
       "research"
     ],
     "status": "published"
+  },
+  {
+    "slug": "spbu-uzbekistan-russia-ir-competition",
+    "type": "contest_grant",
+    "title": {
+      "uz": "SPbDU tanlovi: «Oʻzbekiston va Rossiya xalqaro munosabatlarda»",
+      "ru": "Конкурс СПбГУ «Республика Узбекистан и Российская Федерация в контексте трансформации системы международных отношений»",
+      "en": "SPbU competition: Uzbekistan and Russia in changing international relations"
+    },
+    "short_description": {
+      "uz": "Oʻzbekiston va Rossiya oʻquvchilari uchun tarix va xalqaro munosabatlar boʻyicha tadqiqot ishlari tanlovi.",
+      "ru": "Конкурс исследовательских работ по истории и международным отношениям для школьников Узбекистана и России.",
+      "en": "A research-paper competition in history and international relations for school students from Uzbekistan and Russia."
+    },
+    "description": {
+      "uz": "Tanlovni SPbDU Rossotrudnichestvoning Oʻzbekistondagi vakolatxonasi bilan 2022/23 oʻquv yilidan oʻtkazadi. Oʻquvchi roʻyxatdagi mavzulardan birini tanlaydi (masalan, Toshkentdagi «Sankt-Peterburg» mavzesi yoki zamonaviy Oʻzbekistonda rus tili) va tadqiqot ishini yozadi. Anketa va ish ir.competition@spbu.ru manziliga yuboriladi, eng yaxshilar yakuniy bosqichga chiqadi. Gʻoliblar SPbDUga kirishda imtiyoz va sovgʻalar oladi.",
+      "ru": "Конкурс проводит СПбГУ при поддержке представительства Россотрудничества в Узбекистане с 2022/23 учебного года. Школьник выбирает одну из тем списка (например, квартал «Санкт-Петербург» в Новом Ташкенте или русский язык в современной узбекской школе) и пишет исследовательскую работу. Анкету и работу отправляют на ir.competition@spbu.ru, лучшие проходят в заключительный этап. Победители получают преимущества при поступлении в СПбГУ и призы.",
+      "en": "The competition has been run by St Petersburg University with Rossotrudnichestvo in Uzbekistan since 2022/23. Students choose one topic from the list, such as the St Petersburg quarter in New Tashkent or Russian in today's Uzbek schools, and write a research paper. The form and paper are sent to ir.competition@spbu.ru, and the best authors go through to the final stage. Winners get admission advantages at St Petersburg University and prizes."
+    },
+    "organizer": "St Petersburg State University",
+    "country": "RU",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "history",
+      "social_sciences"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Ish rus tilida yoziladi.",
+      "ru": "Работа пишется на русском.",
+      "en": "Papers are written in Russian."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Oʻzbekiston va Rossiyadagi maktab oʻquvchilari va talabalar.",
+      "ru": "Школьники и студенты из Узбекистана и России.",
+      "en": "School and university students from Uzbekistan and Russia."
+    },
+    "application_deadline": "2027-03-05",
+    "deadline_note": {
+      "uz": "Saralash bosqichi 2026-yil 4-dekabrdan 2027-yil 5-martgacha. Natijalar 15-martgacha.",
+      "ru": "Отборочный этап — с 4 декабря 2026 года по 5 марта 2027 года. Итоги — до 15 марта.",
+      "en": "The qualifying stage runs from 4 December 2026 to 5 March 2027. Results by 15 March."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://int-competition.spbu.ru/",
+    "application_url": null,
+    "sources": [
+      "https://int-competition.spbu.ru/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "research",
+      "uzbekistan",
+      "russian-language"
+    ],
+    "status": "published"
   }
 ]

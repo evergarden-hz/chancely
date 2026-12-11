@@ -399,6 +399,69 @@
       "reason": "No published application deadline; dates are set per intake.",
       "source": "https://asian-university.org/admissions/how-to-apply/",
       "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Archived: 27 olympiads entered only through national teams (IMO, IPhO, IChO, IBO, IOI, etc.)",
+      "reason": "User asked to remove olympiads that need national-team selection; set status=archived (not deleted), so they can be restored.",
+      "source": "https://github.com/evergarden-hz/chancely/pull/9",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Náboj Physics / Náboj Chemistry",
+      "reason": "Uzbekistan is not listed among participating countries; teams must compete in their own country.",
+      "source": "https://physics.naboj.org/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "British Physics / Chemistry / Biology Olympiads",
+      "reason": "Only UK schools or approved international schools; BBO charges £50 per school abroad.",
+      "source": "https://www.bpho.org.uk/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "USACO",
+      "reason": "Free and online, but the 2026–27 schedule is not published on usaco.org yet.",
+      "source": "https://usaco.org/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "FEE Economics Olympiad",
+      "reason": "School round is run through national delegations or the Americas Challenge; no route for Uzbekistan.",
+      "source": "https://fee.org/economics-olympiad/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Environmental Olympiad (IEnvO)",
+      "reason": "Paused for 2027 (no competition or registration).",
+      "source": "https://www.env-olympiad.com/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Internationale Deutscholympiade",
+      "reason": "Entry only through national selection by the Goethe-Institut; next final in 2028.",
+      "source": "https://www.goethe.de/en/spr/sbp/ind/faq.html",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Alibaba Global Mathematics Competition",
+      "reason": "2027 edition not confirmed on the official site.",
+      "source": "https://damo.alibaba.com/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "contests",
+      "name": "Queen's Commonwealth Writing Competition",
+      "reason": "Only for Commonwealth countries; Uzbekistan is not a member.",
+      "source": "https://www.royalcwsociety.org/",
+      "checked_at": "2026-12-11"
     }
   ],
   "unreachable": [

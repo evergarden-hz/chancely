@@ -61,22 +61,25 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
               <p role="status" className="mt-4 rounded-[14px] bg-brand-50 px-4 py-3 text-sm text-brand-900">{t("confirmed")}</p>
             )}
             <div className="mt-6">
-              {bot ? <TelegramLogin bot={bot} botId={botId()} locale={locale} next={next} labels={{ button: t("button"), fallback: t("fallback") }} /> : <p className="text-sm text-amber-800">{t("notConfigured")}</p>}
+              <EmailAuthForm locale={locale} next={next} />
             </div>
-            {botLogin && (
-              <div className="mt-6">
-                <p className="text-[12px] font-bold tracking-[0.12em] text-muted uppercase">{t("or")}</p>
-                <a href={botLogin} target="_blank" rel="noopener" className="btn-secondary mt-3 inline-flex w-full justify-center rounded-[14px]">{t("viaBot")}</a>
-                <p className="mt-2 text-[13px] leading-relaxed text-muted">{t("viaBotHint")}</p>
-              </div>
-            )}
-            <div className="mt-8 border-t border-stone-900/10 pt-6">
+
+            <div className="mt-8 flex items-center gap-3" aria-hidden>
+              <span className="h-px flex-1 bg-stone-900/10" />
+              <span className="text-[12px] font-bold tracking-[0.12em] text-muted uppercase">{t("orSocial")}</span>
+              <span className="h-px flex-1 bg-stone-900/10" />
+            </div>
+            <p className="sr-only">{t("orSocial")}</p>
+            <div className="mt-5 space-y-4">
               <GoogleButton href={googleHref} label={t("google")} />
-              <p className="mt-6 text-[12px] font-bold tracking-[0.12em] text-muted uppercase">{t("orEmail")}</p>
-              <div className="mt-3">
-                <EmailAuthForm locale={locale} next={next} />
-              </div>
-              <p className="mt-3 text-[12px] leading-relaxed text-muted">{t("emailNoBot")}</p>
+              {bot ? <TelegramLogin bot={bot} botId={botId()} locale={locale} next={next} compact labels={{ button: t("button"), fallback: t("fallback") }} /> : <p className="text-sm text-amber-800">{t("notConfigured")}</p>}
+              {botLogin && (
+                <p className="text-[13px] leading-relaxed text-muted">
+                  {t("viaBotHint")}{" "}
+                  <a href={botLogin} target="_blank" rel="noopener" className="font-bold text-brand-700 underline underline-offset-2">{t("viaBot")}</a>
+                </p>
+              )}
+              <p className="text-[12px] leading-relaxed text-muted">{t("emailNoBot")}</p>
             </div>
           </div>
         </div>

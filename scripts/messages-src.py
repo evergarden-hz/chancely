@@ -304,7 +304,8 @@ M = {
   },
   "login": {
     "title": ("Kirish", "Вход", "Log in"),
-    "lead": ("Telegram, Google yoki pochta orqali kiring. Telegram bilan bot eslatmalari va Mini App ham ishlaydi. Telefon raqamingiz bizga koʻrinmaydi.", "Войдите через Telegram, Google или почту. С Telegram заодно работают напоминания в боте и Mini App. Номер телефона нам не виден.", "Log in with Telegram, Google or email. With Telegram you also get bot reminders and the Mini App. We never see your phone number."),
+    "lead": ("Pochta va parol bilan kiring yoki roʻyxatdan oʻting. Google yoki Telegram orqali ham mumkin.", "Войдите или зарегистрируйтесь по почте и паролю. Можно и через Google или Telegram.", "Log in or sign up with your email and password. Google or Telegram work too."),
+    "orSocial": ("yoki", "или через", "or continue with"),
     "google": ("Google orqali kirish", "Войти через Google", "Continue with Google"),
     "orEmail": ("yoki pochta orqali", "или по почте", "or with email"),
     "signinTab": ("Kirish", "Вход", "Log in"),

@@ -18,6 +18,7 @@
     "privacy": "Maxfiylik",
     "menu": "Menyu",
     "language": "Til",
+    "theme": "Yorugʻ / qorongʻi mavzu",
     "openTelegram": "Telegramda ochish"
   },
   "type": {
@@ -525,6 +526,11 @@
     "edit": "Tahrirlash",
     "delete": "Oʻchirish",
     "cancel": "Bekor qilish",
+    "gradesOnSite": "Fanlar boʻyicha baholar jadvalini saytda toʻldirish qulayroq.",
+    "openDoc": "Ochish",
+    "deleteAllConfirm": "Barcha hujjatlar darhol va butunlay oʻchiriladi. Davom etasizmi?",
+    "entry": "Ariza maʼlumotlari",
+    "entryHint": "Ism lotincha, testlar, esselar, tavsiyachilar va hujjatlar",
     "empty": "Hali hech narsa yoʻq"
   },
   "testKind": {

@@ -6,6 +6,7 @@ import { BRAND } from "@/lib/brand";
 import { logout } from "@/app/actions/auth";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { Logo } from "./Logo";
+import { ThemeToggle } from "./ThemeToggle";
 
 export async function Header({ locale }: { locale: string }) {
   const t = await getTranslations("nav");
@@ -27,11 +28,11 @@ export async function Header({ locale }: { locale: string }) {
 
   return (
     <header className="sticky top-0 z-30 px-3 pt-3 sm:px-4">
-      <div className="mx-auto flex h-[60px] max-w-6xl items-center gap-3 rounded-[20px] bg-white/85 px-3 shadow-[0_1px_2px_rgb(15_31_25/0.05),0_12px_32px_-18px_rgb(15_31_25/0.25)] ring-1 ring-stone-900/[0.04] backdrop-blur-xl sm:px-4">
+      <div className="mx-auto flex h-[60px] max-w-6xl items-center gap-3 rounded-[20px] bg-surface/85 px-3 shadow-[0_1px_2px_rgb(15_31_25/0.05),0_12px_32px_-18px_rgb(15_31_25/0.25)] ring-1 ring-stone-900/[0.04] backdrop-blur-xl sm:px-4">
         <Link href="/" className="flex items-center gap-2 text-ink" aria-label={BRAND}>
           <Logo className="h-8 w-8" />
           <span className="text-[17px] font-extrabold tracking-[-0.02em]">
-            Go<span className="text-brand-600">Chance</span>
+            Go<span className="text-brand-600 dark:text-brand-300">Chance</span>
           </span>
         </Link>
 
@@ -47,6 +48,7 @@ export async function Header({ locale }: { locale: string }) {
           <Suspense>
             <LanguageSwitcher />
           </Suspense>
+          <ThemeToggle />
           {user ? (
             <form action={logout} className="hidden md:block">
               <input type="hidden" name="locale" value={locale} />
@@ -65,7 +67,7 @@ export async function Header({ locale }: { locale: string }) {
                 <path d="M3 6h14v1.6H3zM3 12.4h14V14H3z" />
               </svg>
             </summary>
-            <div className="absolute right-0 mt-3 w-64 rounded-[20px] bg-white p-2 shadow-[0_24px_48px_-16px_rgb(15_31_25/0.3)] ring-1 ring-stone-900/5">
+            <div className="absolute right-0 mt-3 w-64 rounded-[20px] bg-surface p-2 shadow-[0_24px_48px_-16px_rgb(15_31_25/0.3)] ring-1 ring-stone-900/5">
               {[{ href: "/", label: t("home") }, ...main, ...personal, { href: "/suggest", label: t("suggest") }].map((i) => (
                 <Link key={i.href} href={i.href} className="block rounded-[12px] px-3 py-2.5 text-[15px] font-semibold text-ink hover:bg-stone-100">
                   {i.label}

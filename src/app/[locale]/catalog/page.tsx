@@ -109,7 +109,7 @@ export default async function Catalog({ params, searchParams }: { params: Promis
               <h1 className="display-2 mt-3">{t.rich("catalog.titleRich", { em: (c) => <em>{c}</em> })}</h1>
               <p className="mt-4 hidden max-w-xl text-[16px] leading-relaxed text-muted sm:block">{t("catalog.lead")}</p>
             </div>
-            <p className="rounded-full bg-white px-4 py-2 text-[14px] font-bold text-ink tabular-nums shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)]" aria-live="polite">
+            <p className="rounded-full bg-surface px-4 py-2 text-[14px] font-bold text-ink tabular-nums shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)]" aria-live="polite">
               {t("catalog.found", { count: items.length })}
             </p>
           </div>

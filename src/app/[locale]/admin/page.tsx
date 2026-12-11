@@ -47,7 +47,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
 
       <nav className="mt-6 flex gap-1 overflow-x-auto border-b border-stone-200">
         {tabs.map(([k, label]) => (
-          <Link key={k} href={`/admin?tab=${k}`} className={`shrink-0 border-b-2 px-3 py-2 text-sm font-medium ${tab === k ? "border-brand-600 text-brand-700" : "border-transparent text-stone-600"}`}>
+          <Link key={k} href={`/admin?tab=${k}`} className={`shrink-0 border-b-2 px-3 py-2 text-sm font-medium ${tab === k ? "border-brand-600 text-brand-700 dark:text-brand-300" : "border-transparent text-stone-600"}`}>
             {label}
           </Link>
         ))}
@@ -66,7 +66,7 @@ function Row({ o, locale, extra }: { o: Opportunity; locale: "uz" | "ru" | "en";
   return (
     <li className="card flex flex-col gap-1 p-3 sm:flex-row sm:items-center sm:gap-3">
       <div className="min-w-0 flex-1">
-        <Link href={`/admin/opportunities/${o.id}`} className="font-medium hover:text-brand-700">{tr(o.title, locale)}</Link>
+        <Link href={`/admin/opportunities/${o.id}`} className="font-medium hover:text-brand-700 dark:hover:text-brand-300">{tr(o.title, locale)}</Link>
         <p className="text-xs text-stone-500">
           {o.slug} · {o.type} · {STATUS[o.status]} · проверено: {o.last_verified_at ? formatDate(o.last_verified_at, "ru") : "—"}
           {o.application_deadline ? ` · дедлайн ${o.application_deadline}` : ""}
@@ -120,7 +120,7 @@ async function Submissions() {
       {rows.map((s) => (
         <li key={s.id} className="card p-4">
           <p className="font-medium">{s.title}</p>
-          <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="text-sm break-all text-brand-700 hover:underline">{s.url}</a>
+          <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="text-sm break-all text-brand-700 dark:text-brand-300 hover:underline">{s.url}</a>
           <p className="mt-1 text-xs text-stone-500">
             {s.type ?? "тип не указан"} · {formatDate(s.created_at, "ru")} · {s.user_id ? "от пользователя" : "анонимно"}
           </p>

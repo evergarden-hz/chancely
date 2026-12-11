@@ -1,9 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useTranslations } from "use-intl";
 import type { TmaProfile } from "@/app/api/tma/profile/route";
-import { IconCheck } from "@/components/icons";
+import { IconCheck, IconChevronRight, IconFile } from "@/components/icons";
 import { BUDGET_PREFERENCES, ENGLISH_LEVELS, SUBJECTS, USER_GOALS, UZ_REGIONS } from "@/lib/constants";
 import type { TmaMe } from "@/lib/tma/present";
 import { haptic } from "../telegram";
@@ -98,6 +99,15 @@ export default function ProfileScreen() {
         </div>
         <p className="relative mt-2.5 text-[12px] text-white/70">{pct < 100 ? t("profile.completenessHint") : t("profile.completenessDone")}</p>
       </div>
+
+      <Link href="/tma/apply" onClick={() => haptic.select()} className="section flex items-center gap-3 p-4">
+        <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-accent/15 text-accent"><IconFile className="size-[22px]" /></span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-[16px] font-extrabold tracking-[-0.02em]">{t("applicant.entry")}</span>
+          <span className="hint block text-[12px]">{t("applicant.entryHint")}</span>
+        </span>
+        <IconChevronRight className="size-5 shrink-0 text-tg-hint" />
+      </Link>
 
       <Block n="01" title={t("profile.aboutMe")}>
         <p className="mb-2 text-[12px] font-bold tracking-[0.06em] text-tg-hint uppercase">{t("profile.grade")}</p>

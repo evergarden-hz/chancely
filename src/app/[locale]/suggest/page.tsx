@@ -30,7 +30,7 @@ export default async function SuggestPage({ params, searchParams }: { params: Pr
           </div>
           <ol className="space-y-3">
             {[1, 2, 3].map((n) => (
-              <li key={n} className="flex gap-4 rounded-[20px] bg-white p-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.2)]">
+              <li key={n} className="flex gap-4 rounded-[20px] bg-surface p-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.2)]">
                 <span className={`grid size-10 shrink-0 place-items-center rounded-full text-[15px] font-extrabold ${n === 3 ? "bg-accent-500 text-white" : "bg-brand-700 text-white"}`}>{n}</span>
                 <span>
                   <span className="block text-[15px] font-extrabold text-ink">{t(`step${n}t`)}</span>

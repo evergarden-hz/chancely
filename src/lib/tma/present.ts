@@ -122,6 +122,7 @@ const CLIENT_NAMESPACES = [
   "tma", "nav", "type", "typePlural", "subject", "format", "level", "funding", "cost", "mode", "deadline",
   "verification", "status", "achievementType", "reason", "catalog", "opp", "tracker", "portfolio", "errors",
   "profile", "goal", "region", "budget", "english",
+  "applicant", "testKind", "essayTag", "recommenderStatus", "documentKind",
 ] as const;
 
 export function clientMessages(locale: Locale): Record<string, unknown> {

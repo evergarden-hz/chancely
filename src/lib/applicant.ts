@@ -4,6 +4,7 @@ import { z } from "zod";
 import { emptyUserFolder } from "./account";
 import { DOC_QUOTA_BYTES, DOCS_BUCKET } from "./constants";
 import { db, must } from "./db/client";
+import { countryName } from "./format";
 import {
   ApplicantProfileSchema,
   countWords,
@@ -14,6 +15,7 @@ import {
   TestScoreSchema,
   type ApplicantProfileInput,
 } from "./schemas/applicant";
+import type { Locale } from "./types";
 
 /**
  * "Data for applications" (v2 §1.1–1.2). Shared by the site's server actions and, later, the Mini App:
@@ -72,6 +74,14 @@ export const EMPTY_PROFILE: ApplicantProfileInput = {
   grade_avg: null,
   grades: {},
 };
+
+// The audience is in Uzbekistan; the rest of the world is rare enough for a short list.
+const CITIZENSHIPS = ["UZ", "KZ", "KG", "TJ", "TM", "AF", "AZ", "RU", "TR"];
+
+/** [code, name] pairs for the citizenship select; the user's current value is always included. */
+export function citizenshipOptions(current: string | null, locale: Locale): [string, string][] {
+  return [...new Set([...CITIZENSHIPS, ...(current ? [current] : [])])].map((c) => [c, countryName(c, locale)]);
+}
 
 export async function applicantDataOf(userId: string) {
   const q = (table: string, cols = "*") => db().from(table).select(cols).eq("user_id", userId);

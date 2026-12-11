@@ -16,7 +16,7 @@ export async function LoginMethods({ user, locale, linked, error }: { user: AppU
   const row = (label: string, value: string | null) => (
     <div className="flex items-baseline justify-between gap-3 text-[14px]">
       <span className="font-bold text-ink">{label}</span>
-      <span className={`truncate ${value ? "font-semibold text-brand-700" : "text-muted"}`}>{value ?? t("notConnected")}</span>
+      <span className={`truncate ${value ? "font-semibold text-brand-700 dark:text-brand-300" : "text-muted"}`}>{value ?? t("notConnected")}</span>
     </div>
   );
 

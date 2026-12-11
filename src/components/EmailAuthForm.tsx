@@ -33,7 +33,7 @@ export function EmailAuthForm({ locale, next, mode = "login" }: { locale: string
               role="tab"
               aria-selected={tab === k}
               onClick={() => setTab(k)}
-              className={`rounded-[10px] px-3 py-2 text-[14px] font-bold transition-colors ${tab === k ? "bg-white text-ink shadow-sm" : "text-muted hover:text-ink"}`}
+              className={`rounded-[10px] px-3 py-2 text-[14px] font-bold transition-colors ${tab === k ? "bg-surface text-ink shadow-sm" : "text-muted hover:text-ink"}`}
             >
               {t(k === "signin" ? "signinTab" : "signupTab")}
             </button>

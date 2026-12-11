@@ -9,6 +9,7 @@ import { Header } from "@/components/Header";
 import { routing } from "@/i18n/routing";
 import { BRAND } from "@/lib/brand";
 import { siteUrl } from "@/lib/site";
+import { THEME_SCRIPT } from "@/lib/theme";
 
 const onest = Onest({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-onest", display: "swap" });
 const literata = Literata({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-literata", display: "swap", weight: ["500", "600", "700"], style: ["normal", "italic"] });
@@ -38,7 +39,11 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} className={`${onest.variable} ${literata.variable}`}>
+    // The theme script sets data-scheme on <html> before React hydrates, hence suppressHydrationWarning.
+    <html lang={locale} className={`${onest.variable} ${literata.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body className="flex min-h-dvh flex-col">
         <NextIntlClientProvider>
           <Header locale={locale} />

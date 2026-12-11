@@ -23,7 +23,7 @@ export function Ticket({
 }: {
   stub: DeadlineStub;
   children: ReactNode;
-  /** Card surface + border, e.g. "bg-white border-stone-200". */
+  /** Card surface + border, e.g. "bg-surface border-stone-200". */
   className?: string;
   /** Background behind the card, used for the notches, e.g. "bg-paper". */
   pageBg: string;

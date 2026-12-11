@@ -24,7 +24,7 @@ export default async function AdminOpportunity({ params, searchParams }: { param
 
   return (
     <div className="container-page max-w-4xl py-6 sm:py-8">
-      <Link href="/admin" className="text-sm font-medium text-brand-700 hover:underline">← Админка</Link>
+      <Link href="/admin" className="text-sm font-medium text-brand-700 dark:text-brand-300 hover:underline">← Админка</Link>
       <h1 className="h1 mt-3">{o ? tr(o.title, locale) : "Новая запись"}</h1>
 
       {sp.saved && <p className="mt-3 rounded-xl bg-emerald-50 px-4 py-2 text-sm text-emerald-800">Сохранено.</p>}
@@ -35,7 +35,7 @@ export default async function AdminOpportunity({ params, searchParams }: { param
           <p className="text-stone-600">
             Статус: <b>{o.status}</b> · проверка: <b>{o.verification_status}</b> ({o.last_verified_at ?? "—"}) · ссылка: <b>{o.link_status}</b>
             {o.status === "published" && (
-              <> · <Link href={`/opportunities/${o.slug}`} className="text-brand-700 underline">открыть на сайте</Link></>
+              <> · <Link href={`/opportunities/${o.slug}`} className="text-brand-700 dark:text-brand-300 underline">открыть на сайте</Link></>
             )}
           </p>
           <div className="flex flex-wrap gap-2">
@@ -52,9 +52,9 @@ export default async function AdminOpportunity({ params, searchParams }: { param
             )}
           </div>
           <p className="text-xs text-stone-500">
-            <a href={o.official_url} target="_blank" rel="noopener noreferrer" className="text-brand-700 underline">Официальный сайт ↗</a>
+            <a href={o.official_url} target="_blank" rel="noopener noreferrer" className="text-brand-700 dark:text-brand-300 underline">Официальный сайт ↗</a>
             {o.sources.filter((s) => s !== o.official_url).map((s) => (
-              <span key={s}> · <a href={s} target="_blank" rel="noopener noreferrer" className="break-all text-brand-700 underline">{new URL(s).hostname}</a></span>
+              <span key={s}> · <a href={s} target="_blank" rel="noopener noreferrer" className="break-all text-brand-700 dark:text-brand-300 underline">{new URL(s).hostname}</a></span>
             ))}
           </p>
         </div>

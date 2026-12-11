@@ -26,7 +26,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
           <ol className="space-y-1">
             {c.sections.map((s, i) => (
               <li key={s.h}>
-                <a href={`#s${i + 1}`} className="flex gap-2 rounded-[12px] px-3 py-2 text-[14px] font-semibold text-muted hover:bg-white hover:text-ink">
+                <a href={`#s${i + 1}`} className="flex gap-2 rounded-[12px] px-3 py-2 text-[14px] font-semibold text-muted hover:bg-surface hover:text-ink">
                   <span className="text-accent-500 tabular-nums">{String(i + 1).padStart(2, "0")}</span> {s.h}
                 </a>
               </li>

@@ -68,7 +68,7 @@ export default async function CalendarPage({ params, searchParams }: { params: P
                 <IconChevronRight className="size-5 rotate-180" />
               </Link>
               <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink capitalize">
-                {monthName(month, locale)} <span className="font-display font-medium text-brand-600 italic">{year}</span>
+                {monthName(month, locale)} <span className="font-display font-medium text-brand-600 dark:text-brand-300 italic">{year}</span>
               </h2>
               <Link href={`/calendar?month=${shift(ym, 1)}`} className="grid size-10 place-items-center rounded-full bg-stone-100 text-ink hover:bg-stone-200" aria-label={t("catalog.next")}>
                 <IconChevronRight className="size-5" />
@@ -116,7 +116,7 @@ export default async function CalendarPage({ params, searchParams }: { params: P
               {[...byDay.entries()].map(([date, items]) => (
                 <li key={date} id={`d-${date}`} className={`grid scroll-mt-28 grid-cols-[64px_minmax(0,1fr)] gap-4 ${date < today ? "opacity-55" : ""}`}>
                   <div className="pt-2 text-center">
-                    <span className={`block text-[40px] leading-none font-extrabold tracking-[-0.05em] tabular-nums ${date === today ? "text-accent-500" : "text-brand-700"}`}>{Number(date.slice(8))}</span>
+                    <span className={`block text-[40px] leading-none font-extrabold tracking-[-0.05em] tabular-nums ${date === today ? "text-accent-500" : "text-brand-700 dark:text-brand-300"}`}>{Number(date.slice(8))}</span>
                     <span className="mt-1 block text-[12px] font-bold text-muted uppercase">{dayName(date)}</span>
                   </div>
                   <ul className="space-y-2">
@@ -156,7 +156,7 @@ async function Row({ o, locale }: { o: PublicOpportunity; locale: Locale }) {
     <li>
       <Link
         href={`/opportunities/${o.slug}`}
-        className="group flex items-center gap-4 rounded-[18px] bg-white py-3.5 pr-4 pl-3 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.25)] transition-transform hover:-translate-y-0.5"
+        className="group flex items-center gap-4 rounded-[18px] bg-surface py-3.5 pr-4 pl-3 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.25)] transition-transform hover:-translate-y-0.5"
       >
         <span className={`w-1 self-stretch rounded-full ${DOT[o.type]}`} />
         <span className="min-w-0 flex-1">

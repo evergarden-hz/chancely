@@ -34,7 +34,7 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
     <div className="relative">
       <div aria-hidden className="pointer-events-none absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
       <div className="container-page relative max-w-5xl py-10 sm:py-16">
-        <div className="grid overflow-hidden rounded-[32px] bg-white shadow-[0_1px_2px_rgb(15_31_25/0.04),0_30px_60px_-30px_rgb(15_31_25/0.25)] md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+        <div className="grid overflow-hidden rounded-[32px] bg-surface shadow-[0_1px_2px_rgb(15_31_25/0.04),0_30px_60px_-30px_rgb(15_31_25/0.25)] md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
           <div className="relative overflow-hidden bg-gradient-to-br from-brand-600 to-brand-900 p-7 text-white sm:p-10">
             <div aria-hidden className="pointer-events-none absolute -right-16 -bottom-20 size-64 rounded-full bg-accent-400/30 blur-3xl" />
             <p className="relative text-[11px] font-extrabold tracking-[0.14em] text-white/60 uppercase">{t("eyebrow")}</p>

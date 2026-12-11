@@ -22,6 +22,7 @@ M = {
     "privacy": ("Maxfiylik", "Конфиденциальность", "Privacy"),
     "menu": ("Menyu", "Меню", "Menu"),
     "language": ("Til", "Язык", "Language"),
+    "theme": ("Yorugʻ / qorongʻi mavzu", "Светлая / тёмная тема", "Light / dark theme"),
     "openTelegram": ("Telegramda ochish", "Открыть в Telegram", "Open in Telegram"),
   },
   "type": {
@@ -525,6 +526,11 @@ M = {
     "edit": ("Tahrirlash", "Изменить", "Edit"),
     "delete": ("Oʻchirish", "Удалить", "Delete"),
     "cancel": ("Bekor qilish", "Отмена", "Cancel"),
+    "gradesOnSite": ("Fanlar boʻyicha baholar jadvalini saytda toʻldirish qulayroq.", "Таблицу оценок по предметам удобнее заполнять на сайте.", "The per-subject grades table is easier to fill in on the website."),
+    "openDoc": ("Ochish", "Открыть", "Open"),
+    "deleteAllConfirm": ("Barcha hujjatlar darhol va butunlay oʻchiriladi. Davom etasizmi?", "Все документы удалятся сразу и навсегда. Продолжить?", "All documents will be deleted right away and for good. Continue?"),
+    "entry": ("Ariza maʼlumotlari", "Данные для заявок", "Application data"),
+    "entryHint": ("Ism lotincha, testlar, esselar, tavsiyachilar va hujjatlar", "Имя латиницей, тесты, эссе, рекомендатели и документы", "Latin name, tests, essays, recommenders and documents"),
     "empty": ("Hali hech narsa yoʻq", "Пока ничего нет", "Nothing here yet"),
   },
   "testKind": {

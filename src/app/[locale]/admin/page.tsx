@@ -5,6 +5,8 @@ import { allSessions, examsToCheck } from "@/lib/exams-view";
 import { allTrajectories } from "@/lib/trajectories-view";
 import { moderationQueue } from "@/lib/stories";
 import { moderateAction } from "@/app/actions/stories";
+import { resolveReportAction } from "@/app/actions/teams";
+import { openReports } from "@/lib/teams";
 import { TrajectoryEditor } from "@/components/admin/TrajectoryEditor";
 import { Link } from "@/i18n/navigation";
 import { adminStats, allOpportunities, needsCheckQueue, pendingSubmissions, type QueueReason } from "@/lib/admin";
@@ -30,7 +32,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
   const locale = await pageLocale(params);
   await requireAdmin();
   const sp = await searchParams;
-  const tab = sp.tab === "all" || sp.tab === "submissions" || sp.tab === "exams" || sp.tab === "trajectories" || sp.tab === "stories" ? sp.tab : "queue";
+  const tab = sp.tab === "all" || sp.tab === "submissions" || sp.tab === "exams" || sp.tab === "trajectories" || sp.tab === "stories" || sp.tab === "reports" ? sp.tab : "queue";
   const q = typeof sp.q === "string" ? sp.q.slice(0, 100) : "";
   const [stats, toCheck] = await Promise.all([adminStats(), examsToCheck()]);
 
@@ -41,6 +43,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
     ["exams", `Экзамены${toCheck.length ? ` (${toCheck.length})` : ""}`],
     ["trajectories", "Траектории"],
     ["stories", "Истории"],
+    ["reports", "Жалобы"],
   ] as const;
 
   return (
@@ -69,6 +72,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
         {tab === "exams" && <Exams toCheck={toCheck} />}
         {tab === "trajectories" && <Trajectories />}
         {tab === "stories" && <StoriesQueue />}
+        {tab === "reports" && <Reports />}
       </div>
     </div>
   );
@@ -260,5 +264,26 @@ async function StoriesQueue() {
         ))}
       </section>
     </div>
+  );
+}
+
+/** Reports on team posts and stories: hide the target, or dismiss. */
+async function Reports() {
+  const rows = await openReports();
+  if (!rows.length) return <p className="text-sm text-stone-600">Жалоб нет.</p>;
+  return (
+    <ul className="space-y-2 text-sm">
+      {rows.map((r) => (
+        <li key={r.id} className="card space-y-1 p-3">
+          <p><b>{r.target_kind === "team_post" ? "Объявление о команде" : "История"}</b>: {r.reason}</p>
+          {r.post && <p className="text-stone-600">{r.post.role} — {r.post.description} ({r.post.status})</p>}
+          <div className="flex gap-2">
+            {[["1", r.target_kind === "story" ? "Вернуть на модерацию" : "Скрыть", "btn-primary"], ["0", "Отклонить жалобу", "btn-secondary"]].map(([v, label, cls]) => (
+              <form key={v} action={resolveReportAction}><input type="hidden" name="id" value={r.id} /><input type="hidden" name="hide" value={v} /><button className={`${cls} h-9 text-sm`}>{label}</button></form>
+            ))}
+          </div>
+        </li>
+      ))}
+    </ul>
   );
 }

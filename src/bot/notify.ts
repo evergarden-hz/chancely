@@ -381,3 +381,14 @@ export async function sendWeeklyDigest(api: Api, today = todayInTashkent(), maxU
   }
   return stats;
 }
+
+/** One direct message (team requests): skipped quietly for users without Telegram or with notifications off. */
+export async function notifyUser(api: Api, userId: string, key: "bot.teamRequest" | "bot.teamAccepted", path: string): Promise<void> {
+  const { data: u } = await db().from("users").select("telegram_id, language, notifications_enabled, bot_blocked_at").eq("id", userId).maybeSingle();
+  if (!u?.telegram_id || !u.notifications_enabled || u.bot_blocked_at) return;
+  const t = translator(u.language as Locale);
+  const kb = new InlineKeyboard();
+  const url = publicUrl(`${process.env.NEXT_PUBLIC_SITE_URL ?? ""}/${u.language}${path}`);
+  if (url) kb.url(t("bot.openSite"), url);
+  await send(api, u.telegram_id as number, esc(t(key)), url ? kb : undefined);
+}

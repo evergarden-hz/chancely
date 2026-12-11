@@ -2079,5 +2079,133 @@
       "team"
     ],
     "status": "published"
+  },
+  {
+    "slug": "kangaroo-uzbekistan",
+    "type": "olympiad",
+    "title": {
+      "uz": "«Kenguru» — xalqaro matematika tanlovi (Oʻzbekiston)",
+      "ru": "«Кенгуру» — международный математический конкурс (Узбекистан)",
+      "en": "Kangaroo — international maths contest (Uzbekistan)"
+    },
+    "short_description": {
+      "uz": "1–11-sinf oʻquvchilari uchun mantiqiy matematika tanlovi; 2027-yilda 26-martda maktablarda oʻtadi.",
+      "ru": "Конкурс по логической математике для 1–11 классов; в 2027 году проходит 26 марта в школах.",
+      "en": "A logic-based maths contest for grades 1–11; in 2027 it is held in schools on 26 March."
+    },
+    "description": {
+      "uz": "«Kenguru» — dunyodagi eng ommaviy matematika tanlovlaridan biri. Oʻzbekistonda uni Olympia tashkil qiladi: roʻyxatdan oʻtish va toʻlov olympia.uz sayti yoki @olympia_uz_bot Telegram-boti orqali. Ishtirok pullik: 2026-yil dekabrida 200 000 soʻm, 2027-yil 1-yanvardan 225 000 soʻm. Har bir ishtirokchi sertifikat va esdalik sovgʻasi oladi, eng yaxshi 10% ga medallar beriladi. Olimpiadalarga yaxshi tayyorgarlik va portfolio uchun qoʻshimcha yutuq.",
+      "ru": "«Кенгуру» — один из самых массовых математических конкурсов в мире. В Узбекистане его проводит Olympia: регистрация и оплата — на сайте olympia.uz или через Telegram-бот @olympia_uz_bot. Участие платное: 200 000 сумов в декабре 2026 года и 225 000 сумов с 1 января 2027 года. Каждый участник получает сертификат и памятный подарок, около 10% лучших — медали. Хорошая разминка перед олимпиадами и строчка в портфолио.",
+      "en": "Kangaroo is one of the largest maths contests in the world. In Uzbekistan it is run by Olympia: registration and payment are on olympia.uz or through the Telegram bot @olympia_uz_bot. Entry is paid: UZS 200,000 in December 2026 and UZS 225,000 from 1 January 2027. Every participant gets a certificate and a small gift, and about the top 10% receive medals. Good practice before olympiads and a line for your portfolio."
+    },
+    "organizer": "Olympia (Kangaroo Uzbekistan)",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 1,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 200000,
+    "fee_currency": "UZS",
+    "funding": "none",
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Tanlov 2027-yil 26-martda. Roʻyxatdan oʻtishning yopilish sanasi eʼlon qilinmagan; 1-yanvardan narx oshadi.",
+      "ru": "Тур — 26 марта 2027 года. Дата закрытия регистрации не объявлена; с 1 января цена растёт.",
+      "en": "The contest is on 26 March 2027. The registration closing date is not published; the price rises on 1 January."
+    },
+    "event_start": "2027-03-26",
+    "event_end": "2027-03-26",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 3,
+    "official_url": "https://olympia.uz/uz",
+    "application_url": null,
+    "sources": [
+      "https://olympia.uz/uz",
+      "https://t.me/contest_kenguru_uz"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "open-entry"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "iranian-geometry-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Eron geometriya olimpiadasi (IGO)",
+      "ru": "Иранская олимпиада по геометрии (IGO)",
+      "en": "Iranian Geometry Olympiad (IGO)"
+    },
+    "short_description": {
+      "uz": "7–12-sinflar uchun xalqaro geometriya olimpiadasi; rasmiy jamoasi boʻlmagan oʻquvchilar yakka tartibda qatnasha oladi.",
+      "ru": "Международная олимпиада по геометрии для 7–12 классов; можно участвовать индивидуально, без официальной сборной.",
+      "en": "An international geometry olympiad for grades 7–12; students can take part individually without an official national team."
+    },
+    "description": {
+      "uz": "IGO 2014-yildan har yili oʻtkaziladi: toʻrt daraja (7–8, 9–10, 11–12-sinflar va erkin daraja), har birida 5 ta masala va odatda 270 daqiqa. Rasmiy ishtirok mamlakat tashkilotchisi orqali boʻladi, ammo hakamlar «yakka ishtirok» imkonini ham beradi: oʻquvchi tashkiliy qoʻmitaga yozadi, kichik toʻlov toʻlaydi, masalalarni rasmiy kunda yechib, ingliz tilida yozilgan javoblarni skanerlab yuboradi. Natijalar alohida reytingda chiqadi, har bir ishtirokchi sertifikat oladi. 13-IGO 2026-yil 16-oktabrda boʻlib oʻtdi.",
+      "ru": "IGO проходит каждый год с 2014 года: четыре уровня (7–8, 9–10, 11–12 классы и свободный), в каждом 5 задач и обычно 270 минут. Официально участвуют через организатора страны, но жюри предусматривает «индивидуальное участие»: ученик пишет оргкомитету, платит небольшой взнос, решает задачи в официальный день и отправляет скан решений на английском. Результаты идут в отдельный рейтинг, каждый участник получает сертификат. 13-я IGO прошла 16 октября 2026 года.",
+      "en": "IGO has run every year since 2014 at four levels (grades 7–8, 9–10, 11–12 and a free level), each with 5 problems and usually 270 minutes. Official entry is through a country organiser, but the jury also allows individual participation: the student writes to the organising committee, pays a small fee, solves the problems on the official day and sends scanned solutions in English. Results go into a separate ranking and every participant gets a certificate. The 13th IGO took place on 16 October 2026."
+    },
+    "organizer": "IGO Organizing Committee (Iran)",
+    "country": "IR",
+    "city": null,
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 7,
+    "grade_max": 12,
+    "age_min": null,
+    "age_max": 19,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Yakka ishtirokchilar javoblarni ingliz tilida yozadi.",
+      "ru": "Индивидуальные участники пишут решения на английском.",
+      "en": "Individual participants write their solutions in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027-yil sanasi hali eʼlon qilinmagan; olimpiada odatda kuzda (2026-yilda 16-oktabr). Yakka ishtirok uchun oldindan yozing.",
+      "ru": "Дата 2027 года не объявлена; олимпиада обычно осенью (в 2026 году — 16 октября). Для индивидуального участия пишите заранее.",
+      "en": "The 2027 date is not announced; the olympiad is usually in autumn (16 October in 2026). Write early to enter individually."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 9,
+    "official_url": "https://igo-official.com/?lang=en",
+    "application_url": null,
+    "sources": [
+      "https://igo-official.com/?lang=en",
+      "https://igo-official.com/?page_id=4362"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "open-entry"
+    ],
+    "status": "published"
   }
 ]

@@ -1821,5 +1821,291 @@
       "award"
     ],
     "status": "published"
+  },
+  {
+    "slug": "cern-beamline-for-schools",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Beamline for Schools — CERN maktablar tanlovi",
+      "ru": "Beamline for Schools — конкурс CERN для школьников",
+      "en": "Beamline for Schools (CERN)"
+    },
+    "short_description": {
+      "uz": "Oʻquvchilar jamoasi zarrachalar tezlatgichida tajriba gʻoyasini yozadi; gʻoliblar CERN, DESY yoki ELSAga bepul taklif qilinadi.",
+      "ru": "Команда школьников придумывает эксперимент на ускорителе частиц; победителей бесплатно приглашают в CERN, DESY или ELSA.",
+      "en": "A team of school students proposes an experiment on a particle accelerator; the winners are invited to CERN, DESY or ELSA for free."
+    },
+    "description": {
+      "uz": "Tanlovni CERN DESY (Gamburg) va ELSA (Bonn) bilan birga oʻtkazadi. Jamoada kamida 5 nafar oʻquvchi va kamida 1 nafar kattalardan murabbiy boʻladi; turli maktab va mamlakatlardan oʻquvchilar birlashishi mumkin. Asosiy talab — ingliz tilida 1000 soʻzgacha tajriba taklifi. Zarrachalar fizikasini oldindan bilish shart emas, CERN onlayn tadbirlar va hududiy maslahatchilar beradi. Gʻolib jamoalardan 9 nafargacha oʻquvchi va 2 murabbiy yoʻl, yashash va ovqat bilan tezlatgichga taklif qilinadi, natijalar 2027-yil iyunida.",
+      "ru": "Конкурс проводит CERN вместе с DESY (Гамбург) и ELSA (Бонн). В команде минимум 5 школьников и минимум 1 взрослый тренер; можно объединяться с учениками других школ и стран. Главное — письменное предложение эксперимента на английском до 1000 слов. Знать физику частиц заранее не нужно, CERN проводит онлайн-встречи и даёт региональных консультантов. До 9 учеников и 2 тренеров от каждой команды-победителя едут на ускоритель с оплаченными дорогой, проживанием и питанием; итоги — в июне 2027 года.",
+      "en": "The competition is run by CERN with DESY (Hamburg) and ELSA (Bonn). A team needs at least 5 students and at least one adult coach; students from different schools and countries may team up. The key task is a written experiment proposal in English of up to 1,000 words. No prior particle-physics knowledge is needed, as CERN runs online events and has regional contacts. Up to 9 students and 2 coaches per winning team travel to the accelerator with travel, accommodation and meals covered, with results announced in June 2027."
+    },
+    "organizer": "CERN",
+    "country": "CH",
+    "city": "Geneva",
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "physics",
+      "engineering"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Tanlovning ishchi tili — ingliz tili.",
+      "ru": "Рабочий язык конкурса — английский.",
+      "en": "The working language is English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Jamoada kamida 5 oʻquvchi va 1 kattalardan murabbiy (masalan, oʻqituvchi).",
+      "ru": "В команде минимум 5 школьников и 1 взрослый тренер (например, учитель).",
+      "en": "Teams need at least 5 students and one adult coach, such as a teacher."
+    },
+    "application_deadline": "2027-03-12",
+    "deadline_note": {
+      "uz": "Taklif 2027-yil 12-mart, 23:59 (Jeneva vaqti)gacha yuboriladi.",
+      "ru": "Предложение отправляют до 12 марта 2027 года, 23:59 по Женеве.",
+      "en": "Proposals are due by 12 March 2027, 23:59 Geneva time."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://beamlineforschools.cern/",
+    "application_url": null,
+    "sources": [
+      "https://beamlineforschools.cern/",
+      "https://beamlineforschools.cern/about/",
+      "https://beamlineforschools.cern/faqs/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "team",
+      "research"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "conrad-challenge",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Conrad Challenge — innovatsiya va tadbirkorlik tanlovi",
+      "ru": "Conrad Challenge — конкурс инноваций и предпринимательства",
+      "en": "Conrad Challenge"
+    },
+    "short_description": {
+      "uz": "13–18 yoshli 2–5 kishilik jamoalar muhim muammoga yechim va biznes-reja tayyorlaydi; finalchilar Xyustonga boradi.",
+      "ru": "Команды из 2–5 человек 13–18 лет придумывают решение важной проблемы и бизнес-план; финалисты едут в Хьюстон.",
+      "en": "Teams of 2–5 students aged 13–18 design a solution to a real problem with a business plan; finalists go to Houston."
+    },
+    "description": {
+      "uz": "Tanlovni Space Center Houston oʻtkazadi, jamoalar dunyoning istalgan joyidan qatnashadi. Mavsum avgustdan aprelgacha: Activation (jamoa va Lean Canvas, bepul), Innovation (Innovation Brief, 3–5 daqiqalik video va sayt; jamoa uchun 499 AQSh dollari, moliyaviy yordam bor) va finalchilar uchun Xyustondagi Innovation Summit. 2026–27 mavsumida jamoa yigʻish 29-oktabrda yopildi, Summit 2027-yil 21–24-aprelda. Jamoaga 18 yoshdan katta murabbiy kerak. Sovrinlar orasida stipendiyalar va xalqaro sayohatlar bor.",
+      "ru": "Конкурс проводит Space Center Houston, команды участвуют из любой страны. Сезон идёт с августа по апрель: Activation (команда и Lean Canvas, бесплатно), Innovation (Innovation Brief, видео на 3–5 минут и сайт; 499 долларов США с команды, есть финансовая помощь) и Innovation Summit в Хьюстоне для финалистов. В сезоне 2026–27 набор команд закрылся 29 октября, Summit — 21–24 апреля 2027 года. Команде нужен тренер старше 18 лет. Среди призов — стипендии и международные поездки.",
+      "en": "Run by Space Center Houston, the challenge is open to teams from anywhere in the world. The season runs from August to April: the Activation Stage (team and Lean Canvas, free), the Innovation Stage (Innovation Brief, 3–5-minute video and website; USD 499 per team, financial aid available) and the Innovation Summit in Houston for finalists. In 2026–27 team registration closed on 29 October and the Summit is on 21–24 April 2027. Each team needs a coach aged 18 or over. Prizes include scholarships and international trips."
+    },
+    "organizer": "Space Center Houston",
+    "country": "US",
+    "city": "Houston",
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "engineering",
+      "business",
+      "environment"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 13,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 499,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Barcha materiallar ingliz tilida.",
+      "ru": "Все материалы — на английском.",
+      "en": "All materials are in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "2–5 oʻquvchidan iborat jamoa va 18 yoshdan katta murabbiy.",
+      "ru": "Команда из 2–5 учеников и тренер старше 18 лет.",
+      "en": "A team of 2–5 students plus a coach aged 18 or over."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026–27 mavsumiga roʻyxat 29-oktabrda yopildi. Keyingi mavsum 2027-yil avgust oxirida boshlanadi; roʻyxat odatda oktabr oxirigacha.",
+      "ru": "Набор на сезон 2026–27 закрылся 29 октября. Следующий сезон стартует в конце августа 2027 года; регистрация обычно до конца октября.",
+      "en": "Registration for 2026–27 closed on 29 October. The next season starts in late August 2027; registration usually runs to late October."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 10,
+    "official_url": "https://conrad.spacecenter.org/the-challenge/",
+    "application_url": null,
+    "sources": [
+      "https://conrad.spacecenter.org/the-challenge/",
+      "https://conrad.spacecenter.org/the-challenge/rules-and-regulations/",
+      "https://conrad.spacecenter.org/the-challenge/innovation-stage/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "team",
+      "entrepreneurship"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "milliy-kitobxonlik-harakati",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Milliy kitobxonlik harakati",
+      "ru": "Национальное движение «Milliy kitobxonlik harakati»",
+      "en": "National Reading Movement (Milliy kitobxonlik harakati)"
+    },
+    "short_description": {
+      "uz": "1–11-sinflar uchun umummilliy kitobxonlik tanlovi; 9–11-sinflar toifasida respublika gʻolibiga 50 ming AQSh dollari.",
+      "ru": "Общенациональный конкурс чтения для 1–11 классов; в категории 9–11 классов победитель республики получает 50 000 долларов США.",
+      "en": "A nationwide reading contest for grades 1–11; the national winner in the grades 9–11 category receives USD 50,000."
+    },
+    "description": {
+      "uz": "Prezidentning 2026-yil 22-maydagi F-33-son farmoyishi bilan har yili oʻtkaziladi (tashkilotchilar — Yoshlar ishlari agentligi va Maktabgacha va maktab taʼlimi vazirligi), uch toifa: 1–5, 6–8 va 9–11-sinflar; 9–11-sinflar uchun 50 ta kitob belgilangan. Birinchi bosqich kitobxonlikharakati.uz platformasida onlayn: roʻyxatdan oʻtib, kitoblarni oʻqiysiz yoki tinglaysiz. 2027-yil fevralida test orqali har toifadan 50 nafar hududiy bosqichga oʻtadi, keyin respublika finali (test, suhbat, insho). 6–8 va 9–11-sinflar toifalarida 1-oʻrin 50 000, 2-oʻrin 30 000, 3-oʻrin 15 000 AQSh dollari; ishtirok bepul.",
+      "ru": "Проводится ежегодно по распоряжению Президента № F-33 от 22 мая 2026 года; организаторы — Агентство по делам молодёжи и Министерство дошкольного и школьного образования; три категории: 1–5, 6–8 и 9–11 классы; для 9–11 классов утверждён список из 50 книг. Первый этап — онлайн на платформе kitobxonlikharakati.uz: регистрируетесь и читаете или слушаете книги. В феврале 2027 года по тесту из каждой категории 50 человек проходят на региональный этап, дальше — республиканский финал (тест, собеседование, эссе). В категориях 6–8 и 9–11 классов: 1-е место — 50 000, 2-е — 30 000, 3-е — 15 000 долларов США; участие бесплатное.",
+      "en": "Held every year under Presidential Order F-33 of 22 May 2026, organised by the Youth Affairs Agency and the Ministry of Preschool and School Education, with three categories: grades 1–5, 6–8 and 9–11, with a list of 50 books for grades 9–11. Stage one is online on kitobxonlikharakati.uz: register and read or listen to the books. In February 2027 a test sends 50 students per category to the regional stage, followed by the national final (test, interview and essay). In the grades 6–8 and 9–11 categories, 1st place wins USD 50,000, 2nd USD 30,000 and 3rd USD 15,000, and entry is free."
+    },
+    "organizer": "Yoshlar ishlari agentligi; Maktabgacha va maktab taʼlimi vazirligi",
+    "country": "UZ",
+    "city": null,
+    "format": "hybrid",
+    "level": "national",
+    "subjects": [
+      "literature"
+    ],
+    "grade_min": 1,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Kitoblar va bosqichlar oʻzbek tilida.",
+      "ru": "Книги и этапы — на узбекском языке.",
+      "en": "Books and stages are in Uzbek."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Onlayn bosqich 2027-yil fevralgacha davom etadi; saralash testining aniq sanasi hali eʼlon qilinmagan.",
+      "ru": "Онлайн-этап идёт до февраля 2027 года; точная дата отборочного теста ещё не объявлена.",
+      "en": "The online stage runs until February 2027; the exact date of the qualifying test is not yet announced."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 2,
+    "official_url": "https://www.kitobxonlikharakati.uz/",
+    "application_url": null,
+    "sources": [
+      "https://www.kitobxonlikharakati.uz/",
+      "https://lex.uz/doc-passport/-8231877",
+      "https://gov.uz/oz/edu/news/view/234132"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national",
+      "prize-money",
+      "essay"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "nyas-junior-academy",
+    "type": "contest_grant",
+    "title": {
+      "uz": "Nyu-York Fanlar akademiyasining Junior Academy dasturi",
+      "ru": "Junior Academy Нью-Йоркской академии наук",
+      "en": "The Junior Academy (New York Academy of Sciences)"
+    },
+    "short_description": {
+      "uz": "13–17 yoshlilar uchun bepul onlayn dastur: xalqaro jamoalar mentorlar bilan real STEM muammolarini yechadi.",
+      "ru": "Бесплатная онлайн-программа для 13–17 лет: международные команды с наставниками решают реальные STEM-задачи.",
+      "en": "A free online programme for ages 13–17: international teams solve real STEM challenges with mentors."
+    },
+    "description": {
+      "uz": "Nyu-York Fanlar akademiyasi (NYAS) oʻquvchilarni Launchpad onlayn platformasida birlashtiradi: turli mamlakatlardan jamoalar «challenge»larda qatnashib, ilmiy mentorlar bilan loyiha tayyorlaydi. Umumiy qabul yiliga bir marta: 2027–2028 oʻquv yili uchun ariza 2027-yil aprelida ochiladi va iyulda yopiladi, natijalar avgust oxirida. Noyabr–yanvar qabuli faqat AQSh va Yaqin Sharq davlatlari uchun, shuning uchun Oʻzbekistondan aprel qabulini kuting. Ishtirok bepul.",
+      "ru": "Нью-Йоркская академия наук (NYAS) объединяет школьников на онлайн-платформе Launchpad: команды из разных стран участвуют в «челленджах» и готовят проекты с научными наставниками. Общий набор раз в год: на 2027–2028 учебный год заявки открываются в апреле 2027 года и закрываются в июле, решения — в конце августа. Набор ноябрь–январь только для США и стран Ближнего Востока, поэтому ученикам из Узбекистана нужен апрельский набор. Участие бесплатное.",
+      "en": "The New York Academy of Sciences (NYAS) brings students together on its online Launchpad platform, where international teams take on challenges and build projects with scientist mentors. General recruitment is once a year: for 2027–2028 applications open in April 2027 and close in July, with decisions by the end of August. The November–January intake is only for the US and Middle East countries, so students from Uzbekistan should apply in the April round. Participation is free."
+    },
+    "organizer": "The New York Academy of Sciences",
+    "country": "US",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "biology",
+      "engineering",
+      "computer_science",
+      "environment"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 13,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Dastur ingliz tilida.",
+      "ru": "Программа на английском.",
+      "en": "The programme is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Umumiy qabul 2027-yil aprelida ochiladi va iyulda yopiladi; aniq sanalar hali eʼlon qilinmagan.",
+      "ru": "Общий набор открывается в апреле 2027 года и закрывается в июле; точные даты ещё не объявлены.",
+      "en": "General applications open in April 2027 and close in July; exact dates are not yet announced."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 7,
+    "official_url": "https://www.nyas.org/learning/high-school-research-programs/the-junior-academy/",
+    "application_url": null,
+    "sources": [
+      "https://www.nyas.org/learning/high-school-research-programs/the-junior-academy/",
+      "https://gsa.smapply.io/prog/student_programs_/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "team",
+      "research"
+    ],
+    "status": "published"
   }
 ]

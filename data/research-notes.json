@@ -357,6 +357,48 @@
       "reason": "Official portal education-in-russia.com unreachable and rs.gov.ru behind a browser check; dates for Uzbekistan not confirmed.",
       "source": "https://rs.gov.ru/en/service/obrazovanie-v-rossii/",
       "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Anson L. Clark Scholars Program (Texas Tech)",
+      "reason": "US citizens or permanent residents only.",
+      "source": "https://www.depts.ttu.edu/clarkscholars/ProgramDetails.php",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Garcia Summer Research Program (Stony Brook)",
+      "reason": "Cannot support visa applications: international students must already be allowed to stay in the US, so not practical from Uzbekistan.",
+      "source": "https://www.stonybrook.edu/garcia/summer-program/apply.html",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Perimeter Institute ISSYP",
+      "reason": "Official site not reachable from the checker and the newest official eligibility/date page found is for 2021; current format and 2027 dates unconfirmed.",
+      "source": "https://www2.perimeterinstitute.ca/outreach/students/programs/issyp/issyp-faq",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Coolest Projects online showcase (Raspberry Pi Foundation)",
+      "reason": "Entries open 13 January 2027 but the official closing date is not published; add once it is.",
+      "source": "https://online.coolestprojects.org/take-part",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "scholarships",
+      "name": "University of Bologna study grants (Unibo Action 1 & 2)",
+      "reason": "No 2027/28 call found on an official page; third-party sources say the scheme was replaced by a master's-only programme.",
+      "source": "https://www.unibo.it/en",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "scholarships",
+      "name": "Asian University for Women scholarship",
+      "reason": "No published application deadline; dates are set per intake.",
+      "source": "https://asian-university.org/admissions/how-to-apply/",
+      "checked_at": "2026-12-11"
     }
   ],
   "unreachable": [

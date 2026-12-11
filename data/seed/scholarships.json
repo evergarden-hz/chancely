@@ -3549,5 +3549,560 @@
       "merit-based"
     ],
     "status": "published"
+  },
+  {
+    "slug": "minerva-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Minerva University — moliyaviy yordam",
+      "ru": "Minerva University — финансовая помощь",
+      "en": "Minerva University financial aid"
+    },
+    "short_description": {
+      "uz": "Minerva barcha mamlakatlar abituriyentlariga ehtiyojga qarab grant, imtiyozli kredit va ish-oʻqish beradi.",
+      "ru": "Minerva даёт абитуриентам из любых стран помощь по нуждаемости: гранты, льготные кредиты и подработку.",
+      "en": "Minerva offers need-based aid to applicants of any nationality: grants, low-interest loans and work-study."
+    },
+    "description": {
+      "uz": "Minerva — talabalar toʻrt yil davomida San-Fransisko va boshqa shaharlarda yashab oʻqiydigan universitet. 2027/28-yil uchun umumiy xarajat taxminan 59 600 AQSh dollari. Yordam fuqarolikdan qatʼi nazar beriladi, lekin u «need-aware»: moliyaviy ehtiyoj qabul qaroriga taʼsir qilishi mumkin. Paket grant, kam foizli kredit va yiliga 5 000 dollargacha ish-oʻqishdan iborat; toʻliq qoplash berilmaydi, har bir oila oʻz hissasini toʻlaydi. CSS Profile (toʻlovli) va moliyaviy hujjatlar kerak, yordam faqat qabul davrida soʻraladi.",
+      "ru": "Minerva — университет, где студенты четыре года живут и учатся в Сан-Франциско и других городах мира. Полная стоимость на 2027/28 год — около 59 600 долларов США. Помощь дают независимо от гражданства, но политика «need-aware»: нуждаемость может учитываться при зачислении. Пакет состоит из гранта, кредита под низкий процент и подработки до 5 000 долларов в год; полного покрытия нет, каждая семья вносит свою часть. Нужны CSS Profile (платный) и финансовые документы, а просить помощь можно только в своём цикле подачи.",
+      "en": "At Minerva students live and study in San Francisco and other cities around the world over four years. The estimated cost for 2027/28 is about USD 59,600. Aid is open regardless of citizenship, but Minerva is need-aware, so need may be considered in admission. Packages combine need-based scholarships, low-interest loans and work-study of up to about USD 5,000 a year; there are no full rides and every family contributes. The CSS Profile (paid) and financial documents are required, and aid can only be requested during your admission cycle."
+    },
+    "organizer": "Minerva University",
+    "country": "US",
+    "city": "San Francisco",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Oʻqish ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-12",
+    "deadline_note": {
+      "uz": "Regular Decision I: ariza va moliyaviy yordam 12-yanvargacha. Regular Decision II: ariza 2-mart, yordam 9-mart.",
+      "ru": "Regular Decision I: заявка и финпомощь до 12 января. Regular Decision II: заявка до 2 марта, финпомощь до 9 марта.",
+      "en": "Regular Decision I: application and aid due 12 January. Regular Decision II: application 2 March, aid 9 March."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.minerva.edu/undergraduate/financial-aid/",
+    "application_url": null,
+    "sources": [
+      "https://www.minerva.edu/undergraduate/financial-aid/",
+      "https://www.minerva.edu/apply/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "bachelor",
+      "need-based-aid",
+      "work-study"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "apu-tuition-reduction-scholarship",
+    "type": "scholarship",
+    "title": {
+      "uz": "APU (Yaponiya) — xalqaro talabalar uchun oʻqish haqini kamaytirish stipendiyasi",
+      "ru": "APU (Япония) — стипендия на снижение платы за обучение для иностранцев",
+      "en": "APU Tuition Reduction Scholarship for International Students (Japan)"
+    },
+    "short_description": {
+      "uz": "Ritsumeikan Asia Pacific University bakalavriat uchun oʻqish haqini 30% dan 100% gacha kamaytiradi; ingliz tilida oʻqish mumkin.",
+      "ru": "Ritsumeikan Asia Pacific University снижает плату за бакалавриат на 30–100%; можно учиться на английском.",
+      "en": "Ritsumeikan Asia Pacific University cuts undergraduate tuition by 30–100%; programmes can be taken in English."
+    },
+    "description": {
+      "uz": "APU (Beppu, Yaponiya) talabalarining yarmi xorijliklar. Stipendiya qabul arizasi bilan birga soʻraladi: insho va tavsiyanoma kerak, oʻqish haqi 100, 80, 65, 50 yoki 30% ga kamaytiriladi va 8 semestrgacha amal qiladi. Ingliz tilida kirish uchun IELTS 6.0 yoki TOEFL iBT 75 kerak. Qabul bir necha raundda boʻladi; universitet erta raundlarda stipendiya olish ehtimoli yuqoriroq ekanini taʼkidlaydi. Ayrim xorijdagi abituriyentlarga JASSO stipendiyasi (oyiga 48 000 iyena) ham beriladi.",
+      "ru": "В APU (Беппу, Япония) половина студентов — иностранцы. Стипендию запрашивают вместе с заявкой на поступление: нужны эссе и рекомендация, плата снижается на 100, 80, 65, 50 или 30% на срок до 8 семестров. Для поступления на английском нужен IELTS 6.0 или TOEFL iBT 75. Приём идёт в несколько раундов; университет прямо пишет, что в ранних раундах шанс на стипендию выше. Части поступающих из-за рубежа дают и стипендию JASSO — 48 000 иен в месяц.",
+      "en": "Half of APU's students in Beppu, Japan, are international. The scholarship is requested with the admission application, with an essay and a recommendation letter, and cuts tuition by 100, 80, 65, 50 or 30% for up to eight semesters. English-basis applicants need IELTS 6.0 or TOEFL iBT 75. Admission runs in several rounds, and APU notes that applying in earlier rounds improves the chance of a scholarship. Some applicants from abroad also receive the JASSO scholarship of JPY 48,000 a month."
+    },
+    "organizer": "Ritsumeikan Asia Pacific University",
+    "country": "JP",
+    "city": "Beppu",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "business",
+      "social_sciences",
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Ingliz tilida: IELTS 6.0 yoki TOEFL iBT 75 (yoki yapon tilida JLPT N1/N2).",
+      "ru": "На английском: IELTS 6.0 или TOEFL iBT 75 (или на японском: JLPT N1/N2).",
+      "en": "English basis: IELTS 6.0 or TOEFL iBT 75 (or Japanese basis: JLPT N1/N2)."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027-yil sentyabr qabuli uchun bir necha raund bor; har bir raund sanasini APU qoʻllanmasidan tekshiring. Erta topshirgan maʼqul.",
+      "ru": "На сентябрь 2027 года несколько раундов; даты своего раунда сверяйте в справочнике APU. Лучше подавать раньше.",
+      "en": "There are several rounds for September 2027 entry; check your round in the APU handbook. Earlier is better."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 3,
+    "official_url": "https://admissions.apu.ac.jp/",
+    "application_url": null,
+    "sources": [
+      "https://admissions.apu.ac.jp/apply/schedule/",
+      "http://admissions.apu.ac.jp/resource/ln/ead949eb4b789bbf263a71f40e2be2bc969bc8ac/ApplicationHandbook_UG_ENG_27_4.pdf"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "bachelor",
+      "merit-based"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "padua-international-excellence-scholarship",
+    "type": "scholarship",
+    "title": {
+      "uz": "Padua International Excellence — Padua universiteti stipendiyasi",
+      "ru": "Padua International Excellence — стипендия Падуанского университета",
+      "en": "Padua International Excellence Scholarship"
+    },
+    "short_description": {
+      "uz": "Ingliz tilidagi bakalavriat uchun yiliga 8 000 yevro va oʻqish haqidan ozod qilish, 3 yilgacha; alohida ariza shart emas.",
+      "ru": "8 000 евро в год и освобождение от платы за обучение на англоязычном бакалавриате до 3 лет; отдельная заявка не нужна.",
+      "en": "EUR 8,000 a year plus a fee waiver for up to 3 years of an English-taught bachelor's; no separate application."
+    },
+    "description": {
+      "uz": "Padua universiteti ingliz tilidagi dasturlarga kirayotgan eng kuchli xorijlik abituriyentlarga 73 tagacha stipendiya beradi: yiliga 8 000 yevro (brutto, ikki qismda) va oʻqish haqidan ozod qilish, bakalavriatda 3 yilgacha. Italiya fuqarosi boʻlmaslik, chet el attestati va Italiyada yashamaslik kerak. Dasturga ariza berish avtomatik ravishda stipendiya tanloviga kiritadi. Stipendiyalar asosan birinchi qabul davri (2026-yil 15-noyabrgacha) uchun, ikkinchi davrda istisno tariqasida. Uni saqlash uchun keyingi yil 30-noyabrgacha 20 ECTS kerak.",
+      "ru": "Падуанский университет даёт до 73 стипендий самым сильным иностранцам, поступающим на англоязычные программы: 8 000 евро в год (брутто, двумя частями) и освобождение от платы за обучение, на бакалавриате до 3 лет. Условия: не быть гражданином Италии, иметь иностранный аттестат и не жить в Италии. Заявка на программу автоматически включает в конкурс. Стипендии в основном распределяют в первом окне подачи (до 15 ноября 2026 года), во втором — в исключительных случаях. Чтобы сохранить её, нужно 20 ECTS к 30 ноября следующего года.",
+      "en": "The University of Padua offers up to 73 scholarships to the strongest international applicants to English-taught programmes: EUR 8,000 a year (gross, in two instalments) plus a tuition fee waiver, for up to 3 years of a bachelor's. Applicants must not be Italian citizens, must hold a foreign school diploma and must not live in Italy. Applying to the programme automatically enters you. Awards go mainly to first-window applicants (closed 15 November 2026) and only exceptionally to second-window ones. Keeping it requires 20 ECTS by 30 November of the following year."
+    },
+    "organizer": "Università degli Studi di Padova",
+    "country": "IT",
+    "city": "Padua",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Dasturlar ingliz tilida; til sertifikati 2027-yil 31-iyulgacha.",
+      "ru": "Программы на английском; языковой сертификат — до 31 июля 2027 года.",
+      "en": "Programmes are taught in English; the language certificate is due by 31 July 2027."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-03-01",
+    "deadline_note": {
+      "uz": "Ikkinchi davr: 2026-yil 1-dekabr – 2027-yil 1-mart (cheklangan qabulli dasturlar uchun 7-yanvar – 7-mart). Birinchi davr 15-noyabrda yopildi.",
+      "ru": "Второе окно: 1 декабря 2026 — 1 марта 2027 (для программ с ограниченным приёмом — 7 января — 7 марта). Первое окно закрылось 15 ноября.",
+      "en": "Second window: 1 December 2026 – 1 March 2027 (7 January – 7 March for limited-access programmes). The first window closed on 15 November."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+    "application_url": null,
+    "sources": [
+      "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
+      "https://protocollo.unipd.it/albo/viewer?view=files/017498687-UNPD0Z9-db3a893a-5e2b-4c2a-a969-e9db56d164e5-001.pdf"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "bachelor",
+      "merit-based"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "brunei-darussalam-government-scholarship",
+    "type": "scholarship",
+    "title": {
+      "uz": "Bruney Hukumati stipendiyasi (BDGS)",
+      "ru": "Стипендия правительства Брунея (BDGS)",
+      "en": "Government of Brunei Darussalam Scholarship (BDGS)"
+    },
+    "short_description": {
+      "uz": "Bruney universitetlarida toʻliq moliyalashtirilgan bakalavriat: oʻqish, aviachiptalar, yotoqxona va oylik stipendiya.",
+      "ru": "Полностью оплаченный бакалавриат в университетах Брунея: обучение, авиабилеты, общежитие и ежемесячная стипендия.",
+      "en": "A fully funded bachelor's in Brunei: tuition, flights, housing and a monthly allowance."
+    },
+    "description": {
+      "uz": "Bruney Tashqi ishlar vazirligi xorijlik talabalarga UBD, UNISSA, UTB, KUPU SB va Politeknik Brunei oliygohlarida diplom, bakalavriat va magistratura uchun stipendiya beradi. U oʻqish haqi, borish-qaytish aviachiptasi, oyiga 500 Bruney dollari shaxsiy va 150 dollar ovqat nafaqasi, yiliga 600 dollar kitob puli, yotoqxona va sugʻurtani qoplaydi. Bakalavriat uchun yosh 25 dan oshmasligi va IELTS 6.0 yoki TOEFL 550 kerak. 2026/27-yil uchun ariza 2026-yil 15-fevralda yopilgan edi.",
+      "ru": "Министерство иностранных дел Брунея даёт иностранцам стипендию на диплом, бакалавриат и магистратуру в UBD, UNISSA, UTB, KUPU SB и Politeknik Brunei. Она покрывает обучение, авиабилеты туда и обратно, 500 брунейских долларов в месяц на личные расходы и 150 на питание, 600 долларов в год на книги, общежитие и страховку. Для бакалавриата возраст — не старше 25 лет, нужен IELTS 6.0 или TOEFL 550. На 2026/27 год приём закрылся 15 февраля 2026 года.",
+      "en": "Brunei's Ministry of Foreign Affairs funds diploma, bachelor's and master's study at UBD, UNISSA, UTB, KUPU SB and Politeknik Brunei. It covers tuition, return flights, a monthly personal allowance of BND 500 plus BND 150 for meals, BND 600 a year for books, housing and insurance. Bachelor's applicants must be 25 or younger and need IELTS 6.0 or TOEFL 550. The 2026/27 round closed on 15 February 2026."
+    },
+    "organizer": "Ministry of Foreign Affairs, Brunei Darussalam",
+    "country": "BN",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": 25,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "IELTS 6.0 yoki TOEFL 550.",
+      "ru": "IELTS 6.0 или TOEFL 550.",
+      "en": "IELTS 6.0 or TOEFL 550."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Bruneyda avval oʻqimagan xorijliklar uchun. Yangi eʼlonda Oʻzbekiston qabul qilinishini tekshiring.",
+      "ru": "Для иностранцев, ещё не учившихся в Брунее. В новом объявлении проверьте, что Узбекистан допускается.",
+      "en": "For international students who have not studied in Brunei before. Check that Uzbekistan is eligible in the new call."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027/28-yil eʼloni hali chiqmagan; avvalgi davr dekabrda ochilib, 15-fevralda yopilgan.",
+      "ru": "Объявление на 2027/28 год ещё не вышло; прошлый набор открылся в декабре и закрылся 15 февраля.",
+      "en": "The 2027/28 call is not out yet; the last round opened in December and closed on 15 February."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 2,
+    "official_url": "https://www.mfa.gov.bn/pages/online-bdgs.aspx",
+    "application_url": null,
+    "sources": [
+      "https://www.mfa.gov.bn/pages/online-bdgs.aspx"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "bachelor",
+      "fully-funded",
+      "government"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "sciences-po-emile-boutmy-scholarship",
+    "type": "scholarship",
+    "title": {
+      "uz": "Sciences Po — Émile Boutmy stipendiyasi",
+      "ru": "Sciences Po — стипендия Émile Boutmy",
+      "en": "Sciences Po Émile Boutmy Scholarship"
+    },
+    "short_description": {
+      "uz": "Yevropa Ittifoqidan tashqaridagi kuchli abituriyentlar uchun Sciences Po bakalavriatida oʻqish haqidan toʻliq yoki 9 500 yevro ozod qilish.",
+      "ru": "Полное освобождение от платы или скидка 9 500 евро на бакалавриате Sciences Po для сильных абитуриентов не из ЕС.",
+      "en": "A full tuition waiver or a EUR 9,500 reduction at Sciences Po's undergraduate college for top non-EU applicants."
+    },
+    "description": {
+      "uz": "Sciences Po (Fransiya) ijtimoiy fanlar, siyosat va iqtisod boʻyicha yetakchi universitet. Émile Boutmy stipendiyasi birinchi marta topshirayotgan, Yevropa Ittifoqi fuqarosi boʻlmagan va oilasi YeIda soliq toʻlamaydigan abituriyentlarga beriladi. Stipendiya oʻqish haqidan toʻliq yoki 9 500 yevro miqdorida ozod qiladi. Uni soʻrash uchun ariza ichidagi «Financial information» boʻlimida belgilash kerak; qabuldan keyin soʻrab boʻlmaydi. Xalqaro qabul 2027-yil 1-martgacha davom etadi, lekin stipendiya muddati ertaroq.",
+      "ru": "Sciences Po (Франция) — ведущий университет по социальным наукам, политике и экономике. Стипендию Émile Boutmy дают поступающим впервые, не гражданам ЕС, чья семья не платит налоги в ЕС. Она освобождает от платы полностью или на 9 500 евро. Чтобы претендовать, нужно отметить стипендию в разделе «Financial information» заявки; после зачисления подать уже нельзя. Международный приём идёт до 1 марта 2027 года, но срок для стипендии раньше.",
+      "en": "Sciences Po in France is a leading university for social sciences, politics and economics. The Émile Boutmy scholarship is for first-time applicants who are not EU citizens and whose household does not file taxes in the EU. It gives a full tuition exemption or a EUR 9,500 exemption. You must request it in the 'Financial information' section of your application; it cannot be requested after admission. International admissions run until 1 March 2027, but the scholarship deadline is earlier."
+    },
+    "organizer": "Sciences Po",
+    "country": "FR",
+    "city": "Paris",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "social_sciences",
+      "economics",
+      "law",
+      "history"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Ingliz yoki fransuz tilidagi dasturlar; til sertifikati stipendiya muddatigacha.",
+      "ru": "Программы на английском или французском; языковой сертификат — к сроку стипендии.",
+      "en": "English- or French-taught tracks; language test results are due by the scholarship deadline."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-13",
+    "deadline_note": {
+      "uz": "Xorijiy maktab bitiruvchilari uchun stipendiya muddati 2027-yil 13-yanvar; natijalar aprelda.",
+      "ru": "Для выпускников иностранных школ срок стипендии — 13 января 2027 года; ответ — в апреле.",
+      "en": "For applicants from foreign schools the scholarship deadline is 13 January 2027; results in April."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "application_url": null,
+    "sources": [
+      "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+      "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "bachelor",
+      "merit-based"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "koc-university-international-scholarships",
+    "type": "scholarship",
+    "title": {
+      "uz": "Koç University (Turkiya) — xalqaro talabalar uchun stipendiyalar",
+      "ru": "Koç University (Турция) — стипендии для иностранцев",
+      "en": "Koç University merit scholarships for international students"
+    },
+    "short_description": {
+      "uz": "Istanbuldagi Koç universiteti barcha xorijlik abituriyentlarni avtomatik ravishda 25–100% oʻqish stipendiyasiga koʻrib chiqadi.",
+      "ru": "Университет Коч в Стамбуле автоматически рассматривает всех иностранных абитуриентов на стипендию 25–100% от платы.",
+      "en": "Koç University in Istanbul automatically considers every international applicant for a 25–100% tuition scholarship."
+    },
+    "description": {
+      "uz": "Koç — Turkiyaning yetakchi xususiy universiteti, darslar ingliz tilida. Xorijlik bakalavrlar uchun yillik oʻqish haqi taxminan 38 000 AQSh dollari (2025/26, tibbiyotdan tashqari). Har bir xalqaro abituriyent avtomatik ravishda 25, 50, 75 yoki 100% lik oʻqish stipendiyasiga koʻriladi; alohida ariza yoki muddat yoʻq, aniq ball chegarasi ham yoʻq. Baholar, test natijalari, motivatsion xat va darsdan tashqari yutuqlar hisobga olinadi. Stipendiya faqat oʻqish haqini qoplaydi, yotoqxona va yashash xarajatlari alohida.",
+      "ru": "Коч — один из ведущих частных университетов Турции, обучение на английском. Плата для иностранцев на бакалавриате — около 38 000 долларов США в год (2025/26, кроме медицины). Каждого иностранного абитуриента автоматически рассматривают на стипендию 25, 50, 75 или 100% от платы; отдельной заявки, срока и порогового балла нет. Смотрят оценки, тесты, мотивационное письмо и внеучебные достижения. Стипендия покрывает только обучение, жильё и жизнь — отдельно.",
+      "en": "Koç is one of Türkiye's leading private universities and teaches in English. International bachelor's tuition is about USD 38,000 a year (2025/26, excluding Medicine). Every international applicant is automatically considered for a 25, 50, 75 or 100% tuition scholarship; there is no separate form, deadline or minimum score. Grades, test scores, the motivation letter and extracurricular achievements are considered. The scholarship covers tuition only, not housing or living costs."
+    },
+    "organizer": "Koç University",
+    "country": "TR",
+    "city": "Istanbul",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Oʻqish ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Tibbiyot fakultetiga stipendiya berilmaydi.",
+      "ru": "На медицину стипендии не дают.",
+      "en": "No scholarships for the Medicine programme."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027-yil kuzgi qabul sanalari hali eʼlon qilinmagan; 2026-yilda erta qabul 1-yanvar – 1-mart edi.",
+      "ru": "Даты приёма на осень 2027 года ещё не объявлены; в 2026 году ранний приём шёл с 1 января по 1 марта.",
+      "en": "Fall 2027 dates are not announced yet; in 2026 early applications ran from 1 January to 1 March."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 3,
+    "official_url": "https://international.ku.edu.tr/undergraduate-programs/tuition-and-scholarships/",
+    "application_url": null,
+    "sources": [
+      "https://international.ku.edu.tr/undergraduate-programs/tuition-and-scholarships/",
+      "https://registrar.ku.edu.tr/en/admission/international-students/",
+      "https://international.ku.edu.tr/undergraduate-programs/application-faqs/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "bachelor",
+      "merit-based"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "auca-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "AUCA (Bishkek) — moliyaviy yordam va stipendiyalar",
+      "ru": "AUCA (Бишкек) — финансовая помощь и стипендии",
+      "en": "American University of Central Asia (AUCA) financial aid"
+    },
+    "short_description": {
+      "uz": "Bishkekdagi Markaziy Osiyo Amerika universiteti abituriyentlarga ehtiyoj va yutuqlarga qarab yordam beradi; amerikacha liberal arts taʼlimi.",
+      "ru": "Американский университет в Центральной Азии (Бишкек) даёт помощь по нуждаемости и за успехи; образование по американской модели liberal arts.",
+      "en": "AUCA in Bishkek offers need-based and merit awards for an American-style liberal arts degree."
+    },
+    "description": {
+      "uz": "AUCA — Bishkekdagi ingliz tilida oʻqitiladigan universitet, MDH davlatlaridan, jumladan Oʻzbekistondan talabalar oʻqiydi. Universitet cheklangan miqdorda ehtiyojga asoslangan yordam va yutuqlar uchun mukofotlar beradi. Ariza uchun ingliz tilida 500 soʻzdan kam boʻlmagan «Nega menga yordam kerak» inshosi, oila tarkibi, daromad va mulk haqidagi hujjatlar kerak. Qabul uchun AUCAning ELPT+M imtihoni yoki SAT/ACT. 2026/27-yil uchun yordam arizasi 10-aprel va 12-iyunda yopilgan edi.",
+      "ru": "AUCA — англоязычный университет в Бишкеке, где учатся студенты из стран СНГ, в том числе из Узбекистана. Университет даёт ограниченное число грантов по нуждаемости и наград за успехи. Для заявки нужны эссе на английском «Почему мне нужна финансовая помощь» не менее 500 слов, документы о составе семьи, доходах и имуществе. Для поступления — экзамен AUCA ELPT+M или SAT/ACT. На 2026/27 год заявки на помощь принимали до 10 апреля и 12 июня.",
+      "en": "AUCA is an English-taught university in Bishkek with students from across the CIS, including Uzbekistan. It awards a limited number of need-based grants and merit awards. The aid application needs an English essay of at least 500 words on why you need support, plus documents on family members, income and property. Admission requires AUCA's ELPT+M exam or SAT/ACT. For 2026/27, aid applications closed on 10 April and 12 June."
+    },
+    "organizer": "American University of Central Asia",
+    "country": "KG",
+    "city": "Bishkek",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Oʻqish ingliz tilida; ELPT+M imtihoni yoki SAT/ACT.",
+      "ru": "Обучение на английском; экзамен ELPT+M или SAT/ACT.",
+      "en": "Taught in English; ELPT+M exam or SAT/ACT."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027 qabul: 1-oqim arizasi 9-aprelgacha, 2-oqim 11-iyungacha. 2027/28 yordam muddatlari hali eʼlon qilinmagan.",
+      "ru": "Приём 2027: заявка 1-го потока до 9 апреля, 2-го — до 11 июня. Сроки финпомощи на 2027/28 ещё не объявлены.",
+      "en": "2027 admission: first cohort applies by 9 April, second by 11 June. 2027/28 aid deadlines are not yet announced."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 4,
+    "official_url": "https://auca.kg/en/financial_aid/",
+    "application_url": null,
+    "sources": [
+      "https://auca.kg/uploads/Fin%20aid/Application/Fin%20Aid%20Application%202026-2027.pdf",
+      "http://applyonline.auca.kg/",
+      "https://auca.kg/uploads/Admission%20Sample%20Exams/auca%20brochure%202027%20-%20eng_compressed.pdf"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "bachelor",
+      "need-based-aid",
+      "merit-based"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "bocconi-isu-scholarship",
+    "type": "scholarship",
+    "title": {
+      "uz": "Bocconi universiteti — ISU Bocconi stipendiyasi",
+      "ru": "Университет Боккони — стипендия ISU Bocconi",
+      "en": "ISU Bocconi Scholarship (Bocconi University)"
+    },
+    "short_description": {
+      "uz": "Milandagi Bocconi universitetida oilaviy daromadga qarab beriladigan Lombardiya mintaqasi granti; xorijliklar ham olishi mumkin.",
+      "ru": "Грант региона Ломбардия по доходу семьи для студентов Боккони в Милане; доступен и иностранцам.",
+      "en": "A Lombardy regional need-based grant for Bocconi students in Milan, open to international students."
+    },
+    "description": {
+      "uz": "«Oliy taʼlim olish huquqi» stipendiyasini Lombardiya mintaqasi va Italiya vazirligi beradi: pul granti va xizmatlar (masalan, ovqatlanish). Bocconi bakalavriatining birinchi kursi uchun ariza faqat «Bocconi4access to Education» arizasidan keyin, qabul sessiyasiga mos oynada topshiriladi. Oilaviy daromad ISEEU parificato hujjati bilan isbotlanadi: hujjatlarni apostil qilish va italyanchaga tarjima qilish uchun bir necha oy kerak, shuning uchun erta boshlang. Daromad, oʻqishga yozilish va kreditlar boʻyicha talablar bor; natijalar 2027-yil oktabr oxirida.",
+      "ru": "Стипендию «право на высшее образование» дают регион Ломбардия и министерство Италии: денежный грант и услуги (например, питание). Первокурсники бакалавриата Боккони подают её только после заявки «Bocconi4access to Education» и в окно своей сессии приёма. Доход семьи подтверждают документом ISEEU parificato: на апостиль и перевод на итальянский уходят месяцы, поэтому начинайте заранее. Есть требования по доходу, зачислению и кредитам; итоговый рейтинг — в конце октября 2027 года.",
+      "en": "The 'right to university education' scholarship is funded by the Lombardy Region and the Italian ministry and gives a cash grant plus services such as meals. First-year Bocconi bachelor's students can apply only after the 'Bocconi4access to Education' application, in the window for their admission session. Family income is proven with an ISEEU parificato certificate; apostilles and certified Italian translations take months, so start early. There are income, enrolment and credit requirements, and the final ranking is published at the end of October 2027."
+    },
+    "organizer": "Bocconi University",
+    "country": "IT",
+    "city": "Milan",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "economics",
+      "business",
+      "law"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Bakalavriat dasturlari ingliz yoki italyan tilida.",
+      "ru": "Программы бакалавриата на английском или итальянском.",
+      "en": "Bachelor's programmes are taught in English or Italian."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-04-05",
+    "deadline_note": {
+      "uz": "Winter Session abituriyentlari uchun oyna: 2027-yil 15-mart – 5-aprel. Xalqaro Early Session oynasi 30-noyabrda yopildi.",
+      "ru": "Окно для поступающих в Winter Session: 15 марта — 5 апреля 2027 года. Окно Early Session для иностранцев закрылось 30 ноября.",
+      "en": "Window for Winter Session applicants: 15 March – 5 April 2027. The international Early Session window closed on 30 November."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/isu-bocconi-scholarship-deadlines-and-procedures-ay-2027-28",
+    "application_url": null,
+    "sources": [
+      "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/isu-bocconi-scholarship-deadlines-and-procedures-ay-2027-28",
+      "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/introduction-isu-bocconi-scholarship-ay-2027-28-timeline"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "bachelor",
+      "need-based-aid"
+    ],
+    "status": "published"
   }
 ]

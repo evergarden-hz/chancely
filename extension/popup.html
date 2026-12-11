@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { width: 300px; margin: 0; padding: 16px; font: 14px/1.4 system-ui, sans-serif; color: #10201a; }
+    h1 { margin: 0 0 4px; font-size: 16px; }
+    p { margin: 8px 0; color: #4b5b54; }
+    input { box-sizing: border-box; width: 100%; padding: 8px 10px; border: 1px solid #cfd8d3; border-radius: 10px; font: inherit; }
+    button { width: 100%; margin-top: 8px; padding: 10px; border: 0; border-radius: 10px; background: #0f6b4f; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+    button.link { background: none; color: #0f6b4f; padding: 4px; font-weight: 600; }
+    .note { font-size: 12px; }
+    .ok { color: #0f6b4f; font-weight: 700; }
+    .err { color: #b42318; }
+    ul { margin: 4px 0 0; padding-left: 18px; color: #4b5b54; font-size: 12px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <h1>GoChance</h1>
+  <section id="setup" hidden>
+    <p data-i18n="pasteKey"></p>
+    <input id="key" autocomplete="off" spellcheck="false" placeholder="gc_..." />
+    <button id="save" data-i18n="saveKey"></button>
+    <p class="note"><a id="profileLink" target="_blank" data-i18n="whereKey"></a></p>
+  </section>
+  <section id="main" hidden>
+    <p data-i18n="lead"></p>
+    <button id="fill" data-i18n="fill"></button>
+    <p id="result" aria-live="polite"></p>
+    <ul id="unmatched"></ul>
+    <p class="note" data-i18n="never"></p>
+    <button id="forget" class="link" data-i18n="changeKey"></button>
+  </section>
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

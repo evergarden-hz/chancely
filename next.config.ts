@@ -12,6 +12,8 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/api/portfolio/pdf": ["./assets/fonts/**"],
     "/api/tma/portfolio/pdf": ["./assets/fonts/**"],
+    // The Chrome extension is zipped on request from extension/.
+    "/api/extension/download": ["./extension/**"],
   },
   async headers() {
     return [

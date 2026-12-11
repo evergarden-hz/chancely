@@ -1,6 +1,7 @@
 import { z } from "zod";
 import {
   ACHIEVEMENT_TYPES,
+  APPLICATION_OUTCOMES,
   APPLICATION_STATUSES,
   BUDGET_PREFERENCES,
   DIGEST_FREQUENCIES,
@@ -64,6 +65,10 @@ export const SavedOpportunityUpsertSchema = z.strictObject({
   remind: z.boolean().optional(),
   result: z.string().trim().max(500).nullable().optional(),
   notes: z.string().trim().max(5000).nullable().optional(),
+  submitted_on: isoDate.nullable().optional(),
+  interview_on: isoDate.nullable().optional(),
+  results_on: isoDate.nullable().optional(),
+  outcome: z.enum(APPLICATION_OUTCOMES).nullable().optional(),
 });
 export type SavedOpportunityUpsert = z.infer<typeof SavedOpportunityUpsertSchema>;
 

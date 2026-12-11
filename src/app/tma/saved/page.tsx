@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { useTranslations } from "use-intl";
-import { APPLICATION_STATUSES } from "@/lib/constants";
+import { useFormatter, useTranslations } from "use-intl";
+import { APPLICATION_OUTCOMES, APPLICATION_STATUSES } from "@/lib/constants";
 import type { TmaCard, TmaSaved } from "@/lib/tma/present";
 import { confirmDialog, haptic } from "../telegram";
 import { useMainButton, useTma } from "../TmaRoot";
@@ -91,6 +91,14 @@ function TrackerItem({ item, onPost, onRemove }: { item: Item; onPost: (b: Recor
   const [open, setOpen] = useState(false);
   const [result, setResult] = useState(item.saved.result ?? "");
   const [notes, setNotes] = useState(item.saved.notes ?? "");
+  const [dates, setDates] = useState({
+    submitted_on: item.saved.submitted_on ?? "",
+    interview_on: item.saved.interview_on ?? "",
+    results_on: item.saved.results_on ?? "",
+  });
+  const [outcome, setOutcome] = useState(item.saved.outcome ?? "");
+  const format = useFormatter();
+  const day = (d: string) => format.dateTime(new Date(`${d}T00:00:00`), { day: "numeric", month: "short" });
   const [state, setState] = useState<"idle" | "saving" | "saved" | "error">("idle");
 
   async function run(body: Record<string, unknown>) {
@@ -106,11 +114,30 @@ function TrackerItem({ item, onPost, onRemove }: { item: Item; onPost: (b: Recor
 
   async function saveText() {
     setState("saving");
-    setState((await run({ action: "update", result, notes })) ? "saved" : "error");
+    const empty = (v: string) => v || null;
+    const body = {
+      action: "update",
+      result,
+      notes,
+      submitted_on: empty(dates.submitted_on),
+      interview_on: empty(dates.interview_on),
+      results_on: empty(dates.results_on),
+      outcome: empty(outcome),
+    };
+    setState((await run(body)) ? "saved" : "error");
   }
 
+  const sv = item.saved;
   const controls = (
     <div className="mt-3 space-y-2 border-t border-tg-separator pt-3">
+      {(sv.outcome || sv.submitted_on || sv.interview_on || sv.results_on) && (
+        <div className="flex flex-wrap gap-1.5 text-[12px] font-bold">
+          {sv.outcome && <span className="rounded-full bg-tg-secondary px-2 py-0.5 text-tg-text">{t(`outcome.${sv.outcome}`)}</span>}
+          {sv.submitted_on && <span className="rounded-full bg-tg-secondary px-2 py-0.5 text-tg-hint">{t("tracker.submittedChip", { date: day(sv.submitted_on) })}</span>}
+          {sv.interview_on && !sv.outcome && <span className="rounded-full bg-accent/15 px-2 py-0.5 text-accent">{t("tracker.interviewChip", { date: day(sv.interview_on) })}</span>}
+          {sv.results_on && !sv.outcome && <span className="rounded-full bg-tg-secondary px-2 py-0.5 text-tg-link">{t("tracker.resultsChip", { date: day(sv.results_on) })}</span>}
+        </div>
+      )}
       <div className="flex items-center gap-2">
         <label className="sr-only" htmlFor={`st-${item.opportunityId}`}>{t("tma.status")}</label>
         <select
@@ -144,6 +171,20 @@ function TrackerItem({ item, onPost, onRemove }: { item: Item; onPost: (b: Recor
       </button>
       {open && (
         <div className="space-y-2">
+          {(["submitted_on", "interview_on", "results_on"] as const).map((k) => (
+            <label key={k} className="block text-[13px] font-semibold text-tg-hint">
+              {t(`tracker.${DATE_LABEL[k]}`)}
+              <input type="date" className="field mt-1" value={dates[k]} onChange={(e) => { setDates({ ...dates, [k]: e.target.value }); setState("idle"); }} />
+            </label>
+          ))}
+          <label className="block text-[13px] font-semibold text-tg-hint">
+            {t("tracker.outcome")}
+            <select className="field mt-1" value={outcome} onChange={(e) => { setOutcome(e.target.value); setState("idle"); }}>
+              <option value="">{t("tracker.outcomeNone")}</option>
+              {APPLICATION_OUTCOMES.map((o) => <option key={o} value={o}>{t(`outcome.${o}`)}</option>)}
+            </select>
+          </label>
+          <p className="hint text-[12px]">{t("tracker.datesHint")}</p>
           <input className="field" value={result} maxLength={500} placeholder={t("tracker.resultPh")} aria-label={t("tracker.result")} onChange={(e) => { setResult(e.target.value); setState("idle"); }} />
           <textarea className="field min-h-20" value={notes} maxLength={5000} placeholder={t("tracker.notes")} aria-label={t("tracker.notes")} onChange={(e) => { setNotes(e.target.value); setState("idle"); }} />
           <div className="flex items-center gap-3">
@@ -169,3 +210,5 @@ function TrackerItem({ item, onPost, onRemove }: { item: Item; onPost: (b: Recor
   }
   return <OpportunityCard card={item.card}>{controls}</OpportunityCard>;
 }
+
+const DATE_LABEL = { submitted_on: "submittedOn", interview_on: "interviewOn", results_on: "resultsOn" } as const;

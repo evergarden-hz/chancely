@@ -396,7 +396,21 @@
     "eyebrow": "Trekker",
     "titleRich": "Arizadan <em>natijagacha</em>.",
     "columnEmpty": "Hozircha boʻsh",
-    "status": "Holat"
+    "status": "Holat",
+    "submittedOn": "Yuborilgan sana",
+    "interviewOn": "Suhbat sanasi",
+    "resultsOn": "Natijalar sanasi",
+    "outcome": "Yakun",
+    "outcomeNone": "Hali nomaʼlum",
+    "datesHint": "Bot suhbatdan bir kun oldin va natijalar kuni eslatadi.",
+    "submittedChip": "Yuborildi {date}",
+    "interviewChip": "Suhbat {date}",
+    "resultsChip": "Natijalar {date}"
+  },
+  "outcome": {
+    "accepted": "Qabul qilindi",
+    "waitlisted": "Kutish roʻyxatida",
+    "rejected": "Rad etildi"
   },
   "portfolio": {
     "title": "Portfolio",
@@ -679,6 +693,10 @@
     "help": "Buyruqlar:\n/picks — siz uchun tanlov\n/search — qidiruv (yoki shunchaki soʻz yozing)\n/saved — saqlanganlar\n/settings — til, profil, eslatmalar\n/start — boshidan boshlash",
     "reminder": "⏰ {days, plural, one {Muddatgacha # kun qoldi} other {Muddatgacha # kun qoldi}}",
     "reminderDate": "Muddat: {date}",
+    "interviewSoon": "🗓 Ertaga suhbat",
+    "interviewDate": "Suhbat: {date}",
+    "resultsToday": "📬 Bugun natijalar eʼlon qilinishi kerak",
+    "resultsHint": "Pochtangiz va dastur portalini tekshiring, soʻng «Arizalarim»da yakunni belgilang.",
     "digestTitle": "📬 Haftalik dayjest",
     "digestLead": "Siz uchun yangi va mos imkoniyatlar:",
     "digestFooter": "Dayjestni oʻchirish: /settings",
@@ -731,6 +749,25 @@
     "recsHave": "Olindi: {received}, soʻraldi: {asked}",
     "achievements": "Portfoliodagi yutuqlar",
     "pdf": "PDF-rezyume"
+  },
+  "extension": {
+    "title": "Chrome uchun kengaytma",
+    "lead": "Ariza formasidagi boʻsh maydonlarni shu sahifadagi maʼlumotlar bilan toʻldiradi. Oʻzi hech narsa yubormaydi: hammasini tekshirib, «Yuborish»ni oʻzingiz bosing.",
+    "limits": "Faqat kompyuterdagi Chrome’da ishlaydi. Parol va toʻlov maydonlariga tegmaydi.",
+    "download": "Kengaytmani yuklab olish (.zip)",
+    "step1": "Arxivni oching (papkaga chiqaring).",
+    "step2": "Chrome’da chrome://extensions ni oching va «Developer mode»ni yoqing.",
+    "step3": "«Load unpacked»ni bosing va papkani tanlang.",
+    "step4": "Quyida kalit yarating va uni kengaytmaga qoʻying.",
+    "create": "Kalit yaratish",
+    "once": "Kalitni hozir nusxalang: u faqat bir marta koʻrsatiladi.",
+    "keys": "Faol kalitlar",
+    "created": "Yaratilgan: {date}",
+    "used": "Oxirgi foydalanish: {date}",
+    "unused": "Hali ishlatilmagan",
+    "revoke": "Oʻchirish",
+    "tooMany": "Faol kalitlar koʻp. Avval bittasini oʻchiring.",
+    "readOnly": "Kalit faqat shu sahifadagi maʼlumotlarni oʻqiy oladi, oʻzgartira olmaydi."
   },
   "prepStatus": {
     "ok": "Bor",

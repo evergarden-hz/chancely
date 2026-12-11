@@ -1,0 +1,55 @@
+{
+  "name": {
+    "message": "GoChance — ariza toʻldirish"
+  },
+  "description": {
+    "message": "Ariza formasidagi boʻsh maydonlarni GoChance profilingizdan toʻldiradi. Hech qachon oʻzi yubormaydi."
+  },
+  "pasteKey": {
+    "message": "GoChance saytidagi kalitni qoʻying (Ariza maʼlumotlari → Chrome uchun kengaytma)."
+  },
+  "saveKey": {
+    "message": "Saqlash"
+  },
+  "whereKey": {
+    "message": "Kalitni qayerdan olish mumkin?"
+  },
+  "badKey": {
+    "message": "Bu GoChance kalitiga oʻxshamaydi."
+  },
+  "lead": {
+    "message": "Ariza formasini oching va tugmani bosing."
+  },
+  "fill": {
+    "message": "Shu sahifani toʻldirish"
+  },
+  "loading": {
+    "message": "Yuklanmoqda…"
+  },
+  "filled": {
+    "message": "Toʻldirilgan maydonlar: $N$ (yashil bilan belgilangan).",
+    "placeholders": {
+      "N": {
+        "content": "$1"
+      }
+    }
+  },
+  "notFilled": {
+    "message": "Toʻldirilmadi, oʻzingiz kiriting:"
+  },
+  "never": {
+    "message": "Kengaytma hech narsani yubormaydi va parol yoki toʻlov maydonlariga tegmaydi. Hammasini tekshiring."
+  },
+  "changeKey": {
+    "message": "Kalitni almashtirish"
+  },
+  "network": {
+    "message": "Saytga ulanib boʻlmadi. Keyinroq urinib koʻring."
+  },
+  "keyRevoked": {
+    "message": "Kalit ishlamayapti: saytda yangisini yarating."
+  },
+  "cantFill": {
+    "message": "Bu sahifani toʻldirib boʻlmaydi."
+  }
+}

@@ -3,6 +3,8 @@ import { getTranslations } from "next-intl/server";
 import { redirect } from "next/navigation";
 import { devLogin } from "@/app/actions/auth";
 import { IconBell, IconCompass, IconStar } from "@/components/icons";
+import { EmailAuthForm } from "@/components/EmailAuthForm";
+import { GoogleButton } from "@/components/GoogleButton";
 import { TelegramLogin } from "@/components/TelegramLogin";
 import { devLoginEnabled } from "@/lib/auth/dev";
 import { getCurrentUser } from "@/lib/auth/session";
@@ -23,6 +25,10 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
   if (await getCurrentUser()) redirect(next === "/" ? `/${locale}` : next);
   const bot = botUsername();
   const botLogin = telegramBotLink("login");
+  const LINK_ERRORS = ["linkExpired", "linked_elsewhere", "already_linked", "telegram_taken"];
+  const error = typeof sp.error === "string" ? sp.error : null;
+  const errorText = !error ? null : error === "rate" ? t("tooMany") : error === "expired" ? t("expired") : LINK_ERRORS.includes(error) ? t(`err_${error}`) : t("failed");
+  const googleHref = `/api/auth/google/${locale}${next !== "/" ? `?next=${encodeURIComponent(next)}` : ""}`;
 
   return (
     <div className="relative">
@@ -48,10 +54,11 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
             <h2 className="text-[24px] font-extrabold tracking-[-0.03em] text-ink">{t("title")}</h2>
             {sp.next && <p className="mt-2 text-[14px] font-semibold text-accent-600">{t("required")}</p>}
             <p className="mt-3 text-[14px] leading-relaxed text-muted">{t("lead")}</p>
-            {sp.error && (
-              <p role="alert" className="mt-4 rounded-[14px] bg-red-50 px-4 py-3 text-sm text-red-800">
-                {sp.error === "rate" ? t("tooMany") : sp.error === "expired" ? t("expired") : t("failed")}
-              </p>
+            {errorText && (
+              <p role="alert" className="mt-4 rounded-[14px] bg-red-50 px-4 py-3 text-sm text-red-800">{errorText}</p>
+            )}
+            {sp.notice === "confirmed" && (
+              <p role="status" className="mt-4 rounded-[14px] bg-brand-50 px-4 py-3 text-sm text-brand-900">{t("confirmed")}</p>
             )}
             <div className="mt-6">
               {bot ? <TelegramLogin bot={bot} botId={botId()} locale={locale} next={next} labels={{ button: t("button"), fallback: t("fallback") }} /> : <p className="text-sm text-amber-800">{t("notConfigured")}</p>}
@@ -63,6 +70,14 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
                 <p className="mt-2 text-[13px] leading-relaxed text-muted">{t("viaBotHint")}</p>
               </div>
             )}
+            <div className="mt-8 border-t border-stone-900/10 pt-6">
+              <GoogleButton href={googleHref} label={t("google")} />
+              <p className="mt-6 text-[12px] font-bold tracking-[0.12em] text-muted uppercase">{t("orEmail")}</p>
+              <div className="mt-3">
+                <EmailAuthForm locale={locale} next={next} />
+              </div>
+              <p className="mt-3 text-[12px] leading-relaxed text-muted">{t("emailNoBot")}</p>
+            </div>
           </div>
         </div>
 

@@ -18,7 +18,7 @@ const GAP_MS = 50;
 
 interface DueReminder {
   user_id: string;
-  telegram_id: number;
+  telegram_id: number | null;
   language: Locale;
   opportunity_id: string;
   slug: string;
@@ -91,6 +91,11 @@ export async function sendDeadlineReminders(api: Api, today = todayInTashkent())
   );
   const stats = { due: due.length, sent: 0, failed: 0, blocked: 0, skipped: 0 };
   for (const d of due) {
+    // Google/email-only users have no Telegram chat to write to.
+    if (d.telegram_id === null) {
+      stats.skipped++;
+      continue;
+    }
     const logId = await claim(d.user_id, d.opportunity_id, "deadline", d.dedupe_key);
     if (logId === null) {
       stats.skipped++;
@@ -106,12 +111,14 @@ export async function sendDeadlineReminders(api: Api, today = todayInTashkent())
 
 /** Admin test: send the reminder for each saved item with reminders on, now, without logging. */
 export async function sendTestReminders(api: Api, user: AppUser): Promise<number> {
+  if (user.telegram_id === null) return 0;
+  const chatId = user.telegram_id;
   const saved = await savedMap(user.id);
   const items = (await savedList(user.id)).filter((o) => saved.get(o.id)?.remind && o.application_deadline);
   let n = 0;
   for (const o of items.slice(0, 5)) {
     const days = Math.max(o.days_left ?? 0, 0);
-    const r = await send(api, user.telegram_id, reminderText(user.language, o.title, o.application_deadline!, days), reminderKeyboard(user.language, o.id, o.slug, o.application_url ?? o.official_url));
+    const r = await send(api, chatId, reminderText(user.language, o.title, o.application_deadline!, days), reminderKeyboard(user.language, o.id, o.slug, o.application_url ?? o.official_url));
     if (r.result === "sent") n++;
   }
   return n;
@@ -129,6 +136,7 @@ export async function sendWeeklyDigest(api: Api, today = todayInTashkent(), maxU
       .eq("digest_frequency", "weekly")
       .eq("notifications_enabled", true)
       .is("bot_blocked_at", null)
+      .not("telegram_id", "is", null)
       .not("onboarding_completed_at", "is", null)
       .limit(maxUsers),
   ) as AppUser[];
@@ -158,7 +166,7 @@ export async function sendWeeklyDigest(api: Api, today = todayInTashkent(), maxU
       return `<b>${i + 1}.</b> ${fresh.includes(o) ? `${t("bot.isNew")} ` : ""}${esc(tr(o.title, u.language))}${esc(deadline)} · ${o.match.score}%`;
     });
     const text = [`<b>${esc(t("bot.digestTitle"))}</b>`, esc(t("bot.digestLead")), "", ...lines, "", `<i>${esc(t("bot.digestFooter"))}</i>`].join("\n");
-    const r = await send(api, u.telegram_id, text, kb);
+    const r = await send(api, u.telegram_id!, text, kb);
     await settle(logId, u.id, r);
     stats[r.result]++;
     await sleep(GAP_MS);

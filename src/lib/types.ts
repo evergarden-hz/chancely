@@ -85,8 +85,11 @@ export interface PublicOpportunity extends Opportunity {
 
 export interface AppUser {
   id: string;
-  telegram_id: number;
+  /** Null for users who signed up with Google or email only. */
+  telegram_id: number | null;
   telegram_username: string | null;
+  /** Supabase Auth account (Google or email + password), if linked. */
+  auth_user_id: string | null;
   first_name: string | null;
   email: string | null;
   language: Locale;

@@ -462,6 +462,62 @@
       "reason": "Only for Commonwealth countries; Uzbekistan is not a member.",
       "source": "https://www.royalcwsociety.org/",
       "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Tournament of Towns (spring 2027)",
+      "reason": "Spring round dates are not announced yet on the official site.",
+      "source": "https://www.turgor.ru/en/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "InfO(1) Cup 2027",
+      "reason": "2027 date and online-mirror registration not announced yet.",
+      "source": "https://info1cup.com/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Physics Cup 2027",
+      "reason": "Official site still shows the 2026 edition; 2027 not announced.",
+      "source": "https://physicscup.ee/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Traditional Linguistics Olympiad (Moscow)",
+      "reason": "Qualifying round closes 11 Dec 2026 and final rounds are in-person in Russia only.",
+      "source": "https://mos.olimpiada.ru/olymp/ling",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Princeton University Physics Competition (PUPC)",
+      "reason": "No edition announced since 2023.",
+      "source": "https://www.edub.us/en/news/competition/pupc-physics",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Fiztekh olympiad (MIPT)",
+      "reason": "2026/27 online qualifying rounds already closed; add next season (final has a Tashkent venue).",
+      "source": "https://olymp-online.mipt.ru/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Lomonosov olympiad (MSU)",
+      "reason": "2026/27 qualifying stage ended 4 Dec 2026; add next season.",
+      "source": "https://olymp.msu.ru/rus/page/main/29/page/grafik-provedeniya-otborochnogo-ehtapa-po-periodam",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Al-Khwarizmi Mathematics Olympiad (Uzbekistan)",
+      "reason": "Only for grades 7–8; our audience is grades 10–11.",
+      "source": "https://olympcenter.uz/uz/olympiads/local",
+      "checked_at": "2026-12-11"
     }
   ],
   "unreachable": [

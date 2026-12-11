@@ -1656,9 +1656,9 @@
     "eligibility_notes": null,
     "application_deadline": null,
     "deadline_note": {
-      "uz": "Maktab bosqichi har yili sentabrda boshlanadi.",
-      "ru": "Школьный этап начинается каждый год в сентябре.",
-      "en": "The school stage starts every September."
+      "uz": "2026/27 oʻquv yilida tuman bosqichiga roʻyxat 10-oktabrgacha boʻldi, hududiy bosqich 24-noyabr – 5-dekabrda oʻtdi. Respublika bosqichi 2027-yil mart–aprelida. Keyingi mavsum sentabrda maktab bosqichi bilan boshlanadi.",
+      "ru": "В 2026/27 учебном году регистрация на районный этап шла до 10 октября, региональный этап прошёл 24 ноября – 5 декабря. Республиканский этап — в марте–апреле 2027 года. Следующий сезон начнётся в сентябре со школьного этапа.",
+      "en": "In 2026/27 district-stage registration closed on 10 October and the regional stage ran from 24 November to 5 December. The national stage is in March–April 2027. The next season starts with the school stage in September."
     },
     "is_recurring": true,
     "application_mode": "direct",
@@ -1667,9 +1667,10 @@
     "application_url": "https://olimpiada.uzedu.uz/",
     "sources": [
       "https://olympcenter.uz/en/olympiads/local",
-      "https://olimpiada.uzedu.uz/"
+      "https://olimpiada.uzedu.uz/",
+      "https://www.olympcenter.uz/ru"
     ],
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2026-12-11",
     "verification_status": "needs_check",
     "tags": [
       "uzbekistan-national",
@@ -1860,16 +1861,21 @@
     "cost_type": null,
     "eligibility_notes": null,
     "application_deadline": null,
-    "deadline_note": null,
+    "deadline_note": {
+      "uz": "2026-yilda roʻyxat edux.center orqali 25-oktabrgacha boʻldi, respublika finali 12-dekabrda Toshkentda. Keyingi mavsumda roʻyxat odatda oktabrda.",
+      "ru": "В 2026 году регистрация через edux.center шла до 25 октября, республиканский финал — 12 декабря в Ташкенте. В следующем сезоне регистрация обычно в октябре.",
+      "en": "In 2026 registration via edux.center closed on 25 October and the national final is on 12 December in Tashkent. Next season, registration is usually in October."
+    },
     "is_recurring": true,
     "application_mode": "direct",
-    "typical_deadline_month": 11,
+    "typical_deadline_month": 10,
     "official_url": "https://olympcenter.uz/en/olympiads/local",
     "application_url": null,
     "sources": [
-      "https://olympcenter.uz/en/olympiads/local"
+      "https://olympcenter.uz/en/olympiads/local",
+      "https://olympcenter.uz/en"
     ],
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2026-12-11",
     "verification_status": "needs_check",
     "tags": [
       "uzbekistan-national"
@@ -3262,6 +3268,284 @@
     "tags": [
       "team",
       "europe"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "sharygin-geometry-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Sharigin nomidagi geometriya olimpiadasi",
+      "ru": "Олимпиада по геометрии имени И. Ф. Шарыгина",
+      "en": "Sharygin Geometry Olympiad"
+    },
+    "short_description": {
+      "uz": "8–11-sinflar uchun bepul geometriya olimpiadasi: sirtqi turni istalgan mamlakatdan onlayn topshirish mumkin.",
+      "ru": "Бесплатная олимпиада по геометрии для 8–11 классов: заочный тур можно сдать онлайн из любой страны.",
+      "en": "A free geometry olympiad for grades 8–11 whose correspondence round can be done online from any country."
+    },
+    "description": {
+      "uz": "Olimpiada ikki turdan iborat: sirtqi va final. Sirtqi tur masalalari internetda eʼlon qilinadi, unda istalgan oʻquvchi qatnasha oladi: masalalarni uyda yechib, javoblarni saytga yuklaysiz. Sirtqi tur gʻoliblari yozda Dubnadagi (Rossiya) ogʻzaki finalga taklif qilinadi. Masalalar rus va ingliz tillarida, ishtirok bepul.",
+      "ru": "Олимпиада состоит из двух туров: заочного и финального. Задачи заочного тура публикуются в интернете, участвовать может любой школьник: решаете дома и загружаете решения на сайт. Победителей заочного тура приглашают на устный финал летом в Дубну (Россия). Задачи на русском и английском, участие бесплатное.",
+      "en": "The olympiad has two rounds: a correspondence round and a final. Correspondence problems are published online and any school student can take part by solving at home and uploading solutions. Winners are invited to an oral final in Dubna, Russia, in summer. Problems are in Russian and English, and entry is free."
+    },
+    "organizer": "Sharygin Olympiad Committee (Moscow Center for Continuous Mathematical Education)",
+    "country": "RU",
+    "city": null,
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 8,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Masalalar rus va ingliz tillarida.",
+      "ru": "Задачи на русском и английском.",
+      "en": "Problems are in Russian and English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-03-01",
+    "deadline_note": {
+      "uz": "Sirtqi tur 2026-yil 1-dekabrdan 2027-yil 1-martgacha. Final 2027-yil yozida Dubnada.",
+      "ru": "Заочный тур — с 1 декабря 2026 года по 1 марта 2027 года. Финал — летом 2027 года в Дубне.",
+      "en": "The correspondence round runs from 1 December 2026 to 1 March 2027. The final is in Dubna in summer 2027."
+    },
+    "event_start": "2026-12-01",
+    "event_end": "2027-03-01",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://geomolymp.ru/en/olympiads",
+    "application_url": null,
+    "sources": [
+      "https://geomolymp.ru/en/olympiads",
+      "https://geometry.ru/olimp/2027.php"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "free",
+      "open-entry"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "usaco-online-contests",
+    "type": "olympiad",
+    "title": {
+      "uz": "USACO — AQSh informatika olimpiadasining onlayn turlari",
+      "ru": "USACO — онлайн-туры олимпиады США по информатике",
+      "en": "USACO online contests"
+    },
+    "short_description": {
+      "uz": "Dunyoning istalgan joyidan bepul qatnashsa boʻladigan dasturlash musobaqalari; 2027-yil yanvar–fevralda 3 ta onlayn tur.",
+      "ru": "Бесплатные соревнования по программированию, открытые для всего мира; три онлайн-тура в январе–феврале 2027 года.",
+      "en": "Free programming contests open worldwide, with three online contests in January–February 2027."
+    },
+    "description": {
+      "uz": "USACO toʻrtta darajada oʻtadi: Bronze, Silver, Gold va Platinum; har bir turda yaxshi natija koʻrsatsangiz keyingi darajaga oʻtasiz. Onlayn turlar juma–dushanba oraligʻida ochiq, siz oʻzingizga qulay 4–5 soatlik oynani tanlaysiz. Saytda roʻyxatdan oʻtish bepul, oldindan ariza kerak emas. Final (US Open) faqat AQSh oʻquvchilari uchun, ammo onlayn turlar natijalari portfolio uchun foydali.",
+      "ru": "USACO проходит в четырёх дивизионах: Bronze, Silver, Gold и Platinum; хороший результат в туре переводит в следующий дивизион. Онлайн-туры открыты с пятницы по понедельник, вы выбираете удобное окно на 4–5 часов. Регистрация на сайте бесплатная, заранее подавать заявку не нужно. Финал (US Open) только для школьников США, но результаты онлайн-туров полезны для портфолио.",
+      "en": "USACO runs in four divisions: Bronze, Silver, Gold and Platinum, and a strong result in one contest promotes you to the next. Online contests are open from Friday to Monday and you choose your own 4–5-hour window. Registering on the site is free and no application is needed. The US Open final is for US students only, but online results still help your portfolio."
+    },
+    "organizer": "USA Computing Olympiad",
+    "country": "US",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Masalalar ingliz tilida, boshqa tillarga tarjimalari ham bor.",
+      "ru": "Задачи на английском, есть переводы.",
+      "en": "Problems are in English, with translations available."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-19",
+    "deadline_note": {
+      "uz": "Turlar: 2027-yil 8–11-yanvar, 29-yanvar – 1-fevral va 19–22-fevral. Platinumdan tashqari darajalar uchun oldindan roʻyxat shart emas.",
+      "ru": "Туры: 8–11 января, 29 января – 1 февраля и 19–22 февраля 2027 года. Для дивизионов ниже Platinum заранее регистрироваться не нужно.",
+      "en": "Contests: 8–11 January, 29 January – 1 February and 19–22 February 2027. Divisions below Platinum need no pre-registration."
+    },
+    "event_start": "2027-01-08",
+    "event_end": "2027-02-22",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://usaco.org/",
+    "application_url": null,
+    "sources": [
+      "https://usaco.org/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "free",
+      "programming"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "coci-informatics",
+    "type": "olympiad",
+    "title": {
+      "uz": "COCI — Xorvatiya ochiq informatika musobaqasi",
+      "ru": "COCI — Открытое хорватское соревнование по информатике",
+      "en": "COCI — Croatian Open Competition in Informatics"
+    },
+    "short_description": {
+      "uz": "Har oy oʻtadigan bepul onlayn dasturlash olimpiadasi; istalgan mamlakatdan qatnashish mumkin.",
+      "ru": "Бесплатная онлайн-олимпиада по программированию, туры каждый месяц; участвовать можно из любой страны.",
+      "en": "A free monthly online programming olympiad open to students from any country."
+    },
+    "description": {
+      "uz": "COCI ni Xorvatiya informatika assotsiatsiyasi oʻtkazadi, masalalar xalqaro informatika olimpiadalari uslubida. Mavsumda 5 ta onlayn tur bor, har biri belgilangan kunda 14:00 UTC da boshlanadi. Har bir turdan keyin masalalar, testlar va yechimlar eʼlon qilinadi, shuning uchun tayyorgarlik uchun juda qulay. Ishtirok bepul, saytda hisob ochish kifoya.",
+      "ru": "COCI проводит Хорватская ассоциация информатики, задачи в стиле международных олимпиад по информатике. В сезоне 5 онлайн-туров, каждый начинается в назначенный день в 14:00 UTC. После каждого тура публикуются задачи, тесты и решения, поэтому это удобно для подготовки. Участие бесплатное, достаточно создать аккаунт на сайте.",
+      "en": "COCI is run by the Croatian Computer Science Association with problems in the style of international informatics olympiads. The season has 5 online contests, each starting at 14:00 UTC on a set day. Tasks, test data and solutions are published after each round, which makes it great for practice. Entry is free and you only need an account on the site."
+    },
+    "organizer": "Croatian Computer Science Association",
+    "country": "HR",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Masalalar ingliz tilida.",
+      "ru": "Задачи на английском.",
+      "en": "Problems are in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-20",
+    "deadline_note": {
+      "uz": "Qolgan turlar: 2026-yil 12-dekabr, 2027-yil 23-yanvar va 20-fevral, har biri 14:00 UTC (Toshkentda 19:00).",
+      "ru": "Оставшиеся туры: 12 декабря 2026 года, 23 января и 20 февраля 2027 года, каждый в 14:00 UTC (19:00 по Ташкенту).",
+      "en": "Remaining rounds: 12 December 2026, 23 January and 20 February 2027, each at 14:00 UTC (19:00 in Tashkent)."
+    },
+    "event_start": "2026-12-12",
+    "event_end": "2027-02-20",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://hsin.hr/coci/",
+    "application_url": null,
+    "sources": [
+      "https://hsin.hr/coci/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "free",
+      "programming",
+      "europe"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ormo-tomsk-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "ORMO — xalqaro ishtirokli ochiq mintaqaviy universitetlararo olimpiada",
+      "ru": "ОРМО — Открытая региональная межвузовская олимпиада с международным участием",
+      "en": "ORMO — Open Regional Interuniversity Olympiad (Tomsk)"
+    },
+    "short_description": {
+      "uz": "8–11-sinflar uchun bepul olimpiada; saralash turi onlayn 2027-yil 10-yanvargacha, final fevralda.",
+      "ru": "Бесплатная олимпиада для 8–11 классов; дистанционный отбор до 10 января 2027 года, финал в феврале.",
+      "en": "A free olympiad for grades 8–11 with an online qualifying round until 10 January 2027 and a final in February."
+    },
+    "description": {
+      "uz": "ORMO ni Tomsk universitetlari (TDU, TPU, TUSUR va SibDTU) birgalikda 2000-yildan beri oʻtkazadi. Matematika, fizika, kimyo, biologiya, informatika, geografiya, tarix, adabiyot va rus tili boʻyicha 120 daqiqalik masofaviy saralash turi bor. Final yuzma-yuz 2027-yil 26–28-fevralda. Gʻolib va sovrindorlar Rossiya hukumati kvotasi boʻyicha tanlovda qatnashish huquqini oladi, barcha bosqichlar bepul.",
+      "ru": "ОРМО с 2000 года проводят вузы Томска (ТГУ, ТПУ, ТУСУР и СибГМУ). Дистанционный отборочный тур длится 120 минут, предметы: математика, физика, химия, биология, информатика, география, история, литература и русский язык. Заключительный этап очно 26–28 февраля 2027 года. Победители и призёры получают право участвовать в отборе на квоту Правительства РФ, все этапы бесплатные.",
+      "en": "ORMO has been run since 2000 by Tomsk universities (TSU, TPU, TUSUR and SibSMU). The remote qualifying round lasts 120 minutes in maths, physics, chemistry, biology, computer science, geography, history, literature and Russian. The final is in person on 26–28 February 2027. Winners and prize-winners can compete for Russian government quota places, and every stage is free."
+    },
+    "organizer": "Tomsk State University, TPU, TUSUR, SibSMU",
+    "country": "RU",
+    "city": "Tomsk",
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "math",
+      "physics",
+      "chemistry",
+      "biology",
+      "computer_science",
+      "geography",
+      "history",
+      "literature",
+      "languages"
+    ],
+    "grade_min": 8,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Olimpiada rus tilida.",
+      "ru": "Олимпиада на русском языке.",
+      "en": "The olympiad is in Russian."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-10",
+    "deadline_note": {
+      "uz": "Roʻyxat va masofaviy tur 2026-yil 1-oktabrdan 2027-yil 10-yanvargacha. Final 26–28-fevral.",
+      "ru": "Регистрация и дистанционный тур — с 1 октября 2026 года по 10 января 2027 года. Финал — 26–28 февраля.",
+      "en": "Registration and the remote round run from 1 October 2026 to 10 January 2027. The final is on 26–28 February."
+    },
+    "event_start": "2027-02-26",
+    "event_end": "2027-02-28",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "http://abiturient.tusur.ru/abiturientam/olimp/ormo/",
+    "application_url": null,
+    "sources": [
+      "http://abiturient.tusur.ru/abiturientam/olimp/ormo/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "free",
+      "russian-language"
     ],
     "status": "published"
   }

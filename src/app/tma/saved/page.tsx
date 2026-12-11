@@ -58,6 +58,14 @@ export default function SavedScreen() {
           <IconChevronRight className="size-5 shrink-0 text-tg-hint" />
         </Link>
       )}
+      <Link href="/tma/exams" onClick={() => haptic.select()} className="section flex items-center gap-3 p-4">
+        <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-brand-500/15 text-brand-600"><IconCalendar className="size-[22px]" /></span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-[16px] font-extrabold tracking-[-0.02em]">{t("exams.entry")}</span>
+          <span className="hint block text-[12px]">{t("exams.entryHint")}</span>
+        </span>
+        <IconChevronRight className="size-5 shrink-0 text-tg-hint" />
+      </Link>
       {items.length > 0 && (
         <div className="-mx-4 flex gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none]">
           {([null, ...APPLICATION_STATUSES] as const).map((st) => {

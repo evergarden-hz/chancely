@@ -30,7 +30,7 @@ test("every bot text exists in all three languages", () => {
   for (const l of ["uz", "ru", "en"] as const) {
     const t = translator(l);
     for (const key of Object.keys(uz.bot)) {
-      const out = t(`bot.${key}`, { name: "N", brand: "B", n: 1, total: 7, q: "q", count: 2, grade: "g", region: "r", language: "l", on: "true", days: 3, date: "d", score: 80, minutes: 10 });
+      const out = t(`bot.${key}`, { name: "N", brand: "B", n: 1, total: 7, q: "q", count: 2, grade: "g", region: "r", language: "l", on: "true", days: 3, date: "d", score: 80, minutes: 10, test: "T", exam: "e" });
       assert.ok(!out.startsWith("bot."), `${l}: bot.${key}`);
     }
   }

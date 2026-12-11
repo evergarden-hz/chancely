@@ -13,6 +13,7 @@ import { tr, type AppUser, type Locale, type PublicOpportunity } from "../lib/ty
 import { miniAppUrl, publicUrl, sitePage } from "./cards";
 import { planText, type PlanLine } from "./plan-text";
 import { rescheduleOverdue, type PlanStep } from "../lib/plan";
+import { examRemindersDue, type ExamPlan, type ExamSession } from "../lib/exams";
 import { stepTitle, syncPlanFor } from "../lib/plan-view";
 import { picksFor, savedList, savedMap } from "./data";
 import { esc, translator } from "./i18n";
@@ -255,6 +256,63 @@ export async function sendPlanReminders(api: Api, today = todayInTashkent()) {
     await settle(logId, userId, r);
     stats[r.result]++;
     await sleep(GAP_MS);
+  }
+  return stats;
+}
+
+/**
+ * Daily: exam registration closes in 7 days / tomorrow (unless the student ticked "registered"),
+ * late registration closes tomorrow, the exam is tomorrow. One message per reminder.
+ */
+export async function sendExamReminders(api: Api, today = todayInTashkent()) {
+  const stats = { due: 0, sent: 0, failed: 0, blocked: 0, skipped: 0 };
+  const sessions = must(
+    await db().from("exam_sessions").select("id, test, exam_date, registration_deadline, late_deadline, anticipated").gte("exam_date", today),
+  ) as ExamSession[];
+  const tomorrow = addDays(today, 1);
+  const ids = sessions.map((s) => s.id);
+  const cols = "id, user_id, test, session_id, own_date, registered";
+  const [bySession, byOwnDate] = await Promise.all([
+    ids.length ? db().from("exam_plans").select(cols).in("session_id", ids).limit(2000) : null,
+    db().from("exam_plans").select(cols).eq("own_date", tomorrow).limit(2000),
+  ]);
+  const plans = [...((bySession ? must(bySession) : null) ?? []), ...(must(byOwnDate) ?? [])] as (ExamPlan & { user_id: string })[];
+  if (!plans.length) return stats;
+  const byId = new Map(sessions.map((s) => [s.id, s]));
+  const users = new Map(
+    (must(await db().from("users").select("id, telegram_id, language, notifications_enabled, bot_blocked_at").in("id", [...new Set(plans.map((p) => p.user_id))])) as Pick<
+      AppUser,
+      "id" | "telegram_id" | "language" | "notifications_enabled" | "bot_blocked_at"
+    >[]).map((u) => [u.id, u]),
+  );
+  const booking = new Map((must(await db().from("exams").select("test, booking_url")) as { test: string; booking_url: string }[]).map((e) => [e.test, e.booking_url]));
+  for (const p of plans) {
+    const session = p.session_id ? (byId.get(p.session_id) ?? null) : null;
+    const u = users.get(p.user_id);
+    for (const d of examRemindersDue(p, session, today)) {
+      stats.due++;
+      // shortcut: email for users without Telegram comes with the email channel (plan, decision 5).
+      if (!u || u.telegram_id === null || !u.notifications_enabled || u.bot_blocked_at) {
+        stats.skipped++;
+        continue;
+      }
+      const logId = await claim(p.user_id, null, d.kind, `exam:${p.id}:${d.kind}:${d.date}:${d.days}`);
+      if (logId === null) {
+        stats.skipped++;
+        continue;
+      }
+      const t = translator(u.language);
+      const vars = { test: esc(t(`testKind.${p.test}`)), date: formatDate(d.date, u.language), days: d.days, exam: session ? formatDate(session.exam_date, u.language) : "" };
+      const kb = new InlineKeyboard();
+      const link = publicUrl(booking.get(p.test));
+      if (d.kind !== "exam_day" && link) kb.url(t("bot.examBook"), link);
+      const app = miniAppUrl("/exams");
+      if (app) kb.webApp(t("bot.examOpen"), app);
+      const r = await send(api, u.telegram_id, t(`bot.${d.kind === "exam_reg" ? "examReg" : d.kind === "exam_late" ? "examLate" : "examDay"}`, vars), kb);
+      await settle(logId, p.user_id, r);
+      stats[r.result]++;
+      await sleep(GAP_MS);
+    }
   }
   return stats;
 }

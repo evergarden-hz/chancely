@@ -71,6 +71,11 @@ export const NOTIFICATION_STATUSES = ["sent", "failed"] as const;
 export const TEST_KINDS = ["ielts", "toefl", "duolingo", "sat", "act", "topik", "jlpt", "hsk", "yos", "dtm", "other"] as const;
 export const ESSAY_TAGS = ["about_me", "why_major", "challenge", "goals", "community", "other"] as const;
 export const APPLICATION_OUTCOMES = ["accepted", "waitlisted", "rejected"] as const;
+export const PLAN_STEP_KINDS = [
+  "book_test", "take_test", "ask_recommendation", "follow_recommendation",
+  "write_essay", "documents", "final_check", "submit", "custom",
+] as const;
+export const EXAM_SCHEDULES = ["sessions", "on_demand", "annual"] as const;
 export const RECOMMENDER_STATUSES = ["planned", "asked", "received"] as const;
 /** Documents a programme may ask for (requirements.documents). Not a DB enum: lives inside jsonb. */
 export const REQUIRED_DOCUMENTS = ["transcript", "passport", "cv", "motivation_letter", "school_report", "financial_docs", "photo", "portfolio", "other"] as const;
@@ -105,6 +110,8 @@ export const DB_ENUMS: Record<string, readonly string[]> = {
   recommender_status: RECOMMENDER_STATUSES,
   application_outcome: APPLICATION_OUTCOMES,
   document_kind: DOCUMENT_KINDS,
+  exam_schedule: EXAM_SCHEDULES,
+  plan_step_kind: PLAN_STEP_KINDS,
 };
 
 /** Days before a deadline when reminders are sent. */

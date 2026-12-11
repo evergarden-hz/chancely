@@ -2,7 +2,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 
-select plan(70);
+select plan(77);
 
 -- -----------------------------------------------------------------------------
 -- Fixtures (as postgres)
@@ -296,6 +296,28 @@ select throws_ok(
   $$insert into public.plan_steps (user_id, saved_id, kind, title, due_on)
     select '10000000-0000-0000-0000-00000000000a', id, 'custom', 'x', current_date from t_other_saved$$,
   '42501', null, 'cannot attach a step to someone else''s application');
+reset role;
+
+-- 11. Exam calendar (v2 stage 5)
+select lives_ok(
+  $$insert into public.exam_plans (user_id, test, session_id)
+    select '10000000-0000-0000-0000-00000000000a', 'sat', id from public.exam_sessions where test = 'sat' order by exam_date limit 1$$,
+  'a student plans a SAT session');
+select throws_ok(
+  $$insert into public.exam_plans (user_id, test, session_id)
+    select '10000000-0000-0000-0000-00000000000b', 'ielts', id from public.exam_sessions where test = 'sat' limit 1$$,
+  '23514', null, 'a session must belong to the planned test');
+select throws_ok(
+  $$insert into public.exam_sessions (test, exam_date, registration_deadline) values ('sat', '2030-01-10', '2030-01-20')$$,
+  '23514', null, 'registration closes before the exam');
+insert into public.exam_plans (user_id, test, own_date) values ('10000000-0000-0000-0000-00000000000b', 'ielts', current_date + 30);
+set local role anon;
+select ok((select count(*) from public.exam_sessions) > 0, 'visitors see exam dates');
+select throws_ok($$select count(*) from public.exam_plans$$, '42501', null, 'visitors cannot read exam plans');
+set local role authenticated;
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}';
+select is((select count(*)::int from public.exam_plans), 1, 'user sees only own exam plans');
+select throws_ok($$update public.exams set verified_at = current_date$$, '42501', null, 'users cannot edit the calendar');
 reset role;
 
 select * from finish();

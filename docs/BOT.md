@@ -38,7 +38,7 @@ curl -H "Authorization: Bearer ВАШ_CRON_SECRET" https://ваш-сайт/api/c
 
 ## Безопасность
 
-- Webhook принимает запросы только с секретом `TELEGRAM_WEBHOOK_SECRET` в заголовке `X-Telegram-Bot-Api-Secret-Token` (Telegram отправляет его сам после `npm run bot:setup`).
+- Webhook принимает запросы только с секретом `TELEGRAM_WEBHOOK_SECRET` в заголовке `X-Telegram-Bot-Api-Secret-Token` (Telegram отправляет его сам после `/api/cron/bot-setup` или `npm run bot:setup`).
 - Лимит: 40 действий в минуту на пользователя (таблица `rate_limits`).
 - Бот работает только в личных сообщениях; в группах молчит.
 - Бот не спрашивает телефон, паспорт, адрес. Удаление данных из бота делает то же, что кнопка на сайте: стирает файлы, профиль, трекер и портфолио.
@@ -55,7 +55,7 @@ curl -H "Authorization: Bearer ВАШ_CRON_SECRET" https://ваш-сайт/api/c
 | `src/bot/storage.ts` | сессии grammY в таблице `bot_sessions` (сейчас там только последний поисковый запрос) |
 | `src/app/api/telegram/webhook` | webhook |
 | `src/app/api/cron/*` | плановые задачи |
-| `scripts/bot-setup.ts` | `npm run bot:setup`: webhook, меню команд на трёх языках, кнопка меню |
+| `src/bot/setup.ts` | webhook, меню команд на трёх языках, кнопка меню; вызывается из `/api/cron/bot-setup` (Vercel Cron, ежедневно и кнопкой Run) и из `scripts/bot-setup.ts` (`npm run bot:setup`) |
 | `scripts/bot-dev.ts` | `npm run bot:dev`: локальный запуск через long polling |
 
 Данные для кнопок (`callback_data`): `lang:*` и `ob:*` — онбординг, `c:*` — карточка подборки, `d:*` — подробности, `m:<id>` — открыть подробности, `q:<страница>` — листание поиска, `set:*` / `setlang:*` — настройки.

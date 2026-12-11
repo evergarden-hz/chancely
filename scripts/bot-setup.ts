@@ -11,8 +11,7 @@
  * Needs TELEGRAM_BOT_TOKEN, TELEGRAM_WEBHOOK_SECRET and NEXT_PUBLIC_SITE_URL (public https).
  */
 import { Bot } from "grammy";
-import { botCommands } from "../src/bot/bot";
-import { LOCALES } from "../src/lib/constants";
+import { configureBot } from "../src/bot/setup";
 
 const args = process.argv.slice(2);
 const envIdx = args.indexOf("--env");
@@ -34,17 +33,7 @@ if (!site.startsWith("https://")) throw new Error(`The site must be public HTTPS
 
 const api = new Bot(token, { client: process.env.TELEGRAM_API_ROOT ? { apiRoot: process.env.TELEGRAM_API_ROOT } : undefined }).api;
 
-const me = await api.getMe();
-await api.setWebhook(`${site}/api/telegram/webhook`, {
-  secret_token: secret,
-  allowed_updates: ["message", "callback_query"],
-  drop_pending_updates: true,
-});
-await api.setMyCommands(botCommands("uz"));
-for (const l of LOCALES) await api.setMyCommands(botCommands(l), { language_code: l });
-await api.setChatMenuButton({ menu_button: { type: "web_app", text: "GoChance", web_app: { url: `${site}/tma` } } });
-
-const info = await api.getWebhookInfo();
-console.log(`@${me.username}: webhook ${info.url}`);
-console.log(`pending updates: ${info.pending_update_count}${info.last_error_message ? `, last error: ${info.last_error_message}` : ""}`);
-console.log(`Commands set; menu button opens ${site}/tma. Open the bot in Telegram and send /start.`);
+const r = await configureBot(api, site, secret, { force: true, dropPendingUpdates: true });
+console.log(`${r.bot}: webhook ${r.webhook}`);
+console.log(`pending updates: ${r.pendingUpdates}${r.lastError ? `, last error: ${r.lastError}` : ""}`);
+console.log(`Commands set; menu button opens ${r.menuButton}. Open the bot in Telegram and send /start.`);

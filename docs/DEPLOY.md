@@ -78,21 +78,21 @@ Telegram пускает кнопку входа только на домене, 
 
 ## 5. Бот: webhook, меню, напоминания
 
-1. Допишите в `.env.production` три строки — те же значения, что в Vercel:
+Webhook бота, меню команд на трёх языках и кнопку меню Vercel настраивает сам, компьютер для этого не нужен:
 
-```
-TELEGRAM_BOT_TOKEN=токен от BotFather
-TELEGRAM_WEBHOOK_SECRET=тот же секрет, что в Vercel
-NEXT_PUBLIC_SITE_URL=https://gochance.vercel.app
-```
+1. Vercel → проект → **Settings → Cron Jobs** → **Run** у `/api/cron/bot-setup`.
+2. Ответ задачи покажет имя бота и адрес webhook — он должен быть `https://<ваш-сайт>/api/telegram/webhook`. Если в ответе `error`, проверьте в Vercel переменные `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`, `NEXT_PUBLIC_SITE_URL` и сделайте **Redeploy**.
+3. Откройте бота в Telegram → `/start`: должен прийти выбор языка, затем вопросы кнопками и подборка. Кнопка меню **GoChance** слева от поля ввода открывает Mini App (`/tma`) — подробнее в [TMA.md](TMA.md).
 
-2. Зарегистрируйте webhook, меню команд на трёх языках и кнопку меню:
+Та же задача сама запускается каждый день в 07:00 по Ташкенту, так что после смены адреса сайта бот переключится не позже чем через сутки, даже если забыть нажать **Run**. Webhook она меняет, только если адрес отличается.
+
+Если поменяли `TELEGRAM_WEBHOOK_SECRET`, задача сама этого не заметит (Telegram не показывает сохранённый секрет). Тогда один раз запустите её с компьютера:
 
 ```bash
 npm run bot:setup -- --env .env.production
 ```
 
-Скрипт напечатает адрес webhook. Откройте бота в Telegram → `/start`: должен прийти выбор языка, затем вопросы кнопками и подборка. Кнопка меню **GoChance** слева от поля ввода открывает Mini App (`/tma`) — подробнее в [TMA.md](TMA.md).
+где в `.env.production` те же `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET` и `NEXT_PUBLIC_SITE_URL`, что в Vercel. Скрипт напечатает адрес webhook и последнюю ошибку, если она была.
 
 3. Плановые задачи Vercel подхватит сам из `vercel.json` (Settings → Cron Jobs): напоминания и обслуживание базы — каждый день в 08:00 по Ташкенту, дайджест — по понедельникам в 09:00. На тарифе Hobby задача срабатывает в пределах часа от указанного времени.
 
@@ -100,13 +100,25 @@ npm run bot:setup -- --env .env.production
    - сохраните в боте любую возможность с дедлайном и отправьте боту `/test_reminder` — напоминание придёт сразу (команда работает только для id из `ADMIN_TELEGRAM_IDS`);
    - или запустите ежедневную задачу вручную: Vercel → Settings → Cron Jobs → **Run** у `/api/cron/daily`. Напоминание уходит, только если до дедлайна ровно 30, 14, 7, 3 или 1 день; ответ задачи покажет, сколько было отправлено.
 
-Если бот молчит: проверьте, что `TELEGRAM_BOT_TOKEN` и `TELEGRAM_WEBHOOK_SECRET` в Vercel совпадают с `.env.production`, сделайте **Redeploy** и снова `npm run bot:setup -- --env .env.production` — он напечатает последнюю ошибку webhook, если она была.
+Если бот молчит: снова **Run** у `/api/cron/bot-setup` — в ответе будет `lastError`, последняя ошибка webhook, если она была.
 
 ## 6. Свой домен (необязательно)
 
 1. Купите домен у аккредитованного ICANN регистратора (Cloudflare Registrar, Namecheap, Porkbun и т. п.).
 2. Vercel → проект → **Settings → Domains** → добавьте домен и пропишите у регистратора DNS-записи, которые покажет Vercel.
-3. Поменяйте `NEXT_PUBLIC_SITE_URL` на новый адрес (в Vercel и в `.env.production`), сделайте **Redeploy**, повторите `/setdomain` в BotFather с новым доменом и `npm run bot:setup -- --env .env.production`.
+3. Поменяйте `NEXT_PUBLIC_SITE_URL` на новый адрес, сделайте **Redeploy**, повторите `/setdomain` в BotFather с новым доменом и нажмите **Run** у `/api/cron/bot-setup` (Settings → Cron Jobs).
+
+## Переезд с Netlify на Vercel
+
+Если сайт уже работает на Netlify, а база и бот настроены:
+
+1. Код для Vercel должен быть в ветке `main` (Vercel собирает её по умолчанию).
+2. Vercel → **Add New → Project** → импортируйте `chancely` (шаг 3). Переменные перенесите из Netlify (**Site configuration → Environment variables**) с теми же значениями, кроме `NEXT_PUBLIC_SITE_URL` — там адрес на `vercel.app`. Секреты `SESSION_SECRET` и `TELEGRAM_WEBHOOK_SECRET` лучше скопировать, а не создавать заново: тогда пользователям не придётся входить снова.
+3. **Deploy**, затем по желанию переименуйте проект и поправьте `NEXT_PUBLIC_SITE_URL` (шаг 3, пункт 3).
+4. BotFather → `/setdomain` → новый домен (шаг 4). Telegram помнит один домен на бота: вход на Netlify после этого перестанет работать.
+5. **Run** у `/api/cron/bot-setup` (шаг 5) — бот и Mini App переключатся на Vercel.
+6. Если в GitHub стоит переменная `CRON_VIA_GITHUB`, удалите её (Settings → Secrets and variables → Actions → Variables), иначе плановые задачи будут вызывать Netlify.
+7. Netlify-сайт можно оставить на время как запасной или удалить (**Site configuration → Delete project**). Пока он есть, отключите там автосборку, чтобы не тратить кредиты: **Site configuration → Build & deploy → Stop builds**.
 
 ## Проверка после деплоя
 

@@ -71,6 +71,8 @@ export const NOTIFICATION_STATUSES = ["sent", "failed"] as const;
 export const TEST_KINDS = ["ielts", "toefl", "duolingo", "sat", "act", "topik", "jlpt", "hsk", "yos", "dtm", "other"] as const;
 export const ESSAY_TAGS = ["about_me", "why_major", "challenge", "goals", "community", "other"] as const;
 export const RECOMMENDER_STATUSES = ["planned", "asked", "received"] as const;
+/** Documents a programme may ask for (requirements.documents). Not a DB enum: lives inside jsonb. */
+export const REQUIRED_DOCUMENTS = ["transcript", "passport", "cv", "motivation_letter", "school_report", "financial_docs", "photo", "portfolio", "other"] as const;
 export const DOCUMENT_KINDS = ["transcript", "certificate", "diploma", "recommendation", "translation", "passport", "other"] as const;
 
 /** Postgres enum name -> TS values. Used by scripts/check-enums.ts. */

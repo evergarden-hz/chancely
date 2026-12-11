@@ -50,6 +50,9 @@ const valid: OpportunityInput = {
   sources: ["https://example.org"],
   last_verified_at: "2026-12-01",
   verification_status: "verified",
+  requirements: null,
+  requirements_sources: [],
+  requirements_verified_at: null,
   tags: [],
   status: "published",
 };

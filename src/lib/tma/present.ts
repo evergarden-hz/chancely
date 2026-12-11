@@ -121,7 +121,7 @@ export function meOf(user: AppUser, hasProfile: boolean): TmaMe {
 const CLIENT_NAMESPACES = [
   "tma", "nav", "type", "typePlural", "subject", "format", "level", "funding", "cost", "mode", "deadline",
   "verification", "status", "achievementType", "reason", "catalog", "opp", "tracker", "portfolio", "errors",
-  "profile", "goal", "region", "budget", "english",
+  "profile", "goal", "region", "budget", "english", "prepare", "prepStatus",
   "applicant", "testKind", "essayTag", "recommenderStatus", "documentKind",
 ] as const;
 

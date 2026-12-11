@@ -35,6 +35,8 @@ function icon(name: string, body: ReactNode, filled = false) {
 export const IconSearch = icon("Search", <><circle cx="10.5" cy="10.5" r="6.25" /><path d="m15.2 15.2 4.8 4.8" /></>);
 export const IconFilters = icon("Filters", <><path d="M4 7h9M17 7h3M4 17h3M11 17h9" /><circle cx="15" cy="7" r="2" /><circle cx="9" cy="17" r="2" /></>);
 export const IconClose = icon("Close", <path d="M6 6l12 12M18 6 6 18" />);
+export const IconCopy = icon("Copy", <><rect x="8.5" y="8.5" width="11" height="11" rx="2.5" /><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2" /></>);
+export const IconCircle = icon("Circle", <circle cx="12" cy="12" r="7.25" />);
 export const IconSun = icon("Sun", <><circle cx="12" cy="12" r="4" /><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" /></>);
 export const IconMoon = icon("Moon", <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />);
 export const IconCheck = icon("Check", <path d="m5 12.5 4.5 4.5L19 7.5" />);

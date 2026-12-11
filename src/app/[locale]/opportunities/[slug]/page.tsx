@@ -12,6 +12,7 @@ import { getCurrentUser } from "@/lib/auth/session";
 import { deadlineSummary } from "@/lib/deadline";
 import { formatDate } from "@/lib/format";
 import { pageLocale } from "@/lib/locale";
+import { requirementLines } from "@/lib/prepare-view";
 import { matchOpportunity } from "@/lib/matching";
 import { opportunityFacts } from "@/lib/opportunity-facts";
 import { getPublicBySlug, listPublic } from "@/lib/opportunities";
@@ -145,6 +146,24 @@ export default async function OpportunityPage({ params }: { params: Params }) {
               )}
             </section>
 
+            {o.requirements && (
+              <section className="surface p-6 sm:p-8">
+                <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("prepare.publicTitle")}</h2>
+                <ul className="mt-3 space-y-2">
+                  {requirementLines(o.requirements, locale).map((line, i) => (
+                    <li key={i} className="flex gap-2.5 text-[15px] text-ink">
+                      <IconCheck className="mt-1 size-4 shrink-0 text-brand-600 dark:text-brand-300" />
+                      <span>{line}</span>
+                    </li>
+                  ))}
+                </ul>
+                {o.requirements.notes && <p className="prose-text mt-4 text-[14px]">{tr(o.requirements.notes, locale)}</p>}
+                {o.requirements_verified_at && (
+                  <p className="mt-4 text-[13px] text-muted">{t("prepare.checked", { date: formatDate(o.requirements_verified_at, locale) })}</p>
+                )}
+              </section>
+            )}
+
             <section className="surface p-6 sm:p-8">
               <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("opp.sources")}</h2>
               <ul className="mt-3 space-y-2">
@@ -166,6 +185,14 @@ export default async function OpportunityPage({ params }: { params: Params }) {
           </article>
 
           <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
+            <Link href={`/opportunities/${o.slug}/prepare`} className="surface flex items-center gap-3 p-5 transition-shadow hover:shadow-[0_0_0_2px_var(--color-brand-500)]">
+              <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-brand-50 text-brand-700 dark:text-brand-300"><IconCheck className="size-5" /></span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-[16px] font-extrabold tracking-[-0.02em] text-ink">{t("prepare.button")}</span>
+                <span className="block text-[13px] text-muted">{t("prepare.buttonHint")}</span>
+              </span>
+              <IconArrowRight className="size-4 shrink-0 text-muted" />
+            </Link>
             <div className="surface p-5">
               {user ? (
                 <div className="grid gap-2">

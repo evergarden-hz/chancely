@@ -61,6 +61,93 @@
     ],
     "last_verified_at": "2026-12-10",
     "verification_status": "verified",
+    "requirements": {
+      "documents": [
+        "school_report",
+        "transcript"
+      ],
+      "tests": [
+        {
+          "any_of": [
+            {
+              "test": "sat",
+              "min": null
+            },
+            {
+              "test": "act",
+              "min": null
+            }
+          ],
+          "required": true
+        }
+      ],
+      "essays": [
+        {
+          "prompt": {
+            "uz": "Hayotiy tajribang Harvardga qanday hissa qoʻshishingga yordam beradi?",
+            "ru": "Как твой жизненный опыт поможет тебе внести вклад в Гарвард?",
+            "en": "How will the life experiences that shaped who you are today enable you to contribute to Harvard?"
+          },
+          "max_words": 150,
+          "tags": [
+            "about_me",
+            "community"
+          ]
+        },
+        {
+          "prompt": {
+            "uz": "Kimdir bilan biror gʻoya boʻyicha qattiq kelisha olmagan vaziyatni tasvirla. Qanday muloqot qilding, nimani oʻrganding?",
+            "ru": "Опиши случай, когда ты сильно не соглашался с кем-то. Как ты общался с этим человеком и чему научился?",
+            "en": "Describe a time when you strongly disagreed with someone about an idea or issue. How did you communicate or engage with this person? What did you learn?"
+          },
+          "max_words": 150,
+          "tags": [
+            "challenge"
+          ]
+        },
+        {
+          "prompt": {
+            "uz": "Seni shakllantirgan toʻgarak, ish, sayohat yoki oilaviy majburiyatlarni qisqacha yoz.",
+            "ru": "Кратко опиши кружки, работу, поездки или семейные обязанности, которые тебя сформировали.",
+            "en": "Briefly describe any of your extracurricular activities, employment experience, travel, or family responsibilities that have shaped who you are."
+          },
+          "max_words": 150,
+          "tags": [
+            "community"
+          ]
+        },
+        {
+          "prompt": {
+            "uz": "Harvard taʼlimidan kelajakda qanday foydalanmoqchisan?",
+            "ru": "Как ты хочешь использовать образование в Гарварде в будущем?",
+            "en": "How do you hope to use your Harvard education in the future?"
+          },
+          "max_words": 150,
+          "tags": [
+            "goals"
+          ]
+        },
+        {
+          "prompt": {
+            "uz": "Xonadoshlaring sen haqingda bilishni istaydigan 3 narsa.",
+            "ru": "Три вещи о тебе, которые хотели бы знать соседи по комнате.",
+            "en": "Top 3 things your roommates might like to know about you."
+          },
+          "max_words": 150,
+          "tags": []
+        }
+      ],
+      "recommendations": 2,
+      "notes": {
+        "uz": "Ariza Common Application orqali. Ikkita tavsiya — turli fanlardan ikki oʻqituvchidan. Maktab hisobotini (tabel va maslahatchi tavsiyasi bilan) maktab yuboradi. Imtihon: SAT yoki ACT; ular imkonsiz boʻlsa, istisno tariqasida AP, IB, A-Level yoki milliy bitiruv imtihonlari natijalari.",
+        "ru": "Заявка через Common Application. Две рекомендации — от двух учителей разных предметов. Отчёт школы (с табелем и рекомендацией консультанта) отправляет школа. Тест: SAT или ACT; если они недоступны, в исключительных случаях — результаты AP, IB, A-Level или национальных выпускных экзаменов.",
+        "en": "Apply through the Common Application. Two recommendations from teachers of different academic subjects. The school sends the Secondary School Report (transcript and counselor letter). Testing: SAT or ACT; in exceptional cases when those are not accessible, AP, IB, A-Level or national leaving exam results."
+      }
+    },
+    "requirements_sources": [
+      "https://college.harvard.edu/admissions/apply/application-requirements"
+    ],
+    "requirements_verified_at": "2026-12-11",
     "tags": [
       "need-based-aid",
       "bachelor"

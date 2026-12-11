@@ -348,6 +348,59 @@
     ],
     "last_verified_at": "2026-12-10",
     "verification_status": "verified",
+    "requirements": {
+      "documents": [
+        "transcript"
+      ],
+      "tests": [
+        {
+          "any_of": [
+            {
+              "test": "toefl",
+              "min": null
+            },
+            {
+              "test": "duolingo",
+              "min": null
+            }
+          ],
+          "required": false
+        }
+      ],
+      "essays": [
+        {
+          "prompt": {
+            "uz": "Asosiy esse (mavzusi ariza shaklida)",
+            "ru": "Основное эссе (тема — в форме заявки)",
+            "en": "Main essay (the prompt is in the application form)"
+          },
+          "max_words": 400,
+          "tags": [
+            "about_me"
+          ]
+        },
+        {
+          "prompt": {
+            "uz": "Qisqa javob (savol ariza shaklida)",
+            "ru": "Короткий ответ (вопрос — в форме заявки)",
+            "en": "Short response (the question is in the application form)"
+          },
+          "max_words": 200,
+          "tags": []
+        }
+      ],
+      "recommendations": 1,
+      "notes": {
+        "uz": "Shuningdek: faoliyatlar roʻyxati va 280 belgigacha boʻlgan ikkita «fast take» javob. Tavsiya faqat YYGS onlayn shakli orqali, xat qabul qilinmaydi. Ingliz tili testi ixtiyoriy. Toʻlov: Early Action uchun $85, Regular Decision uchun $100; moliyaviy yordam soʻraganlar uchun toʻlovdan ozod qilish mumkin.",
+        "ru": "Ещё нужны: список активностей и два ответа «fast take» до 280 символов. Рекомендация — только через онлайн-форму YYGS, письма не принимают. Тест по английскому необязателен. Сбор: $85 (Early Action) или $100 (Regular Decision); при запросе финансовой помощи можно попросить освобождение от сбора.",
+        "en": "Also required: an activities list and two \"fast take\" answers of up to 280 characters. The recommendation is the online YYGS form only, letters are not accepted. An English test is optional. Fee: $85 (Early Action) or $100 (Regular Decision); a fee waiver is available to financial aid applicants."
+      }
+    },
+    "requirements_sources": [
+      "https://globalscholars.yale.edu/required-components",
+      "https://globalscholars.yale.edu/apply"
+    ],
+    "requirements_verified_at": "2026-12-11",
     "tags": [
       "residential",
       "need-based-aid"
@@ -558,6 +611,36 @@
     ],
     "last_verified_at": "2026-12-10",
     "verification_status": "verified",
+    "requirements": {
+      "documents": [
+        "transcript"
+      ],
+      "tests": [],
+      "essays": [
+        {
+          "prompt": {
+            "uz": "Ariza shaklidagi esselar: matematikaga qiziqishing haqida (mavzular shaklda)",
+            "ru": "Эссе из формы заявки: об интересе к математике (темы — в форме)",
+            "en": "Essays in the application form about your interest in mathematics (prompts are in the form)"
+          },
+          "max_words": null,
+          "tags": [
+            "why_major"
+          ]
+        }
+      ],
+      "recommendations": 1,
+      "notes": {
+        "uz": "Tavsiya matematika oʻqituvchisidan boʻlishi kerak. 2024-yil kuzidan 2026-yil kuzigacha boʻlgan baholar (norasmiy tabel) kerak; ingliz tilida boʻlmagan hujjatlar asl nusxasi bilan birga tarjima qilinadi. SUMaC kirish imtihoni bor. Arizani ota-ona yoki vasiy bilan birga yuborish kerak. Video-esse ixtiyoriy.",
+        "ru": "Рекомендация — от учителя математики. Нужны оценки (неофициальный табель) с осени 2024 по осень 2026; документы не на английском — с переводом и оригиналом в одном файле. Есть вступительный экзамен SUMaC. Заявку подают вместе с родителем или опекуном. Видео-эссе по желанию.",
+        "en": "The recommendation must come from a math teacher. Unofficial transcripts from fall 2024 to fall 2026 are required; documents not in English need a translation uploaded together with the original. There is a SUMaC admission exam. A parent or guardian submits the application with the student. The video essay is optional."
+      }
+    },
+    "requirements_sources": [
+      "https://sumac.spcs.stanford.edu/sumac-admissions",
+      "https://sumac.spcs.stanford.edu/questions-application"
+    ],
+    "requirements_verified_at": "2026-12-11",
     "tags": [
       "need-based-aid"
     ],

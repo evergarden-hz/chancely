@@ -1,12 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useTranslations } from "use-intl";
 import type { TmaDetail, TmaSaved } from "@/lib/tma/present";
 import { haptic, openLink } from "../../telegram";
 import { useMainButton, useTma } from "../../TmaRoot";
-import { IconBell, IconBellOff, IconCheck, IconExternal, IconGlobe } from "@/components/icons";
+import { IconBell, IconBellOff, IconCheck, IconChevronRight, IconExternal, IconGlobe } from "@/components/icons";
 import { TypeLabel } from "@/components/ui/ticket";
 import { ErrorBox, MatchBadge, Spinner } from "../../ui";
 
@@ -118,6 +119,15 @@ export default function OpportunityScreen() {
           )}
         </div>
       </div>
+
+      <Link href={`/tma/o/${item.slug}/prepare`} onClick={() => haptic.select()} className="section flex items-center gap-3 p-4">
+        <span className="grid size-10 shrink-0 place-items-center rounded-[12px] bg-accent/15 text-accent"><IconCheck className="size-5" /></span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-[15px] font-extrabold">{t("prepare.button")}</span>
+          <span className="hint block text-[12px]">{t("prepare.buttonHint")}</span>
+        </span>
+        <IconChevronRight className="size-5 shrink-0 text-tg-hint" />
+      </Link>
 
       {item.reasons.length > 0 && (
         <div className="rounded-[20px] bg-open-soft p-4">

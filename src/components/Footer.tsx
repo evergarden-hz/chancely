@@ -9,7 +9,7 @@ export async function Footer() {
   const tg = telegramBotLink();
   const cols: { title: string; links: { href: string; label: string; external?: boolean }[] }[] = [
     { title: t("footer.service"), links: [{ href: "/catalog", label: t("nav.catalog") }, { href: "/calendar", label: t("nav.calendar") }, { href: "/suggest", label: t("nav.suggest") }] },
-    { title: t("footer.you"), links: [{ href: "/tracker", label: t("nav.tracker") }, { href: "/portfolio", label: t("nav.portfolio") }, { href: "/profile", label: t("nav.profile") }] },
+    { title: t("footer.you"), links: [{ href: "/tracker", label: t("nav.tracker") }, { href: "/portfolio", label: t("nav.portfolio") }, { href: "/apply-profile", label: t("nav.applicant") }, { href: "/profile", label: t("nav.profile") }] },
     { title: t("footer.project"), links: [{ href: "/privacy", label: t("nav.privacy") }, ...(tg ? [{ href: tg, label: t("footer.bot"), external: true }] : [])] },
   ];
   return (

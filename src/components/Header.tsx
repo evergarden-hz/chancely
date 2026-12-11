@@ -19,6 +19,7 @@ export async function Header({ locale }: { locale: string }) {
     ? [
         { href: "/tracker", label: t("tracker") },
         { href: "/portfolio", label: t("portfolio") },
+        { href: "/apply-profile", label: t("applicant") },
         { href: "/profile", label: t("profile") },
         ...(user.role === "admin" ? [{ href: "/admin", label: t("admin") }] : []),
       ]

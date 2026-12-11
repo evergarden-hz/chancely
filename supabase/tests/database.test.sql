@@ -2,7 +2,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 
-select plan(49);
+select plan(58);
 
 -- -----------------------------------------------------------------------------
 -- Fixtures (as postgres)
@@ -205,6 +205,47 @@ select lives_ok(
   $$insert into public.opportunities (slug, type, title, short_description, description, organizer, format, level, cost_type, official_url)
     select 'admin-insert', 'olympiad', j, j, j, 'Org', 'online', 'national', 'free', 'https://e.org' from t_loc$$,
   'admin can insert opportunities');
+reset role;
+
+-- -----------------------------------------------------------------------------
+-- 7. v2 applicant profile: private to the owner, admins included
+-- -----------------------------------------------------------------------------
+insert into public.applicant_profiles (user_id, legal_first_name, citizenship) values
+  ('10000000-0000-0000-0000-00000000000a', 'Aziz', 'UZ'),
+  ('10000000-0000-0000-0000-00000000000b', 'Bobur', 'UZ');
+insert into public.essays (id, user_id, title) values
+  ('30000000-0000-0000-0000-00000000000b', '10000000-0000-0000-0000-00000000000b', 'B essay');
+insert into public.documents (user_id, kind, title, file_path, size_bytes) values
+  ('10000000-0000-0000-0000-00000000000b', 'transcript', 'B doc',
+   '10000000-0000-0000-0000-00000000000b/40000000-0000-0000-0000-000000000001.pdf', 40000000);
+
+select throws_ok($$insert into public.applicant_profiles (user_id, legal_first_name) values ('10000000-0000-0000-0000-00000000000c', 'Азиз')$$,
+  '23514', null, 'legal name must be Latin');
+select throws_ok(
+  $$insert into public.documents (user_id, kind, title, file_path, size_bytes) values ('10000000-0000-0000-0000-00000000000b', 'other', 'big',
+    '10000000-0000-0000-0000-00000000000b/40000000-0000-0000-0000-000000000002.pdf', 20000000)$$,
+  '23514', 'documents quota exceeded', 'documents are capped at 50 MB per user');
+
+set local role anon;
+set local request.jwt.claims = '{"role":"anon"}';
+select throws_ok($$select * from public.applicant_profiles$$, '42501', null, 'anon cannot read applicant profiles');
+reset role;
+
+set local role authenticated;
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}';
+select is((select count(*)::int from public.applicant_profiles), 1, 'user sees only own applicant profile');
+select is((select count(*)::int from public.documents), 0, 'user does not see other users documents');
+select is((select count(*)::int from public.essays), 0, 'user does not see other users essays');
+select throws_ok(
+  $$insert into public.essay_versions (essay_id, user_id, body, words) values ('30000000-0000-0000-0000-00000000000b', '10000000-0000-0000-0000-00000000000a', 'x', 1)$$,
+  '42501', null, 'user cannot add versions to someone else''s essay');
+select is_empty($$update public.applicant_profiles set city = 'x' where user_id = '10000000-0000-0000-0000-00000000000b' returning user_id$$,
+  'user cannot change someone else''s applicant profile');
+reset role;
+
+set local role authenticated;
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000c1","role":"authenticated"}';
+select is((select count(*)::int from public.applicant_profiles), 0, 'admin does not see applicant profiles');
 reset role;
 
 select * from finish();

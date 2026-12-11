@@ -25,7 +25,7 @@ export default async function ProfilePage({ params }: { params: Promise<{ locale
   const name = user.first_name || user.telegram_username || "—";
 
   return (
-    <div className="relative">
+    <div className="relative overflow-x-clip">
       <div aria-hidden className="pointer-events-none absolute -top-40 -right-40 size-[520px] rounded-full bg-accent-300/25 blur-[120px]" />
       <div className="container-page relative py-8 sm:py-14">
         <p className="eyebrow">{t("title")}</p>

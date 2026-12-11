@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { reviewSubmission } from "@/app/actions/admin";
 import { examAdmin } from "@/app/actions/exams";
 import { allSessions, examsToCheck } from "@/lib/exams-view";
+import { allTrajectories } from "@/lib/trajectories-view";
+import { TrajectoryEditor } from "@/components/admin/TrajectoryEditor";
 import { Link } from "@/i18n/navigation";
 import { adminStats, allOpportunities, needsCheckQueue, pendingSubmissions, type QueueReason } from "@/lib/admin";
 import { requireAdmin } from "@/lib/auth/guard";
@@ -26,7 +28,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
   const locale = await pageLocale(params);
   await requireAdmin();
   const sp = await searchParams;
-  const tab = sp.tab === "all" || sp.tab === "submissions" || sp.tab === "exams" ? sp.tab : "queue";
+  const tab = sp.tab === "all" || sp.tab === "submissions" || sp.tab === "exams" || sp.tab === "trajectories" ? sp.tab : "queue";
   const q = typeof sp.q === "string" ? sp.q.slice(0, 100) : "";
   const [stats, toCheck] = await Promise.all([adminStats(), examsToCheck()]);
 
@@ -35,6 +37,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
     ["all", "Все записи"],
     ["submissions", `Предложения (${stats.pendingSubmissions})`],
     ["exams", `Экзамены${toCheck.length ? ` (${toCheck.length})` : ""}`],
+    ["trajectories", "Траектории"],
   ] as const;
 
   return (
@@ -61,6 +64,7 @@ export default async function AdminPage({ params, searchParams }: { params: Prom
         {tab === "all" && <All locale={locale} q={q} />}
         {tab === "submissions" && <Submissions />}
         {tab === "exams" && <Exams toCheck={toCheck} />}
+        {tab === "trajectories" && <Trajectories />}
       </div>
     </div>
   );
@@ -197,6 +201,19 @@ async function Exams({ toCheck }: { toCheck: Awaited<ReturnType<typeof examsToCh
           ))}
         </ul>
       </section>
+    </div>
+  );
+}
+
+/** Trajectories as JSON: steps link opportunities by slug and exams by test; notes are advice without facts. */
+async function Trajectories() {
+  const rows = await allTrajectories();
+  const blank = { slug: "new-path", sort: 100, title: { uz: "", ru: "", en: "" }, summary: { uz: "", ru: "", en: "" }, steps: [{ term: "10_1", opp: "slug" }], varies_by_year: false, status: "draft" };
+  return (
+    <div className="space-y-2">
+      <p className="text-sm text-stone-600">Шаги: <code>{"{term, opp: slug}"}</code>, <code>{"{term, exam: test}"}</code> или <code>{"{term, note: {uz, ru, en}}"}</code>; term — 10_1, 10_2, 11_1, 11_2. В заметках только советы, без дат и цифр: факты берутся из записей.</p>
+      {rows.map(({ id: _, ...r }) => <TrajectoryEditor key={r.slug} title={`${r.sort}. ${r.title.ru} (${r.status})`} json={JSON.stringify(r, null, 2)} />)}
+      <TrajectoryEditor title="+ Новая траектория" json={JSON.stringify(blank, null, 2)} />
     </div>
   );
 }

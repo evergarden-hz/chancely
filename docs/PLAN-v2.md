@@ -117,6 +117,8 @@
 
 **`trajectories`** (`slug`, `title`, `summary`, `goal`, `sources`, `verified_at`, `status`) и **`trajectory_steps`** (`term`: `10_1`, `10_2`, `11_1`, `11_2`; `title`, `body`, `opportunity_id`, `exam`, `sources`, `varies_by_year`). **`trajectory_enrollments`** — ученик выбрал траекторию; шаги для его класса превращаются в `plan_steps`.
 
+> Сделано в этапе 4: шаги хранятся в `trajectories.steps` (jsonb, проверка `TrajectorySchema`), а не отдельной таблицей; шаг — ссылка на проверенную запись (по slug) или экзамен из календаря, поэтому все факты берутся из записей с источниками; заметки — советы без дат и цифр. Вместо отдельных `plan_steps` траектория сохраняет программы текущего учебного года в трекер (дальше работают план и напоминания); программы следующего года остаются на странице, т.к. у записей дедлайны текущего цикла.
+
 ### 3.5. Этап 2 (организаторы)
 
 `user_role` получает `organizer` и `teacher`. **`organizations`** (название, сайт, `verified_at`, `verified_by`, `plan`: `free` / `promoted`, без платежей). **`opportunities.organization_id`** и **`application_mode`** += `partner` (подача через GoChance). **`partner_forms`** (поля в jsonb: тип, подпись на 3 языках, обязательность, источник из профиля, лимит слов/размер файла). **`partner_applications`** (`opportunity_id`, `user_id`, `answers` jsonb, `shared_fields text[]` — что ученик согласился передать, `status`, `submitted_at`, `decision_message`). Файлы заявки копируются в отдельную папку bucket'а, к которой у организатора есть доступ только через сервер. Организатор видит только заявки на свои возможности.

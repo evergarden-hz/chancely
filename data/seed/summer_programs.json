@@ -1,0 +1,2802 @@
+[
+  {
+    "slug": "promys",
+    "type": "summer_program",
+    "title": {
+      "uz": "PROMYS — matematika boʻyicha yozgi dastur",
+      "ru": "PROMYS — летняя математическая программа",
+      "en": "PROMYS"
+    },
+    "short_description": {
+      "uz": "Boston universitetida matematikaga qiziquvchi oʻquvchilar uchun olti haftalik yozgi dastur.",
+      "ru": "Шестинедельная летняя математическая программа в Бостонском университете для мотивированных школьников.",
+      "en": "A six-week residential mathematics programme at Boston University for highly motivated students."
+    },
+    "description": {
+      "uz": "Dastur 1989-yildan beri oʻtkaziladi; oʻquvchilar har kuni qiyin masalalar toʻplami ustida ishlaydi. Dastur 2027-yil 27-iyundan 7-avgustgacha Bostonda oʻtadi. 2026-yilda narx yordamga qarab 8 000 dollargacha boʻlgan; xalqaro oʻquvchilarga yordam alohida koʻrib chiqiladi.",
+      "ru": "Программа проходит с 1989 года; каждый день школьники работают над сложными наборами задач. Программа пройдёт в Бостоне с 27 июня по 7 августа 2027 года. В 2026 году стоимость составляла до 8 000 долларов в зависимости от помощи; помощь иностранцам рассматривают индивидуально.",
+      "en": "Running since 1989, the programme has students working on challenging problem sets every day. The 2027 programme runs in Boston from 27 June to 7 August. In 2026 the cost was up to USD 8,000 depending on aid, and aid for international students is considered case by case."
+    },
+    "organizer": "PROMYS / Boston University",
+    "country": "US",
+    "city": "Boston",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 8000,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Kamida 9-sinfni tugatgan boʻlish kerak. Hamma qabul qilinganlar toʻliq stipendiya — Breakout Fellowship uchun ham koʻrib chiqiladi.",
+      "ru": "Нужно окончить хотя бы 9 класс. Всех принятых также рассматривают на полную стипендию Breakout Fellowship.",
+      "en": "You must have completed at least grade 9. All admitted students are also considered for the full Breakout Fellowship."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027-yil uchun muddat «fevral oxiri» deb koʻrsatilgan, aniq sana hali eʼlon qilinmagan.",
+      "ru": "Срок на 2027 год указан как «конец февраля», точная дата ещё не объявлена.",
+      "en": "The 2027 deadline is given as 'end of February'; the exact date is not yet announced."
+    },
+    "event_start": "2027-06-27",
+    "event_end": "2027-08-07",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 2,
+    "official_url": "https://promys.org/programs/promys/for-students/",
+    "application_url": null,
+    "sources": [
+      "https://promys.org/programs/promys/for-students/",
+      "https://promys.org/programs/promys/for-students/for-international-students/",
+      "https://promys.org/programs/promys/for-students/scholarships/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "residential",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "summer-science-program",
+    "type": "summer_program",
+    "title": {
+      "uz": "Summer Science Program (SSP) — ilmiy tadqiqot lageri",
+      "ru": "Summer Science Program (SSP) — исследовательский лагерь",
+      "en": "Summer Science Program (SSP)"
+    },
+    "short_description": {
+      "uz": "10–11-sinf oʻquvchilari uchun besh haftalik tadqiqot dasturi: astrofizika, biokimyo yoki bakterial genomika boʻyicha haqiqiy loyiha.",
+      "ru": "Пять недель настоящего исследования по астрофизике, биохимии или бактериальной геномике для 11-классников.",
+      "en": "Five weeks of real research in astrophysics, biochemistry or bacterial genomics for students finishing grade 11."
+    },
+    "description": {
+      "uz": "Har bir kampusda taxminan 36 nafar oʻquvchi kichik jamoalarda bitta ilmiy loyihani boshidan oxirigacha bajaradi. Dastur 1959-yildan beri oʻtkaziladi. 2027-yil uchun narx 12 200 AQSh dollari, ehtiyojga qarab saxiy yordam beriladi, jumladan aviachipta uchun ham.",
+      "ru": "На каждом кампусе около 36 школьников небольшими командами проводят одно научное исследование от начала до конца. Программа существует с 1959 года. Стоимость на 2027 год — 12 200 долларов США, есть щедрая помощь по нуждаемости, включая авиабилеты.",
+      "en": "About 36 students per campus work in small teams to carry out one research project from start to finish. The programme has run since 1959. The 2027 fee is USD 12,200, with generous need-based aid that can include airfare."
+    },
+    "organizer": "SSP International",
+    "country": "US",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "physics",
+      "chemistry",
+      "biology",
+      "astronomy"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": 16,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 12200,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Hozir 11-sinfda (junior) oʻqiyotgan, dastur paytida 16–18 yoshli oʻquvchilar. Xalqaro abituriyentlar ingliz tili testini topshiradi.",
+      "ru": "Для тех, кто сейчас в предвыпускном (junior) классе и кому во время программы 16–18 лет. Иностранцы сдают тест по английскому.",
+      "en": "For current juniors aged 16–18 during the programme. International applicants submit an English test score."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Ariza 2027-yil 4-yanvarda ochiladi; muddatlar dekabr boshida eʼlon qilinadi, xalqaro abituriyentlar uchun ertaroq boʻlishi mumkin.",
+      "ru": "Приём открывается 4 января 2027 года; сроки объявят в начале декабря, для иностранцев они могут быть раньше.",
+      "en": "Applications open on 4 January 2027; deadlines are announced in early December and may be earlier for international applicants."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 2,
+    "official_url": "https://ssp.org/getting-started/",
+    "application_url": null,
+    "sources": [
+      "https://ssp.org/getting-started/",
+      "https://ssp.org/fees-financial-aid/",
+      "https://ssp.org/application/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "research",
+      "residential",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ross-program",
+    "type": "summer_program",
+    "title": {
+      "uz": "Ross Mathematics Program — sonlar nazariyasi lageri",
+      "ru": "Ross Mathematics Program — лагерь по теории чисел",
+      "en": "Ross Mathematics Program"
+    },
+    "short_description": {
+      "uz": "Maktab oʻquvchilari uchun olti haftalik intensiv yozgi matematika dasturi.",
+      "ru": "Шестинедельная интенсивная летняя математическая программа для школьников.",
+      "en": "A six-week intensive summer mathematics programme for pre-college students."
+    },
+    "description": {
+      "uz": "Ross oʻquvchilarni olti hafta davomida matematik kashfiyotlar muhitiga shoʻngʻitadi. 2026-yilda dastur Ogayo (Otterbein universiteti) va Indiana (Rose-Hulman) shtatlarida oʻtdi. Narx 7 500 AQSh dollari, moliyaviy yordam mavjud.",
+      "ru": "Ross на шесть недель погружает школьников в атмосферу математических открытий. В 2026 году программа проходила в Огайо (Otterbein University) и Индиане (Rose-Hulman). Стоимость — 7 500 долларов США, есть финансовая помощь.",
+      "en": "For six weeks Ross immerses motivated students in mathematical discovery. In 2026 it ran at Otterbein University (Ohio) and Rose-Hulman (Indiana). The fee is USD 7,500 and financial aid is available."
+    },
+    "organizer": "Ross Program Foundation",
+    "country": "US",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 7500,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026-yilgi muddat 8-mart edi; 2027-yil sanalari hali eʼlon qilinmagan.",
+      "ru": "В 2026 году срок был 8 марта; даты 2027 года пока не объявлены.",
+      "en": "The 2026 deadline was 8 March; 2027 dates are not yet announced."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 3,
+    "official_url": "https://rossprogram.org/participants/application/",
+    "application_url": null,
+    "sources": [
+      "https://rossprogram.org/participants/application/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "residential",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "canada-usa-mathcamp",
+    "type": "summer_program",
+    "title": {
+      "uz": "Canada/USA Mathcamp — yozgi matematika lageri",
+      "ru": "Canada/USA Mathcamp — летний математический лагерь",
+      "en": "Canada/USA Mathcamp"
+    },
+    "short_description": {
+      "uz": "13–18 yoshli matematikaga qiziquvchilar uchun yozgi lager; kirish uchun maxsus masalalar toʻplami yechiladi.",
+      "ru": "Летний лагерь для увлечённых математикой 13–18 лет; для поступления решают отборочный набор задач.",
+      "en": "A summer camp for mathematically curious 13–18-year-olds; admission is through a qualifying quiz."
+    },
+    "description": {
+      "uz": "Har yili taxminan 65 nafar yangi va 55 nafar qaytgan oʻquvchi qatnashadi. Ariza uchun «Qualifying Quiz» — bir necha haftada yechiladigan masalalar toʻplami topshiriladi. Asosiy narx 7 500 AQSh dollari; xalqaro oʻquvchilar uchun ham toʻliq stipendiya va yoʻl xarajati granti bor.",
+      "ru": "Каждый год приезжают около 65 новых и 55 вернувшихся участников. Для поступления нужно решить Qualifying Quiz — набор задач на несколько недель. Базовая стоимость — 7 500 долларов США; полные стипендии и гранты на дорогу есть и для иностранцев.",
+      "en": "Each year about 65 new and 55 returning students attend. To apply you solve the Qualifying Quiz, a problem set you work on for several weeks. The base cost is USD 7,500, and full scholarships and travel grants are open to international students too."
+    },
+    "organizer": "Mathematics Foundation of America",
+    "country": "US",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 13,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 7500,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026-yilda ariza va Qualifying Quiz 23-fevralgacha qabul qilindi; 2027-yil sanasi hali eʼlon qilinmagan.",
+      "ru": "В 2026 году заявку и Qualifying Quiz принимали до 23 февраля; дата 2027 года ещё не объявлена.",
+      "en": "In 2026 the application and Qualifying Quiz were due on 23 February; the 2027 date is not yet announced."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 2,
+    "official_url": "https://www.mathcamp.org/admission/",
+    "application_url": null,
+    "sources": [
+      "https://www.mathcamp.org/admission/",
+      "https://www.mathcamp.org/admission/deadlines/",
+      "https://www.mathcamp.org/admission/tuition/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "residential",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "yale-young-global-scholars",
+    "type": "summer_program",
+    "title": {
+      "uz": "Yale Young Global Scholars (YYGS)",
+      "ru": "Yale Young Global Scholars (YYGS)",
+      "en": "Yale Young Global Scholars (YYGS)"
+    },
+    "short_description": {
+      "uz": "Yel universitetida 16–18 yoshli oʻquvchilar uchun ikki haftalik akademik dastur.",
+      "ru": "Двухнедельная академическая программа в Йельском университете для школьников 16–18 лет.",
+      "en": "A two-week academic programme at Yale for students aged 16–18."
+    },
+    "description": {
+      "uz": "YYGS butun dunyodan 10–11-sinf oʻquvchilarini Yel kampusida ikki haftalik akademik sessiyalarga toʻplaydi. Sessiyalar 2027-yil iyun va iyul oylarida oʻtadi. Narx 7 500 AQSh dollari; xalqaro oʻquvchilar ehtiyojga qarab toʻliq narxgacha yordam olishi mumkin, ammo yoʻl haqi oʻzidan.",
+      "ru": "YYGS собирает 10- и 11-классников со всего мира на двухнедельные академические сессии в кампусе Йеля. Сессии пройдут в июне и июле 2027 года. Стоимость — 7 500 долларов США; иностранцы могут получить помощь по нуждаемости вплоть до полной стоимости, но дорогу оплачивают сами.",
+      "en": "YYGS brings grade 10 and 11 students from around the world to Yale's campus for two-week academic sessions. Sessions run in June and July 2027. Tuition is USD 7,500; international students can get need-based aid up to full tuition, but travel is not covered."
+    },
+    "organizer": "Yale University",
+    "country": "US",
+    "city": "New Haven",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general",
+      "social_sciences"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": 16,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 7500,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "2027-yil 18-iyulga kelib 16–18 yoshda boʻlish kerak.",
+      "ru": "К 18 июля 2027 года нужно быть в возрасте 16–18 лет.",
+      "en": "You must be 16–18 by 18 July 2027."
+    },
+    "application_deadline": "2027-01-06",
+    "deadline_note": {
+      "uz": "Oddiy muddat: 2027-yil 6-yanvar, 23:59 (AQSh sharqiy vaqti). Ariza toʻlovi 100 dollar, undan ozod qilish mumkin.",
+      "ru": "Обычный срок — 6 января 2027 года, 23:59 по восточному времени США. Сбор за заявку 100 долларов, от него можно освободиться.",
+      "en": "Regular deadline: 6 January 2027, 11:59 pm US Eastern. The USD 100 application fee can be waived."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://globalscholars.yale.edu/eligibility",
+    "application_url": null,
+    "sources": [
+      "https://globalscholars.yale.edu/eligibility",
+      "https://globalscholars.yale.edu/application-deadlines",
+      "https://globalscholars.yale.edu/tuition"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "techgirls",
+    "type": "summer_program",
+    "title": {
+      "uz": "TechGirls — AQShga STEM almashinuv dasturi",
+      "ru": "TechGirls — обменная STEM-программа в США",
+      "en": "TechGirls"
+    },
+    "short_description": {
+      "uz": "15–17 yoshli qizlar uchun AQSh Davlat departamentining toʻliq moliyalashtirilgan yozgi STEM almashinuvi.",
+      "ru": "Полностью оплачиваемый летний STEM-обмен Госдепартамента США для девушек 15–17 лет.",
+      "en": "A fully funded US State Department summer STEM exchange for girls aged 15–17."
+    },
+    "description": {
+      "uz": "Qatnashchilar AQShda 23 kun davomida universitetdagi texnologiya lagerida oʻqiydi, kasb bilan tanishish kunlarida qatnashadi va amerikalik oilalarda mehmon boʻladi. Oʻzbekiston dastur ishtirokchi davlatlari roʻyxatida. Barcha xarajatlarni AQSh Davlat departamenti qoplaydi, dasturni Legacy International boshqaradi.",
+      "ru": "23 дня в США участницы учатся в технологическом лагере при университете, проходят дни профориентации (job shadowing) и гостят в американских семьях. Узбекистан входит в список стран программы. Все расходы покрывает Госдепартамент США, программой управляет Legacy International.",
+      "en": "Over 23 days in the US, participants attend a university tech camp, take part in job-shadow days and stay with host families. Uzbekistan is one of the participating countries. All costs are covered by the US State Department, and Legacy International runs the programme."
+    },
+    "organizer": "US Department of State / Legacy International",
+    "country": "US",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "computer_science",
+      "engineering"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 15,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Faqat qizlar uchun. Ingliz tili oʻrta-yuqori darajada boʻlishi va qaytgach kamida yana bir semestr maktabda oʻqish kerak.",
+      "ru": "Только для девушек. Нужен английский уровня выше среднего и минимум ещё один семестр учёбы в школе после возвращения.",
+      "en": "Girls only. You need upper-intermediate English and at least one more semester of school after you return."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026-yilgi qabul yopilgan. AQSh elchixonasi sahifasiga koʻra avvalgi muddat dekabr boshida edi; 2027 sanasi eʼlon qilinmagan.",
+      "ru": "Приём 2026 года закрыт. По странице посольства США прошлый срок был в начале декабря; дата 2027 года не объявлена.",
+      "en": "The 2026 call is closed. Per the US Embassy page, the previous deadline was in early December; the 2027 date is not announced."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 12,
+    "official_url": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
+    "application_url": null,
+    "sources": [
+      "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
+      "https://uz.usembassy.gov/techgirls/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "fully-funded",
+      "girls",
+      "exchange"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "european-space-camp",
+    "type": "summer_program",
+    "title": {
+      "uz": "European Space Camp — Norvegiyadagi kosmik lager",
+      "ru": "European Space Camp — космический лагерь в Норвегии",
+      "en": "European Space Camp"
+    },
+    "short_description": {
+      "uz": "17–20 yoshlilar uchun Norvegiyada bir haftalik raketa va kosmos lageri, oʻrinlar stipendiya hisobidan.",
+      "ru": "Неделя ракет и космоса в Норвегии для 17–20-летних, места оплачиваются стипендией.",
+      "en": "A one-week rocket and space camp in Norway for 17–20-year-olds; places are scholarship-funded."
+    },
+    "description": {
+      "uz": "Butun dunyodan kelgan qatnashchilar Andøya kosmodromida kosmos va raketa fizikasini oʻrganadi. Lager 2027-yil 1–8-avgustda boʻladi, ariza 1-yanvarda ochiladi. Ishtirok pullik emas: oʻrinlarni homiy tashkilotlar stipendiyasi qoplaydi, yoʻl xarajatlari oʻzidan boʻlishi mumkin.",
+      "ru": "Участники со всего мира изучают космос и физику ракет на космодроме Андёйя. Лагерь пройдёт 1–8 августа 2027 года, приём заявок открывается 1 января. Платить за участие нельзя: места покрывают стипендии организаций-спонсоров, дорогу может понадобиться оплатить самому.",
+      "en": "Participants from all over the world learn about space and rocket physics at the Andøya spaceport. The camp runs 1–8 August 2027 and applications open on 1 January. You cannot pay to attend: places are covered by sponsor scholarships, though you may need to pay your own travel."
+    },
+    "organizer": "Andøya Space",
+    "country": "NO",
+    "city": "Andøya",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "physics",
+      "astronomy",
+      "engineering"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 17,
+    "age_max": 20,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-07",
+    "deadline_note": {
+      "uz": "Ariza 2027-yil 1-yanvardan 7-fevral 23:59 (CET) gacha.",
+      "ru": "Заявки с 1 января до 7 февраля 2027 года, 23:59 CET.",
+      "en": "Applications from 1 January to 7 February 2027, 23:59 CET."
+    },
+    "event_start": "2027-08-01",
+    "event_end": "2027-08-08",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.spacecamp.no/apply/",
+    "application_url": "https://www.spacecamp.no/apply/",
+    "sources": [
+      "https://www.spacecamp.no/apply/",
+      "https://www.spacecamp.no/scholarships/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential",
+      "rockets"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "stanford-sumac",
+    "type": "summer_program",
+    "title": {
+      "uz": "SUMaC — Stenford universitetining matematika lageri",
+      "ru": "SUMaC — математический лагерь Стэнфорда",
+      "en": "Stanford University Mathematics Camp (SUMaC)"
+    },
+    "short_description": {
+      "uz": "10–11-sinf oʻquvchilari uchun Stenfordda yoki onlayn tarzda oliy matematika dasturi.",
+      "ru": "Программа высшей математики для 10–11-классников — в Стэнфорде или онлайн.",
+      "en": "An advanced mathematics programme for grade 10–11 students, at Stanford or online."
+    },
+    "description": {
+      "uz": "SUMaC oʻquvchilarni maʼruzalar, yoʻnaltirilgan tadqiqot va guruhda masala yechish orqali abstrakt algebra va sonlar nazariyasi bilan tanishtiradi. Kampusdagi dastur (40 oʻrin) 2027-yil 20-iyundan 16-iyulgacha, onlayn dastur (64 oʻrin) ikki sessiyada oʻtadi. Ariza toʻlovi 65 dollar; moliyaviy yordam xalqaro oʻquvchilarga ham beriladi.",
+      "ru": "SUMaC через лекции, исследования под руководством и групповое решение задач знакомит школьников с абстрактной алгеброй и теорией чисел. Очная программа (40 мест) пройдёт с 20 июня по 16 июля 2027 года, онлайн-программа (64 места) — в две сессии. Сбор за заявку 65 долларов; финансовая помощь доступна и иностранцам.",
+      "en": "SUMaC introduces students to abstract algebra and number theory through lectures, guided research and group problem solving. The residential programme (40 places) runs 20 June–16 July 2027, and the online programme (64 places) has two sessions. The application fee is USD 65, and financial aid is open to international students too."
+    },
+    "organizer": "Stanford Pre-Collegiate Studies",
+    "country": "US",
+    "city": "Stanford",
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-07",
+    "deadline_note": {
+      "uz": "Ariza 2027-yil 7-yanvar 23:59 (Tinch okeani vaqti) gacha; moliyaviy yordam arizasi 14-yanvargacha.",
+      "ru": "Заявка до 7 января 2027 года, 23:59 по тихоокеанскому времени; заявка на помощь — до 14 января.",
+      "en": "Apply by 7 January 2027, 11:59 pm Pacific; the financial aid application is due 14 January."
+    },
+    "event_start": "2027-06-14",
+    "event_end": "2027-07-23",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://sumac.spcs.stanford.edu/",
+    "application_url": null,
+    "sources": [
+      "https://sumac.spcs.stanford.edu/",
+      "https://sumac.spcs.stanford.edu/sumac-admissions",
+      "https://sumac.spcs.stanford.edu/sumac-financial-aid"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "michigan-math-science-scholars",
+    "type": "summer_program",
+    "title": {
+      "uz": "Michigan Math and Science Scholars (MMSS)",
+      "ru": "Michigan Math and Science Scholars (MMSS)",
+      "en": "Michigan Math and Science Scholars (MMSS)"
+    },
+    "short_description": {
+      "uz": "Michigan universitetida ikki haftalik matematika va tabiiy fanlar kurslari, butun dunyodan oʻquvchilar qabul qilinadi.",
+      "ru": "Двухнедельные курсы по математике и естественным наукам в Мичиганском университете для школьников со всего мира.",
+      "en": "Two-week mathematics and science courses at the University of Michigan, open to students worldwide."
+    },
+    "description": {
+      "uz": "Har bir ikki haftalik sessiyada oʻquvchi PhD darajali oʻqituvchilar olib boradigan bitta kursni tanlaydi. 2027-yilda uchta sessiya bor: 20-iyundan 30-iyulgacha. Oʻqish 1 540 dollar, yotoqxona va ovqat yana 1 200 dollar; ariza toʻlovi 100 dollar, moliyaviy yordam mavjud.",
+      "ru": "В каждой двухнедельной сессии школьник выбирает один курс, который ведут преподаватели со степенью PhD. В 2027 году три сессии — с 20 июня по 30 июля. Обучение стоит 1 540 долларов, проживание и питание — ещё 1 200; сбор за заявку 100 долларов, есть финансовая помощь.",
+      "en": "In each two-week session students take one course taught by PhD faculty. There are three sessions in 2027, from 20 June to 30 July. Tuition is USD 1,540 plus USD 1,200 for housing and meals; the application fee is USD 100 and financial aid is available."
+    },
+    "organizer": "University of Michigan",
+    "country": "US",
+    "city": "Ann Arbor",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math",
+      "physics",
+      "chemistry",
+      "biology",
+      "computer_science"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": 14,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 1540,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Kamida bir yil oʻrta maktabda (high school) oʻqigan, dastur paytida 14 yoshdan katta boʻlish kerak. Xalqaro abituriyentlarga qoʻshimcha talab yoʻq.",
+      "ru": "Нужно отучиться хотя бы год в старшей школе и быть старше 14 лет во время программы. Дополнительных требований для иностранцев нет.",
+      "en": "You must have completed at least one year of high school and be 14 or older during the programme. There are no extra requirements for international applicants."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Ariza odatda yanvar oʻrtasida ochiladi; qabul oʻrinlar tugaguncha davom etadi.",
+      "ru": "Приём обычно открывается в середине января и идёт, пока есть места.",
+      "en": "Applications usually open in mid-January and stay open until courses fill."
+    },
+    "event_start": "2027-06-20",
+    "event_end": "2027-07-30",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://sites.lsa.umich.edu/mmss/",
+    "application_url": null,
+    "sources": [
+      "https://sites.lsa.umich.edu/mmss/apply-to-the-mmss-program/guidelines-for-applying/",
+      "https://sites.lsa.umich.edu/mmss/mmss-program-fees/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "awesomemath-summer-program",
+    "type": "summer_program",
+    "title": {
+      "uz": "AwesomeMath Summer Program — onlayn olimpiada matematikasi",
+      "ru": "AwesomeMath Summer Program — онлайн-олимпиадная математика",
+      "en": "AwesomeMath Summer Program"
+    },
+    "short_description": {
+      "uz": "12–18 yoshlilar uchun uch haftalik onlayn olimpiada matematikasi kurslari.",
+      "ru": "Трёхнедельные онлайн-курсы олимпиадной математики для 12–18-летних.",
+      "en": "Three-week online courses in competition mathematics for ages 12–18."
+    },
+    "description": {
+      "uz": "Darslar dushanbadan jumagacha: 90 daqiqa maʼruza va 60 daqiqa masala yechish; asosiy eʼtibor olimpiada matematikasiga. 2027-yilda uchta sessiya bor: 7-iyundan 6-avgustgacha. Arizalar bir necha bosqichda qabul qilinadi, birinchi muddat 20-yanvar.",
+      "ru": "Занятия с понедельника по пятницу: 90 минут лекции и 60 минут решения задач; упор на олимпиадную математику. В 2027 году три сессии — с 7 июня по 6 августа. Заявки принимают в несколько волн, первая — до 20 января.",
+      "en": "Classes run Monday to Friday, a 90-minute lecture followed by 60 minutes of problem solving, with a focus on competition mathematics. There are three sessions in 2027, from 7 June to 6 August. Applications are taken in several rounds, the first closing on 20 January."
+    },
+    "organizer": "AwesomeMath",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 12,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-05-26",
+    "deadline_note": {
+      "uz": "Bosqichlar: 20-yanvar, 17-mart, 21-aprel; oxirgi muddat 2027-yil 26-may.",
+      "ru": "Волны: 20 января, 17 марта, 21 апреля; последний срок — 26 мая 2027 года.",
+      "en": "Rounds close on 20 January, 17 March and 21 April; the final deadline is 26 May 2027."
+    },
+    "event_start": "2027-06-07",
+    "event_end": "2027-08-06",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.awesomemath.org/summer-program/overview/program-information/",
+    "application_url": null,
+    "sources": [
+      "https://www.awesomemath.org/summer-program/overview/program-information/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "olympiad-prep"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "harvard-secondary-school-program",
+    "type": "summer_program",
+    "title": {
+      "uz": "Harvard Secondary School Program",
+      "ru": "Harvard Secondary School Program",
+      "en": "Harvard Secondary School Program"
+    },
+    "short_description": {
+      "uz": "Garvard yozgi maktabida 4 yoki 7 haftalik kreditli kollej kurslari.",
+      "ru": "Зачётные университетские курсы в летней школе Гарварда на 4 или 7 недель.",
+      "en": "College courses for credit at Harvard Summer School, in four- or seven-week sessions."
+    },
+    "description": {
+      "uz": "Oʻquvchilar Garvard talabalari bilan birga haqiqiy universitet kurslarida oʻqiydi va kredit oladi. 2027-yilda sessiyalar 14-iyundan 8-iyulgacha va 12-iyuldan 5-avgustgacha boʻladi. Narx 4 180 dan 15 980 dollargacha, ariza toʻlovi 75 dollar; xalqaro oʻquvchilarga viza homiyligi beriladi.",
+      "ru": "Школьники учатся на настоящих университетских курсах вместе со студентами Гарварда и получают зачётные кредиты. В 2027 году сессии: 14 июня – 8 июля и 12 июля – 5 августа. Стоимость от 4 180 до 15 980 долларов, сбор за заявку 75 долларов; иностранцам оформляют визовую поддержку.",
+      "en": "Students take real college courses alongside Harvard undergraduates and earn credit. In 2027 the sessions run 14 June–8 July and 12 July–5 August. Costs range from USD 4,180 to 15,980 plus a USD 75 application fee, and international students receive visa sponsorship."
+    },
+    "organizer": "Harvard Summer School",
+    "country": "US",
+    "city": "Cambridge",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 4180,
+    "fee_currency": "USD",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-10",
+    "deadline_note": {
+      "uz": "Erta muddat (moliyaviy yordam uchun ustuvor) — 13-yanvar, oddiy muddat — 2027-yil 10-fevral.",
+      "ru": "Ранний срок (приоритет для финпомощи) — 13 января, обычный — 10 февраля 2027 года.",
+      "en": "Early deadline (priority for financial aid) 13 January; regular deadline 10 February 2027."
+    },
+    "event_start": "2027-06-14",
+    "event_end": "2027-08-05",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://summer.harvard.edu/high-school-programs/secondary-school-program/",
+    "application_url": null,
+    "sources": [
+      "https://summer.harvard.edu/high-school-programs/secondary-school-program/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "college-credit",
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "harvard-pre-college-program",
+    "type": "summer_program",
+    "title": {
+      "uz": "Harvard Pre-College Program",
+      "ru": "Harvard Pre-College Program",
+      "en": "Harvard Pre-College Program"
+    },
+    "short_description": {
+      "uz": "Garvard kampusida 16–18 yoshlilar uchun ikki haftalik kreditsiz dastur.",
+      "ru": "Двухнедельная программа без зачётов в кампусе Гарварда для 16–18-летних.",
+      "en": "A two-week non-credit residential programme on Harvard's campus for ages 16–18."
+    },
+    "description": {
+      "uz": "Har sessiyada 30 ga yaqin kurs bor: tibbiyot va fanlardan tortib huquq va ijodiy yoʻnalishlargacha, sinfda oʻrtacha 15 kishi. Baho qoʻyilmaydi, asosiy maqsad — universitet hayotini sinab koʻrish. 2027-yilda narx 6 250 dollar (oʻqish, yotoqxona, ovqat va sugʻurta), ariza toʻlovi 75 dollar; ehtiyojga qarab qisman stipendiya bor.",
+      "ru": "В каждой сессии около 30 курсов — от медицины и естественных наук до права и творческих направлений, в среднем 15 человек в группе. Оценок нет: цель — попробовать университетскую жизнь. В 2027 году стоимость 6 250 долларов (обучение, проживание, питание и страховка), сбор за заявку 75 долларов; есть частичные стипендии по нуждаемости.",
+      "en": "Each session offers about 30 courses, from science and medicine to law and creative fields, with an average class of 15. There are no grades: the point is to try college life. The 2027 cost is USD 6,250 including tuition, housing, meals and insurance, plus a USD 75 application fee; limited need-based scholarships cover part of the tuition."
+    },
+    "organizer": "Harvard Summer School",
+    "country": "US",
+    "city": "Cambridge",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": 16,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 6250,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "2027-yil 13-iyunga kelib kamida 16 yosh, 31-iyulgacha 19 yoshga toʻlmagan boʻlish kerak.",
+      "ru": "К 13 июня 2027 года нужно быть не младше 16 лет и не исполниться 19 до 31 июля.",
+      "en": "You must be at least 16 by 13 June 2027 and not turn 19 before 31 July 2027."
+    },
+    "application_deadline": "2027-02-10",
+    "deadline_note": {
+      "uz": "Erta muddat — 13-yanvar, oddiy — 10-fevral, kechikkan — 2027-yil 31-mart (agar joy qolsa).",
+      "ru": "Ранний срок — 13 января, обычный — 10 февраля, поздний — 31 марта 2027 года (если останутся места).",
+      "en": "Early deadline 13 January, regular 10 February, late 31 March 2027 (if places remain)."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
+    "application_url": null,
+    "sources": [
+      "https://summer.harvard.edu/high-school-programs/pre-college-program/",
+      "https://summer.harvard.edu/high-school-programs/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uchicago-immersion",
+    "type": "summer_program",
+    "title": {
+      "uz": "UChicago Summer Immersion",
+      "ru": "UChicago Summer Immersion",
+      "en": "UChicago Summer Immersion"
+    },
+    "short_description": {
+      "uz": "Chikago universitetida 9–11-sinf oʻquvchilari uchun uch haftalik intensiv kurslar.",
+      "ru": "Трёхнедельные интенсивные курсы Чикагского университета для 9–11-классников.",
+      "en": "Three-week intensive courses at the University of Chicago for students in grades 9–11."
+    },
+    "description": {
+      "uz": "Immersion dasturida oʻquvchi bitta mavzuni chuqur oʻrganadi va universitet oʻqituvchilari bilan ishlaydi. 2027-yilda darslar 14-iyundan 1-iyulgacha. Ehtiyojga qarab moliyaviy yordam beriladi; xalqaro oʻquvchilar viza xarajatlarini ham rejalashtirishi kerak.",
+      "ru": "В программе Immersion школьник глубоко изучает одну тему и работает с преподавателями университета. В 2027 году занятия проходят с 14 июня по 1 июля. Есть финансовая помощь по нуждаемости; иностранцам нужно заложить и расходы на визу.",
+      "en": "In Immersion students study one subject in depth with university faculty. In 2027 classes run from 14 June to 1 July. Need-based financial aid is available; international students should also budget for the visa."
+    },
+    "organizer": "University of Chicago",
+    "country": "US",
+    "city": "Chicago",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": 14,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-03-03",
+    "deadline_note": {
+      "uz": "Ustuvor muddat — 13-yanvar, oddiy — 2027-yil 3-mart.",
+      "ru": "Приоритетный срок — 13 января, обычный — 3 марта 2027 года.",
+      "en": "Priority deadline 13 January; regular deadline 3 March 2027."
+    },
+    "event_start": "2027-06-14",
+    "event_end": "2027-07-01",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://summer.uchicago.edu/immersion/",
+    "application_url": null,
+    "sources": [
+      "https://summer.uchicago.edu/immersion/",
+      "https://summer.uchicago.edu/pre-college/pre-college-costs/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "stanford-summer-session-high-school",
+    "type": "summer_program",
+    "title": {
+      "uz": "Stanford Summer Session — maktab oʻquvchilari uchun",
+      "ru": "Stanford Summer Session — для школьников",
+      "en": "Stanford Summer Session for High School Students"
+    },
+    "short_description": {
+      "uz": "Stenford universitetida sakkiz haftalik yozgi semestr: oʻquvchilar talabalar bilan birga kreditli kurslarda oʻqiydi.",
+      "ru": "Восьминедельный летний семестр в Стэнфорде: школьники учатся на зачётных курсах вместе со студентами.",
+      "en": "An eight-week summer quarter at Stanford where high school students take credit courses with undergraduates."
+    },
+    "description": {
+      "uz": "Oʻquvchilar Stenfordning oddiy kurslarini tanlab, universitet krediti oladi. Semestr 2027-yil 21-iyunda boshlanadi, 60 dan ortiq davlatdan oʻquvchilar keladi. Kampusda yashash bilan narx 18 771 dollardan boshlanadi; xalqaro oʻquvchilar F-1 viza oladi.",
+      "ru": "Школьники выбирают обычные курсы Стэнфорда и получают университетские кредиты. Семестр начинается 21 июня 2027 года, приезжают ученики из 60+ стран. С проживанием стоимость от 18 771 доллара; иностранцы оформляют визу F-1.",
+      "en": "Students choose regular Stanford courses and earn university credit. The quarter starts on 21 June 2027, with students from over 60 countries. With campus housing the cost starts at USD 18,771, and international students study on an F-1 visa."
+    },
+    "organizer": "Stanford University",
+    "country": "US",
+    "city": "Stanford",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 18771,
+    "fee_currency": "USD",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-20",
+    "deadline_note": {
+      "uz": "Oddiy muddat — 2027-yil 20-yanvar; maktab oʻquvchilari uchun kechikkan muddat — 1-mart.",
+      "ru": "Обычный срок — 20 января 2027 года; поздний срок для школьников — 1 марта.",
+      "en": "Regular deadline 20 January 2027; late deadline for high school students 1 March."
+    },
+    "event_start": "2027-06-21",
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://summer.stanford.edu/applying/dates-and-deadlines",
+    "application_url": null,
+    "sources": [
+      "https://summer.stanford.edu/applying/dates-and-deadlines",
+      "https://summer.stanford.edu/cost",
+      "https://summer.stanford.edu/applying/international-students"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "college-credit",
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "stanford-pre-collegiate-summer-institutes",
+    "type": "summer_program",
+    "title": {
+      "uz": "Stanford Pre-Collegiate Summer Institutes — onlayn",
+      "ru": "Stanford Pre-Collegiate Summer Institutes — онлайн",
+      "en": "Stanford Pre-Collegiate Summer Institutes"
+    },
+    "short_description": {
+      "uz": "8–11-sinf oʻquvchilari uchun Stenfordning ikki haftalik onlayn kurslari, 85 dan ortiq mavzu.",
+      "ru": "Двухнедельные онлайн-курсы Стэнфорда для 8–11-классников, более 85 тем.",
+      "en": "Two-week online courses from Stanford for students in grades 8–11, with 85+ topics."
+    },
+    "description": {
+      "uz": "Kurslar kichik guruhlarda jonli onlayn darslar shaklida oʻtadi, baho va kredit berilmaydi; yozda faqat bitta kurs tanlanadi. 2027-yilda ikki sessiya bor: 14–25-iyun va 12–23-iyul. 60 dan ortiq davlatdan oʻquvchilar qatnashadi, ariza toʻlovi 65 dollar.",
+      "ru": "Курсы идут в формате живых онлайн-занятий в малых группах, без оценок и кредитов; за лето можно пройти только один курс. В 2027 году две сессии: 14–25 июня и 12–23 июля. Участвуют школьники из 60+ стран, сбор за заявку 65 долларов.",
+      "en": "Courses are live online classes in small groups, ungraded and without credit; you can take only one course per summer. There are two sessions in 2027: 14–25 June and 12–23 July. Students from over 60 countries take part; the application fee is USD 65."
+    },
+    "organizer": "Stanford Pre-Collegiate Studies",
+    "country": null,
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 8,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-03-04",
+    "deadline_note": null,
+    "event_start": "2027-06-14",
+    "event_end": "2027-07-23",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://summerinstitutes.spcs.stanford.edu/",
+    "application_url": null,
+    "sources": [
+      "https://summerinstitutes.spcs.stanford.edu/",
+      "https://summerinstitutes.spcs.stanford.edu/admissions-si"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [],
+    "status": "published"
+  },
+  {
+    "slug": "launchx",
+    "type": "summer_program",
+    "title": {
+      "uz": "LaunchX — oʻquvchilar uchun startap dasturi",
+      "ru": "LaunchX — стартап-программа для школьников",
+      "en": "LaunchX"
+    },
+    "short_description": {
+      "uz": "14–18 yoshlilar jamoada haqiqiy startap quradigan yozgi tadbirkorlik dasturi.",
+      "ru": "Летняя программа, где школьники 14–18 лет командой запускают настоящий стартап.",
+      "en": "A summer entrepreneurship programme where 14–18-year-olds build a real startup in a team."
+    },
+    "description": {
+      "uz": "Qatnashchilar xalqaro jamoada haqiqiy muammoni topadi, mijozlar bilan suhbatlashadi va prototip yaratib, daromad keltiradigan startap ochishga harakat qiladi. Ann-Arbordagi 4 haftalik dastur 13 495 dollar (xalqaro oʻquvchilar uchun +250), 5 haftalik onlayn variant 7 495 dollar. 100 dan ortiq davlatdan oʻquvchilar qatnashgan, moliyaviy yordam bor.",
+      "ru": "Участники в международной команде находят реальную проблему, интервьюируют клиентов, делают прототип и пытаются запустить приносящий выручку стартап. Очная программа на 4 недели в Энн-Арборе стоит 13 495 долларов (+250 для иностранцев), онлайн-вариант на 5 недель — 7 495. Участвовали школьники из 100+ стран, есть финансовая помощь.",
+      "en": "In international teams, participants find a real problem, interview customers, build a prototype and try to launch a revenue-generating startup. The four-week in-person programme in Ann Arbor costs USD 13,495 (plus USD 250 for international students), and the five-week online version costs USD 7,495. Students from 100+ countries have taken part, and financial awards are available."
+    },
+    "organizer": "LaunchX",
+    "country": "US",
+    "city": "Ann Arbor",
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "business"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 7495,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-03-31",
+    "deadline_note": {
+      "uz": "Erta muddat — 21-yanvar, moliyaviy yordam bilan — 4-mart, oxirgi — 2027-yil 31-mart.",
+      "ru": "Ранний срок — 21 января, с финпомощью — 4 марта, последний — 31 марта 2027 года.",
+      "en": "Early deadline 21 January, financial award deadline 4 March, final deadline 31 March 2027."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://launchx.com/admissions",
+    "application_url": null,
+    "sources": [
+      "https://launchx.com/admissions",
+      "https://launchx.com/admissions/cost"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "entrepreneurship",
+      "team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "cmu-pre-college",
+    "type": "summer_program",
+    "title": {
+      "uz": "Carnegie Mellon Pre-College",
+      "ru": "Carnegie Mellon Pre-College",
+      "en": "Carnegie Mellon Pre-College Programs"
+    },
+    "short_description": {
+      "uz": "Karnegi-Mellon universitetida 10–11-sinf oʻquvchilari uchun yozgi dasturlar: muhandislikdan sanʼatgacha.",
+      "ru": "Летние программы Университета Карнеги-Меллон для 10–11-классников — от инженерии до искусства.",
+      "en": "Summer programmes at Carnegie Mellon for students in grades 10–11, from engineering to the arts."
+    },
+    "description": {
+      "uz": "Pre-College tarkibida turli yoʻnalishlar bor: kompyuter fanlari, muhandislik, arxitektura, dizayn, drama va boshqalar. Xalqaro oʻquvchilar koʻpchilik dasturlarga qabul qilinadi, lekin toʻliq moliyalashtirilgan dasturlar va stipendiyalar ularga ochiq emas. Ariza tushishiga qarab koʻrib chiqiladi, oxirgi muddat 1-mart.",
+      "ru": "В Pre-College много направлений: компьютерные науки, инженерия, архитектура, дизайн, драма и другие. Иностранцев принимают на большинство программ, но полностью оплачиваемые программы и стипендии им недоступны. Заявки рассматривают по мере поступления, последний срок — 1 марта.",
+      "en": "Pre-College covers many tracks, including computer science, engineering, architecture, design and drama. International students can join most programmes, but not the fully funded ones or the scholarships. Applications are reviewed on a rolling basis until 1 March."
+    },
+    "organizer": "Carnegie Mellon University",
+    "country": "US",
+    "city": "Pittsburgh",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "computer_science",
+      "engineering",
+      "art",
+      "music"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": 16,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "2027-yil 26-iyunga kelib 16 yoshga toʻlgan boʻlish kerak.",
+      "ru": "К 26 июня 2027 года нужно исполниться 16 лет.",
+      "en": "You must be 16 by 26 June 2027."
+    },
+    "application_deadline": "2027-03-01",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.cmu.edu/pre-college/admission/index.html",
+    "application_url": null,
+    "sources": [
+      "https://www.cmu.edu/pre-college/admission/index.html",
+      "https://www.cmu.edu/pre-college/admission/international-applicants.html",
+      "https://www.cmu.edu/pre-college/cost-financial-aid/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "brown-pre-college",
+    "type": "summer_program",
+    "title": {
+      "uz": "Brown Pre-College Program",
+      "ru": "Brown Pre-College Program",
+      "en": "Brown Pre-College Program"
+    },
+    "short_description": {
+      "uz": "Braun universitetida maktab oʻquvchilari uchun bir necha haftalik yozgi kurslar.",
+      "ru": "Летние курсы Брауновского университета для старшеклассников на несколько недель.",
+      "en": "Summer courses of one to several weeks at Brown University for high school students."
+    },
+    "description": {
+      "uz": "Har yili 75 dan ortiq davlatdan 6 000 dan ortiq oʻquvchi Braunning 300 dan ortiq kursidan birini tanlaydi; kurslar 1 haftadan 5 haftagacha. Ariza 2027-yil 27-yanvardan 21-maygacha yoki oʻrinlar tugaguncha qabul qilinadi. Qabul qilingach 500 dollar depozit toʻlanadi; xalqaro oʻquvchilar uchun sugʻurta 80 dollar.",
+      "ru": "Каждый год более 6 000 школьников из 75+ стран выбирают один из 300+ курсов Брауна длительностью от 1 до 5 недель. Заявки принимают с 27 января по 21 мая 2027 года или пока есть места. После зачисления вносится депозит 500 долларов; страховка для иностранцев — 80 долларов.",
+      "en": "Each year more than 6,000 students from 75+ countries choose from over 300 Brown courses lasting one to five weeks. Applications are accepted from 27 January to 21 May 2027 or until places fill. Admitted students pay a USD 500 deposit, and insurance for international students is USD 80."
+    },
+    "organizer": "Brown University",
+    "country": "US",
+    "city": "Providence",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-05-21",
+    "deadline_note": {
+      "uz": "Ariza 27-yanvardan ochiq, oʻrinlar tez tugashi mumkin.",
+      "ru": "Приём с 27 января, места могут закончиться раньше.",
+      "en": "Applications open on 27 January and places may fill early."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://precollege.brown.edu/apply/admissions-decisions",
+    "application_url": null,
+    "sources": [
+      "https://precollege.brown.edu/apply/admissions-decisions",
+      "https://precollege.brown.edu/costs-aid/program-dates-and-costs",
+      "https://precollege.brown.edu/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "georgetown-summer-high-school",
+    "type": "summer_program",
+    "title": {
+      "uz": "Georgetown Summer — maktab oʻquvchilari uchun",
+      "ru": "Georgetown Summer — для школьников",
+      "en": "Georgetown Summer High School Programs"
+    },
+    "short_description": {
+      "uz": "Vashingtondagi Jorjtaun universitetida maktab oʻquvchilari uchun qisqa dasturlar va kreditli kurslar.",
+      "ru": "Короткие программы и зачётные курсы Джорджтаунского университета в Вашингтоне для школьников.",
+      "en": "Short programmes and college-credit courses for high school students at Georgetown University in Washington, DC."
+    },
+    "description": {
+      "uz": "Jorjtaun qisqa tematik dasturlar va besh haftalik College Prep dasturini taklif qiladi: unda oʻquvchi talabalar bilan universitet kursida oʻqib, kredit oladi. Kampusda yashash bilan dasturlar narxi taxminan 4 433 dan 7 311 dollargacha. Xalqaro oʻquvchilar Summer College va College Prep uchun 1-aprelgacha ariza berib, 15-aprelgacha I-20 hujjatini soʻrashi kerak.",
+      "ru": "Джорджтаун предлагает короткие тематические программы и пятинедельную College Prep, где школьник проходит университетский курс со студентами и получает кредиты. С проживанием программы стоят примерно от 4 433 до 7 311 долларов. Иностранцам на Summer College и College Prep нужно подать заявку до 1 апреля и запросить I-20 до 15 апреля.",
+      "en": "Georgetown offers short themed programmes and the five-week College Prep programme, where students take a university course with undergraduates and earn credit. With housing, programmes cost roughly USD 4,433–7,311. International students applying to Summer College or College Prep must apply by 1 April and request the I-20 by 15 April."
+    },
+    "organizer": "Georgetown University",
+    "country": "US",
+    "city": "Washington",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 4433,
+    "fee_currency": "USD",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-04-01",
+    "deadline_note": {
+      "uz": "Xalqaro abituriyentlar uchun muddat; ertaroq topshirish tavsiya etiladi.",
+      "ru": "Срок для иностранцев; подать лучше заранее.",
+      "en": "Deadline for international applicants; applying earlier is strongly encouraged."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://summer.georgetown.edu/resources/resources-for-international-students/",
+    "application_url": null,
+    "sources": [
+      "https://summer.georgetown.edu/resources/resources-for-international-students/",
+      "https://summer.georgetown.edu/costs-scholarships/",
+      "https://summer.georgetown.edu/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "jhu-pre-college",
+    "type": "summer_program",
+    "title": {
+      "uz": "Johns Hopkins Pre-College",
+      "ru": "Johns Hopkins Pre-College",
+      "en": "Johns Hopkins Summer Pre-College Programs"
+    },
+    "short_description": {
+      "uz": "Jons Xopkins universitetida 9–11-sinf oʻquvchilari uchun ikki haftalik dasturlar — Baltimorda yoki onlayn.",
+      "ru": "Двухнедельные программы Университета Джонса Хопкинса для 9–11-классников — в Балтиморе или онлайн.",
+      "en": "Two-week programmes at Johns Hopkins for students in grades 9–11, in Baltimore or online."
+    },
+    "description": {
+      "uz": "Uchta sessiya 2027-yil iyun oxiridan avgust boshigacha oʻtadi, 50 dan ortiq davlatdan oʻquvchilar keladi. Kampusga keladigan xalqaro oʻquvchilar F-1 viza oladi va 23-fevralgacha ariza berishi kerak.",
+      "ru": "Три сессии пройдут с конца июня до начала августа 2027 года, приезжают ученики из 50+ стран. Иностранцы, которые едут в кампус, оформляют визу F-1 и подают заявку до 23 февраля.",
+      "en": "Three sessions run from late June to early August 2027, with students from over 50 countries. International students coming to campus need an F-1 visa and must apply by 23 February."
+    },
+    "organizer": "Johns Hopkins University",
+    "country": "US",
+    "city": "Baltimore",
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-23",
+    "deadline_note": {
+      "uz": "Kampusga keluvchi xalqaro oʻquvchilar uchun muddat.",
+      "ru": "Срок для иностранцев, которые едут в кампус.",
+      "en": "Deadline for international students attending on campus."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://summer.jhu.edu/programs-courses/pre-college-programs/",
+    "application_url": null,
+    "sources": [
+      "https://summer.jhu.edu/programs-courses/pre-college-programs/",
+      "https://summer.jhu.edu/international-students/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "washu-high-school-summer-scholars",
+    "type": "summer_program",
+    "title": {
+      "uz": "WashU High School Summer Scholars",
+      "ru": "WashU High School Summer Scholars",
+      "en": "WashU High School Summer Scholars"
+    },
+    "short_description": {
+      "uz": "Sent-Luisdagi Vashington universitetida besh haftalik kreditli kurslar.",
+      "ru": "Пятинедельные зачётные курсы в Вашингтонском университете в Сент-Луисе.",
+      "en": "Five weeks of college-credit courses at Washington University in St. Louis."
+    },
+    "description": {
+      "uz": "Oʻquvchilar universitet talabalari bilan bir xil kurslarda oʻqib, kredit oladi va kampusda yashaydi. 2027-yilda dastur 13-iyundan 17-iyulgacha. Bitta kurs bilan narx 8 560 dollar, ikkita bilan 12 310 dollar; ehtiyojga qarab stipendiyalar bor, xalqaro oʻquvchilar TOEFL, IELTS yoki Duolingo natijasini topshiradi.",
+      "ru": "Школьники учатся на тех же курсах, что и студенты, получают кредиты и живут в кампусе. В 2027 году программа идёт с 13 июня по 17 июля. С одним курсом стоимость 8 560 долларов, с двумя — 12 310; есть стипендии по нуждаемости, иностранцы сдают TOEFL, IELTS или Duolingo.",
+      "en": "Students take the same courses as undergraduates, earn credit and live on campus. The 2027 programme runs 13 June–17 July. It costs USD 8,560 with one course or USD 12,310 with two; need-based scholarships exist, and international students submit TOEFL, IELTS or Duolingo scores."
+    },
+    "organizer": "Washington University in St. Louis",
+    "country": "US",
+    "city": "St. Louis",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 8560,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-03-01",
+    "deadline_note": {
+      "uz": "Bu erta muddat; keyingi muddatlarni saytda tekshiring.",
+      "ru": "Это ранний срок; следующие уточняйте на сайте.",
+      "en": "This is the early deadline; check the site for later ones."
+    },
+    "event_start": "2027-06-13",
+    "event_end": "2027-07-17",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://precollege.washu.edu/high-school-summer-scholars-program",
+    "application_url": null,
+    "sources": [
+      "https://precollege.washu.edu/high-school-summer-scholars-program",
+      "https://precollege.washu.edu/fees-scholarships"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "college-credit",
+      "residential",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "notre-dame-summer-scholars",
+    "type": "summer_program",
+    "title": {
+      "uz": "Notre Dame Summer Scholars",
+      "ru": "Notre Dame Summer Scholars",
+      "en": "Notre Dame Summer Scholars"
+    },
+    "short_description": {
+      "uz": "Notr-Dam universitetida ikki haftalik kollej darajasidagi kurs va kampus hayoti.",
+      "ru": "Две недели университетского курса и жизни в кампусе Университета Нотр-Дам.",
+      "en": "Two weeks of a college-level course and campus life at the University of Notre Dame."
+    },
+    "description": {
+      "uz": "Har bir oʻquvchi bitta yoʻnalishni tanlab, universitet oʻqituvchilari bilan chuqur oʻqiydi. 2027-yilda sessiyalar 19-iyundan 3-iyulgacha va 10–24-iyulda. Oʻqish, yotoqxona va ovqat 4 900 dollar, ariza toʻlovi 75 dollar; ehtiyojga qarab qisman yoki toʻliq oʻqish stipendiyasi cheklangan miqdorda beriladi.",
+      "ru": "Каждый школьник выбирает одно направление и углублённо учится с преподавателями университета. В 2027 году сессии: 19 июня – 3 июля и 10–24 июля. Обучение, проживание и питание — 4 900 долларов, сбор за заявку 75 долларов; в ограниченном количестве есть частичные и полные стипендии по нуждаемости.",
+      "en": "Each student picks one track and studies it in depth with university faculty. The 2027 sessions run 19 June–3 July and 10–24 July. Tuition, housing and meals cost USD 4,900 with a USD 75 application fee; a limited number of partial to full need-based tuition scholarships are available."
+    },
+    "organizer": "University of Notre Dame",
+    "country": "US",
+    "city": "Notre Dame",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 16,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 4900,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "2027-yil 1-avgustgacha 16 yoshga toʻlgan boʻlish kerak; ingliz tilida oʻqimaydigan xalqaro abituriyentlar TOEFL, IELTS, DET yoki PTE topshiradi.",
+      "ru": "К 1 августа 2027 года нужно исполниться 16 лет; иностранцы из неанглоязычных школ сдают TOEFL, IELTS, DET или PTE.",
+      "en": "You must be 16 by 1 August 2027; international applicants from non-English-medium schools submit TOEFL, IELTS, DET or PTE."
+    },
+    "application_deadline": "2027-02-17",
+    "deadline_note": {
+      "uz": "Ariza va moliyaviy yordam soʻrovi — 2027-yil 17-fevralgacha.",
+      "ru": "Заявка и запрос финпомощи — до 17 февраля 2027 года.",
+      "en": "Application and financial aid request due 17 February 2027."
+    },
+    "event_start": "2027-06-19",
+    "event_end": "2027-07-24",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://precollege.nd.edu/summer-scholars/",
+    "application_url": null,
+    "sources": [
+      "https://precollege.nd.edu/summer-scholars/dates-deadlines/",
+      "https://precollege.nd.edu/summer-scholars/eligibility-and-application-requirements/",
+      "https://precollege.nd.edu/summer-scholars/tuition-fees-and-financial-aid/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "nyu-precollege",
+    "type": "summer_program",
+    "title": {
+      "uz": "NYU Precollege",
+      "ru": "NYU Precollege",
+      "en": "NYU Precollege"
+    },
+    "short_description": {
+      "uz": "Nyu-York universitetida 10–11-sinf oʻquvchilari uchun yozgi kreditli kurslar.",
+      "ru": "Летние зачётные курсы Нью-Йоркского университета для 10–11-классников.",
+      "en": "Summer college-credit courses at New York University for students in grades 10–11."
+    },
+    "description": {
+      "uz": "Oʻquvchilar NYU talabalari bilan birga kurslarda oʻqiydi, kampusda yashashi mumkin va universitet resurslaridan foydalanadi. 2027-yilda darslar 30-iyundan 11-avgustgacha. Viza bilan keladigan xalqaro oʻquvchilar 6–8 kredit olishi shart: oʻqish 12 552–16 736 dollar va xalqaro toʻlovlar 2 164 dollar.",
+      "ru": "Школьники учатся вместе со студентами NYU, могут жить в кампусе и пользуются ресурсами университета. В 2027 году занятия с 30 июня по 11 августа. Иностранцы по студенческой визе обязаны взять 6–8 кредитов: обучение 12 552–16 736 долларов плюс международные сборы 2 164 доллара.",
+      "en": "Students take classes with NYU undergraduates, can live on campus and use university resources. In 2027 classes run from 30 June to 11 August. International students on an NYU visa must take 6–8 credits: tuition is USD 12,552–16,736 plus USD 2,164 in international charges."
+    },
+    "organizer": "New York University",
+    "country": "US",
+    "city": "New York",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 12552,
+    "fee_currency": "USD",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Oʻrtacha baho 4,0 shkalada kamida 3,0 boʻlishi va ingliz tilini bilishni tasdiqlash kerak.",
+      "ru": "Нужен средний балл не ниже 3,0 по 4-балльной шкале и подтверждение английского.",
+      "en": "You need at least a 3.0 GPA on a 4.0 scale and proof of English proficiency."
+    },
+    "application_deadline": "2027-03-15",
+    "deadline_note": {
+      "uz": "Kampusga keluvchi xalqaro oʻquvchilar uchun muddat; ariza 15-yanvarda ochiladi.",
+      "ru": "Срок для иностранцев, которые едут в кампус; приём открывается 15 января.",
+      "en": "Deadline for international students coming to campus; applications open on 15 January."
+    },
+    "event_start": "2027-06-30",
+    "event_end": "2027-08-11",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege-program.html",
+    "application_url": null,
+    "sources": [
+      "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege-program.html",
+      "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege/program-dates.html",
+      "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege/tuition-and-scholarships.html"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "college-credit",
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "northwestern-college-prep",
+    "type": "summer_program",
+    "title": {
+      "uz": "Northwestern College Preparation Program",
+      "ru": "Northwestern College Preparation Program",
+      "en": "Northwestern College Preparation Program"
+    },
+    "short_description": {
+      "uz": "Nortvestern universitetida yozgi kreditli kurslar, qisqa seminarlar va bir haftalik dastur.",
+      "ru": "Летние зачётные курсы, короткие семинары и недельная программа в Северо-Западном университете.",
+      "en": "Summer credit courses, short seminars and a one-week programme at Northwestern University."
+    },
+    "description": {
+      "uz": "Uch variant bor: universitet kreditli kurslari (10–11-sinf), IN FOCUS seminarlari (9–11-sinf) va Immersion Week. Kreditli kurslar uchun xalqaro oʻquvchilar F-1 viza bilan kamida ikki kursga yoziladi, qolgan formatlar uchun mehmon vizasi kerak. Stipendiyalar faqat AQSh oʻquvchilari uchun.",
+      "ru": "Есть три варианта: университетские курсы с кредитами (10–11 класс), семинары IN FOCUS (9–11 класс) и Immersion Week. На курсы с кредитами иностранцы едут по визе F-1 и берут минимум два курса, на остальное нужна гостевая виза. Стипендии только для учеников из США.",
+      "en": "There are three options: college credit courses (grades 10–11), IN FOCUS seminars (grades 9–11) and Immersion Week. International students in credit courses need an F-1 visa and at least two courses; the other formats need a visitor visa. Scholarships are for US students only."
+    },
+    "organizer": "Northwestern University",
+    "country": "US",
+    "city": "Evanston",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Ingliz tili ona tili boʻlmaganlar til sertifikati natijasini yuboradi; minimal ball belgilanmagan.",
+      "ru": "Если английский не родной, нужен результат языкового теста; минимальный балл не установлен.",
+      "en": "Non-native English speakers submit an English test score; there is no minimum."
+    },
+    "application_deadline": "2027-04-01",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://sps.northwestern.edu/college-preparation/international.html",
+    "application_url": null,
+    "sources": [
+      "https://sps.northwestern.edu/college-preparation/international.html",
+      "https://sps.northwestern.edu/college-preparation/admission.html",
+      "https://sps.northwestern.edu/college-preparation/frequently-asked-questions.html"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "college-credit",
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ucla-summer-college-immersion",
+    "type": "summer_program",
+    "title": {
+      "uz": "UCLA Summer College Immersion Program (SCIP)",
+      "ru": "UCLA Summer College Immersion Program (SCIP)",
+      "en": "UCLA Summer College Immersion Program (SCIP)"
+    },
+    "short_description": {
+      "uz": "Kaliforniya universitetida (UCLA) 10–11-sinf oʻquvchilari uchun universitet kurslari va qoʻshimcha mashgʻulotlar.",
+      "ru": "Университетские курсы и дополнительные занятия в UCLA для 10–11-классников.",
+      "en": "University courses plus extra college-readiness activities at UCLA for students in grades 10–11."
+    },
+    "description": {
+      "uz": "SCIP qatnashchilari UCLA talabalari bilan birga 1–2 ta kursda oʻqiydi va kollejga tayyorlov mashgʻulotlariga qatnashadi. Dastur butun dunyodan oʻquvchilarni qabul qiladi, tanlov yuqori. Dastur toʻlovi 1 800 dollar; toʻliq narxni toʻlovlar sahifasida tekshiring.",
+      "ru": "Участники SCIP проходят 1–2 курса вместе со студентами UCLA и посещают занятия по подготовке к университету. Принимают школьников со всего мира, конкурс высокий. Взнос за программу — 1 800 долларов; полную стоимость уточняйте на странице оплаты.",
+      "en": "SCIP students take one or two UCLA courses alongside undergraduates and join college-readiness activities. Students from around the world are welcome, and admission is highly competitive. The programme fee is USD 1,800; check the fees page for the full cost."
+    },
+    "organizer": "UCLA Summer Sessions",
+    "country": "US",
+    "city": "Los Angeles",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-04-01",
+    "deadline_note": {
+      "uz": "Viza kerak boʻlgan xalqaro abituriyentlar uchun muddat; qolganlar uchun 30-aprel.",
+      "ru": "Срок для иностранцев, которым нужна виза; для остальных — 30 апреля.",
+      "en": "Deadline for international applicants who need a visa; 30 April for everyone else."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://summer.ucla.edu/summer-programs/summer-college-immersion-program/scip/",
+    "application_url": null,
+    "sources": [
+      "https://summer.ucla.edu/summer-programs/summer-college-immersion-program/scip/",
+      "https://summer.ucla.edu/calendar/key-academic-dates/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "college-credit"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "penn-summer-academies",
+    "type": "summer_program",
+    "title": {
+      "uz": "Penn Summer Academies",
+      "ru": "Penn Summer Academies",
+      "en": "Penn Summer Academies"
+    },
+    "short_description": {
+      "uz": "Pensilvaniya universitetida 9–11-sinf oʻquvchilari uchun 2–3 haftalik tematik akademiyalar.",
+      "ru": "Тематические академии на 2–3 недели в Пенсильванском университете для 9–11-классников.",
+      "en": "Two- to three-week themed academies at the University of Pennsylvania for grades 9–11."
+    },
+    "description": {
+      "uz": "Har bir akademiya bitta yoʻnalishga bagʻishlangan: masalan, veterinariya, eksperimental fizika, astronomiya tadqiqotlari, mikrobiologiya yoki ijtimoiy oʻzgarishlar. 2027-yilda ikki haftalik sessiyalar 11–24-iyul va 1–14-avgust (7 000 dollar), uch haftalik — 11–31-iyul (10 500 dollar). Xalqaro oʻquvchilar mehmon vizasi (B-2) bilan qatnashadi; ariza oʻrinlar tugaguncha qabul qilinadi.",
+      "ru": "Каждая академия посвящена одному направлению: например, ветеринарии, экспериментальной физике, астрономическим исследованиям, микробиологии или социальным изменениям. В 2027 году двухнедельные сессии 11–24 июля и 1–14 августа (7 000 долларов), трёхнедельная — 11–31 июля (10 500 долларов). Иностранцы едут по гостевой визе B-2; заявки принимают, пока есть места.",
+      "en": "Each academy focuses on one field, such as veterinary medicine, experimental physics, astronomy research, microbiology or social change. In 2027 the two-week sessions run 11–24 July and 1–14 August (USD 7,000), and the three-week session runs 11–31 July (USD 10,500). International students attend on a B-2 visitor visa, and applications are accepted until places fill."
+    },
+    "organizer": "University of Pennsylvania",
+    "country": "US",
+    "city": "Philadelphia",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "biology",
+      "physics",
+      "astronomy",
+      "medicine",
+      "social_sciences"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 7000,
+    "fee_currency": "USD",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Qabul oʻrinlar tugaguncha davom etadi; ariza toʻlovi 100 dollar, depozit 2 000 dollar.",
+      "ru": "Приём идёт, пока есть места; сбор за заявку 100 долларов, депозит 2 000.",
+      "en": "Rolling admission until full; USD 100 application fee and USD 2,000 deposit."
+    },
+    "event_start": "2027-07-11",
+    "event_end": "2027-08-14",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://hs.sas.upenn.edu/summer-programs/academies",
+    "application_url": null,
+    "sources": [
+      "https://hs.sas.upenn.edu/summer-programs/academies",
+      "https://hs.sas.upenn.edu/summer-programs/tuition",
+      "https://hs.sas.upenn.edu/summer-programs/application-information"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "columbia-pre-college",
+    "type": "summer_program",
+    "title": {
+      "uz": "Columbia Pre-College Programs",
+      "ru": "Columbia Pre-College Programs",
+      "en": "Columbia Pre-College Programs"
+    },
+    "short_description": {
+      "uz": "Kolumbiya universitetida (Nyu-York) maktab oʻquvchilari uchun yozgi kurslar.",
+      "ru": "Летние курсы Колумбийского университета в Нью-Йорке для школьников.",
+      "en": "Summer courses at Columbia University in New York for high school students."
+    },
+    "description": {
+      "uz": "Kurslar universitet oʻqituvchilari tomonidan olib boriladi va Nyu-York shahrining imkoniyatlaridan foydalanadi. Kampusda yashash uchun 15 yoshdan katta va yil oxirigacha 16 yoshga toʻladigan boʻlish kerak. Ariza tushishiga qarab koʻrib chiqiladi; ingliz tili taxminan TOEFL 90 yoki IELTS 6,5 darajasida kutiladi.",
+      "ru": "Курсы ведут преподаватели университета, используя возможности Нью-Йорка. Для проживания в кампусе нужно быть старше 15 лет и исполниться 16 до конца года. Заявки рассматривают по мере поступления; ожидаемый английский — около TOEFL 90 или IELTS 6,5.",
+      "en": "Courses are taught by university instructors and make use of New York City. To live on campus you must be 15 or older and turn 16 by 31 December. Applications are reviewed on a rolling basis, and English around TOEFL 90 or IELTS 6.5 is expected."
+    },
+    "organizer": "Columbia University School of Professional Studies",
+    "country": "US",
+    "city": "New York",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 8,
+    "grade_max": 12,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Qabul oʻrinlar tugaguncha davom etadi.",
+      "ru": "Приём идёт, пока есть места.",
+      "en": "Rolling admission until places fill."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://precollege.sps.columbia.edu/admissions/applying-pre-college-programs",
+    "application_url": null,
+    "sources": [
+      "https://precollege.sps.columbia.edu/admissions/applying-pre-college-programs"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "wharton-leadership-business-world",
+    "type": "summer_program",
+    "title": {
+      "uz": "Wharton Leadership in the Business World",
+      "ru": "Wharton Leadership in the Business World",
+      "en": "Wharton Leadership in the Business World"
+    },
+    "short_description": {
+      "uz": "Uorton biznes maktabida 11-sinf oʻquvchilari uchun uch haftalik biznes va yetakchilik dasturi.",
+      "ru": "Трёхнедельная программа по бизнесу и лидерству в Wharton для 11-классников.",
+      "en": "A three-week business and leadership programme at Wharton for students in grade 11."
+    },
+    "description": {
+      "uz": "Qatnashchilar keyslar, nazariy modellar va amaliy mashqlar orqali yetakchilik va strategiyani oʻrganadi, guruhlarda biznes qarorlarini simulyatsiya qiladi. Har sessiyada taxminan 120 kishi; 2027-yilda uchta sessiya 6-iyundan 7-avgustgacha. Narx 12 299 dollar, xalqaro oʻquvchilar qabul qilinadi.",
+      "ru": "Участники изучают лидерство и стратегию через кейсы, модели и практические упражнения и в группах моделируют бизнес-решения. В каждой сессии около 120 человек; в 2027 году три сессии с 6 июня по 7 августа. Стоимость 12 299 долларов, иностранцев принимают.",
+      "en": "Students learn leadership and strategy through case studies, frameworks and applied exercises, and simulate business decisions in group projects. Each session has about 120 students; there are three sessions in 2027, from 6 June to 7 August. The cost is USD 12,299, and international students are welcome."
+    },
+    "organizer": "Wharton School, University of Pennsylvania",
+    "country": "US",
+    "city": "Philadelphia",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "business",
+      "economics"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 12299,
+    "fee_currency": "USD",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-27",
+    "deadline_note": null,
+    "event_start": "2027-06-06",
+    "event_end": "2027-08-07",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://globalyouth.wharton.upenn.edu/programs-courses/leadership-in-the-business-world/",
+    "application_url": null,
+    "sources": [
+      "https://globalyouth.wharton.upenn.edu/programs-courses/leadership-in-the-business-world/",
+      "https://globalyouth.wharton.upenn.edu/application-information/",
+      "https://globalyouth.wharton.upenn.edu/costs-and-aid/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential",
+      "leadership"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "berkeley-pre-college-scholars",
+    "type": "summer_program",
+    "title": {
+      "uz": "UC Berkeley Pre-College Scholars",
+      "ru": "UC Berkeley Pre-College Scholars",
+      "en": "UC Berkeley Pre-College Scholars"
+    },
+    "short_description": {
+      "uz": "Berkli universitetida 10–11-sinfni tugatgan oʻquvchilar uchun yotoqxonali yozgi kreditli kurslar.",
+      "ru": "Летние зачётные курсы с проживанием в Беркли для окончивших 10 или 11 класс.",
+      "en": "Residential summer credit courses at UC Berkeley for students who have finished grade 10 or 11."
+    },
+    "description": {
+      "uz": "Oʻquvchilar Berkli talabalari bilan birga universitet kurslarida oʻqiydi va kampusda yashaydi. 2027-yilda C sessiyasi 21-iyundan 13-avgustgacha, D sessiyasi 6-iyuldan 13-avgustgacha. Ariza 1-fevraldan 8-martgacha qabul qilinadi.",
+      "ru": "Школьники учатся на университетских курсах вместе со студентами Беркли и живут в кампусе. В 2027 году сессия C идёт с 21 июня по 13 августа, сессия D — с 6 июля по 13 августа. Заявки принимают с 1 февраля по 8 марта.",
+      "en": "Students take university courses alongside Berkeley undergraduates and live on campus. In 2027 Session C runs 21 June–13 August and Session D 6 July–13 August. Applications are accepted from 1 February to 8 March."
+    },
+    "organizer": "University of California, Berkeley",
+    "country": "US",
+    "city": "Berkeley",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": 16,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Xalqaro oʻquvchilar 2027-yil 20-iyungacha 16 yoshga toʻlishi va maktabda oʻqishni davom ettirishi kerak.",
+      "ru": "Иностранцам должно исполниться 16 лет до 20 июня 2027 года, и они должны продолжать учёбу в школе.",
+      "en": "International students must be 16 by 20 June 2027 and still be in high school."
+    },
+    "application_deadline": "2027-03-08",
+    "deadline_note": null,
+    "event_start": "2027-06-21",
+    "event_end": "2027-08-13",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://precollege.berkeley.edu/residential",
+    "application_url": null,
+    "sources": [
+      "https://precollege.berkeley.edu/residential"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "college-credit",
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "kcl-pre-university-summer-school",
+    "type": "summer_program",
+    "title": {
+      "uz": "King's College London — Pre-University Summer School",
+      "ru": "King's College London — Pre-University Summer School",
+      "en": "King's College London Pre-University Summer School"
+    },
+    "short_description": {
+      "uz": "Londondagi King's College'da 16–17 yoshlilar uchun bir haftalik universitet kurslari.",
+      "ru": "Недельные университетские курсы в King's College London для 16–17-летних.",
+      "en": "One-week university-style courses at King's College London for ages 16–17."
+    },
+    "description": {
+      "uz": "Har bir kurs bir hafta davom etadi, ikki-uch kursni birlashtirib, 2–3 hafta qatnashish mumkin. Bitta kurs 3 295 funt (29-yanvargacha toʻlansa 3 195), yotoqxona paketi 4 095 funt, ariza toʻlovi 65 funt. Arizalar 2027-yil 9-aprelda yopiladi.",
+      "ru": "Каждый курс длится неделю; можно совместить два-три курса и приехать на 2–3 недели. Один курс стоит 3 295 фунтов (3 195 при оплате до 29 января), пакет с проживанием — 4 095 фунтов, сбор за заявку — 65 фунтов. Приём закрывается 9 апреля 2027 года.",
+      "en": "Each course lasts one week, and you can combine two or three for a two- to three-week stay. A course costs GBP 3,295 (GBP 3,195 if paid by 29 January), the residential package is GBP 4,095 and the application fee is GBP 65. Applications close on 9 April 2027."
+    },
+    "organizer": "King's College London",
+    "country": "GB",
+    "city": "London",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 16,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 3295,
+    "fee_currency": "GBP",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Oʻrta maktabning oxirgi uch yilida oʻqiyotgan oʻquvchilar uchun.",
+      "ru": "Для учащихся трёх последних классов школы.",
+      "en": "For students in the final three years of secondary school."
+    },
+    "application_deadline": "2027-04-09",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.kcl.ac.uk/summer/summer-on-campus/pre-university-summer-school",
+    "application_url": null,
+    "sources": [
+      "https://www.kcl.ac.uk/summer/summer-on-campus/pre-university-summer-school"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "imperial-global-summer-school",
+    "type": "summer_program",
+    "title": {
+      "uz": "Imperial College — Global Summer School",
+      "ru": "Imperial College — Global Summer School",
+      "en": "Imperial College London Global Summer School"
+    },
+    "short_description": {
+      "uz": "Londondagi Imperial kollejida 16–17 yoshlilar uchun ikki haftalik STEM yozgi maktabi.",
+      "ru": "Двухнедельная летняя STEM-школа Imperial College London для 16–17-летних.",
+      "en": "A two-week STEM summer school at Imperial College London for ages 16–17."
+    },
+    "description": {
+      "uz": "Dasturga har yili 50 dan ortiq davlatdan 550 dan ziyod oʻquvchi keladi. 2027-yilda ikki sessiya: 28-iyun – 9-iyul va 26-iyul – 6-avgust; arizalar yanvarda ochiladi. 2026-yilda yotoqxona bilan narx 7 695 funt edi; qabul oʻrinlar tugaguncha.",
+      "ru": "Ежегодно приезжают более 550 школьников из 50+ стран. В 2027 году две сессии: 28 июня – 9 июля и 26 июля – 6 августа; приём открывается в январе. В 2026 году стоимость с проживанием была 7 695 фунтов; приём идёт, пока есть места.",
+      "en": "More than 550 students from over 50 countries attend each year. In 2027 there are two sessions, 28 June–9 July and 26 July–6 August, with applications opening in January. In 2026 the residential fee was GBP 7,695, and admission is rolling until places fill."
+    },
+    "organizer": "Imperial College London",
+    "country": "GB",
+    "city": "London",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math",
+      "physics",
+      "engineering"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 16,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 7695,
+    "fee_currency": "GBP",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Qabul oʻrinlar tugaguncha; arizalar 2027-yil yanvarida ochiladi. Narx 2026-yilgi.",
+      "ru": "Приём, пока есть места; открывается в январе 2027 года. Цена указана за 2026 год.",
+      "en": "Rolling admission from January 2027 until full. The fee shown is the 2026 fee."
+    },
+    "event_start": "2027-06-28",
+    "event_end": "2027-08-06",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/",
+    "application_url": null,
+    "sources": [
+      "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/",
+      "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/applying/",
+      "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/fees/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "warwick-pre-university-summer-school",
+    "type": "summer_program",
+    "title": {
+      "uz": "Warwick Pre-University Summer School",
+      "ru": "Warwick Pre-University Summer School",
+      "en": "University of Warwick Pre-University Summer School"
+    },
+    "short_description": {
+      "uz": "Uorvik universitetida 16–17 yoshlilar uchun oʻn kunlik yozgi maktab.",
+      "ru": "Десятидневная летняя школа Уорикского университета для 16–17-летних.",
+      "en": "A ten-day summer school at the University of Warwick for ages 16–17."
+    },
+    "description": {
+      "uz": "Dastur 2027-yil 20–30-iyulda Uorvik kampusida oʻtadi. Narx 5 500 funt (shundan 1 000 funt depozit), ariza toʻlovi 50 funt. Joylar navbat tartibida beriladi; viza kerak boʻlganlar 31-maygacha ariza topshirishi lozim.",
+      "ru": "Программа пройдёт 20–30 июля 2027 года в кампусе Уорика. Стоимость — 5 500 фунтов (из них 1 000 — депозит), сбор за заявку — 50 фунтов. Места распределяют в порядке очереди; тем, кому нужна виза, нужно подать заявку до 31 мая.",
+      "en": "The programme runs 20–30 July 2027 on Warwick's campus. The fee is GBP 5,500 including a GBP 1,000 deposit, plus a GBP 50 application fee. Places are first come, first served; applicants who need a visa must apply by 31 May."
+    },
+    "organizer": "University of Warwick",
+    "country": "GB",
+    "city": "Coventry",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 16,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 5500,
+    "fee_currency": "GBP",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-05-31",
+    "deadline_note": {
+      "uz": "Viza kerak boʻlganlar uchun muddat; qolganlar uchun 4-iyun.",
+      "ru": "Срок для тех, кому нужна виза; для остальных — 4 июня.",
+      "en": "Deadline for visa applicants; 4 June for everyone else."
+    },
+    "event_start": "2027-07-20",
+    "event_end": "2027-07-30",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://warwick.ac.uk/study/summer-with-warwick/pre-university-summer-school/dates/",
+    "application_url": null,
+    "sources": [
+      "https://warwick.ac.uk/study/summer-with-warwick/pre-university-summer-school/dates/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "immerse-education-summer-schools",
+    "type": "summer_program",
+    "title": {
+      "uz": "Immerse Education — yozgi maktablar",
+      "ru": "Immerse Education — летние школы",
+      "en": "Immerse Education Summer Schools"
+    },
+    "short_description": {
+      "uz": "13–18 yoshlilar uchun Oksford, Kembrij, London va boshqa shaharlarda kichik guruhli yozgi akademik dasturlar.",
+      "ru": "Летние академические программы в малых группах в Оксфорде, Кембридже, Лондоне и других городах для 13–18-летних.",
+      "en": "Residential academic summer schools in small groups in Oxford, Cambridge, London and other cities for ages 13–18."
+    },
+    "description": {
+      "uz": "Asosiy kurs — Academic Insights: universitet darajasidagi seminarlar, guruhda oʻrtacha 7 kishi, oxirida shaxsiy loyiha va taqdimot. Kurslar Oksford, Kembrij, London, Toronto, Sidney va Singapurda oʻtadi; yoʻnalishlar muhandislik va sunʼiy intellektdan adabiyot va psixologiyagacha. Bu xususiy kompaniya dasturi, toʻlovli; qabul oʻrinlar tugaguncha.",
+      "ru": "Основной курс — Academic Insights: семинары университетского уровня, в среднем 7 человек в группе, в конце — личный проект и презентация. Курсы проходят в Оксфорде, Кембридже, Лондоне, Торонто, Сиднее и Сингапуре — от инженерии и ИИ до литературы и психологии. Это платная программа частной компании; приём идёт, пока есть места.",
+      "en": "The flagship course, Academic Insights, offers university-level seminars with an average class of seven, ending in a personal project and presentation. Courses run in Oxford, Cambridge, London, Toronto, Sydney and Singapore, from engineering and AI to literature and psychology. It is a paid programme run by a private company, with rolling admission."
+    },
+    "organizer": "Immerse Education",
+    "country": "GB",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general",
+      "engineering",
+      "computer_science",
+      "literature"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 13,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Qabul oʻrinlar tugaguncha davom etadi.",
+      "ru": "Приём идёт, пока есть места.",
+      "en": "Rolling admission until places fill."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.immerse.education/summer-schools/",
+    "application_url": null,
+    "sources": [
+      "https://www.immerse.education/summer-schools/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "residential",
+      "private-provider"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ted-summer-school",
+    "type": "summer_program",
+    "title": {
+      "uz": "TED Summer School (Immerse va TED)",
+      "ru": "TED Summer School (Immerse и TED)",
+      "en": "TED Summer School"
+    },
+    "short_description": {
+      "uz": "Oʻz gʻoyasini ishlab chiqib, professional yozib olinadigan TED uslubidagi nutq tayyorlash boʻyicha yozgi maktab.",
+      "ru": "Летняя школа, где школьник развивает свою идею и готовит TED-выступление с профессиональной записью.",
+      "en": "A summer school where students develop an original idea and deliver a professionally recorded TED-style talk."
+    },
+    "description": {
+      "uz": "Dastur Immerse Education va TED hamkorligida oʻtkaziladi, guruhda oʻrtacha 9 kishi. Immerse va TED jamoalari tayyorlagan murabbiylar gʻoyani izlash, matn yozish va sahnada gapirishda yordam beradi. Yakunda har bir qatnashchining chiqishi professional tarzda yozib olinadi; dastur toʻlovli, qabul oʻrinlar tugaguncha.",
+      "ru": "Программу проводят Immerse Education и TED, в группе в среднем 9 человек. Наставники, подготовленные командами Immerse и TED, помогают с исследованием идеи, текстом и подачей. В конце выступление каждого участника профессионально записывают; программа платная, приём идёт, пока есть места.",
+      "en": "Run by Immerse Education in partnership with TED, it has an average class size of nine. Tutors trained by the Immerse and TED teams guide students through research, writing and delivery. Each participant ends with a professionally recorded talk; the programme is paid, with rolling admission."
+    },
+    "organizer": "Immerse Education / TED",
+    "country": null,
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "languages",
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 13,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Qabul oʻrinlar tugaguncha davom etadi.",
+      "ru": "Приём идёт, пока есть места.",
+      "en": "Rolling admission until places fill."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.immerse.education/summer-schools/",
+    "application_url": null,
+    "sources": [
+      "https://www.immerse.education/summer-schools/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "public-speaking",
+      "private-provider"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "sciences-po-pre-college",
+    "type": "summer_program",
+    "title": {
+      "uz": "Sciences Po Pre-College — Parijdagi yozgi maktab",
+      "ru": "Sciences Po Pre-College — летняя школа в Париже",
+      "en": "Sciences Po Pre-College Programme (Paris)"
+    },
+    "short_description": {
+      "uz": "Parijdagi Sciences Po'da 18 yoshgacha boʻlganlar uchun ijtimoiy fanlar va xalqaro munosabatlar boʻyicha 2,5 haftalik dastur.",
+      "ru": "Две с половиной недели социальных наук и международных отношений в Sciences Po в Париже для школьников до 18 лет.",
+      "en": "Two and a half weeks of social sciences and international affairs at Sciences Po in Paris for students under 18."
+    },
+    "description": {
+      "uz": "Dastur 35 soatlik mashgʻulotdan iborat va Sciences Po'ning Parijdagi kampusida ingliz tilida oʻtadi. Maktabni hali tugatmayotgan (2027-yil kuzida ham maktabda oʻqiydigan) oʻquvchilar qabul qilinadi. Ariza toʻlovi 50 yevro, stipendiya berilmaydi.",
+      "ru": "Программа включает 35 часов занятий и проходит на английском в парижском кампусе Sciences Po. Принимают тех, кто ещё не заканчивает школу (осенью 2027 года продолжит учёбу). Сбор за заявку — 50 евро, стипендий нет.",
+      "en": "The programme has 35 contact hours and is taught in English on Sciences Po's Paris campus. It is for students who will still be in school in autumn 2027, so not in their final year. The application fee is EUR 50 and there are no scholarships."
+    },
+    "organizer": "Sciences Po",
+    "country": "FR",
+    "city": "Paris",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "social_sciences",
+      "law",
+      "economics"
+    ],
+    "grade_min": 9,
+    "grade_max": 10,
+    "age_min": null,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida. B2 darajasi talab qilinadi.",
+      "ru": "Занятия на английском. Требуется уровень B2.",
+      "en": "Taught in English. B2 level required."
+    },
+    "min_english_level": "b2",
+    "eligibility_notes": {
+      "uz": "Ingliz tili kamida B2 (FCE) darajasida boʻlishi kerak.",
+      "ru": "Нужен английский не ниже B2 (FCE).",
+      "en": "English at B2 (FCE) level or higher is required."
+    },
+    "application_deadline": "2027-03-15",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/eligibility/",
+    "application_url": null,
+    "sources": [
+      "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/eligibility/",
+      "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/how-to-apply/",
+      "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/tuition-fees/",
+      "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/on-campus-programme/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ie-pre-university-summer",
+    "type": "summer_program",
+    "title": {
+      "uz": "IE University — Pre-University Discovery",
+      "ru": "IE University — Pre-University Discovery",
+      "en": "IE University Pre-University Summer Programme"
+    },
+    "short_description": {
+      "uz": "Ispaniyadagi IE universitetida 14–17 yoshlilar uchun ikki haftalik yozgi dastur.",
+      "ru": "Двухнедельная летняя программа IE University в Испании для 14–17-летних.",
+      "en": "A two-week summer programme at IE University in Spain for ages 14–17."
+    },
+    "description": {
+      "uz": "Dastur Segoviya va Madriddagi kampuslarda oʻtadi, ikki haftalik oqimlar 2027-yil 13-iyundan 30-iyulgacha boshlanadi. Toʻliq pansion bilan narx 5 900 yevro. Moliyaviy yordam yoʻq; qabul oʻrinlar tugaguncha.",
+      "ru": "Программа проходит в кампусах в Сеговии и Мадриде, двухнедельные потоки идут с 13 июня по 30 июля 2027 года. С полным пансионом стоимость 5 900 евро. Финансовой помощи нет; приём идёт, пока есть места.",
+      "en": "The programme runs on the Segovia and Madrid campuses, with two-week intakes between 13 June and 30 July 2027. The full-board fee is EUR 5,900. There is no financial aid, and admission is rolling."
+    },
+    "organizer": "IE University",
+    "country": "ES",
+    "city": "Segovia",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 5900,
+    "fee_currency": "EUR",
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Qabul oʻrinlar tugaguncha davom etadi.",
+      "ru": "Приём идёт, пока есть места.",
+      "en": "Rolling admission until places fill."
+    },
+    "event_start": "2027-06-13",
+    "event_end": "2027-07-30",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.ie.edu/ie-summer-school/pre-university/pre-university-summer-program/",
+    "application_url": null,
+    "sources": [
+      "https://www.ie.edu/ie-summer-school/pre-university/pre-university-summer-program/",
+      "https://www.ie.edu/ie-summer-school/pre-university/pre-university-summer-program/admissions-and-fees/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "bocconi-summer-school-high-school",
+    "type": "summer_program",
+    "title": {
+      "uz": "Bocconi Summer School — maktab oʻquvchilari uchun",
+      "ru": "Bocconi Summer School — для школьников",
+      "en": "Bocconi Summer School for High School Students"
+    },
+    "short_description": {
+      "uz": "Milandagi Bokkoni universitetida maktabning oxiridan oldingi ikki sinf oʻquvchilari uchun ikki haftalik yozgi maktab.",
+      "ru": "Двухнедельная летняя школа Университета Боккони в Милане для учеников за два-три года до выпуска.",
+      "en": "A two-week summer school at Bocconi University in Milan for students two or three years before graduation."
+    },
+    "description": {
+      "uz": "Dastur bir haftalik laboratoriyalardan iborat: ikki hafta davomida oʻquvchi ikkita laboratoriyada qatnashadi. 2026-yilda maktab 6–17-iyulda boʻldi, ishtirok toʻlovi 2 700 yevro, yotoqxona alohida 1 600 yevro. Oʻrinlar tez tugaydi: 2026-yilgi qabul toʻlib boʻlgan.",
+      "ru": "Программа состоит из недельных лабораторий: за две недели школьник проходит две. В 2026 году школа шла 6–17 июля, взнос — 2 700 евро, проживание отдельно — 1 600 евро. Места быстро заканчиваются: набор 2026 года полностью заполнен.",
+      "en": "The programme is built from one-week labs, and students take two labs over the two weeks. In 2026 the school ran 6–17 July, the fee was EUR 2,700 and housing cost a separate EUR 1,600. Places go fast: the 2026 edition is sold out."
+    },
+    "organizer": "Bocconi University",
+    "country": "IT",
+    "city": "Milan",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "economics",
+      "business",
+      "law"
+    ],
+    "grade_min": 9,
+    "grade_max": 10,
+    "age_min": 15,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 2700,
+    "fee_currency": "EUR",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni bitirishga ikki yoki uch yil qolgan, dastur boshida 15 yoshga toʻlgan oʻquvchilar uchun.",
+      "ru": "Для тех, кому до выпуска осталось два-три года и кому к началу программы исполнится 15 лет.",
+      "en": "For students two or three years before graduation who are 15 by the start of the programme."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026-yilda oxirgi oʻrinlar uchun qabul 9-aprelda yopildi; 2027 sanalari eʼlon qilinmagan.",
+      "ru": "В 2026 году приём на последние места закрылся 9 апреля; даты 2027 года не объявлены.",
+      "en": "In 2026 the last places closed on 9 April; 2027 dates are not announced."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 4,
+    "official_url": "https://www.unibocconi.it/en/programs/summer-school/high-school-students/info-and-applying",
+    "application_url": null,
+    "sources": [
+      "https://www.unibocconi.it/en/programs/summer-school/high-school-students/info-and-applying",
+      "https://www.unibocconi.it/en/programs/summer-school/summer-school-high-school-students"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "residential"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "goethe-youth-camps",
+    "type": "summer_program",
+    "title": {
+      "uz": "Goethe-Institut yoshlar lagerlari (Germaniya va Avstriya)",
+      "ru": "Молодёжные лагеря Гёте-Института (Германия и Австрия)",
+      "en": "Goethe-Institut Youth Camps in Germany and Austria"
+    },
+    "short_description": {
+      "uz": "12–17 yoshlilar uchun Germaniya va Avstriyada nemis tili va dam olishni birlashtirgan 2–3 haftalik lagerlar.",
+      "ru": "Лагеря на 2–3 недели в Германии и Австрии для 12–17-летних: немецкий язык и отдых.",
+      "en": "Two- to three-week camps in Germany and Austria for ages 12–17, combining German lessons and leisure."
+    },
+    "description": {
+      "uz": "Lagerlarda butun dunyodan kelgan oʻquvchilar nemis tilini oʻrganadi va boʻsh vaqt dasturida qatnashadi; narx toʻliq pansion, sugʻurta va transferni oʻz ichiga oladi. 2027-yilda 15–17 yoshlilar uchun, masalan, Tauernhof (Avstriya), Frayburg va Bremen, 14–17 yoshlilar uchun Kyoln lagerlari bor. Qabul oʻrinlar tugaguncha.",
+      "ru": "В лагерях школьники со всего мира учат немецкий и участвуют в досуговой программе; в цену входят полный пансион, страховка и трансфер. В 2027 году для 15–17-летних есть, например, лагеря в Тауэрнхофе (Австрия), Фрайбурге и Бремене, для 14–17-летних — в Кёльне. Приём идёт, пока есть места.",
+      "en": "Students from around the world learn German and join a leisure programme; the price includes full board, insurance and transfers. For 2027 there are camps for ages 15–17 in Tauernhof (Austria), Freiburg and Bremen, and for ages 14–17 in Cologne, among others. Admission is rolling until places fill."
+    },
+    "organizer": "Goethe-Institut",
+    "country": "DE",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "languages"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 12,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Nemis tili darslari turli darajalar uchun.",
+      "ru": "Уроки немецкого для разных уровней.",
+      "en": "German lessons at different levels."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Qabul oʻrinlar tugaguncha; lager sanalari 2027-yil iyun oxiridan avgustgacha.",
+      "ru": "Приём, пока есть места; смены с конца июня по август 2027 года.",
+      "en": "Rolling admission; camp dates run from late June to August 2027."
+    },
+    "event_start": "2027-06-27",
+    "event_end": "2027-08-21",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.goethe.de/ins/de/en/jug/djc.html",
+    "application_url": null,
+    "sources": [
+      "https://www.goethe.de/ins/de/en/jug/djc.html"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "residential",
+      "language-course"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "pasch-youth-courses",
+    "type": "summer_program",
+    "title": {
+      "uz": "PASCH-Jugendkurse — Germaniyadagi stipendiyali til kurslari",
+      "ru": "PASCH-Jugendkurse — стипендиальные языковые курсы в Германии",
+      "en": "PASCH Youth Courses in Germany"
+    },
+    "short_description": {
+      "uz": "PASCH tarmogʻidagi maktablar oʻquvchilari uchun Germaniyada uch haftalik stipendiyali nemis tili kurslari.",
+      "ru": "Трёхнедельные стипендиальные курсы немецкого в Германии для учеников школ сети PASCH.",
+      "en": "Three-week scholarship German courses in Germany for students at PASCH network schools."
+    },
+    "description": {
+      "uz": "Goethe-Institut har yozda PASCH maktablarining eng yaxshi oʻquvchilarini Germaniyaning toʻqqizta shahridagi kurslarga taklif qiladi. Dasturda nemis tili, loyihalar va ekskursiyalar bor, 100 dan ortiq davlatdan stipendiatlar qatnashadi. Nomzodni maktab koʻrsatadi, xarajatlar stipendiya hisobidan.",
+      "ru": "Каждое лето Гёте-Институт приглашает лучших учеников школ PASCH на курсы в девяти городах Германии. В программе немецкий язык, проекты и экскурсии, участвуют стипендиаты из более чем 100 стран. Кандидатов выдвигает школа, расходы покрывает стипендия.",
+      "en": "Each summer the Goethe-Institut invites top students from PASCH schools to courses in nine German towns. The programme combines German lessons, projects and excursions, with scholarship holders from over 100 countries. The school nominates candidates and the scholarship covers the costs."
+    },
+    "organizer": "Goethe-Institut / PASCH",
+    "country": "DE",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "languages"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Nemis tilini oʻrganayotgan oʻquvchilar uchun.",
+      "ru": "Для изучающих немецкий язык.",
+      "en": "For students learning German."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Faqat PASCH tarmogʻiga kiruvchi maktab oʻquvchilari uchun; maktabingiz tarmoqda ekanini nemis tili oʻqituvchisidan soʻrang.",
+      "ru": "Только для учеников школ сети PASCH; узнайте у учителя немецкого, входит ли ваша школа в сеть.",
+      "en": "Only for students of PASCH network schools; ask your German teacher whether your school is part of the network."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": null,
+    "official_url": "https://www.pasch-net.de/de/projekte/jugendkurse-in-deutschland.html",
+    "application_url": null,
+    "sources": [
+      "https://www.pasch-net.de/de/projekte/jugendkurse-in-deutschland.html"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "fully-funded",
+      "residential",
+      "language-course"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "technion-ignite",
+    "type": "summer_program",
+    "title": {
+      "uz": "Technion Ignite — xalqaro yozgi dastur",
+      "ru": "Technion Ignite — международная летняя программа",
+      "en": "Technion Ignite International High School Summer Program"
+    },
+    "short_description": {
+      "uz": "Hayfadagi Technion'da 17 yoshdan katta STEMga qiziquvchilar uchun uch haftalik innovatsiya dasturi.",
+      "ru": "Трёхнедельная программа по инновациям в Технионе (Хайфа) для увлечённых STEM от 17 лет.",
+      "en": "A three-week innovation programme at the Technion in Haifa for STEM-minded students aged 17+."
+    },
+    "description": {
+      "uz": "Qatnashchilar laboratoriyalarga, yuqori texnologiyali kompaniyalarga boradi va innovatsiya hamda tadbirkorlikni oʻrganadi. Dastur 2027-yil 6–27-iyulda oʻtadi, narx 5 900 dollar va 60 dollar roʻyxatdan oʻtish toʻlovi, aviachipta kirmaydi. Ariza navbat tartibida koʻrib chiqiladi, suhbat bor; Isroil vizasi kerak boʻlishi mumkin.",
+      "ru": "Участники посещают лаборатории и хайтек-компании, изучают инновации и предпринимательство. Программа пройдёт 6–27 июля 2027 года, стоимость 5 900 долларов плюс 60 долларов регистрационного сбора, перелёт не включён. Заявки рассматривают по мере поступления, есть собеседование; может понадобиться израильская виза.",
+      "en": "Participants visit labs and hi-tech companies and learn about innovation and entrepreneurship. The programme runs 6–27 July 2027 and costs USD 5,900 plus a USD 60 registration fee, flights not included. Applications are reviewed on a rolling basis with an interview, and an Israeli visa may be needed."
+    },
+    "organizer": "Technion – Israel Institute of Technology",
+    "country": "IL",
+    "city": "Haifa",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "engineering",
+      "computer_science",
+      "business"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 17,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 5900,
+    "fee_currency": "USD",
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-12",
+    "deadline_note": null,
+    "event_start": "2027-07-06",
+    "event_end": "2027-07-27",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/",
+    "application_url": null,
+    "sources": [
+      "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/",
+      "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/requirements-timelines/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "residential",
+      "entrepreneurship"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ubc-future-global-leaders",
+    "type": "summer_program",
+    "title": {
+      "uz": "UBC Future Global Leaders",
+      "ru": "UBC Future Global Leaders",
+      "en": "UBC Future Global Leaders"
+    },
+    "short_description": {
+      "uz": "Britaniya Kolumbiyasi universitetida (Vankuver) 15–18 yoshlilar uchun yozgi dastur, ariza oʻrniga navbat tartibida roʻyxatdan oʻtish.",
+      "ru": "Летняя программа Университета Британской Колумбии (Ванкувер) для 15–18-летних: вместо конкурса — запись в порядке очереди.",
+      "en": "A summer programme at the University of British Columbia in Vancouver for ages 15–18, with first-come registration instead of an application."
+    },
+    "description": {
+      "uz": "Dasturda tanlov yoʻq: roʻyxatdan oʻtish 2027-yil 2-fevralda ochiladi va joylar birinchi kelganlarga beriladi. Roʻyxatdan oʻtishda 500 Kanada dollari depozit, qolgan summa 1-maygacha toʻlanadi. Kamida 10-sinfni tugatgan boʻlish kerak.",
+      "ru": "Конкурса нет: запись открывается 2 февраля 2027 года, места получают первые записавшиеся. При записи вносится депозит 500 канадских долларов, остаток — до 1 мая. Нужно окончить минимум 10 класс.",
+      "en": "There is no selection: registration opens on 2 February 2027 and places go to the first to sign up. A CAD 500 deposit is due at registration and the balance by 1 May. You must have completed at least grade 10."
+    },
+    "organizer": "University of British Columbia",
+    "country": "CA",
+    "city": "Vancouver",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": 15,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Roʻyxatdan oʻtish 2027-yil 2-fevralda ochiladi, joylar navbat tartibida.",
+      "ru": "Запись открывается 2 февраля 2027 года, места в порядке очереди.",
+      "en": "Registration opens on 2 February 2027; places are first come, first served."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://extendedlearning.ubc.ca/programs-high-school-students/ubc-future-global-leaders",
+    "application_url": null,
+    "sources": [
+      "https://extendedlearning.ubc.ca/programs-high-school-students/ubc-future-global-leaders"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "residential"
+    ],
+    "status": "published"
+  }
+]

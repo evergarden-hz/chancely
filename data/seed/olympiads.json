@@ -1,0 +1,2083 @@
+[
+  {
+    "slug": "imo",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro matematika olimpiadasi (IMO)",
+      "ru": "Международная математическая олимпиада (IMO)",
+      "en": "International Mathematical Olympiad (IMO)"
+    },
+    "short_description": {
+      "uz": "Maktab oʻquvchilari uchun dunyodagi eng nufuzli matematika olimpiadasi.",
+      "ru": "Самая престижная в мире математическая олимпиада для школьников.",
+      "en": "The world's most prestigious mathematics olympiad for school students."
+    },
+    "description": {
+      "uz": "IMO har yili turli mamlakatda oʻtadi; 2027-yilda Budapeshtda boʻladi. Har bir davlat olti nafargacha oʻquvchidan iborat jamoa yuboradi. Ishtirokchi 20 yoshga toʻlmagan va hali oliy taʼlimga kirmagan boʻlishi kerak.",
+      "ru": "IMO ежегодно проходит в разных странах; в 2027 году — в Будапеште. Каждая страна отправляет команду до шести школьников. Участнику должно быть меньше 20 лет, и он не должен быть студентом вуза.",
+      "en": "The IMO is held every year in a different country; in 2027 it takes place in Budapest. Each country sends a team of up to six students. Contestants must be under 20 and not yet at university."
+    },
+    "organizer": "International Mathematical Olympiad",
+    "country": "HU",
+    "city": "Budapest",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": 19,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": "2027-07-16",
+    "event_end": "2027-07-26",
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://www.imo-official.org/",
+    "sources": [
+      "https://www.imo-official.org/editions/2027/",
+      "https://www.imo-official.org/regulations/",
+      "https://olympcenter.uz/en/olympiads/prestigious"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "national-team",
+      "prestigious"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ipho",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro fizika olimpiadasi (IPhO)",
+      "ru": "Международная физическая олимпиада (IPhO)",
+      "en": "International Physics Olympiad (IPhO)"
+    },
+    "short_description": {
+      "uz": "Nazariy va eksperimental turlardan iborat eng nufuzli fizika olimpiadasi.",
+      "ru": "Главная международная олимпиада по физике с теоретическим и экспериментальным турами.",
+      "en": "The leading international physics olympiad, with theory and experimental rounds."
+    },
+    "description": {
+      "uz": "Olimpiada nazariy va eksperimental turlardan iborat. Jamoada odatda besh nafar oʻrta maktab oʻquvchisi boʻladi. 2027-yilda Saudiya Arabistonida oʻtadi, aniq sanalar hali eʼlon qilinmagan.",
+      "ru": "Олимпиада состоит из теоретического и экспериментального туров. В команде обычно пять школьников. В 2027 году пройдёт в Саудовской Аравии, точные даты пока не объявлены.",
+      "en": "The olympiad has a theory exam and an experimental exam. A team normally has five secondary-school students. The 2027 edition is in Saudi Arabia; exact dates have not been announced yet."
+    },
+    "organizer": "International Physics Olympiad",
+    "country": "SA",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "physics"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://www.ipho-new.org/",
+    "sources": [
+      "https://www.ipho-new.org/statutes-syllabus/",
+      "https://olympcenter.uz/en/olympiads/prestigious"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team",
+      "prestigious"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "icho",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro kimyo olimpiadasi (IChO)",
+      "ru": "Международная химическая олимпиада (IChO)",
+      "en": "International Chemistry Olympiad (IChO)"
+    },
+    "short_description": {
+      "uz": "Nazariy va laboratoriya turlaridan iborat eng nufuzli kimyo olimpiadasi.",
+      "ru": "Главная международная олимпиада по химии с теорией и лабораторным туром.",
+      "en": "The leading international chemistry olympiad, with theory and a lab round."
+    },
+    "description": {
+      "uz": "IChO kimyo boʻyicha bilim va laboratoriya koʻnikmalarini tekshiradi. 2026-yilda olimpiada Toshkentda oʻtgan, 2027-yilda esa Xitoy Taypeyida boʻladi. Oʻzbekiston 2012-yildan beri qatnashadi.",
+      "ru": "IChO проверяет знания химии и лабораторные навыки. В 2026 году олимпиада прошла в Ташкенте, в 2027-м её примет Китайский Тайбэй. Узбекистан участвует с 2012 года.",
+      "en": "IChO tests chemistry knowledge and lab skills. The 2026 edition was held in Tashkent; in 2027 it moves to Chinese Taipei. Uzbekistan has taken part since 2012."
+    },
+    "organizer": "IChO Steering Committee",
+    "country": "TW",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "chemistry"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": "2027-07-19",
+    "event_end": "2027-07-28",
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://www.ichosc.org/",
+    "sources": [
+      "https://www.ichosc.org/",
+      "https://olympcenter.uz/en/olympiads/prestigious"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "national-team",
+      "prestigious"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ibo",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro biologiya olimpiadasi (IBO)",
+      "ru": "Международная биологическая олимпиада (IBO)",
+      "en": "International Biology Olympiad (IBO)"
+    },
+    "short_description": {
+      "uz": "Nazariya va amaliy tadqiqot koʻnikmalarini sinaydigan eng yirik biologiya olimpiadasi.",
+      "ru": "Крупнейшая олимпиада по биологии: теория и практические исследования.",
+      "en": "The largest biology olympiad, testing theory and practical research skills."
+    },
+    "description": {
+      "uz": "Har bir davlat milliy olimpiada gʻoliblaridan toʻrt nafargacha oʻquvchi yuboradi. Ishtirokchi musobaqa yilining 1-iyulida 20 yoshdan oshmagan va hali universitetda oʻqimayotgan boʻlishi kerak. 2027-yilda Varshavada oʻtadi.",
+      "ru": "Каждая страна отправляет до четырёх победителей национальной олимпиады. Участнику должно быть не больше 20 лет на 1 июля года олимпиады, и он не должен учиться в вузе. В 2027 году олимпиада пройдёт в Варшаве.",
+      "en": "Each country sends up to four winners of its national olympiad. Contestants must be no older than 20 on 1 July of the competition year and not yet at university. The 2027 edition is in Warsaw."
+    },
+    "organizer": "International Biology Olympiad",
+    "country": "PL",
+    "city": "Warsaw",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "biology"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": 20,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": "2027-07-18",
+    "event_end": "2027-07-25",
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://www.ibo-info.org/en/",
+    "sources": [
+      "https://www.ibo-info.org/en/contest/future-ibos.html",
+      "https://www.ibo-info.org/en/contest/participation.html",
+      "https://olympcenter.uz/en/olympiads/prestigious"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "national-team",
+      "prestigious"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ioi",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro informatika olimpiadasi (IOI)",
+      "ru": "Международная олимпиада по информатике (IOI)",
+      "en": "International Olympiad in Informatics (IOI)"
+    },
+    "short_description": {
+      "uz": "Algoritmlar va dasturlash boʻyicha eng nufuzli maktab olimpiadasi.",
+      "ru": "Самая престижная школьная олимпиада по алгоритмам и программированию.",
+      "en": "The most prestigious school olympiad in algorithms and programming."
+    },
+    "description": {
+      "uz": "IOI ishtirokchilari murakkab algoritmik masalalarni kompyuterda yechadi. Ishtirokchi musobaqa yilining 1-iyulida 20 yoshdan katta boʻlmasligi va oʻrta maktabda oʻqishi kerak. 2027-yilda Germaniyaning Potsdam shahrida, Hasso Plattner institutida oʻtadi.",
+      "ru": "Участники IOI решают сложные алгоритмические задачи на компьютере. Участнику должно быть не больше 20 лет на 1 июля года олимпиады, и он должен учиться в средней школе. В 2027 году олимпиада пройдёт в Потсдаме (Германия), в Институте Хассо Платтнера.",
+      "en": "IOI contestants solve hard algorithmic problems on a computer. They must be no older than 20 on 1 July of the competition year and enrolled in secondary school. The 2027 edition is at the Hasso Plattner Institute in Potsdam, Germany."
+    },
+    "organizer": "International Olympiad in Informatics",
+    "country": "DE",
+    "city": "Potsdam",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": 20,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": "2027-09-12",
+    "event_end": "2027-09-19",
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://ioinformatics.org/",
+    "sources": [
+      "https://ioi2027.de/",
+      "https://ioinformatics.org/page/contests/10",
+      "https://ioinformatics.org/files/regulations24.pdf",
+      "https://olympcenter.uz/en/olympiads/prestigious"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "national-team",
+      "prestigious"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ido-german-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro nemis tili olimpiadasi (IDO)",
+      "ru": "Международная олимпиада по немецкому языку (IDO)",
+      "en": "International German Olympiad (IDO)"
+    },
+    "short_description": {
+      "uz": "Nemis tilini chet tili sifatida oʻrganayotgan 14–17 yoshli oʻquvchilar uchun olimpiada.",
+      "ru": "Олимпиада для школьников 14–17 лет, изучающих немецкий как иностранный.",
+      "en": "An olympiad for 14–17-year-olds learning German as a foreign language."
+    },
+    "description": {
+      "uz": "IDO — nemis tili boʻyicha xalqaro oʻquvchilar olimpiadasi, uni 2008-yildan beri Goethe-Institut oʻtkazadi. Oʻzbekiston 2024-yildan qatnashadi. Keyingi olimpiada sanalari hali eʼlon qilinmagan.",
+      "ru": "IDO — международная олимпиада школьников по немецкому языку, которую Goethe-Institut проводит с 2008 года. Узбекистан участвует с 2024 года. Даты следующей олимпиады пока не объявлены.",
+      "en": "IDO is an international German-language olympiad for school students, run by the Goethe-Institut since 2008. Uzbekistan has taken part since 2024. Dates of the next edition have not been announced."
+    },
+    "organizer": "Goethe-Institut",
+    "country": "DE",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "languages"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://www.goethe.de/en/spr/sbp/ind.html",
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/international"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "elo-english-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro ingliz tili olimpiadasi (ELO)",
+      "ru": "Международная олимпиада по английскому языку (ELO)",
+      "en": "International English Language Olympiad (ELO)"
+    },
+    "short_description": {
+      "uz": "Ingliz tilini chet tili sifatida oʻrganayotgan 14–18 yoshli oʻquvchilar uchun olimpiada.",
+      "ru": "Олимпиада для школьников 14–18 лет, изучающих английский как иностранный.",
+      "en": "An olympiad for 14–18-year-olds learning English as a foreign language."
+    },
+    "description": {
+      "uz": "Olimpiada til va madaniyatlararo kompetensiyalarni xalqaro darajada baholaydi. U 2023-yilda Ruminiyada tashkil etilgan, Oʻzbekiston 2025-yildan qatnashadi. Keyingi bosqich sanalari hali eʼlon qilinmagan.",
+      "ru": "Олимпиада оценивает языковые и межкультурные навыки на международном уровне. Её основали в Румынии в 2023 году, Узбекистан участвует с 2025 года. Даты следующей олимпиады пока не объявлены.",
+      "en": "The olympiad assesses language and intercultural skills at international level. It was founded in Romania in 2023, and Uzbekistan has taken part since 2025. Dates of the next edition have not been announced."
+    },
+    "organizer": "International English Language Olympiad",
+    "country": "RO",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "languages"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://elo.international/",
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/international"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "igeo",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro geografiya olimpiadasi (iGeo)",
+      "ru": "Международная географическая олимпиада (iGeo)",
+      "en": "International Geography Olympiad (iGeo)"
+    },
+    "short_description": {
+      "uz": "16–19 yoshli eng iqtidorli yosh geograflar uchun xalqaro olimpiada.",
+      "ru": "Международная олимпиада для сильнейших юных географов 16–19 лет.",
+      "en": "An international olympiad for the most gifted young geographers aged 16–19."
+    },
+    "description": {
+      "uz": "iGeo yozma test, multimedia test va dala tadqiqotidan iborat. 2027-yilda olimpiada 2–9-avgust kunlari Latviyaning Yelgava shahrida oʻtadi. Oʻzbekiston 2025-yildan qatnashadi.",
+      "ru": "iGeo включает письменный тест, мультимедийный тест и полевое исследование. В 2027 году олимпиада пройдёт 2–9 августа в Елгаве (Латвия). Узбекистан участвует с 2025 года.",
+      "en": "iGeo combines a written test, a multimedia test and fieldwork. The 2027 edition takes place on 2–9 August in Jelgava, Latvia. Uzbekistan has taken part since 2025."
+    },
+    "organizer": "International Geographical Union Olympiad Commission",
+    "country": "LV",
+    "city": "Jelgava",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "geography"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 16,
+    "age_max": 19,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": "2027-08-02",
+    "event_end": "2027-08-09",
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://geoolympiad.org/",
+    "sources": [
+      "https://geoolympiad.org/",
+      "https://olympcenter.uz/en/olympiads/international",
+      "https://daryo.uz/en/2026/01/07/uzbekistan-students-win-210-medals-at-29-international-and-regional-olympiads-in-2025/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ieo-economics",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro iqtisodiyot olimpiadasi (IEO)",
+      "ru": "Международная экономическая олимпиада (IEO)",
+      "en": "International Economics Olympiad (IEO)"
+    },
+    "short_description": {
+      "uz": "Iqtisodiyot, moliya va biznes boʻyicha oʻrta maktab oʻquvchilari olimpiadasi.",
+      "ru": "Олимпиада школьников по экономике, финансам и бизнесу.",
+      "en": "An olympiad for secondary-school students in economics, finance and business."
+    },
+    "description": {
+      "uz": "IEO 2018-yilda tashkil etilgan va iqtisodiyot hamda moliya boʻyicha bilimlarni sinaydi. 2027-yilda 10-olimpiada 6–14-avgust kunlari Tokioda oʻtadi. Oʻzbekiston 2019-yildan qatnashadi.",
+      "ru": "IEO основана в 2018 году и проверяет знания экономики и финансов. 10-я олимпиада пройдёт 6–14 августа 2027 года в Токио. Узбекистан участвует с 2019 года.",
+      "en": "IEO was founded in 2018 and tests knowledge of economics and finance. The 10th edition takes place in Tokyo on 6–14 August 2027. Uzbekistan has taken part since 2019."
+    },
+    "organizer": "International Economics Olympiad",
+    "country": "JP",
+    "city": "Tokyo",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "economics",
+      "business"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": "2027-08-06",
+    "event_end": "2027-08-14",
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://ieo-official.org/",
+    "sources": [
+      "https://2027.ieo-official.org/",
+      "https://ieo-official.org/countries",
+      "https://olympcenter.uz/en/olympiads/international"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "iao-astronomy",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro astronomiya olimpiadasi (IAO)",
+      "ru": "Международная астрономическая олимпиада (IAO)",
+      "en": "International Astronomy Olympiad (IAO)"
+    },
+    "short_description": {
+      "uz": "Maktab oʻquvchilari uchun astronomiya boʻyicha xalqaro olimpiada; 2026-yilda Andijonda oʻtmoqda.",
+      "ru": "Международная олимпиада школьников по астрономии; в 2026 году проходит в Андижане.",
+      "en": "An international astronomy olympiad for school students; the 2026 edition is in Andijan."
+    },
+    "description": {
+      "uz": "IAO 1996-yildan beri har yili oʻtkaziladi, 30-olimpiada 2026-yil 6–14-dekabr kunlari Andijonda boʻlmoqda. Jamoada oltitagacha oʻquvchi boʻladi, ular tugʻilgan yili boʻyicha yosh guruhlariga ajratiladi. Ishtirokchi maktab oʻquvchisi boʻlishi va maktab imtihonlarini hali tugatmagan boʻlishi kerak.",
+      "ru": "IAO проводится ежегодно с 1996 года; 30-я олимпиада проходит 6–14 декабря 2026 года в Андижане. В команде до шести школьников, их делят на возрастные группы по году рождения. Участник должен быть школьником и ещё не сдать выпускные экзамены.",
+      "en": "IAO has been held every year since 1996; the 30th edition runs on 6–14 December 2026 in Andijan. A team has up to six students, split into age groups by year of birth. Contestants must be school students who have not yet finished their school exams."
+    },
+    "organizer": "Euro-Asian Astronomical Society",
+    "country": null,
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "astronomy",
+      "physics"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 19,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "http://www.issp.ac.ru/iao/",
+    "sources": [
+      "http://www.issp.ac.ru/iao/2026/",
+      "http://www.issp.ac.ru/iao/2026/ia26ag_e.html",
+      "https://olympcenter.uz/en/olympiads/international"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "izho",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro Jautikov olimpiadasi (IZhO)",
+      "ru": "Международная Жаутыковская олимпиада (IZhO)",
+      "en": "International Zhautykov Olympiad (IZhO)"
+    },
+    "short_description": {
+      "uz": "Almatida oʻtadigan matematika, fizika va informatika olimpiadasi.",
+      "ru": "Олимпиада по математике, физике и информатике в Алматы.",
+      "en": "A mathematics, physics and computer science olympiad in Almaty."
+    },
+    "description": {
+      "uz": "IZhO har yili yanvarda Almatidagi Respublika fizika-matematika maktabida oʻtadi. Jamoa yetti oʻquvchidan iborat: uch matematik, ikki fizik va ikki informatik. 2027-yilda olimpiada 10–15-yanvar kunlari boʻladi.",
+      "ru": "IZhO ежегодно проходит в январе в Республиканской физико-математической школе в Алматы. Команда — семь школьников: три математика, два физика и два информатика. В 2027 году олимпиада пройдёт 10–15 января.",
+      "en": "IZhO is held every January at the National School of Physics and Mathematics in Almaty. A team has seven students: three in maths, two in physics and two in computer science. The 2027 edition runs on 10–15 January."
+    },
+    "organizer": "Republican Scientific-Practical Centre «Daryn», National School of Physics and Mathematics",
+    "country": "KZ",
+    "city": "Almaty",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math",
+      "physics",
+      "computer_science"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Xorijiy jamoalar faqat taʼlim vazirliklari orqali roʻyxatdan oʻtadi; jamoa tarkibi milliy fan olimpiadalari natijalariga koʻra belgilanadi. Tashkiliy badal: jamoa uchun 2500 AQSh dollari, yakka ishtirokchi uchun 500 AQSh dollari.",
+      "ru": "Иностранные команды регистрируются только через министерства образования; состав определяется по итогам национальных олимпиад. Оргвзнос: 2500 долларов США за команду, 500 долларов за индивидуального участника.",
+      "en": "Foreign teams register only through their education ministries; team members are chosen by national olympiad results. Organisational fee: USD 2,500 per team, USD 500 per individual participant."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": "2027-01-10",
+    "event_end": "2027-01-15",
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://izho.kz/",
+    "sources": [
+      "https://izho.kz/press-release-2026-3/",
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "caucasus-math-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Kavkaz matematika olimpiadasi (CMO)",
+      "ru": "Кавказская математическая олимпиада (CMO)",
+      "en": "Caucasus Mathematical Olympiad (CMO)"
+    },
+    "short_description": {
+      "uz": "8–11-sinf oʻquvchilari uchun xalqaro matematika olimpiadasi.",
+      "ru": "Международная математическая олимпиада для 8–11 классов.",
+      "en": "An international mathematics olympiad for grades 8–11."
+    },
+    "description": {
+      "uz": "Olimpiada Adigeya Respublikasining Maykop shahrida oʻtkaziladi; 2026-yilda 13–18-mart kunlari boʻlgan. Oʻzbekiston 2019-yildan qatnashadi. 2027-yilgi sanalar hali eʼlon qilinmagan.",
+      "ru": "Олимпиада проходит в Майкопе (Республика Адыгея); в 2026 году — 13–18 марта. Узбекистан участвует с 2019 года. Даты 2027 года пока не объявлены.",
+      "en": "The olympiad is held in Maykop, Republic of Adygea; in 2026 it ran on 13–18 March. Uzbekistan has taken part since 2019. The 2027 dates have not been announced."
+    },
+    "organizer": "Adyghe State University",
+    "country": "RU",
+    "city": "Maykop",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 8,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://cmo.adygmath.ru/en",
+    "sources": [
+      "https://cmo.adygmath.ru/en",
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "balkan-math-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Bolqon matematika olimpiadasi (BMO)",
+      "ru": "Балканская математическая олимпиада (BMO)",
+      "en": "Balkan Mathematical Olympiad (BMO)"
+    },
+    "short_description": {
+      "uz": "1984-yildan beri har yili oʻtkaziladigan nufuzli matematika olimpiadasi.",
+      "ru": "Престижная математическая олимпиада, которая проводится ежегодно с 1984 года.",
+      "en": "A prestigious mathematics olympiad held every year since 1984."
+    },
+    "description": {
+      "uz": "BMO Bolqon mamlakatlari va mehmon jamoalarni birlashtiradi. Oʻzbekiston 2023-yildan mehmon sifatida qatnashadi. 2027-yilgi mezbon va sanalar hali eʼlon qilinmagan.",
+      "ru": "BMO объединяет страны Балкан и приглашённые команды. Узбекистан участвует с 2023 года. Хозяйка и даты 2027 года пока не объявлены.",
+      "en": "BMO brings together Balkan countries and guest teams. Uzbekistan has taken part since 2023. The 2027 host and dates have not been announced."
+    },
+    "organizer": "Balkan Mathematical Olympiad",
+    "country": null,
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://hms.gr/43bmo2026/",
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "junior-balkan-math-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Kichik Bolqon matematika olimpiadasi (JBMO)",
+      "ru": "Юниорская Балканская математическая олимпиада (JBMO)",
+      "en": "Junior Balkan Mathematical Olympiad (JBMO)"
+    },
+    "short_description": {
+      "uz": "15,5 yoshdan oshmagan iqtidorli oʻquvchilar uchun matematika olimpiadasi.",
+      "ru": "Математическая олимпиада для одарённых школьников не старше 15,5 лет.",
+      "en": "A mathematics olympiad for gifted students no older than 15.5."
+    },
+    "description": {
+      "uz": "JBMO BMOning kichik yoshdagilar uchun versiyasi va har yili oʻtkaziladi. Yosh chegarasi tufayli u asosan 9-sinf oʻquvchilariga mos. Oʻzbekiston 2024-yildan qatnashadi, 2027-yilgi sanalar hali eʼlon qilinmagan.",
+      "ru": "JBMO — юниорская версия BMO, проводится ежегодно. Из-за возрастного ограничения подходит в основном девятиклассникам. Узбекистан участвует с 2024 года, даты 2027 года пока не объявлены.",
+      "en": "JBMO is the junior version of BMO and runs every year. Because of the age limit it mostly suits grade 9 students. Uzbekistan has taken part since 2024; the 2027 dates have not been announced."
+    },
+    "organizer": "Junior Balkan Mathematical Olympiad",
+    "country": null,
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": 15,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://jbmo2026.ssmr.ro/",
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "mendeleev-chemistry-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro Mendeleyev kimyo olimpiadasi (IMChO)",
+      "ru": "Международная Менделеевская олимпиада по химии (IMChO)",
+      "en": "International Mendeleev Chemistry Olympiad (IMChO)"
+    },
+    "short_description": {
+      "uz": "Nazariy va amaliy turlardan iborat nufuzli kimyo olimpiadasi.",
+      "ru": "Престижная олимпиада по химии с теоретическим и практическим турами.",
+      "en": "A prestigious chemistry olympiad with theory and practical rounds."
+    },
+    "description": {
+      "uz": "IMChO 1999-yildan beri oʻtkaziladi; 2026-yilda 15–23-aprel kunlari Moskvada boʻlib oʻtgan. Oʻzbekiston 2011-yildan qatnashadi. 2027-yilgi mezbon va sanalar hali eʼlon qilinmagan.",
+      "ru": "IMChO проводится с 1999 года; в 2026 году прошла 15–23 апреля в Москве. Узбекистан участвует с 2011 года. Хозяйка и даты 2027 года пока не объявлены.",
+      "en": "IMChO has run since 1999; the 2026 edition took place in Moscow on 15–23 April. Uzbekistan has taken part since 2011. The 2027 host and dates have not been announced."
+    },
+    "organizer": "International Mendeleev Chemistry Olympiad",
+    "country": null,
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "chemistry"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://mendeleevolympiad.org/eng",
+    "sources": [
+      "https://mendeleevolympiad.org/eng",
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ijso",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro kichik yoshdagilar fan olimpiadasi (IJSO)",
+      "ru": "Международная естественнонаучная олимпиада юниоров (IJSO)",
+      "en": "International Junior Science Olympiad (IJSO)"
+    },
+    "short_description": {
+      "uz": "16 yoshgacha boʻlgan oʻquvchilar uchun fizika, kimyo va biologiya olimpiadasi.",
+      "ru": "Олимпиада по физике, химии и биологии для школьников до 16 лет.",
+      "en": "A physics, chemistry and biology olympiad for students under 16."
+    },
+    "description": {
+      "uz": "IJSO shaxsiy va jamoaviy turlardan iborat. Ishtirokchi musobaqa yilining 31-dekabrida 16 yoshga toʻlmagan boʻlishi kerak, shuning uchun u asosan 9-sinflarga mos. 2026-yilda Sofiyada oʻtdi, 2027-yilgi sanalar hali eʼlon qilinmagan.",
+      "ru": "IJSO включает личный и командный туры. Участнику должно быть меньше 16 лет на 31 декабря года олимпиады, поэтому она подходит в основном девятиклассникам. В 2026 году прошла в Софии, даты 2027 года пока не объявлены.",
+      "en": "IJSO has individual and team rounds. Contestants must be under 16 on 31 December of the competition year, so it mostly suits grade 9. The 2026 edition was in Sofia; the 2027 dates have not been announced."
+    },
+    "organizer": "International Junior Science Olympiad",
+    "country": null,
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "physics",
+      "chemistry",
+      "biology"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": 15,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://ijsoweb.org/",
+    "sources": [
+      "https://www.ijsoweb.org/",
+      "https://ijsoweb.org/participating-countries",
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "apho",
+    "type": "olympiad",
+    "title": {
+      "uz": "Osiyo fizika olimpiadasi (APhO)",
+      "ru": "Азиатская физическая олимпиада (APhO)",
+      "en": "Asian Physics Olympiad (APhO)"
+    },
+    "short_description": {
+      "uz": "Osiyo va Okeaniya mamlakatlari oʻquvchilari uchun nufuzli fizika olimpiadasi.",
+      "ru": "Престижная олимпиада по физике для школьников Азии и Океании.",
+      "en": "A prestigious physics olympiad for students from Asia and Oceania."
+    },
+    "description": {
+      "uz": "APhO 2000-yildan beri Osiyo va Okeaniya mamlakatlari oʻquvchilari uchun oʻtkaziladi. Oʻzbekiston 2025-yildan qatnashadi. 2027-yilda olimpiada Tailandda oʻtadi, aniq sanalar hali eʼlon qilinmagan.",
+      "ru": "APhO проводится с 2000 года для школьников стран Азии и Океании. Узбекистан участвует с 2025 года. В 2027 году олимпиада пройдёт в Таиланде, точные даты пока не объявлены.",
+      "en": "APhO has been held since 2000 for students from Asia and Oceania. Uzbekistan has taken part since 2025. The 2027 edition is in Thailand; exact dates have not been announced."
+    },
+    "organizer": "Asian Physics Olympiad",
+    "country": "TH",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "physics"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://apho2026.kr/en/",
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "apio",
+    "type": "olympiad",
+    "title": {
+      "uz": "Osiyo-Tinch okeani informatika olimpiadasi (APIO)",
+      "ru": "Азиатско-Тихоокеанская олимпиада по информатике (APIO)",
+      "en": "Asia-Pacific Informatics Olympiad (APIO)"
+    },
+    "short_description": {
+      "uz": "IOI formatiga yaqin algoritmik dasturlash olimpiadasi.",
+      "ru": "Олимпиада по алгоритмическому программированию в формате, близком к IOI.",
+      "en": "An algorithmic programming olympiad in a format close to IOI."
+    },
+    "description": {
+      "uz": "APIO Osiyo va Gʻarbiy Tinch okeani mamlakatlari oʻquvchilari uchun oʻtkaziladi. Asosiy eʼtibor algoritmik masalalarni yechishga qaratilgan. Oʻzbekiston 2020-yildan qatnashadi.",
+      "ru": "APIO проводится для школьников стран Азии и западной части Тихого океана. Основное — решение алгоритмических задач. Узбекистан участвует с 2020 года.",
+      "en": "APIO is held for students from Asia and the Western Pacific and focuses on solving algorithmic problems. Uzbekistan has taken part since 2020."
+    },
+    "organizer": "Asia-Pacific Informatics Olympiad",
+    "country": null,
+    "city": null,
+    "format": null,
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://hkoi.org/en/",
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "fipho",
+    "type": "olympiad",
+    "title": {
+      "uz": "Ahmad al-Fargʻoniy nomidagi xalqaro fizika olimpiadasi (FIPhO)",
+      "ru": "Международная олимпиада по физике имени Ахмада аль-Фергани (FIPhO)",
+      "en": "Ahmad al-Farghani International Physics Olympiad (FIPhO)"
+    },
+    "short_description": {
+      "uz": "Oʻzbekistonda oʻtkaziladigan xalqaro fizika olimpiadasi.",
+      "ru": "Международная олимпиада по физике, которую проводит Узбекистан.",
+      "en": "An international physics olympiad hosted by Uzbekistan."
+    },
+    "description": {
+      "uz": "Olimpiada turli mamlakatlardan iqtidorli yosh fiziklarni birlashtiradi. 2026-yilda olimpiada 10–17-oktabr kunlari Samarqandda oʻtdi, unga 20 mamlakatdan 250 ga yaqin ishtirokchi roʻyxatdan oʻtgan. 2027-yilgi sanalar hali eʼlon qilinmagan.",
+      "ru": "Олимпиада собирает одарённых юных физиков из разных стран. В 2026 году она прошла 10–17 октября в Самарканде, зарегистрировались около 250 участников из 20 стран. Даты 2027 года пока не объявлены.",
+      "en": "The olympiad brings together gifted young physicists from many countries. In 2026 it ran on 10–17 October in Samarkand, with about 250 registered participants from 20 countries. The 2027 dates have not been announced."
+    },
+    "organizer": "Science Olympiad Center (Uzbekistan)",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "physics"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://fipho.uz/",
+    "sources": [
+      "https://fipho.uz/",
+      "https://olympcenter.uz/en/olympiads/mintaqaviy",
+      "https://olympcenter.uz/en/olympiads"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team",
+      "hosted-in-uzbekistan"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "arbicho",
+    "type": "olympiad",
+    "title": {
+      "uz": "Abu Rayhon Beruniy nomidagi xalqaro kimyo olimpiadasi (ARBIChO)",
+      "ru": "Международная олимпиада по химии имени Абу Райхана Беруни (ARBIChO)",
+      "en": "Abu Rayhan Biruni International Chemistry Olympiad (ARBIChO)"
+    },
+    "short_description": {
+      "uz": "Oʻzbekistonda oʻtkaziladigan, nazariy va amaliy turlardan iborat kimyo olimpiadasi.",
+      "ru": "Олимпиада по химии в Узбекистане с теоретическим и практическим турами.",
+      "en": "A chemistry olympiad hosted by Uzbekistan, with theory and practical rounds."
+    },
+    "description": {
+      "uz": "Olimpiada kimyo boʻyicha chuqur bilim va eksperimental koʻnikmalarni baholaydi. 2026-yilda 3-olimpiada 3–10-noyabr kunlari Nukusda oʻtdi, unga 40 dan ortiq mamlakatdan 300 ga yaqin ishtirokchi roʻyxatdan oʻtgan. 2027-yilgi sanalar hali eʼlon qilinmagan.",
+      "ru": "Олимпиада оценивает глубокие знания химии и экспериментальные навыки. 3-я олимпиада прошла 3–10 ноября 2026 года в Нукусе, зарегистрировались около 300 участников из более чем 40 стран. Даты 2027 года пока не объявлены.",
+      "en": "The olympiad assesses deep chemistry knowledge and lab skills. The 3rd edition took place in Nukus on 3–10 November 2026, with about 300 registered participants from 40+ countries. The 2027 dates have not been announced."
+    },
+    "organizer": "Science Olympiad Center (Uzbekistan)",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "chemistry"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://www.arbicho.uz/",
+    "sources": [
+      "https://www.arbicho.uz/",
+      "https://olympcenter.uz/en/olympiads/mintaqaviy",
+      "https://olympcenter.uz/en/olympiads"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team",
+      "hosted-in-uzbekistan"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "aibo",
+    "type": "olympiad",
+    "title": {
+      "uz": "Abu Ali ibn Sino nomidagi xalqaro biologiya olimpiadasi (AIBO)",
+      "ru": "Международная олимпиада по биологии имени Абу Али ибн Сины (AIBO)",
+      "en": "Abu Ali Ibn Sina International Biology Olympiad (AIBO)"
+    },
+    "short_description": {
+      "uz": "Oʻzbekistonda oʻtkaziladigan xalqaro biologiya olimpiadasi.",
+      "ru": "Международная олимпиада по биологии, которую проводит Узбекистан.",
+      "en": "An international biology olympiad hosted by Uzbekistan."
+    },
+    "description": {
+      "uz": "AIBO nazariy bilimlar bilan birga amaliy va laboratoriya koʻnikmalarini baholaydi. Olimpiada 2024-yilda tashkil etilgan; 2026-yilda 20–27-aprel kunlari Namanganda 12 mamlakatdan 140 dan ortiq ishtirokchi bilan oʻtdi. Keyingi olimpiada sanalari hali eʼlon qilinmagan.",
+      "ru": "AIBO оценивает теоретические знания, а также практические и лабораторные навыки. Олимпиада основана в 2024 году; в 2026 году прошла 20–27 апреля в Намангане, участвовали более 140 школьников из 12 стран. Даты следующей олимпиады пока не объявлены.",
+      "en": "AIBO assesses theory along with practical and lab skills. It was founded in 2024; the 2026 edition took place in Namangan on 20–27 April with 140+ participants from 12 countries. Dates of the next edition have not been announced."
+    },
+    "organizer": "Science Olympiad Center (Uzbekistan)",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "biology"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://www.aibo.uz/",
+    "sources": [
+      "https://www.aibo.uz/",
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team",
+      "hosted-in-uzbekistan"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "khimio",
+    "type": "olympiad",
+    "title": {
+      "uz": "Al-Xorazmiy nomidagi xalqaro matematika va informatika olimpiadasi (KhIMIO)",
+      "ru": "Международная олимпиада по математике и информатике имени аль-Хорезми (KhIMIO)",
+      "en": "Al-Khwarizmi International Mathematics and Informatics Olympiad (KhIMIO)"
+    },
+    "short_description": {
+      "uz": "Toshkentda oʻtadigan matematika va informatika boʻyicha xalqaro olimpiada.",
+      "ru": "Международная олимпиада по математике и информатике в Ташкенте.",
+      "en": "An international mathematics and informatics olympiad in Tashkent."
+    },
+    "description": {
+      "uz": "KhIMIO umumtaʼlim maktablari oʻquvchilari uchun oʻtkaziladi. 2026-yilda 4-olimpiada 1–7-iyun kunlari Toshkent viloyati Boʻstonliq tumanida 17 mamlakatdan 270 dan ortiq ishtirokchi bilan boʻlib oʻtgan. 2027-yilgi sanalar hali eʼlon qilinmagan.",
+      "ru": "KhIMIO проводится для учеников общеобразовательных школ. 4-я олимпиада прошла 1–7 июня 2026 года в Бостанлыкском районе Ташкентской области: более 270 участников из 17 стран. Даты 2027 года пока не объявлены.",
+      "en": "KhIMIO is held for students of general secondary schools. The 4th edition took place on 1–7 June 2026 in Bostanlyk district, Tashkent region, with 270+ participants from 17 countries. The 2027 dates have not been announced."
+    },
+    "organizer": "Science Olympiad Center (Uzbekistan)",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math",
+      "computer_science"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://www.khimio.uz/",
+    "sources": [
+      "https://www.khimio.uz/",
+      "https://olympcenter.uz/en/olympiads/mintaqaviy",
+      "https://olympcenter.uz/en/olympiads"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team",
+      "hosted-in-uzbekistan"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "gerio",
+    "type": "olympiad",
+    "title": {
+      "uz": "Buyuk Sharq Uygʻonishi xalqaro olimpiadasi (GERIO)",
+      "ru": "Международная олимпиада «Великое Восточное Возрождение» (GERIO)",
+      "en": "Great Eastern Renaissance International Olympiad (GERIO)"
+    },
+    "short_description": {
+      "uz": "Sharq tarixi, madaniyati va ilmiy merosiga bagʻishlangan xalqaro olimpiada.",
+      "ru": "Международная олимпиада по истории, культуре и научному наследию Востока.",
+      "en": "An international olympiad on Eastern history, culture and intellectual heritage."
+    },
+    "description": {
+      "uz": "GERIO 2026-yilda Oʻzbekistonda tashkil etilgan yangi olimpiada va Sharq tarixi, madaniyati va ilmiy merosiga bagʻishlangan. Birinchi olimpiada 2026-yil 5–7-may kunlari Toshkentda 5 xorijiy davlatdan 70 ga yaqin ishtirokchi bilan oʻtdi. Keyingi olimpiada sanalari hali eʼlon qilinmagan.",
+      "ru": "GERIO — новая олимпиада, основанная в Узбекистане в 2026 году и посвящённая истории, культуре и научному наследию Востока. Первая олимпиада прошла 5–7 мая 2026 года в Ташкенте, участвовали около 70 человек из 5 зарубежных стран. Даты следующей олимпиады пока не объявлены.",
+      "en": "GERIO is a new olympiad founded in Uzbekistan in 2026, devoted to Eastern history, culture and intellectual heritage. The first edition took place in Tashkent on 5–7 May 2026 with about 70 participants from 5 foreign countries. Dates of the next edition have not been announced."
+    },
+    "organizer": "Science Olympiad Center (Uzbekistan)",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "history"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://gerio.uz/",
+    "sources": [
+      "https://gerio.uz/",
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team",
+      "hosted-in-uzbekistan"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "egoi",
+    "type": "olympiad",
+    "title": {
+      "uz": "Yevropa qizlar informatika olimpiadasi (EGOI)",
+      "ru": "Европейская олимпиада девушек по информатике (EGOI)",
+      "en": "European Girls' Olympiad in Informatics (EGOI)"
+    },
+    "short_description": {
+      "uz": "Qizlar uchun algoritmlar va dasturlash boʻyicha xalqaro olimpiada.",
+      "ru": "Международная олимпиада по алгоритмам и программированию для девушек.",
+      "en": "An international algorithms and programming olympiad for girls."
+    },
+    "description": {
+      "uz": "EGOI 2021-yildan beri oʻtkaziladi va informatikada qizlar ishtirokini qoʻllab-quvvatlaydi. Oʻzbekiston 2024-yildan qatnashadi. 2027-yilda olimpiada Polshada boʻladi, aniq sanalar hali eʼlon qilinmagan.",
+      "ru": "EGOI проводится с 2021 года и поддерживает участие девушек в информатике. Узбекистан участвует с 2024 года. В 2027 году олимпиада пройдёт в Польше, точные даты пока не объявлены.",
+      "en": "EGOI has run since 2021 to support girls in computer science. Uzbekistan has taken part since 2024. The 2027 edition is in Poland; exact dates have not been announced."
+    },
+    "organizer": "European Girls' Olympiad in Informatics",
+    "country": "PL",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://egoi.org/",
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team",
+      "girls"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "egmo",
+    "type": "olympiad",
+    "title": {
+      "uz": "Yevropa qizlar matematika olimpiadasi (EGMO)",
+      "ru": "Европейская математическая олимпиада для девушек (EGMO)",
+      "en": "European Girls' Mathematical Olympiad (EGMO)"
+    },
+    "short_description": {
+      "uz": "Har yili oʻtkaziladigan qizlar uchun xalqaro matematika olimpiadasi.",
+      "ru": "Ежегодная международная математическая олимпиада для девушек.",
+      "en": "An annual international mathematics olympiad for girls."
+    },
+    "description": {
+      "uz": "EGMO 2012-yildan beri har yili oʻtkaziladi. Oʻzbekiston qizlari 2025-yilda ilk bor qatnashgan. 2027-yilda olimpiada Xorvatiyaning Shibenik shahrida oʻtadi, aniq sanalar hali eʼlon qilinmagan.",
+      "ru": "EGMO проводится ежегодно с 2012 года. Девушки из Узбекистана впервые участвовали в 2025 году. В 2027 году олимпиада пройдёт в Шибенике (Хорватия), точные даты пока не объявлены.",
+      "en": "EGMO has been held every year since 2012. Girls from Uzbekistan first took part in 2025. The 2027 edition is in Šibenik, Croatia; exact dates have not been announced."
+    },
+    "organizer": "European Girls' Mathematical Olympiad",
+    "country": "HR",
+    "city": "Šibenik",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://www.egmo.org/",
+    "sources": [
+      "https://www.egmo.org/",
+      "https://www.egmo.org/egmos/egmo15/countries/",
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team",
+      "girls"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "apmo",
+    "type": "olympiad",
+    "title": {
+      "uz": "Osiyo-Tinch okeani matematika olimpiadasi (APMO)",
+      "ru": "Азиатско-Тихоокеанская математическая олимпиада (APMO)",
+      "en": "Asian Pacific Mathematics Olympiad (APMO)"
+    },
+    "short_description": {
+      "uz": "Tinch okeani mintaqasi oʻquvchilari uchun matematika olimpiadasi.",
+      "ru": "Математическая олимпиада для школьников Тихоокеанского региона.",
+      "en": "A mathematics olympiad for school students of the Pacific region."
+    },
+    "description": {
+      "uz": "APMO 1989-yildan beri oʻtkaziladi va olimpiada matematikasi boʻyicha kuchli oʻquvchilarni sinaydi. Oʻzbekiston 2023-yildan qatnashadi. 2027-yilgi sanalar hali eʼlon qilinmagan.",
+      "ru": "APMO проводится с 1989 года и проверяет сильных школьников в олимпиадной математике. Узбекистан участвует с 2023 года. Даты 2027 года пока не объявлены.",
+      "en": "APMO has run since 1989 and challenges strong students in olympiad mathematics. Uzbekistan has taken part since 2023. The 2027 dates have not been announced."
+    },
+    "organizer": "Asian Pacific Mathematics Olympiad",
+    "country": null,
+    "city": null,
+    "format": null,
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://apmo.viasm.edu.vn/",
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ioai",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro sunʼiy intellekt olimpiadasi (IOAI)",
+      "ru": "Международная олимпиада по искусственному интеллекту (IOAI)",
+      "en": "International Olympiad in Artificial Intelligence (IOAI)"
+    },
+    "short_description": {
+      "uz": "Yuqori sinf oʻquvchilari uchun sunʼiy intellekt boʻyicha xalqaro olimpiada.",
+      "ru": "Международная олимпиада по искусственному интеллекту для старшеклассников.",
+      "en": "An international artificial-intelligence olympiad for senior school students."
+    },
+    "description": {
+      "uz": "IOAI 2024-yilda tashkil etilgan yangi fan olimpiadasi. Oʻzbekiston unda 2026-yilda ilk bor qatnashgan. 2027-yilda olimpiada Singapurda oʻtadi, aniq sanalar hali eʼlon qilinmagan.",
+      "ru": "IOAI — новая научная олимпиада, основанная в 2024 году. Узбекистан впервые участвовал в 2026 году. В 2027 году олимпиада пройдёт в Сингапуре, точные даты пока не объявлены.",
+      "en": "IOAI is a new science olympiad founded in 2024. Uzbekistan first took part in 2026. The 2027 edition is in Singapore; exact dates have not been announced."
+    },
+    "organizer": "International Olympiad in Artificial Intelligence",
+    "country": "SG",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": {
+      "uz": "Oʻquvchilar Oʻzbekiston terma jamoasi tarkibida qatnashadi. Jamoani Fan olimpiadalari markazi respublika fan olimpiadasi va saralash bosqichlari natijalariga koʻra shakllantiradi.",
+      "ru": "Школьники участвуют в составе сборной Узбекистана. Сборную формирует Центр научных олимпиад по итогам республиканской олимпиады и отборочных этапов.",
+      "en": "Students take part as members of Uzbekistan's national team, which the Science Olympiad Center selects through the national olympiad and selection rounds."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Shaxsiy ariza yoʻq: yoʻl respublika fan olimpiadasidan boshlanadi.",
+      "ru": "Личной заявки нет: путь начинается с республиканской олимпиады.",
+      "en": "No personal application: the path starts with the national olympiad."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "official_url": "https://ioai-official.org/",
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/mintaqaviy"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "national-team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uz-main-national-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Umumtaʼlim fanlari boʻyicha respublika olimpiadasi (Asosiy olimpiada)",
+      "ru": "Республиканская олимпиада по общеобразовательным предметам (Основная олимпиада)",
+      "en": "National Science Olympiad of Uzbekistan (Main Olympiad)"
+    },
+    "short_description": {
+      "uz": "17 fan boʻyicha toʻrt bosqichli asosiy olimpiada: gʻoliblar imtihonsiz davlat grantiga kiradi.",
+      "ru": "Главная олимпиада страны по 17 предметам в четыре этапа: победители поступают на грант без экзаменов.",
+      "en": "The main four-stage olympiad in 17 subjects; winners enter university on a state grant without exams."
+    },
+    "description": {
+      "uz": "Olimpiada maktab (sentabr), tuman (oktabr), viloyat (noyabr) va respublika (mart–aprel) bosqichlarida oʻtadi. 9–11-sinf oʻquvchilari hamda akademik litsey va texnikumlarning 1–2-kurs talabalari qatnashadi. Respublika bosqichi gʻoliblari oliy taʼlimga imtihonsiz, davlat granti asosida qabul qilinadi.",
+      "ru": "Олимпиада проходит в четыре этапа: школьный (сентябрь), районный (октябрь), областной (ноябрь) и республиканский (март–апрель). Участвуют ученики 9–11 классов и студенты 1–2 курсов академических лицеев и техникумов. Победители республиканского этапа поступают в вуз на госгрант без экзаменов.",
+      "en": "The olympiad has four stages: school (September), district (October), regional (November) and national final (March–April). It is open to grades 9–11 and first- and second-year students of academic lyceums and vocational schools. National winners are admitted to university on a state grant without entrance exams."
+    },
+    "organizer": "Ministry of Preschool and School Education of Uzbekistan — Science Olympiad Center",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "math",
+      "computer_science",
+      "physics",
+      "chemistry",
+      "biology",
+      "languages",
+      "literature",
+      "history",
+      "geography",
+      "law"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Maktab bosqichi har yili sentabrda boshlanadi.",
+      "ru": "Школьный этап начинается каждый год в сентябре.",
+      "en": "The school stage starts every September."
+    },
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 9,
+    "official_url": "https://olympcenter.uz/en/olympiads/local",
+    "application_url": "https://olimpiada.uzedu.uz/",
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/local",
+      "https://olimpiada.uzedu.uz/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national",
+      "admission-benefits"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uz-olympiad-visually-impaired",
+    "type": "olympiad",
+    "title": {
+      "uz": "Koʻzi ojiz bolalar ixtisoslashtirilgan maktab-internatlari oʻquvchilari olimpiadasi",
+      "ru": "Олимпиада для учеников специализированных школ-интернатов для слабовидящих детей",
+      "en": "Olympiad for students of specialised boarding schools for visually impaired children"
+    },
+    "short_description": {
+      "uz": "9–11-sinflar uchun ikki bosqichli fan olimpiadasi.",
+      "ru": "Двухэтапная предметная олимпиада для 9–11 классов.",
+      "en": "A two-stage subject olympiad for grades 9–11."
+    },
+    "description": {
+      "uz": "Olimpiada matematika, ona tili va adabiyoti, rus tili va tarix fanlari boʻyicha oʻtadi. Hududiy bosqich noyabrda, respublika finali martda boʻladi. Gʻoliblar diplom, sertifikat va qimmatbaho sovgʻalar bilan taqdirlanadi.",
+      "ru": "Олимпиада проводится по математике, родному языку и литературе, русскому языку и истории. Региональный этап — в ноябре, республиканский финал — в марте. Победители получают дипломы, сертификаты и ценные призы.",
+      "en": "The olympiad covers mathematics, native language and literature, Russian and history. The regional stage is in November and the national final in March. Winners receive diplomas, certificates and prizes."
+    },
+    "organizer": "Ministry of Preschool and School Education of Uzbekistan — Science Olympiad Center",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "math",
+      "languages",
+      "literature",
+      "history"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 11,
+    "official_url": "https://olympcenter.uz/en/olympiads/local",
+    "application_url": null,
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/local"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national",
+      "inclusive"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uz-engineering-invention-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Muhandislik va ixtirochilik olimpiadasi",
+      "ru": "Олимпиада по инженерии и изобретательству",
+      "en": "Engineering & Invention Olympiad"
+    },
+    "short_description": {
+      "uz": "11-sinf oʻquvchilari uchun muhandislik olimpiadasi: gʻoliblar imtihonsiz grantga kiradi.",
+      "ru": "Инженерная олимпиада для 11 классов: победители поступают на грант без экзаменов.",
+      "en": "An engineering olympiad for grade 11; winners enter university on a grant without exams."
+    },
+    "description": {
+      "uz": "Olimpiada toʻrt bosqichdan iborat: maktab (mart), tuman (mart–aprel), viloyat (aprel) va respublika (aprel–may). Topshiriqlar test, yozma ish va amaliy ishni oʻz ichiga oladi. Respublika gʻoliblari oliy taʼlimga imtihonsiz, toʻliq davlat granti asosida qabul qilinadi.",
+      "ru": "Олимпиада проходит в четыре этапа: школьный (март), районный (март–апрель), областной (апрель) и республиканский (апрель–май). Задания — тест, письменная и практическая работа. Победители республиканского этапа поступают в вуз на полный госгрант без экзаменов.",
+      "en": "The olympiad has four stages: school (March), district (March–April), regional (April) and national (April–May). Tasks include a test, written work and a practical assignment. National winners are admitted to university on a full state grant without exams."
+    },
+    "organizer": "Ministry of Preschool and School Education of Uzbekistan — Science Olympiad Center",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "engineering",
+      "physics"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 3,
+    "official_url": "https://olympcenter.uz/en/olympiads/local",
+    "application_url": null,
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/local"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national",
+      "admission-benefits"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uz-robo-coding-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Robo-Coding olimpiadasi",
+      "ru": "Олимпиада Robo-Coding",
+      "en": "Robo-Coding Olympiad"
+    },
+    "short_description": {
+      "uz": "5–11-sinflar uchun robototexnika va dasturlash olimpiadasi.",
+      "ru": "Олимпиада по робототехнике и программированию для 5–11 классов.",
+      "en": "A robotics and coding olympiad for grades 5–11."
+    },
+    "description": {
+      "uz": "Olimpiada maktab (oktabr), tuman (dekabr), viloyat (fevral) va respublika (aprel) bosqichlarida oʻtadi. Gʻoliblar robototexnika toʻplamlari, diplomlar va iqtidorni rivojlantirish grantlari bilan taqdirlanadi. Mukofot jamgʻarmasi — 200 bazaviy hisoblash miqdori.",
+      "ru": "Олимпиада проходит в четыре этапа: школьный (октябрь), районный (декабрь), областной (февраль) и республиканский (апрель). Победители получают наборы по робототехнике, дипломы и гранты на развитие. Призовой фонд — 200 БРВ.",
+      "en": "The olympiad runs in four stages: school (October), district (December), regional (February) and national (April). Winners receive robotics kits, diplomas and talent grants. The prize fund is 200 times the base calculation amount."
+    },
+    "organizer": "Ministry of Preschool and School Education of Uzbekistan — Science Olympiad Center",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "robotics",
+      "computer_science"
+    ],
+    "grade_min": 5,
+    "grade_max": 11,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 10,
+    "official_url": "https://olympcenter.uz/en/olympiads/local",
+    "application_url": null,
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/local"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uz-korean-language-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Koreys tili boʻyicha respublika olimpiadasi",
+      "ru": "Республиканская олимпиада по корейскому языку",
+      "en": "National Korean Language Olympiad"
+    },
+    "short_description": {
+      "uz": "9–11-sinflar uchun koreys tili olimpiadasi: gʻoliblar Janubiy Koreyaga oʻquv safariga boradi.",
+      "ru": "Олимпиада по корейскому языку для 9–11 классов: победители едут в учебную поездку в Южную Корею.",
+      "en": "A Korean-language olympiad for grades 9–11; winners go on a study trip to South Korea."
+    },
+    "description": {
+      "uz": "Olimpiada ikki bosqichda oʻtadi: hududiy (noyabr) va respublika finali (dekabr). Gʻoliblar Janubiy Koreyaga oʻquv safari va xalqaro til sertifikatlarini oladi.",
+      "ru": "Олимпиада проходит в два этапа: региональный (ноябрь) и республиканский финал (декабрь). Победители получают учебную поездку в Южную Корею и международные языковые сертификаты.",
+      "en": "The olympiad has two stages: regional (November) and national final (December). Winners receive a study trip to South Korea and international language certificates."
+    },
+    "organizer": "Ministry of Preschool and School Education of Uzbekistan — Science Olympiad Center",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "languages"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 11,
+    "official_url": "https://olympcenter.uz/en/olympiads/local",
+    "application_url": null,
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/local"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uz-financial-literacy-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Moliyaviy savodxonlik olimpiadasi",
+      "ru": "Олимпиада по финансовой грамотности",
+      "en": "Financial Literacy Olympiad"
+    },
+    "short_description": {
+      "uz": "8–10-sinflar uchun moliyaviy va iqtisodiy savodxonlik olimpiadasi.",
+      "ru": "Олимпиада по финансовой и экономической грамотности для 8–10 классов.",
+      "en": "A financial and economic literacy olympiad for grades 8–10."
+    },
+    "description": {
+      "uz": "Olimpiada tuman (fevral), viloyat (aprel) va respublika (may–iyul) bosqichlarida oʻtadi. Gʻoliblar hamkor moliya tashkilotlaridan maxsus stipendiyalar, diplomlar va mukofotlar oladi.",
+      "ru": "Олимпиада проходит в три этапа: районный (февраль), областной (апрель) и республиканский (май–июль). Победители получают специальные стипендии, дипломы и призы от партнёрских финансовых организаций.",
+      "en": "The olympiad runs in three stages: district (February), regional (April) and national (May–July). Winners receive special scholarships, diplomas and awards from partner financial institutions."
+    },
+    "organizer": "Ministry of Preschool and School Education of Uzbekistan — Science Olympiad Center",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "economics"
+    ],
+    "grade_min": 8,
+    "grade_max": 10,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 2,
+    "official_url": "https://olympcenter.uz/en/olympiads/local",
+    "application_url": null,
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/local"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uz-stem-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "STEM olimpiadasi",
+      "ru": "STEM-олимпиада",
+      "en": "STEM Olympiad"
+    },
+    "short_description": {
+      "uz": "5–11-sinflar uchun STEM va amaliy fanlar olimpiadasi.",
+      "ru": "Олимпиада по STEM и прикладным наукам для 5–11 классов.",
+      "en": "A STEM and applied sciences olympiad for grades 5–11."
+    },
+    "description": {
+      "uz": "Olimpiada maktab (oktabr), tuman (dekabr), viloyat (yanvar) va respublika (iyul) bosqichlarida oʻtadi. Gʻoliblar Oʻzbekiston nomidan xalqaro ilmiy koʻrgazmalarda qatnashish imkoniga ega boʻladi.",
+      "ru": "Олимпиада проходит в четыре этапа: школьный (октябрь), районный (декабрь), областной (январь) и республиканский (июль). Победители могут представить Узбекистан на международных научных выставках.",
+      "en": "The olympiad runs in four stages: school (October), district (December), regional (January) and national (July). Winners can represent Uzbekistan at international science fairs."
+    },
+    "organizer": "Ministry of Preschool and School Education of Uzbekistan — Science Olympiad Center",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "national",
+    "subjects": [
+      "engineering",
+      "physics",
+      "math"
+    ],
+    "grade_min": 5,
+    "grade_max": 11,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 10,
+    "official_url": "https://olympcenter.uz/en/olympiads/local",
+    "application_url": null,
+    "sources": [
+      "https://olympcenter.uz/en/olympiads/local"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan-national"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "euclid-math-contest",
+    "type": "olympiad",
+    "title": {
+      "uz": "Evklid matematika tanlovi (Vaterloo universiteti)",
+      "ru": "Математический конкурс Euclid (Университет Ватерлоо)",
+      "en": "Euclid Mathematics Contest (University of Waterloo)"
+    },
+    "short_description": {
+      "uz": "Yuqori sinf oʻquvchilari uchun xalqaro yozma matematika tanlovi.",
+      "ru": "Международный письменный конкурс по математике для старшеклассников.",
+      "en": "An international written mathematics contest for senior secondary students."
+    },
+    "description": {
+      "uz": "Tanlovni Vaterloo universitetining CEMC markazi oʻtkazadi, unda har yili dunyo boʻylab 25 mingdan ortiq oʻquvchi qatnashadi. Tanlov maktab yoki markazda nazoratchi ishtirokida yoziladi; buyurtmani oʻqituvchi beradi. 2027-yilda Amerikadan tashqarida 7-aprelda oʻtadi.",
+      "ru": "Конкурс проводит центр CEMC Университета Ватерлоо, каждый год в нём участвуют более 25 тысяч школьников по всему миру. Работа пишется в школе или центре под наблюдением; заказ оформляет учитель. В 2027 году за пределами Америки конкурс пройдёт 7 апреля.",
+      "en": "The contest is run by the University of Waterloo's CEMC and written by over 25,000 students worldwide each year. It is written at a school or centre under supervision, and a teacher places the order. In 2027 it takes place on 7 April outside the Americas."
+    },
+    "organizer": "Centre for Education in Mathematics and Computing (CEMC), University of Waterloo",
+    "country": "CA",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 18,
+    "fee_currency": "CAD",
+    "eligibility_notes": {
+      "uz": "Asosan maktabning bitiruvchi sinf oʻquvchilari uchun; quyi sinflar ham qatnashishi mumkin. Ishtirok badali — har bir oʻquvchi uchun 18 Kanada dollari va buyurtma uchun qoʻshimcha toʻlovlar.",
+      "ru": "Прежде всего для выпускного класса, но могут участвовать и младшие классы. Взнос — 18 канадских долларов за участника плюс сборы за заказ.",
+      "en": "Aimed at students in their final year of secondary school; younger students may also write it. The fee is CAD 18 per participant plus order fees."
+    },
+    "application_deadline": "2027-03-11",
+    "deadline_note": {
+      "uz": "11-mart — maktab yoki markaz uchun buyurtma berishning oxirgi kuni.",
+      "ru": "11 марта — последний день заказа для школы или центра.",
+      "en": "11 March is the ordering deadline for schools and centres."
+    },
+    "event_start": "2027-04-07",
+    "event_end": "2027-04-07",
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 3,
+    "official_url": "https://cemc.uwaterloo.ca/contests/euclid",
+    "sources": [
+      "https://cemc.uwaterloo.ca/contests/euclid"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "open-entry"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "purple-comet-math-meet",
+    "type": "olympiad",
+    "title": {
+      "uz": "Purple Comet! matematika musobaqasi",
+      "ru": "Математическое соревнование Purple Comet!",
+      "en": "Purple Comet! Math Meet"
+    },
+    "short_description": {
+      "uz": "Bepul xalqaro onlayn jamoaviy matematika musobaqasi.",
+      "ru": "Бесплатное международное онлайн-соревнование по математике для команд.",
+      "en": "A free international online team mathematics competition."
+    },
+    "description": {
+      "uz": "Musobaqada 1 dan 6 nafargacha oʻquvchidan iborat jamoalar qatnashadi va oʻn kunlik oynada qulay vaqtni tanlaydi. Oʻrta va yuqori sinflar uchun alohida darajalar bor. 2027-yilda musobaqa 6–15-aprel kunlari oʻtadi.",
+      "ru": "Участвуют команды от одного до шести школьников, которые сами выбирают время в десятидневном окне. Есть отдельные уровни для средней и старшей школы. В 2027 году соревнование пройдёт 6–15 апреля.",
+      "en": "Teams of one to six students take part and pick a start time within a ten-day window. There are separate middle-school and high-school levels. The 2027 contest runs on 6–15 April."
+    },
+    "organizer": "Purple Comet! Math Meet",
+    "country": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "deadline_note": {
+      "uz": "Jamoani nazoratchi (oʻqituvchi) musobaqa oynasi ochilishidan oldin roʻyxatdan oʻtkazadi.",
+      "ru": "Команду регистрирует руководитель (учитель) до начала окна соревнования.",
+      "en": "A supervisor (teacher) registers the team before the contest window opens."
+    },
+    "event_start": "2027-04-06",
+    "event_end": "2027-04-15",
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 4,
+    "official_url": "https://purplecomet.org/",
+    "sources": [
+      "https://purplecomet.org/",
+      "https://purplecomet.org/information"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "open-entry",
+      "team"
+    ],
+    "status": "published"
+  }
+]

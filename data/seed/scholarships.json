@@ -1,0 +1,3553 @@
+[
+  {
+    "slug": "harvard-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Harvard University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Harvard University: финансовая помощь иностранцам",
+      "en": "Harvard University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Harvard University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Harvard University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Harvard University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Harvard University xorijlik abituriyentlarga ehtiyojga asoslangan moliyaviy yordam beradi; miqdori oilaning daromadiga bogʻliq. Regular Decision boʻyicha ariza muddati — 2027-yil 1-yanvar. Xorijlik talabalar AQSh fuqarolari bilan bir xil shartlarda yordam oladi.",
+      "ru": "Harvard University даёт иностранным абитуриентам финансовую помощь по нуждаемости; её размер зависит от доходов семьи. Срок заявки Regular Decision — 1 января 2027 года. Иностранцы получают помощь на тех же условиях, что и граждане США.",
+      "en": "Harvard University offers need-based financial aid to international applicants; the amount depends on family income. The Regular Decision deadline is 1 January 2027. International students receive aid on the same terms as US citizens."
+    },
+    "organizer": "Harvard University",
+    "country": "US",
+    "city": "Cambridge",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-01",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "application_url": null,
+    "sources": [
+      "https://college.harvard.edu/admissions/apply/international-applicants",
+      "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "mit-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "MIT: xorijliklar uchun moliyaviy yordam",
+      "ru": "MIT: финансовая помощь иностранцам",
+      "en": "MIT: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "MIT (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в MIT (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at MIT (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "MIT qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Regular Decision boʻyicha ariza 2027-yil 4-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-fevralgacha topshiriladi.",
+      "ru": "MIT покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. Заявку Regular Decision подают до 4 января 2027 года, документы на финансовую помощь — до 15 февраля 2027 года.",
+      "en": "MIT meets 100% of the calculated financial need of every admitted student, international students included. Regular Decision applications are due by 4 January 2027 and financial aid documents by 15 February 2027."
+    },
+    "organizer": "MIT",
+    "country": "US",
+    "city": "Cambridge",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+    "application_url": null,
+    "sources": [
+      "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+      "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "princeton-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Princeton University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Princeton University: финансовая помощь иностранцам",
+      "en": "Princeton University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Princeton University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Princeton University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Princeton University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Princeton University xalqaro abituriyentlarni ham oilaning toʻlov qobiliyatiga qaramasdan koʻrib chiqadi (need-blind) va qabul qilinganlarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Yordam kreditlarsiz beriladi. Regular Decision boʻyicha ariza muddati — 2027-yil 1-yanvar.",
+      "ru": "Princeton University рассматривает заявки иностранцев без учёта того, может ли семья платить (need-blind), и покрывает 100% рассчитанной финансовой потребности принятых. Помощь даётся без кредитов. Срок заявки Regular Decision — 1 января 2027 года.",
+      "en": "Princeton University reviews international applicants without regard to ability to pay (need-blind) and meets 100% of the calculated financial need of those admitted. Aid is given without loans. The Regular Decision deadline is 1 January 2027."
+    },
+    "organizer": "Princeton University",
+    "country": "US",
+    "city": "Princeton",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida; maktabda ingliz tilida oʻqimaganlar TOEFL yoki IELTS topshiradi.",
+      "ru": "Обучение на английском; если школа не англоязычная, нужен TOEFL или IELTS.",
+      "en": "Teaching is in English; applicants from non-English-medium schools submit TOEFL or IELTS."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-01",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://admission.princeton.edu/apply/international-students",
+    "application_url": null,
+    "sources": [
+      "https://admission.princeton.edu/apply/international-students",
+      "https://admission.princeton.edu/apply"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "need-blind",
+      "meets-full-need",
+      "no-loans"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "yale-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Yale University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Yale University: финансовая помощь иностранцам",
+      "en": "Yale University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Yale University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Yale University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Yale University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Yale University xalqaro abituriyentlarni ham oilaning toʻlov qobiliyatiga qaramasdan koʻrib chiqadi (need-blind) va qabul qilinganlarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Regular Decision boʻyicha ariza 2027-yil 2-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-fevralgacha topshiriladi.",
+      "ru": "Yale University рассматривает заявки иностранцев без учёта того, может ли семья платить (need-blind), и покрывает 100% рассчитанной финансовой потребности принятых. Заявку Regular Decision подают до 2 января 2027 года, документы на финансовую помощь — до 15 февраля 2027 года.",
+      "en": "Yale University reviews international applicants without regard to ability to pay (need-blind) and meets 100% of the calculated financial need of those admitted. Regular Decision applications are due by 2 January 2027 and financial aid documents by 15 February 2027."
+    },
+    "organizer": "Yale University",
+    "country": "US",
+    "city": "New Haven",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-02",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://admissions.yale.edu/international",
+    "application_url": null,
+    "sources": [
+      "https://admissions.yale.edu/international",
+      "https://admissions.yale.edu/timelines",
+      "https://admissions.yale.edu/affordability"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "need-blind",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "amherst-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Amherst College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Amherst College: финансовая помощь иностранцам",
+      "en": "Amherst College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Amherst College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Amherst College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Amherst College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Amherst College xalqaro abituriyentlarni ham oilaning toʻlov qobiliyatiga qaramasdan koʻrib chiqadi (need-blind) va qabul qilinganlarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Regular Decision boʻyicha ariza 2027-yil 5-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-yanvargacha topshiriladi.",
+      "ru": "Amherst College рассматривает заявки иностранцев без учёта того, может ли семья платить (need-blind), и покрывает 100% рассчитанной финансовой потребности принятых. Заявку Regular Decision подают до 5 января 2027 года, документы на финансовую помощь — до 15 января 2027 года.",
+      "en": "Amherst College reviews international applicants without regard to ability to pay (need-blind) and meets 100% of the calculated financial need of those admitted. Regular Decision applications are due by 5 January 2027 and financial aid documents by 15 January 2027."
+    },
+    "organizer": "Amherst College",
+    "country": "US",
+    "city": "Amherst",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-05",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.amherst.edu/admission/apply/international",
+    "application_url": null,
+    "sources": [
+      "https://www.amherst.edu/admission/apply/international",
+      "https://www.amherst.edu/admission"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "need-blind",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "dartmouth-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Dartmouth College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Dartmouth College: финансовая помощь иностранцам",
+      "en": "Dartmouth College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Dartmouth College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Dartmouth College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Dartmouth College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Dartmouth College xalqaro abituriyentlarni ham oilaning toʻlov qobiliyatiga qaramasdan koʻrib chiqadi (need-blind) va qabul qilinganlarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Regular Decision boʻyicha ariza 2027-yil 1-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 1-fevralgacha topshiriladi.",
+      "ru": "Dartmouth College рассматривает заявки иностранцев без учёта того, может ли семья платить (need-blind), и покрывает 100% рассчитанной финансовой потребности принятых. Заявку Regular Decision подают до 1 января 2027 года, документы на финансовую помощь — до 1 февраля 2027 года.",
+      "en": "Dartmouth College reviews international applicants without regard to ability to pay (need-blind) and meets 100% of the calculated financial need of those admitted. Regular Decision applications are due by 1 January 2027 and financial aid documents by 1 February 2027."
+    },
+    "organizer": "Dartmouth College",
+    "country": "US",
+    "city": "Hanover",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-01",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+    "application_url": null,
+    "sources": [
+      "https://financialaid.dartmouth.edu/apply-aid/international-students",
+      "https://admissions.dartmouth.edu/apply-dartmouth"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "need-blind",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "bowdoin-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Bowdoin College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Bowdoin College: финансовая помощь иностранцам",
+      "en": "Bowdoin College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Bowdoin College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Bowdoin College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Bowdoin College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Bowdoin College xalqaro abituriyentlarni oilaning toʻlov qobiliyatiga qaramasdan koʻrib chiqadi (need-blind) va ularga ehtiyojga asoslangan yordam beradi. Regular Decision boʻyicha ariza 2027-yil 5-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 1-fevralgacha topshiriladi.",
+      "ru": "Bowdoin College рассматривает заявки иностранцев без учёта платёжеспособности семьи (need-blind) и даёт им помощь по нуждаемости. Заявку Regular Decision подают до 5 января 2027 года, документы на финансовую помощь — до 1 февраля 2027 года.",
+      "en": "Bowdoin College reviews international applicants without regard to ability to pay (need-blind) and gives them need-based aid. Regular Decision applications are due by 5 January 2027 and financial aid documents by 1 February 2027."
+    },
+    "organizer": "Bowdoin College",
+    "country": "US",
+    "city": "Brunswick",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-05",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.bowdoin.edu/admissions/apply/index.html",
+    "application_url": null,
+    "sources": [
+      "https://www.bowdoin.edu/admissions/apply/index.html",
+      "https://www.bowdoin.edu/admissions/apply/dates-deadlines/index.html"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "need-blind"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "brown-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Brown University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Brown University: финансовая помощь иностранцам",
+      "en": "Brown University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Brown University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Brown University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Brown University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Brown University xalqaro abituriyentlarni oilaning toʻlov qobiliyatiga qaramasdan koʻrib chiqadi (need-blind) va ularga ehtiyojga asoslangan yordam beradi. Regular Decision boʻyicha ariza 2027-yil 5-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 1-fevralgacha topshiriladi.",
+      "ru": "Brown University рассматривает заявки иностранцев без учёта платёжеспособности семьи (need-blind) и даёт им помощь по нуждаемости. Заявку Regular Decision подают до 5 января 2027 года, документы на финансовую помощь — до 1 февраля 2027 года.",
+      "en": "Brown University reviews international applicants without regard to ability to pay (need-blind) and gives them need-based aid. Regular Decision applications are due by 5 January 2027 and financial aid documents by 1 February 2027."
+    },
+    "organizer": "Brown University",
+    "country": "US",
+    "city": "Providence",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-05",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://admission.brown.edu/international/financial-aid",
+    "application_url": null,
+    "sources": [
+      "https://admission.brown.edu/international/financial-aid",
+      "https://admission.brown.edu/first-year/regular-decision",
+      "https://finaid.brown.edu/apply/first-year-international"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "need-blind"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "stanford-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Stanford University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Stanford University: финансовая помощь иностранцам",
+      "en": "Stanford University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Stanford University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Stanford University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Stanford University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Stanford University qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Regular Decision boʻyicha ariza muddati — 2027-yil 5-yanvar.",
+      "ru": "Stanford University покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. Срок заявки Regular Decision — 5 января 2027 года.",
+      "en": "Stanford University meets 100% of the calculated financial need of every admitted student, international students included. The Regular Decision deadline is 5 January 2027."
+    },
+    "organizer": "Stanford University",
+    "country": "US",
+    "city": "Stanford",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-05",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://admission.stanford.edu/apply/international/index.html",
+    "application_url": null,
+    "sources": [
+      "https://admission.stanford.edu/apply/international/index.html",
+      "https://admission.stanford.edu/apply/first-year/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "columbia-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Columbia University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Columbia University: финансовая помощь иностранцам",
+      "en": "Columbia University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Columbia University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Columbia University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Columbia University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Xorijliklar uchun Columbia University yordam soʻrovini qabulda hisobga oladi (need-aware), lekin qabul qilinganlarning hisoblangan ehtiyojini toʻliq qoplaydi. Regular Decision boʻyicha ariza 2027-yil 1-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-fevralgacha topshiriladi.",
+      "ru": "У иностранцев Columbia University учитывает запрос на помощь при приёме (need-aware), но принятым покрывает рассчитанную потребность полностью. Заявку Regular Decision подают до 1 января 2027 года, документы на финансовую помощь — до 15 февраля 2027 года.",
+      "en": "For international applicants Columbia University takes the aid request into account in admission (need-aware), but meets the full calculated need of those it admits. Regular Decision applications are due by 1 January 2027 and financial aid documents by 15 February 2027."
+    },
+    "organizer": "Columbia University",
+    "country": "US",
+    "city": "New York",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun. Yordamni qabulga ariza bilan birga soʻrash kerak: keyinroq soʻrab boʻlmaydi.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью. Помощь нужно запросить сразу в заявке на поступление: позже её не получить.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn. Aid has to be requested with the admission application; it cannot be added later."
+    },
+    "application_deadline": "2027-01-01",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://undergrad.admissions.columbia.edu/apply/international/aid",
+    "application_url": null,
+    "sources": [
+      "https://undergrad.admissions.columbia.edu/apply/international/aid",
+      "https://undergrad.admissions.columbia.edu/apply/firstyear"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uchicago-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "University of Chicago: xorijliklar uchun moliyaviy yordam",
+      "ru": "University of Chicago: финансовая помощь иностранцам",
+      "en": "University of Chicago: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "University of Chicago (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в University of Chicago (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at University of Chicago (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "University of Chicago xorijlik abituriyentlarga ehtiyojga asoslangan moliyaviy yordam beradi; miqdori oilaning daromadiga bogʻliq. Regular Decision boʻyicha ariza 2027-yil 4-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-fevralgacha topshiriladi.",
+      "ru": "University of Chicago даёт иностранным абитуриентам финансовую помощь по нуждаемости; её размер зависит от доходов семьи. Заявку Regular Decision подают до 4 января 2027 года, документы на финансовую помощь — до 15 февраля 2027 года.",
+      "en": "University of Chicago offers need-based financial aid to international applicants; the amount depends on family income. Regular Decision applications are due by 4 January 2027 and financial aid documents by 15 February 2027."
+    },
+    "organizer": "University of Chicago",
+    "country": "US",
+    "city": "Chicago",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun. Yordamni qabulga ariza bilan birga soʻrash kerak: keyinroq soʻrab boʻlmaydi.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью. Помощь нужно запросить сразу в заявке на поступление: позже её не получить.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn. Aid has to be requested with the admission application; it cannot be added later."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/",
+    "application_url": null,
+    "sources": [
+      "https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/",
+      "https://collegeadmissions.uchicago.edu/apply/application/",
+      "https://collegeadmissions.uchicago.edu/financial-support/applying-for-aid/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "duke-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Duke University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Duke University: финансовая помощь иностранцам",
+      "en": "Duke University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Duke University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Duke University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Duke University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Duke University xorijlik abituriyentlarga ehtiyojga asoslangan moliyaviy yordam beradi; miqdori oilaning daromadiga bogʻliq. Regular Decision boʻyicha ariza 2027-yil 4-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 1-fevralgacha topshiriladi.",
+      "ru": "Duke University даёт иностранным абитуриентам финансовую помощь по нуждаемости; её размер зависит от доходов семьи. Заявку Regular Decision подают до 4 января 2027 года, документы на финансовую помощь — до 1 февраля 2027 года.",
+      "en": "Duke University offers need-based financial aid to international applicants; the amount depends on family income. Regular Decision applications are due by 4 January 2027 and financial aid documents by 1 February 2027."
+    },
+    "organizer": "Duke University",
+    "country": "US",
+    "city": "Durham",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun. Yordamni qabulga ariza bilan birga soʻrash kerak: keyinroq soʻrab boʻlmaydi.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью. Помощь нужно запросить сразу в заявке на поступление: позже её не получить.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn. Aid has to be requested with the admission application; it cannot be added later."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://financialaid.duke.edu/international-students/",
+    "application_url": null,
+    "sources": [
+      "https://financialaid.duke.edu/international-students/",
+      "https://admissions.duke.edu/apply/",
+      "https://financialaid.duke.edu/apply-aid/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "swarthmore-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Swarthmore College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Swarthmore College: финансовая помощь иностранцам",
+      "en": "Swarthmore College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Swarthmore College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Swarthmore College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Swarthmore College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Xorijliklar uchun Swarthmore College yordam soʻrovini qabulda hisobga oladi (need-aware), lekin qabul qilinganlarning hisoblangan ehtiyojini toʻliq qoplaydi. Regular Decision boʻyicha ariza muddati — 2027-yil 4-yanvar. Qabul qarori kelgach, yordam hujjatlarini 7 kun ichida topshirish kerak.",
+      "ru": "У иностранцев Swarthmore College учитывает запрос на помощь при приёме (need-aware), но принятым покрывает рассчитанную потребность полностью. Срок заявки Regular Decision — 4 января 2027 года. После решения о приёме документы на помощь нужно сдать в течение 7 дней.",
+      "en": "For international applicants Swarthmore College takes the aid request into account in admission (need-aware), but meets the full calculated need of those it admits. The Regular Decision deadline is 4 January 2027. Aid documents must be completed within seven days of the admission decision."
+    },
+    "organizer": "Swarthmore College",
+    "country": "US",
+    "city": "Swarthmore",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.swarthmore.edu/admissions-aid/international-students",
+    "application_url": null,
+    "sources": [
+      "https://www.swarthmore.edu/admissions-aid/international-students",
+      "https://www.swarthmore.edu/admissions-aid/application-materials-deadlines"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "pomona-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Pomona College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Pomona College: финансовая помощь иностранцам",
+      "en": "Pomona College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Pomona College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Pomona College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Pomona College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Xorijliklar uchun Pomona College yordam soʻrovini qabulda hisobga oladi (need-aware); yordam ehtiyojga asoslangan. Regular Decision boʻyicha ariza 2027-yil 8-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-yanvargacha topshiriladi. Xorijlik talabaning yordam miqdori qabul paytida belgilanadi va keyingi yillarda oʻzgarmaydi.",
+      "ru": "У иностранцев Pomona College учитывает запрос на помощь при приёме (need-aware); помощь даётся по нуждаемости. Заявку Regular Decision подают до 8 января 2027 года, документы на финансовую помощь — до 15 января 2027 года. Размер помощи иностранцу определяют при поступлении, и в следующие годы он не меняется.",
+      "en": "For international applicants Pomona College takes the aid request into account in admission (need-aware); aid is need-based. Regular Decision applications are due by 8 January 2027 and financial aid documents by 15 January 2027. An international student's aid eligibility is set at admission and does not change in later years."
+    },
+    "organizer": "Pomona College",
+    "country": "US",
+    "city": "Claremont",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun. Yordamni qabulga ariza bilan birga soʻrash kerak: keyinroq soʻrab boʻlmaydi.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью. Помощь нужно запросить сразу в заявке на поступление: позже её не получить.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn. Aid has to be requested with the admission application; it cannot be added later."
+    },
+    "application_deadline": "2027-01-08",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+    "application_url": null,
+    "sources": [
+      "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+      "https://www.pomona.edu/admissions/apply/questbridge-applicants/information-questbridge-non-match-finalists",
+      "https://www.pomona.edu/financial-aid/applying-aid/application-materials-and-deadlines"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "vanderbilt-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Vanderbilt University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Vanderbilt University: финансовая помощь иностранцам",
+      "en": "Vanderbilt University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Vanderbilt University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Vanderbilt University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Vanderbilt University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Vanderbilt University ehtiyojga asoslangan yordamni xorijlik birinchi kurs talabalarining cheklangan qismiga beradi; soʻrov qabulda hisobga olinadi. Regular Decision boʻyicha ariza 2027-yil 1-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 1-fevralgacha topshiriladi.",
+      "ru": "Vanderbilt University даёт помощь по нуждаемости ограниченному числу иностранных первокурсников; запрос учитывается при приёме. Заявку Regular Decision подают до 1 января 2027 года, документы на финансовую помощь — до 1 февраля 2027 года.",
+      "en": "Vanderbilt University gives need-based aid to a limited number of international first-years, and the request is considered in admission. Regular Decision applications are due by 1 January 2027 and financial aid documents by 1 February 2027."
+    },
+    "organizer": "Vanderbilt University",
+    "country": "US",
+    "city": "Nashville",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-01",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.vanderbilt.edu/financialaid/undergraduate/international/",
+    "application_url": null,
+    "sources": [
+      "https://www.vanderbilt.edu/financialaid/undergraduate/international/",
+      "https://admissions.vanderbilt.edu/apply/",
+      "https://admissions.vanderbilt.edu/affordability/international-costs-and-finances/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "northwestern-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Northwestern University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Northwestern University: финансовая помощь иностранцам",
+      "en": "Northwestern University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Northwestern University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Northwestern University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Northwestern University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Xorijliklar uchun Northwestern University yordam soʻrovini qabulda hisobga oladi (need-aware); yordam ehtiyojga asoslangan. Regular Decision boʻyicha ariza muddati — 2027-yil 4-yanvar. Muddatga ulgurganlar yordam haqidagi xabarni qabul xati bilan birga yoki undan keyin tez oladi.",
+      "ru": "У иностранцев Northwestern University учитывает запрос на помощь при приёме (need-aware); помощь даётся по нуждаемости. Срок заявки Regular Decision — 4 января 2027 года. Тем, кто уложился в сроки, решение о помощи приходит вместе с письмом о зачислении или вскоре после него.",
+      "en": "For international applicants Northwestern University takes the aid request into account in admission (need-aware); aid is need-based. The Regular Decision deadline is 4 January 2027. Applicants who meet the aid deadline hear about their award with or soon after the admission letter."
+    },
+    "organizer": "Northwestern University",
+    "country": "US",
+    "city": "Evanston",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun. Yordamni qabulga ariza bilan birga soʻrash kerak: keyinroq soʻrab boʻlmaydi.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью. Помощь нужно запросить сразу в заявке на поступление: позже её не получить.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn. Aid has to be requested with the admission application; it cannot be added later."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/",
+    "application_url": null,
+    "sources": [
+      "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/",
+      "https://admissions.northwestern.edu/apply/application-deadlines.html"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "hamilton-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Hamilton College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Hamilton College: финансовая помощь иностранцам",
+      "en": "Hamilton College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Hamilton College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Hamilton College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Hamilton College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Xorijliklar uchun Hamilton College yordam soʻrovini qabulda hisobga oladi (need-aware), lekin qabul qilinganlarning hisoblangan ehtiyojini toʻliq qoplaydi. Regular Decision boʻyicha ariza muddati — 2027-yil 4-yanvar. Yordam toʻrt yil davomida saqlanadi.",
+      "ru": "У иностранцев Hamilton College учитывает запрос на помощь при приёме (need-aware), но принятым покрывает рассчитанную потребность полностью. Срок заявки Regular Decision — 4 января 2027 года. Помощь сохраняется на все четыре года.",
+      "en": "For international applicants Hamilton College takes the aid request into account in admission (need-aware), but meets the full calculated need of those it admits. The Regular Decision deadline is 4 January 2027. The commitment covers all four years."
+    },
+    "organizer": "Hamilton College",
+    "country": "US",
+    "city": "Clinton",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun. Yordamni qabulga ariza bilan birga soʻrash kerak: keyinroq soʻrab boʻlmaydi.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью. Помощь нужно запросить сразу в заявке на поступление: позже её не получить.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn. Aid has to be requested with the admission application; it cannot be added later."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.hamilton.edu/admission/finaid/international",
+    "application_url": null,
+    "sources": [
+      "https://www.hamilton.edu/admission/finaid/international",
+      "https://www.hamilton.edu/admission/apply/first-year"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "carleton-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Carleton College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Carleton College: финансовая помощь иностранцам",
+      "en": "Carleton College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Carleton College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Carleton College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Carleton College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Carleton College qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Yordam kreditlarsiz beriladi. Regular Decision boʻyicha ariza 2027-yil 15-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-yanvargacha topshiriladi.",
+      "ru": "Carleton College покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. Помощь даётся без кредитов. Заявку Regular Decision подают до 15 января 2027 года, документы на финансовую помощь — до 15 января 2027 года.",
+      "en": "Carleton College meets 100% of the calculated financial need of every admitted student, international students included. Aid is given without loans. Regular Decision applications are due by 15 January 2027 and financial aid documents by 15 January 2027."
+    },
+    "organizer": "Carleton College",
+    "country": "US",
+    "city": "Northfield",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-15",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.carleton.edu/admissions/apply/steps/international/",
+    "application_url": null,
+    "sources": [
+      "https://www.carleton.edu/admissions/apply/steps/international/",
+      "https://www.carleton.edu/admissions/apply/steps/materials/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need",
+      "no-loans"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "grinnell-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Grinnell College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Grinnell College: финансовая помощь иностранцам",
+      "en": "Grinnell College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Grinnell College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Grinnell College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Grinnell College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Grinnell College xorijlik abituriyentlarga ehtiyojga asoslangan moliyaviy yordam beradi; miqdori oilaning daromadiga bogʻliq. Regular Decision boʻyicha ariza muddati — 2027-yil 15-yanvar. Kollej aksariyat hollarda toʻliq ehtiyojni qoplashni maqsad qiladi.",
+      "ru": "Grinnell College даёт иностранным абитуриентам финансовую помощь по нуждаемости; её размер зависит от доходов семьи. Срок заявки Regular Decision — 15 января 2027 года. Колледж стремится в большинстве случаев покрыть потребность полностью.",
+      "en": "Grinnell College offers need-based financial aid to international applicants; the amount depends on family income. The Regular Decision deadline is 15 January 2027. The college aims to meet full need in most cases."
+    },
+    "organizer": "Grinnell College",
+    "country": "US",
+    "city": "Grinnell",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun. Yordamni qabulga ariza bilan birga soʻrash kerak: keyinroq soʻrab boʻlmaydi.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью. Помощь нужно запросить сразу в заявке на поступление: позже её не получить.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn. Aid has to be requested with the admission application; it cannot be added later."
+    },
+    "application_deadline": "2027-01-15",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.grinnell.edu/admission/apply/tips/intl-aid",
+    "application_url": null,
+    "sources": [
+      "https://www.grinnell.edu/admission/apply/tips/intl-aid",
+      "https://www.grinnell.edu/admission/apply/international",
+      "https://www.grinnell.edu/admission/apply/first-year/requirements"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "smith-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Smith College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Smith College: финансовая помощь иностранцам",
+      "en": "Smith College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Smith College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Smith College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Smith College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Smith College qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Yordam kreditlarsiz beriladi. Regular Decision boʻyicha ariza muddati — 2027-yil 15-yanvar. Bu ayollar kolleji.",
+      "ru": "Smith College покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. Помощь даётся без кредитов. Срок заявки Regular Decision — 15 января 2027 года. Это женский колледж.",
+      "en": "Smith College meets 100% of the calculated financial need of every admitted student, international students included. Aid is given without loans. The Regular Decision deadline is 15 January 2027. Smith is a women's college."
+    },
+    "organizer": "Smith College",
+    "country": "US",
+    "city": "Northampton",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-15",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+    "application_url": null,
+    "sources": [
+      "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+      "https://www.smith.edu/admission-aid/apply-smith/first-year-applicants"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need",
+      "no-loans",
+      "girls"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "davidson-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Davidson College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Davidson College: финансовая помощь иностранцам",
+      "en": "Davidson College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Davidson College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Davidson College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Davidson College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Xorijliklar uchun Davidson College yordam soʻrovini qabulda hisobga oladi (need-aware), lekin qabul qilinganlarning hisoblangan ehtiyojini toʻliq qoplaydi. Regular Decision boʻyicha ariza 2027-yil 11-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 11-yanvargacha topshiriladi.",
+      "ru": "У иностранцев Davidson College учитывает запрос на помощь при приёме (need-aware), но принятым покрывает рассчитанную потребность полностью. Заявку Regular Decision подают до 11 января 2027 года, документы на финансовую помощь — до 11 января 2027 года.",
+      "en": "For international applicants Davidson College takes the aid request into account in admission (need-aware), but meets the full calculated need of those it admits. Regular Decision applications are due by 11 January 2027 and financial aid documents by 11 January 2027."
+    },
+    "organizer": "Davidson College",
+    "country": "US",
+    "city": "Davidson",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-11",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+    "application_url": null,
+    "sources": [
+      "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+      "https://www.davidson.edu/admission-and-financial-aid/admission-aid-timeline"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "colby-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Colby College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Colby College: финансовая помощь иностранцам",
+      "en": "Colby College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Colby College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Colby College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Colby College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Colby College qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Regular Decision boʻyicha ariza 2027-yil 4-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-yanvargacha topshiriladi.",
+      "ru": "Colby College покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. Заявку Regular Decision подают до 4 января 2027 года, документы на финансовую помощь — до 15 января 2027 года.",
+      "en": "Colby College meets 100% of the calculated financial need of every admitted student, international students included. Regular Decision applications are due by 4 January 2027 and financial aid documents by 15 January 2027."
+    },
+    "organizer": "Colby College",
+    "country": "US",
+    "city": "Waterville",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://afa.colby.edu/apply/requirements/international-applicants/",
+    "application_url": null,
+    "sources": [
+      "https://afa.colby.edu/apply/requirements/international-applicants/",
+      "https://afa.colby.edu/apply/dates-and-deadlines/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "wellesley-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Wellesley College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Wellesley College: финансовая помощь иностранцам",
+      "en": "Wellesley College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Wellesley College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Wellesley College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Wellesley College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Wellesley College qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Regular Decision boʻyicha ariza 2027-yil 8-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 8-yanvargacha topshiriladi. Bu ayollar kolleji.",
+      "ru": "Wellesley College покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. Заявку Regular Decision подают до 8 января 2027 года, документы на финансовую помощь — до 8 января 2027 года. Это женский колледж.",
+      "en": "Wellesley College meets 100% of the calculated financial need of every admitted student, international students included. Regular Decision applications are due by 8 January 2027 and financial aid documents by 8 January 2027. Wellesley is a women's college."
+    },
+    "organizer": "Wellesley College",
+    "country": "US",
+    "city": "Wellesley",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun. Yordamni qabulga ariza bilan birga soʻrash kerak: keyinroq soʻrab boʻlmaydi.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью. Помощь нужно запросить сразу в заявке на поступление: позже её не получить.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn. Aid has to be requested with the admission application; it cannot be added later."
+    },
+    "application_deadline": "2027-01-08",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
+    "application_url": null,
+    "sources": [
+      "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
+      "https://www.wellesley.edu/admission-aid/apply/first-year-applicants"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need",
+      "girls"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "middlebury-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Middlebury College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Middlebury College: финансовая помощь иностранцам",
+      "en": "Middlebury College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Middlebury College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Middlebury College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Middlebury College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Middlebury College qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Yordamga grant, talaba ishi va kredit kirishi mumkin. Regular Decision boʻyicha ariza 2027-yil 4-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 1-fevralgacha topshiriladi.",
+      "ru": "Middlebury College покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. В помощь могут входить гранты, подработка и кредиты. Заявку Regular Decision подают до 4 января 2027 года, документы на финансовую помощь — до 1 февраля 2027 года.",
+      "en": "Middlebury College meets 100% of the calculated financial need of every admitted student, international students included. Aid can combine grants, work-study and loans. Regular Decision applications are due by 4 January 2027 and financial aid documents by 1 February 2027."
+    },
+    "organizer": "Middlebury College",
+    "country": "US",
+    "city": "Middlebury",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.middlebury.edu/office-student-financial-services/common-questions",
+    "application_url": null,
+    "sources": [
+      "https://www.middlebury.edu/office-student-financial-services/common-questions",
+      "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "williams-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Williams College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Williams College: финансовая помощь иностранцам",
+      "en": "Williams College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Williams College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Williams College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Williams College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Williams College xorijlik abituriyentlarga ehtiyojga asoslangan moliyaviy yordam beradi; miqdori oilaning daromadiga bogʻliq. Regular Decision boʻyicha ariza muddati — 2027-yil 4-yanvar.",
+      "ru": "Williams College даёт иностранным абитуриентам финансовую помощь по нуждаемости; её размер зависит от доходов семьи. Срок заявки Regular Decision — 4 января 2027 года.",
+      "en": "Williams College offers need-based financial aid to international applicants; the amount depends on family income. The Regular Decision deadline is 4 January 2027."
+    },
+    "organizer": "Williams College",
+    "country": "US",
+    "city": "Williamstown",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun. Yordamni qabulga ariza bilan birga soʻrash kerak: keyinroq soʻrab boʻlmaydi.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью. Помощь нужно запросить сразу в заявке на поступление: позже её не получить.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn. Aid has to be requested with the admission application; it cannot be added later."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.williams.edu/admission-aid/tuition-aid/requirements-and-deadlines/",
+    "application_url": null,
+    "sources": [
+      "https://www.williams.edu/admission-aid/tuition-aid/requirements-and-deadlines/",
+      "https://www.williams.edu/admission-aid/how-to-apply/first-year/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "rice-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Rice University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Rice University: финансовая помощь иностранцам",
+      "en": "Rice University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Rice University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Rice University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Rice University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Xorijliklar uchun Rice University yordam soʻrovini qabulda hisobga oladi (need-aware); yordam ehtiyojga asoslangan. Regular Decision boʻyicha ariza muddati — 2027-yil 4-yanvar.",
+      "ru": "У иностранцев Rice University учитывает запрос на помощь при приёме (need-aware); помощь даётся по нуждаемости. Срок заявки Regular Decision — 4 января 2027 года.",
+      "en": "For international applicants Rice University takes the aid request into account in admission (need-aware); aid is need-based. The Regular Decision deadline is 4 January 2027."
+    },
+    "organizer": "Rice University",
+    "country": "US",
+    "city": "Houston",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://financialaid.rice.edu/apply-aid/international-students",
+    "application_url": null,
+    "sources": [
+      "https://financialaid.rice.edu/apply-aid/international-students",
+      "https://admission.rice.edu/apply/first-year-domestic-applicants"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "penn-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "University of Pennsylvania: xorijliklar uchun moliyaviy yordam",
+      "ru": "University of Pennsylvania: финансовая помощь иностранцам",
+      "en": "University of Pennsylvania: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "University of Pennsylvania (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в University of Pennsylvania (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at University of Pennsylvania (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "University of Pennsylvania qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Yordam kreditlarsiz beriladi. Regular Decision boʻyicha ariza muddati — 2027-yil 5-yanvar.",
+      "ru": "University of Pennsylvania покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. Помощь даётся без кредитов. Срок заявки Regular Decision — 5 января 2027 года.",
+      "en": "University of Pennsylvania meets 100% of the calculated financial need of every admitted student, international students included. Aid is given without loans. The Regular Decision deadline is 5 January 2027."
+    },
+    "organizer": "University of Pennsylvania",
+    "country": "US",
+    "city": "Philadelphia",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-05",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://admissions.upenn.edu/affording-penn/international-aid",
+    "application_url": null,
+    "sources": [
+      "https://admissions.upenn.edu/affording-penn/international-aid",
+      "https://srfs.upenn.edu/financial-aid/international",
+      "https://admissions.upenn.edu/how-to-apply/first-year-applicants"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need",
+      "no-loans"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "cornell-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Cornell University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Cornell University: финансовая помощь иностранцам",
+      "en": "Cornell University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Cornell University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Cornell University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Cornell University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Cornell University qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Yordamga grant, talaba ishi va kredit kirishi mumkin. Regular Decision boʻyicha ariza 2027-yil 2-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 2-yanvargacha topshiriladi.",
+      "ru": "Cornell University покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. В помощь могут входить гранты, подработка и кредиты. Заявку Regular Decision подают до 2 января 2027 года, документы на финансовую помощь — до 2 января 2027 года.",
+      "en": "Cornell University meets 100% of the calculated financial need of every admitted student, international students included. Aid can combine grants, work-study and loans. Regular Decision applications are due by 2 January 2027 and financial aid documents by 2 January 2027."
+    },
+    "organizer": "Cornell University",
+    "country": "US",
+    "city": "Ithaca",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-02",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+    "application_url": null,
+    "sources": [
+      "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+      "https://admissions.cornell.edu/how-to-apply/first-year-applicants"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "jhu-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Johns Hopkins University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Johns Hopkins University: финансовая помощь иностранцам",
+      "en": "Johns Hopkins University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Johns Hopkins University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Johns Hopkins University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Johns Hopkins University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Xorijliklar uchun Johns Hopkins University yordam soʻrovini qabulda hisobga oladi (need-aware), lekin qabul qilinganlarning hisoblangan ehtiyojini toʻliq qoplaydi. Regular Decision boʻyicha ariza 2027-yil 2-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-yanvargacha topshiriladi.",
+      "ru": "У иностранцев Johns Hopkins University учитывает запрос на помощь при приёме (need-aware), но принятым покрывает рассчитанную потребность полностью. Заявку Regular Decision подают до 2 января 2027 года, документы на финансовую помощь — до 15 января 2027 года.",
+      "en": "For international applicants Johns Hopkins University takes the aid request into account in admission (need-aware), but meets the full calculated need of those it admits. Regular Decision applications are due by 2 January 2027 and financial aid documents by 15 January 2027."
+    },
+    "organizer": "Johns Hopkins University",
+    "country": "US",
+    "city": "Baltimore",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-02",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://apply.jhu.edu/international-applicants/",
+    "application_url": null,
+    "sources": [
+      "https://apply.jhu.edu/international-applicants/",
+      "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "macalester-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Macalester College: xorijliklar uchun moliyaviy yordam",
+      "ru": "Macalester College: финансовая помощь иностранцам",
+      "en": "Macalester College: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Macalester College (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Macalester College (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Macalester College (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Macalester College xorijlik abituriyentlarga ehtiyojga asoslangan moliyaviy yordam beradi; miqdori oilaning daromadiga bogʻliq. Regular Decision boʻyicha ariza muddati — 2027-yil 15-yanvar. Yordam soʻragan xorijlik ikkala majburiy shaklni topshirmasa, uning arizasi koʻrib chiqilmaydi.",
+      "ru": "Macalester College даёт иностранным абитуриентам финансовую помощь по нуждаемости; её размер зависит от доходов семьи. Срок заявки Regular Decision — 15 января 2027 года. Если иностранец просит помощь, но не сдал обе обязательные формы, его заявку не рассматривают.",
+      "en": "Macalester College offers need-based financial aid to international applicants; the amount depends on family income. The Regular Decision deadline is 15 January 2027. International aid applicants are not considered for admission unless both required aid forms are submitted."
+    },
+    "organizer": "Macalester College",
+    "country": "US",
+    "city": "Saint Paul",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-15",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.macalester.edu/financial-aid/apply/international/",
+    "application_url": null,
+    "sources": [
+      "https://www.macalester.edu/financial-aid/apply/international/",
+      "https://www.macalester.edu/admissions/early-action-decision/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "washu-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Washington University in St. Louis: xorijliklar uchun moliyaviy yordam",
+      "ru": "Washington University in St. Louis: финансовая помощь иностранцам",
+      "en": "Washington University in St. Louis: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Washington University in St. Louis (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Washington University in St. Louis (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Washington University in St. Louis (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Xorijliklar uchun Washington University in St. Louis yordam soʻrovini qabulda hisobga oladi (need-aware), lekin qabul qilinganlarning hisoblangan ehtiyojini toʻliq qoplaydi. Yordam kreditlarsiz beriladi. Regular Decision boʻyicha ariza muddati — 2027-yil 4-yanvar.",
+      "ru": "У иностранцев Washington University in St. Louis учитывает запрос на помощь при приёме (need-aware), но принятым покрывает рассчитанную потребность полностью. Помощь даётся без кредитов. Срок заявки Regular Decision — 4 января 2027 года.",
+      "en": "For international applicants Washington University in St. Louis takes the aid request into account in admission (need-aware), but meets the full calculated need of those it admits. Aid is given without loans. The Regular Decision deadline is 4 January 2027."
+    },
+    "organizer": "Washington University in St. Louis",
+    "country": "US",
+    "city": "St. Louis",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://financialaid.washu.edu/apply-for-aid/international-applicant-process/",
+    "application_url": null,
+    "sources": [
+      "https://financialaid.washu.edu/apply-for-aid/international-applicant-process/",
+      "https://financialaid.washu.edu/how-washu-helps/need-blind-policy/",
+      "https://admissions.washu.edu/how-to-apply/application-dates-deadlines/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need",
+      "no-loans"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "tufts-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Tufts University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Tufts University: финансовая помощь иностранцам",
+      "en": "Tufts University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Tufts University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Tufts University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Tufts University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Tufts University qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Regular Decision boʻyicha ariza muddati — 2027-yil 4-yanvar.",
+      "ru": "Tufts University покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. Срок заявки Regular Decision — 4 января 2027 года.",
+      "en": "Tufts University meets 100% of the calculated financial need of every admitted student, international students included. The Regular Decision deadline is 4 January 2027."
+    },
+    "organizer": "Tufts University",
+    "country": "US",
+    "city": "Medford",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+    "application_url": null,
+    "sources": [
+      "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+      "https://admissions.tufts.edu/apply/applying-to-tufts/checklist-and-deadlines/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "caltech-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Caltech: xorijliklar uchun moliyaviy yordam",
+      "ru": "Caltech: финансовая помощь иностранцам",
+      "en": "Caltech: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Caltech (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Caltech (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Caltech (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Xorijliklar uchun Caltech yordam soʻrovini qabulda hisobga oladi (need-aware), lekin qabul qilinganlarning hisoblangan ehtiyojini toʻliq qoplaydi. Yordamga grant, talaba ishi va kredit kirishi mumkin. Regular Decision boʻyicha ariza muddati — 2027-yil 4-yanvar.",
+      "ru": "У иностранцев Caltech учитывает запрос на помощь при приёме (need-aware), но принятым покрывает рассчитанную потребность полностью. В помощь могут входить гранты, подработка и кредиты. Срок заявки Regular Decision — 4 января 2027 года.",
+      "en": "For international applicants Caltech takes the aid request into account in admission (need-aware), but meets the full calculated need of those it admits. Aid can combine grants, work-study and loans. The Regular Decision deadline is 4 January 2027."
+    },
+    "organizer": "Caltech",
+    "country": "US",
+    "city": "Pasadena",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+    "application_url": null,
+    "sources": [
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+      "https://www.admissions.caltech.edu/afford",
+      "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "wesleyan-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Wesleyan University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Wesleyan University: финансовая помощь иностранцам",
+      "en": "Wesleyan University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Wesleyan University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Wesleyan University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Wesleyan University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Wesleyan University qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Yordam kreditlarsiz beriladi. Regular Decision boʻyicha ariza 2027-yil 1-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-yanvargacha topshiriladi.",
+      "ru": "Wesleyan University покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. Помощь даётся без кредитов. Заявку Regular Decision подают до 1 января 2027 года, документы на финансовую помощь — до 15 января 2027 года.",
+      "en": "Wesleyan University meets 100% of the calculated financial need of every admitted student, international students included. Aid is given without loans. Regular Decision applications are due by 1 January 2027 and financial aid documents by 15 January 2027."
+    },
+    "organizer": "Wesleyan University",
+    "country": "US",
+    "city": "Middletown",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-01",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+    "application_url": null,
+    "sources": [
+      "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+      "https://www.wesleyan.edu/admission/affordability-and-aid/",
+      "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need",
+      "no-loans"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "colgate-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "Colgate University: xorijliklar uchun moliyaviy yordam",
+      "ru": "Colgate University: финансовая помощь иностранцам",
+      "en": "Colgate University: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "Colgate University (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в Colgate University (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at Colgate University (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "Colgate University qabul qilingan barcha talabalarning, jumladan xorijliklarning hisoblangan moliyaviy ehtiyojini 100% qoplaydi. Regular Decision boʻyicha ariza muddati — 2027-yil 15-yanvar. Xorijliklar uchun ariza topshirish bepul.",
+      "ru": "Colgate University покрывает 100% рассчитанной финансовой потребности всех принятых, включая иностранцев. Срок заявки Regular Decision — 15 января 2027 года. Для иностранцев подача заявки бесплатна.",
+      "en": "Colgate University meets 100% of the calculated financial need of every admitted student, international students included. The Regular Decision deadline is 15 January 2027. International students apply without an application fee."
+    },
+    "organizer": "Colgate University",
+    "country": "US",
+    "city": "Hamilton",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-15",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+    "application_url": null,
+    "sources": [
+      "https://www.colgate.edu/admission-aid/apply/international-applicants",
+      "https://www.colgate.edu/admission-aid/apply"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "meets-full-need"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "notre-dame-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "University of Notre Dame: xorijliklar uchun moliyaviy yordam",
+      "ru": "University of Notre Dame: финансовая помощь иностранцам",
+      "en": "University of Notre Dame: financial aid for international students"
+    },
+    "short_description": {
+      "uz": "University of Notre Dame (AQSh) bakalavriati — xalqaro talabalar uchun oilaning daromadiga qarab grantlar.",
+      "ru": "Бакалавриат в University of Notre Dame (США) с грантами по нуждаемости для иностранных студентов.",
+      "en": "Bachelor's study at University of Notre Dame (USA) with need-based grants for international students."
+    },
+    "description": {
+      "uz": "University of Notre Dame xorijlik abituriyentlarga ehtiyojga asoslangan moliyaviy yordam beradi; miqdori oilaning daromadiga bogʻliq. Regular Decision boʻyicha ariza 2027-yil 4-yanvargacha, moliyaviy yordam hujjatlari 2027-yil 15-yanvargacha topshiriladi.",
+      "ru": "University of Notre Dame даёт иностранным абитуриентам финансовую помощь по нуждаемости; её размер зависит от доходов семьи. Заявку Regular Decision подают до 4 января 2027 года, документы на финансовую помощь — до 15 января 2027 года.",
+      "en": "University of Notre Dame offers need-based financial aid to international applicants; the amount depends on family income. Regular Decision applications are due by 4 January 2027 and financial aid documents by 15 January 2027."
+    },
+    "organizer": "University of Notre Dame",
+    "country": "US",
+    "city": "Notre Dame",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://financialaid.nd.edu/apply-or-renew/international-students/",
+    "application_url": null,
+    "sources": [
+      "https://financialaid.nd.edu/apply-or-renew/international-students/",
+      "https://admissions.nd.edu/information-for/international-applicants/application-information/",
+      "https://admissions.nd.edu/apply/how-to-apply/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "turkiye-burslari-bachelor",
+    "type": "scholarship",
+    "title": {
+      "uz": "Türkiye Burslari — Turkiya hukumati stipendiyasi (bakalavriat)",
+      "ru": "Türkiye Bursları — стипендия правительства Турции (бакалавриат)",
+      "en": "Türkiye Scholarships — Turkish government scholarship (bachelor's)"
+    },
+    "short_description": {
+      "uz": "Turkiya davlat universitetlarida bakalavriat uchun toʻliq stipendiya: oʻqish, yotoqxona, sugʻurta, oylik stipendiya va turk tili kursi.",
+      "ru": "Полная стипендия на бакалавриат в университетах Турции: обучение, общежитие, страховка, ежемесячная стипендия и год турецкого языка.",
+      "en": "A full scholarship for a bachelor's degree in Türkiye: tuition, housing, health insurance, a monthly stipend and a year of Turkish."
+    },
+    "description": {
+      "uz": "Stipendiya oʻqish haqini, yotoqxonani, umumiy tibbiy sugʻurtani, bir martalik aviachiptani va bir yillik turk tili kursini qoplaydi. Bakalavriat talabalariga oyiga 6 500 lira stipendiya toʻlanadi. Arizalar har yili onlayn qabul qilinadi; 2026-yilgi tanlov 10-yanvardan 20-fevralgacha boʻlgan.",
+      "ru": "Стипендия покрывает обучение, проживание, медицинскую страховку, разовый авиабилет и годовой курс турецкого языка. Студенты бакалавриата получают 6 500 лир в месяц. Заявки принимают онлайн раз в год; в 2026 году приём шёл с 10 января по 20 февраля.",
+      "en": "The scholarship covers tuition, accommodation, general health insurance, a one-off flight ticket and a one-year Turkish language course. Bachelor's students receive a monthly stipend of 6,500 lira. Applications are made online once a year; the 2026 round ran from 10 January to 20 February."
+    },
+    "organizer": "Türkiye Burslari (YTB)",
+    "country": "TR",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": 20,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Bakalavriatga 21 yoshgacha boʻlganlar topshiradi; joriy oʻquv yili oxirida maktabni tugatadiganlar ham mumkin.",
+      "ru": "На бакалавриат — до 21 года; можно подавать в год окончания школы.",
+      "en": "Bachelor's applicants must be under 21; students graduating at the end of the current school year may apply."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027-yilgi tanlov sanalari hali eʼlon qilinmagan; odatda yanvar–fevral.",
+      "ru": "Даты набора 2027 года ещё не объявлены; обычно январь–февраль.",
+      "en": "Dates for the 2027 round are not yet announced; usually January–February."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 2,
+    "official_url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+    "application_url": "https://tbbs.turkiyeburslari.gov.tr/",
+    "sources": [
+      "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "https://turkiyeburslari.gov.tr/scholarshipsprograms",
+      "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships",
+      "https://turkiyeburslari.gov.tr/calendar"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "fully-funded",
+      "bachelor",
+      "government"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "stipendium-hungaricum",
+    "type": "scholarship",
+    "title": {
+      "uz": "Stipendium Hungaricum — Vengriya hukumati stipendiyasi",
+      "ru": "Stipendium Hungaricum — стипендия правительства Венгрии",
+      "en": "Stipendium Hungaricum — Hungarian government scholarship"
+    },
+    "short_description": {
+      "uz": "Vengriya universitetlarida bepul taʼlim, oylik stipendiya, yotoqxona va sugʻurta; Oʻzbekiston hamkor davlatlar roʻyxatida.",
+      "ru": "Бесплатное обучение в университетах Венгрии, стипендия, общежитие и страховка; Узбекистан — страна-партнёр программы.",
+      "en": "Free tuition at Hungarian universities with a monthly stipend, housing and insurance; Uzbekistan is a partner country."
+    },
+    "description": {
+      "uz": "Stipendiya oʻqish haqidan ozod qiladi, oyiga 43 700 forint stipendiya, bepul yotoqxona yoki oyiga 40 000 forint turar joy yordami va tibbiy sugʻurtani beradi. Arizalar yiliga bir marta qabul qilinadi: 2026/27-yil uchun muddat 2026-yil 15-yanvar edi, kirish imtihonlari mart–may oylarida. Barcha stipendiatlar uchun venger tili kursi majburiy.",
+      "ru": "Стипендия освобождает от платы за обучение и даёт 43 700 форинтов в месяц, бесплатное общежитие или 40 000 форинтов в месяц на жильё и медицинскую страховку. Приём заявок раз в год: на 2026/27 год срок был 15 января 2026 года, вступительные испытания — в марте–мае. Курс венгерского языка обязателен для всех стипендиатов.",
+      "en": "The scholarship waives tuition and pays a monthly stipend of HUF 43,700, a free dormitory place or HUF 40,000 a month towards housing, and medical insurance. There is one application round a year: the 2026/27 deadline was 15 January 2026, with entrance exams from March to May. A Hungarian language course is compulsory for all scholarship holders."
+    },
+    "organizer": "Tempus Public Foundation",
+    "country": "HU",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Oʻzbekistondan nomzodlarni hamkor tashkilot tavsiya qiladi.",
+      "ru": "Кандидатов из Узбекистана номинирует организация-партнёр.",
+      "en": "Candidates from Uzbekistan are nominated by the sending partner."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027/28-yil uchun muddat hali eʼlon qilinmagan; odatda yanvar oʻrtasi.",
+      "ru": "Срок на 2027/28 год ещё не объявлен; обычно середина января.",
+      "en": "The 2027/28 deadline is not yet announced; usually mid-January."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://stipendiumhungaricum.hu/apply/",
+    "application_url": null,
+    "sources": [
+      "https://stipendiumhungaricum.hu/apply/",
+      "https://stipendiumhungaricum.hu/about/",
+      "https://stipendiumhungaricum.hu/partners/",
+      "https://stipendiumhungaricum.hu/news/application-is-on-for-the-2026-2027-stipendium-hungaricum-scholarship/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "fully-funded",
+      "bachelor",
+      "government"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "gks-undergraduate",
+    "type": "scholarship",
+    "title": {
+      "uz": "Global Korea Scholarship (GKS) — bakalavriat",
+      "ru": "Global Korea Scholarship (GKS) — бакалавриат",
+      "en": "Global Korea Scholarship (GKS) — undergraduate"
+    },
+    "short_description": {
+      "uz": "Koreya hukumati stipendiyasi: bir yil koreys tili va 4–6 yillik bakalavriat, aviachipta, oʻqish va oylik stipendiya bilan.",
+      "ru": "Стипендия правительства Кореи: год корейского языка и 4–6 лет бакалавриата с перелётом, обучением и ежемесячной стипендией.",
+      "en": "Korean government scholarship: a year of Korean language and a 4–6-year bachelor's with airfare, tuition and a monthly allowance."
+    },
+    "description": {
+      "uz": "Stipendiya aviachipta, oʻqish haqi, koreys tili kursi, oylik stipendiya, sugʻurta va joylashish uchun pulni qoplaydi. Elchixona orqali tanlovda 2027-yilgi qabul uchun Oʻzbekistonga 3 ta oʻrin ajratilgan, ariza 2026-yil 15–30-sentabrda qabul qilingan. Keyingi tanlov odatda sentabrda boʻladi.",
+      "ru": "Стипендия покрывает перелёт, обучение, курс корейского, ежемесячную стипендию, страховку и пособие на обустройство. В отборе через посольство на набор 2027 года Узбекистану выделено 3 места, заявки принимали 15–30 сентября 2026 года. Следующий отбор обычно проходит в сентябре.",
+      "en": "The scholarship covers airfare, tuition, Korean language training, a monthly allowance, medical insurance and a settlement allowance. In the embassy track for 2027 entry Uzbekistan had 3 places, with applications taken on 15–30 September 2026. The next round is usually in September."
+    },
+    "organizer": "NIIED (Study in Korea)",
+    "country": "KR",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Elchixona yoʻli orqali nomzodlar Koreya Respublikasining Oʻzbekistondagi elchixonasi tanlovidan oʻtadi.",
+      "ru": "В треке посольства кандидаты проходят отбор в посольстве Республики Корея в Узбекистане.",
+      "en": "In the embassy track candidates are selected by the Korean embassy in Uzbekistan."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "typical_deadline_month": 9,
+    "official_url": "https://www.studyinkorea.go.kr/en/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4522",
+    "application_url": null,
+    "sources": [
+      "https://www.studyinkorea.go.kr/en/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4522",
+      "https://www.studyinkorea.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000673717&fileSn=1",
+      "https://www.studyinkorea.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000304613&fileSn=1"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "fully-funded",
+      "bachelor",
+      "government"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "mext-undergraduate",
+    "type": "scholarship",
+    "title": {
+      "uz": "MEXT — Yaponiya hukumati stipendiyasi (bakalavriat)",
+      "ru": "MEXT — стипендия правительства Японии (бакалавриат)",
+      "en": "MEXT — Japanese government scholarship (undergraduate)"
+    },
+    "short_description": {
+      "uz": "Yaponiya universitetlarida bakalavriat uchun toʻliq stipendiya; Oʻzbekistonda tanlovni Yaponiya elchixonasi oʻtkazadi.",
+      "ru": "Полная стипендия на бакалавриат в Японии; в Узбекистане отбор проводит посольство Японии.",
+      "en": "A full scholarship for a bachelor's degree in Japan; in Uzbekistan the selection is run by the Japanese embassy."
+    },
+    "description": {
+      "uz": "Stipendiya oʻqish haqini, oylik stipendiyani va aviachiptani qoplaydi. 2028-yilgi dastur uchun hujjatlar 2027-yil aprel–mayda qabul qilinadi, yozma imtihon (yapon tili, ingliz tili, matematika va fizika, kimyo yoki biologiya) iyun–iyulda, suhbat avgust–sentabrda. Aniq sanalarni elchixona eʼlon qiladi.",
+      "ru": "Стипендия покрывает обучение, ежемесячную стипендию и перелёт. На программу 2028 года документы принимают в апреле–мае 2027 года, письменный экзамен (японский, английский, математика и физика, химия или биология) — в июне–июле, собеседование — в августе–сентябре. Точные даты объявляет посольство.",
+      "en": "The scholarship covers tuition, a monthly stipend and airfare. For the 2028 programme documents are accepted in April–May 2027, the written exam (Japanese, English, mathematics and physics, chemistry or biology) is in June–July and interviews in August–September. The embassy announces the exact dates."
+    },
+    "organizer": "Embassy of Japan in Uzbekistan / MEXT",
+    "country": "JP",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": 16,
+    "age_max": 21,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "2028-yil 1-aprel holatiga 16–21 yosh, toʻliq oʻrta maʼlumot.",
+      "ru": "Возраст 16–21 год на 1 апреля 2028 года, полное среднее образование.",
+      "en": "Aged 16–21 on 1 April 2028, with completed secondary education."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "typical_deadline_month": 5,
+    "official_url": "https://www.uz.emb-japan.go.jp/itpr_ru/programMEXT.html",
+    "application_url": null,
+    "sources": [
+      "https://www.uz.emb-japan.go.jp/itpr_ru/programMEXT.html",
+      "https://www.uz.emb-japan.go.jp/files/101093689.pdf",
+      "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "fully-funded",
+      "bachelor",
+      "government"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "romania-mfa-scholarship",
+    "type": "scholarship",
+    "title": {
+      "uz": "Ruminiya davlat stipendiyasi (TIV orqali)",
+      "ru": "Стипендия правительства Румынии (через МИД)",
+      "en": "Romanian state scholarship (via the MFA)"
+    },
+    "short_description": {
+      "uz": "Yevropa Ittifoqidan tashqari davlatlar fuqarolari uchun Ruminiyada bakalavriat: oʻqish, oylik stipendiya va rumin tili tayyorlov yili.",
+      "ru": "Бакалавриат в Румынии для граждан стран вне ЕС: обучение, ежемесячная стипендия и подготовительный год румынского.",
+      "en": "A bachelor's in Romania for non-EU citizens: tuition, a monthly stipend and a preparatory year of Romanian."
+    },
+    "description": {
+      "uz": "Ruminiya hukumati har yili Yevropa Ittifoqidan tashqari davlatlar fuqarolariga stipendiya beradi. Bakalavriat faqat rumin tilida, shuning uchun bilmaganlar avval tayyorlov yilida tilni oʻrganadi; oʻqish, oylik stipendiya va yotoqxona (joy boʻlsa) qoplanadi. 2026-yilgi qabul 16-fevraldan 31-martgacha Study in Romania platformasi orqali boʻlgan. Tibbiyot, stomatologiya va farmatsiya yoʻnalishlariga stipendiya berilmaydi.",
+      "ru": "Правительство Румынии ежегодно даёт стипендии гражданам стран вне ЕС. Бакалавриат только на румынском, поэтому сначала идёт подготовительный год языка; оплачиваются обучение, ежемесячная стипендия и общежитие (при наличии мест). В 2026 году заявки принимали с 16 февраля по 31 марта через платформу Study in Romania. На медицину, стоматологию и фармацию стипендии не дают.",
+      "en": "Romania's government awards scholarships every year to citizens of non-EU countries. Bachelor's study is in Romanian only, so students without the language first take a preparatory year; tuition, a monthly stipend and a dormitory place (where available) are covered. The 2026 round ran from 16 February to 31 March on the Study in Romania platform. Medicine, dentistry and pharmacy are excluded."
+    },
+    "organizer": "Ministry of Foreign Affairs of Romania",
+    "country": "RO",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Taʼlim rumin tilida; tayyorlov yili stipendiyaga kiradi.",
+      "ru": "Обучение на румынском; подготовительный год входит в стипендию.",
+      "en": "Teaching is in Romanian; the preparatory year is included."
+    },
+    "min_english_level": "none",
+    "eligibility_notes": {
+      "uz": "Oxirgi tamomlangan maktab boʻyicha oʻrtacha baho Ruminiya tizimida kamida 7 («yaxshi») boʻlishi kerak. 18 yoshga toʻlmaganlar notarial tasdiqlangan ota-ona roziligini ilova qiladi.",
+      "ru": "Средний балл последнего законченного учебного заведения — не ниже 7 по румынской шкале («хорошо»). Не достигшим 18 лет нужно нотариальное согласие родителей.",
+      "en": "The average grade of the last school completed must be at least 7 on the Romanian scale ('good'). Applicants under 18 need notarised parental consent."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027-yilgi qabul sanalari hali eʼlon qilinmagan.",
+      "ru": "Даты приёма 2027 года ещё не объявлены.",
+      "en": "Dates for the 2027 round are not yet announced."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 3,
+    "official_url": "https://www.mae.ro/en/node/10251",
+    "application_url": "https://scholarships.studyinromania.gov.ro/",
+    "sources": [
+      "https://www.mae.ro/en/node/10251",
+      "http://www.mae.ro/sites/default/files/file/2026_files/programme_information_-_2026-2027.docx"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "fully-funded",
+      "bachelor",
+      "government"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "nl-scholarship",
+    "type": "scholarship",
+    "title": {
+      "uz": "NL Scholarship — Niderlandiyada oʻqish uchun grant",
+      "ru": "NL Scholarship — грант на учёбу в Нидерландах",
+      "en": "NL Scholarship (Netherlands)"
+    },
+    "short_description": {
+      "uz": "Yevropa iqtisodiy hududidan tashqaridagi talabalarga birinchi oʻquv yili uchun 5 000 yevro.",
+      "ru": "5 000 евро на первый год учёбы для студентов из стран вне Европейской экономической зоны.",
+      "en": "EUR 5,000 for the first year of study for students from outside the European Economic Area."
+    },
+    "description": {
+      "uz": "Grant Niderlandiyadagi ishtirokchi oliy taʼlim muassasalarida toʻliq kunlik bakalavriat yoki magistraturaga kirayotganlarga beriladi. Ariza universitetning oʻziga topshiriladi va muddatlarni har bir universitet oʻzi belgilaydi. Grant faqat birinchi yilni qisman qoplaydi.",
+      "ru": "Грант дают поступающим на очный бакалавриат или магистратуру в участвующие вузы Нидерландов. Заявку подают в сам вуз, и сроки устанавливает каждый вуз. Грант частично покрывает только первый год.",
+      "en": "The grant is for students entering a full-time bachelor's or master's programme at a participating Dutch institution. You apply to the institution itself, and each sets its own deadlines. It covers only part of the first year."
+    },
+    "organizer": "Nuffic",
+    "country": "NL",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Niderlandiyada avval diplom olmagan boʻlish kerak.",
+      "ru": "У вас не должно быть диплома нидерландского вуза.",
+      "en": "You must not already hold a Dutch degree."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Muddatlar universitetga bogʻliq — tanlagan universitet saytida tekshiring.",
+      "ru": "Сроки зависят от вуза — проверьте на сайте выбранного университета.",
+      "en": "Deadlines depend on the institution; check the website of your chosen university."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "application_url": null,
+    "sources": [
+      "https://www.studyinnl.org/finances/nl-scholarship"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uwc-uzbekistan",
+    "type": "scholarship",
+    "title": {
+      "uz": "UWC — Oʻzbekiston milliy qoʻmitasi orqali IB Diploma",
+      "ru": "UWC — IB Diploma через национальный комитет Узбекистана",
+      "en": "UWC — IB Diploma through the Uzbekistan national committee"
+    },
+    "short_description": {
+      "uz": "Dunyo boʻylab UWC kollejlarida ikki yillik IB Diploma dasturi; tanlangan oʻquvchilarning aksariyati stipendiya oladi.",
+      "ru": "Двухлетняя программа IB Diploma в колледжах UWC по всему миру; большинство отобранных получают стипендию.",
+      "en": "A two-year IB Diploma at UWC schools around the world; most selected students receive financial support."
+    },
+    "description": {
+      "uz": "Oʻzbekiston milliy qoʻmitasi 10–11-sinf oʻquvchilarini UWC kollejlariga tanlaydi. 2027–2029-yillar dasturi uchun onlayn ariza 1-avgustdan 30-sentabrgacha qabul qilindi, keyin mantiqiy test (oktabr), video suhbat (noyabr), yakuniy bosqich (dekabr) va moliyaviy baholash (yanvar). Milliy qoʻmita tanlagan IB oʻquvchilarining 80% toʻliq yoki qisman moliyaviy yordam oladi.",
+      "ru": "Национальный комитет Узбекистана отбирает учеников 10–11 классов в колледжи UWC. На программу 2027–2029 годов онлайн-заявки принимали с 1 августа по 30 сентября, затем — логический тест (октябрь), видеособеседование (ноябрь), финальный этап (декабрь) и финансовая оценка (январь). 80% отобранных национальным комитетом получают полную или частичную помощь.",
+      "en": "The Uzbekistan national committee selects grade 10–11 students for UWC schools. For the 2027–2029 programme the online application ran from 1 August to 30 September, followed by a reasoning test (October), video interview (November), final round (December) and financial assessment (January). 80% of IB students selected by a national committee receive full or partial support."
+    },
+    "organizer": "UWC Uzbekistan National Committee",
+    "country": null,
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Ariza ingliz tilida toʻldiriladi.",
+      "ru": "Заявка заполняется на английском.",
+      "en": "The application is completed in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Arizaning ayrim qismlarini ota-ona yoki vasiy toʻldiradi.",
+      "ru": "Часть заявки заполняют родители или опекун.",
+      "en": "Some parts of the application are completed by a parent or guardian."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "national_selection",
+    "typical_deadline_month": 9,
+    "official_url": "https://uz.uwc.org/how-to-apply/",
+    "application_url": null,
+    "sources": [
+      "https://uz.uwc.org/how-to-apply/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "need-based-aid",
+      "residential",
+      "uzbekistan-national",
+      "ib-diploma"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "uoft-lester-pearson",
+    "type": "scholarship",
+    "title": {
+      "uz": "Lester B. Pearson stipendiyasi — Toronto universiteti",
+      "ru": "Стипендия Lester B. Pearson — Университет Торонто",
+      "en": "Lester B. Pearson Scholarship — University of Toronto"
+    },
+    "short_description": {
+      "uz": "Toronto universitetida toʻrt yillik toʻliq stipendiya: oʻqish, kitoblar, toʻlovlar va yotoqxona.",
+      "ru": "Полная стипендия Университета Торонто на четыре года: обучение, книги, сборы и проживание.",
+      "en": "A full four-year University of Toronto scholarship covering tuition, books, fees and residence."
+    },
+    "description": {
+      "uz": "Stipendiya toʻrt yil davomida oʻqish, kitoblar, qoʻshimcha toʻlovlar va yotoqxonani toʻliq qoplaydi. Har bir maktab yiliga bitta oʻquvchini tavsiya qilishi mumkin. 2027-yil kuzgi qabul uchun tavsiya 2026-yil 6-iyuldan 9-oktabrgacha, universitetga ariza 16-oktabrgacha qabul qilindi.",
+      "ru": "Стипендия на четыре года полностью покрывает обучение, книги, дополнительные сборы и проживание. Каждая школа может номинировать одного ученика в год. На набор осени 2027 года номинации принимали с 6 июля по 9 октября 2026 года, заявку в университет — до 16 октября.",
+      "en": "For four years the award fully covers tuition, books, incidental fees and residence. Each school may nominate one student per year. For autumn 2027 entry nominations ran from 6 July to 9 October 2026 and university applications closed on 16 October."
+    },
+    "organizer": "University of Toronto",
+    "country": "CA",
+    "city": "Toronto",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 10,
+    "official_url": "https://future.utoronto.ca/pearson-scholarships",
+    "application_url": null,
+    "sources": [
+      "https://future.utoronto.ca/pearson-scholarships"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "fully-funded",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ubc-international-scholars",
+    "type": "scholarship",
+    "title": {
+      "uz": "UBC International Scholars — Britaniya Kolumbiyasi universiteti",
+      "ru": "UBC International Scholars — Университет Британской Колумбии",
+      "en": "UBC International Scholars — University of British Columbia"
+    },
+    "short_description": {
+      "uz": "Yetakchilik qobiliyati va moliyaviy ehtiyoji bor xorijlik abituriyentlar uchun UBC stipendiyalari; maktab tavsiyasi kerak.",
+      "ru": "Стипендии UBC для иностранцев с лидерскими качествами и финансовой нуждой; нужна номинация от школы.",
+      "en": "UBC awards for international applicants with leadership and financial need; a school nomination is required."
+    },
+    "description": {
+      "uz": "Dasturga maktab yoki roʻyxatdan oʻtgan notijorat tashkilot nomzodni tavsiya qiladi: Vankuver kampusiga ikkitagacha, Okanaganga bitta oʻquvchi. Nomzod UBCga ariza beradi, oila maʼlumotlari va insholarni tayyorlaydi, video suhbatga chaqirilishi mumkin. 2026-yilgi muddat 15-noyabrdan 2-dekabrga uzaytirilgan edi.",
+      "ru": "Кандидата номинирует школа или зарегистрированная некоммерческая организация: до двух учеников на кампус в Ванкувере и одного — в Оканагане. Кандидат подаёт заявку в UBC, готовит сведения о семье и эссе, его могут пригласить на видеособеседование. В 2026 году срок продлили с 15 ноября до 2 декабря.",
+      "en": "A high school or registered non-profit nominates the candidate: up to two students for UBC Vancouver and one for UBC Okanagan. The candidate applies to UBC, prepares family information and essays, and may be invited to a video interview. In 2026 the deadline was extended from 15 November to 2 December."
+    },
+    "organizer": "University of British Columbia",
+    "country": "CA",
+    "city": "Vancouver",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "school_nomination",
+    "typical_deadline_month": 11,
+    "official_url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "application_url": null,
+    "sources": [
+      "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "need-based-aid",
+      "bachelor",
+      "leadership"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "nyu-abu-dhabi-financial-aid",
+    "type": "scholarship",
+    "title": {
+      "uz": "NYU Abu Dhabi: moliyaviy yordam",
+      "ru": "NYU Abu Dhabi: финансовая помощь",
+      "en": "NYU Abu Dhabi: financial aid"
+    },
+    "short_description": {
+      "uz": "Nyu-York universitetining Abu-Dabi kampusida bakalavriat; amirliklik boʻlmagan barcha talabalarga ehtiyojga asoslangan yordam.",
+      "ru": "Бакалавриат в кампусе Нью-Йоркского университета в Абу-Даби с помощью по нуждаемости для всех, кроме граждан ОАЭ.",
+      "en": "Bachelor's study at NYU's Abu Dhabi campus with need-based aid for all non-Emirati students."
+    },
+    "description": {
+      "uz": "NYU Abu Dhabi amirliklik boʻlmagan barcha talabalarga, jumladan oʻzbekistonliklarga ehtiyojga asoslangan moliyaviy yordam beradi. Regular Decision boʻyicha ariza 2027-yil 5-yanvargacha, CSS Profile 1-fevralgacha topshiriladi.",
+      "ru": "NYU Abu Dhabi даёт помощь по нуждаемости всем студентам, кроме граждан ОАЭ, включая узбекистанцев. Заявку Regular Decision подают до 5 января 2027 года, CSS Profile — до 1 февраля.",
+      "en": "NYU Abu Dhabi offers need-based financial aid to every non-Emirati student, including students from Uzbekistan. Regular Decision applications are due by 5 January 2027 and the CSS Profile by 1 February."
+    },
+    "organizer": "New York University Abu Dhabi",
+    "country": "AE",
+    "city": "Abu Dhabi",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-05",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-financial-aid.html",
+    "application_url": null,
+    "sources": [
+      "https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-financial-aid.html",
+      "https://nyuad.nyu.edu/en/apply/undergraduate/apply/key-dates-and-deadlines.html"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "need-based-aid",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "reach-oxford-scholarship",
+    "type": "scholarship",
+    "title": {
+      "uz": "Reach Oxford Scholarship — Oksford universiteti",
+      "ru": "Reach Oxford Scholarship — Оксфордский университет",
+      "en": "Reach Oxford Scholarship — University of Oxford"
+    },
+    "short_description": {
+      "uz": "Rivojlanayotgan davlatlar, jumladan Oʻzbekiston fuqarolari uchun Oksfordda bakalavriatga toʻliq stipendiya.",
+      "ru": "Полная стипендия на бакалавриат в Оксфорде для граждан развивающихся стран, включая Узбекистан.",
+      "en": "A full scholarship for undergraduate study at Oxford for citizens of developing countries, including Uzbekistan."
+    },
+    "description": {
+      "uz": "Stipendiya oʻqish haqini, yashash uchun grantni va har yili bir marta borib-kelish aviachiptasini qoplaydi. Yiliga taxminan 2–3 ta stipendiya beriladi, tibbiyotdan tashqari barcha yoʻnalishlar uchun. Ariza berish uchun Oksforddan qabul taklifi boʻlishi kerak; 2027-yilgi qabul uchun muddat — 2027-yil 26-yanvar, natijalar may oxirigacha.",
+      "ru": "Стипендия покрывает обучение, грант на проживание и один перелёт туда и обратно в год. Ежегодно дают примерно 2–3 стипендии, на все направления, кроме медицины. Подать заявку можно только с офертой от Оксфорда; для набора 2027 года срок — 26 января 2027 года, результаты — до конца мая.",
+      "en": "The scholarship covers course fees, a living grant and one return airfare a year. About two or three are awarded each year, in every subject except medicine. You need an offer from Oxford to apply; for 2027 entry the deadline is 26 January 2027, with results by the end of May."
+    },
+    "organizer": "University of Oxford",
+    "country": "GB",
+    "city": "Oxford",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Oksforddan qabul taklifi boʻlishi shart.",
+      "ru": "Обязательна оферта от Оксфорда.",
+      "en": "An offer from Oxford is required."
+    },
+    "application_deadline": "2027-01-26",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford",
+    "application_url": null,
+    "sources": [
+      "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "fully-funded",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "berea-college-international",
+    "type": "scholarship",
+    "title": {
+      "uz": "Berea College — xorijliklar uchun toʻliq moliyaviy yordam",
+      "ru": "Berea College — полная помощь иностранцам",
+      "en": "Berea College — full aid for international students"
+    },
+    "short_description": {
+      "uz": "AQShdagi kollej: qabul qilingan barcha xorijlik talabalarning oʻqish, yotoqxona, ovqat va toʻlovlari qoplanadi.",
+      "ru": "Колледж в США, который покрывает всем принятым иностранцам обучение, проживание, питание и сборы.",
+      "en": "A US college that covers tuition, housing, food and fees for every admitted international student."
+    },
+    "description": {
+      "uz": "Berea qabul qilingan har bir xorijlik talabaga oʻqish, yotoqxona, ovqat va toʻlovlarning 100% ni qoplaydigan yordam beradi. Talabalar haftasiga kamida 10 soat kampusda ishlaydi. Birinchi yil uchun 2 200 dollar depozit soʻraladi, uni kamaytirish mumkin. 2027-yilgi qabul uchun xorijliklar muddati 30-noyabr edi.",
+      "ru": "Berea даёт каждому принятому иностранцу помощь, покрывающую 100% обучения, проживания, питания и сборов. Студенты работают на кампусе не меньше 10 часов в неделю. За первый год просят депозит 2 200 долларов, его можно уменьшить. Срок для иностранцев на набор 2027 года был 30 ноября.",
+      "en": "Berea gives every admitted international student aid covering 100% of tuition, housing, food and fees. Students work on campus at least 10 hours a week. A USD 2,200 deposit is asked for the first year and can be adjusted. The international deadline for 2027 entry was 30 November."
+    },
+    "organizer": "Berea College",
+    "country": "US",
+    "city": "Berea",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": null,
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 11,
+    "official_url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
+    "application_url": null,
+    "sources": [
+      "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
+      "https://www.berea.edu/admissions/admission-information/apply/deadlines-and-important-dates"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "fully-funded",
+      "bachelor",
+      "work-study"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "dku-global-leaders-scholarship",
+    "type": "scholarship",
+    "title": {
+      "uz": "Duke Kunshan University — Global Leaders toʻliq stipendiyasi",
+      "ru": "Duke Kunshan University — полная стипендия Global Leaders",
+      "en": "Duke Kunshan University — Global Leaders Full Scholarship"
+    },
+    "short_description": {
+      "uz": "Xitoydagi Duke Kunshan universitetida xorijlik talabalar uchun toʻliq stipendiya: oʻqish, yashash xarajatlari va aviachipta.",
+      "ru": "Полная стипендия Duke Kunshan University (Китай) для иностранцев: обучение, большая часть расходов на жизнь и перелёт.",
+      "en": "A full scholarship at Duke Kunshan University in China for international students: tuition, most living costs and airfare."
+    },
+    "description": {
+      "uz": "2031-yil bitiruvchilari uchun 3 tagacha stipendiya beriladi: toʻrt yillik oʻqish, kitoblar, yotoqxona, sugʻurta va ovqatlanish, har yili bir aviachipta, noutbuk va Duke universitetida bir semestr. Qatnashish uchun kuchli moliyaviy ehtiyoj, yuqori oʻzlashtirish va yetakchilik kerak. Regular Decision: ariza 2027-yil 4-yanvar, CSS Profile 15-yanvar, stipendiya shakli 1-fevralgacha.",
+      "ru": "Для выпуска 2031 года — до 3 стипендий: четыре года обучения, книги, общежитие, страховка и питание, ежегодный перелёт, ноутбук и семестр в Duke University. Нужны серьёзная финансовая нужда, отличная учёба и лидерский потенциал. Regular Decision: заявка до 4 января 2027 года, CSS Profile — до 15 января, анкета на стипендию — до 1 февраля.",
+      "en": "Up to three awards for the Class of 2031 cover four years of tuition, books, housing, insurance and meals, a yearly round-trip flight, a laptop stipend and a semester at Duke University. Candidates need significant financial need, an excellent academic record and leadership potential. Regular Decision: application by 4 January 2027, CSS Profile by 15 January and the scholarship form by 1 February."
+    },
+    "organizer": "Duke Kunshan University",
+    "country": "CN",
+    "city": "Kunshan",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Moliyaviy ehtiyoji bor, ammo stipendiya olmagan nomzodlar qabul qilinmaydi.",
+      "ru": "Кандидатов с финансовой нуждой, не получивших стипендию, не зачисляют.",
+      "en": "Candidates who show financial hardship but are not selected for the award are not admitted."
+    },
+    "application_deadline": "2027-01-04",
+    "deadline_note": null,
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://admissions.dukekunshan.edu.cn/en/duke-kunshan-university-full-scholarship/",
+    "application_url": null,
+    "sources": [
+      "https://admissions.dukekunshan.edu.cn/en/duke-kunshan-university-full-scholarship/",
+      "https://admissions.dukekunshan.edu.cn/en/how-to-apply/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "fully-funded",
+      "bachelor",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "nazarbayev-university-abay-kunanbayev",
+    "type": "scholarship",
+    "title": {
+      "uz": "Nazarbayev University — Abay Qoʻnonboyev stipendiyasi",
+      "ru": "Nazarbayev University — стипендия имени Абая Кунанбаева",
+      "en": "Nazarbayev University — Abay Kunanbayev Scholarship"
+    },
+    "short_description": {
+      "uz": "Astanadagi Nazarbayev universitetida xorijlik abituriyentlar uchun oʻqish, sugʻurta va oylik stipendiyani qoplovchi stipendiya.",
+      "ru": "Стипендия для иностранцев в Назарбаев Университете (Астана): обучение, медицинская страховка и ежемесячная стипендия.",
+      "en": "A scholarship for international students at Nazarbayev University in Astana covering tuition, medical insurance and a monthly stipend."
+    },
+    "description": {
+      "uz": "Abay Qoʻnonboyev stipendiyasi qabul komissiyasi tavsiya qilgan eng kuchli xorijlik nomzodlarga beriladi va oʻqish, tibbiy sugʻurta va oylik stipendiyani qoplaydi. Qolgan xorijliklar fuqarolikka qarab 50–90% chegirma olishi mumkin. 2027-yilgi qabul: NUET toifasi boʻyicha moliyaviy yordamga ariza 2026-yil 11-dekabrgacha, SAT/ACT toifasi boʻyicha 2027-yil 28-yanvargacha.",
+      "ru": "Стипендию имени Абая Кунанбаева получают сильнейшие иностранные кандидаты, рекомендованные приёмной комиссией; она покрывает обучение, медицинскую страховку и ежемесячную стипендию. Остальные иностранцы могут получить скидку 50–90% в зависимости от гражданства. Набор 2027 года: заявка на финансовую поддержку в категории NUET — до 11 декабря 2026 года, в категории SAT/ACT — до 28 января 2027 года.",
+      "en": "The Abay Kunanbayev scholarship goes to the strongest international candidates recommended by the admissions committee and covers tuition, basic medical insurance and a monthly stipend. Other international students may receive 50–90% tuition scholarships depending on citizenship. For 2027 entry, financial support applications close on 11 December 2026 in the NUET category and on 28 January 2027 in the SAT/ACT category."
+    },
+    "organizer": "Nazarbayev University",
+    "country": "KZ",
+    "city": "Astana",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida; IELTS/TOEFL natijasi 2027-yil 1-avgustgacha amal qilishi kerak.",
+      "ru": "Обучение на английском; результат IELTS/TOEFL должен действовать до 1 августа 2027 года.",
+      "en": "Teaching is in English; IELTS/TOEFL scores must remain valid until 1 August 2027."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Maktabni 2027-yilda tugatib, kuzda birinchi kursga kiradiganlar uchun.",
+      "ru": "Для выпускников 2027 года, поступающих на первый курс осенью.",
+      "en": "For students finishing school in 2027 and starting as first-years in the autumn."
+    },
+    "application_deadline": "2027-01-28",
+    "deadline_note": {
+      "uz": "SAT/ACT toifasidagi baʼzi sahifalarda 2027-yil 2-fevral ham koʻrsatilgan — saytda aniqlang.",
+      "ru": "На странице для категории SAT/ACT указано и 2 февраля 2027 года — уточните на сайте.",
+      "en": "The SAT/ACT category page also lists 2 February 2027; confirm on the website."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 1,
+    "official_url": "https://nu.edu.kz/admissions/how-to-apply/foundation-undergraduate/financial-aid-end-scholarships/",
+    "application_url": "https://admissions.nu.edu.kz/",
+    "sources": [
+      "https://nu.edu.kz/admissions/how-to-apply/foundation-undergraduate/financial-aid-end-scholarships/",
+      "https://nu.edu.kz/other/frequently-asked-questions/",
+      "https://nu.edu.kz/admissions/international-admission/international-admission_general/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "verified",
+    "tags": [
+      "fully-funded",
+      "bachelor"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "bilkent-international-scholarships",
+    "type": "scholarship",
+    "title": {
+      "uz": "Bilkent universiteti — xorijliklar uchun stipendiyalar",
+      "ru": "Университет Билькент — стипендии для иностранцев",
+      "en": "Bilkent University — scholarships for international students"
+    },
+    "short_description": {
+      "uz": "Anqaradagi Bilkent universiteti xorijlik talabalarga oʻqish haqidan 20% dan 100% gacha chegirma beradi.",
+      "ru": "Университет Билькент (Анкара) даёт иностранным студентам скидку на обучение от 20% до 100%.",
+      "en": "Bilkent University in Ankara offers international students tuition waivers from 20% to 100%."
+    },
+    "description": {
+      "uz": "Chegirma qabul paytida beshta darajadan birida (20, 40, 60, 80 yoki 100%) belgilanadi. Eng yaxshi talabalarga yotoqxona stipendiyasi ham berilishi mumkin. Stipendiya ingliz tili tayyorlov dasturi va bakalavriat davomida amal qiladi, lekin baholar talabga javob berishi kerak. 2026/27-yil uchun arizalar 2-fevraldan 12-iyulgacha qabul qilingan.",
+      "ru": "Скидку назначают при поступлении на одном из пяти уровней (20, 40, 60, 80 или 100%). Лучшим студентам может также достаться стипендия на проживание. Стипендия действует на подготовительной программе английского и в бакалавриате, если успеваемость держится на нужном уровне. На 2026/27 год заявки принимали со 2 февраля по 12 июля.",
+      "en": "The waiver is set at admission at one of five levels (20, 40, 60, 80 or 100%). Top students may also receive an accommodation scholarship. It applies during the English preparatory programme and the bachelor's, provided grades stay at the required level. Applications for 2026/27 were open from 2 February to 12 July."
+    },
+    "organizer": "Bilkent University",
+    "country": "TR",
+    "city": "Ankara",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Turkiya fuqaroligi boʻlgan yoki boʻlganlar bu stipendiyaga ega emas.",
+      "ru": "Те, у кого есть или была турецкое гражданство, на эти стипендии не претендуют.",
+      "en": "Applicants who hold or have held Turkish citizenship are not eligible."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027/28-yil uchun ariza sanalari hali eʼlon qilinmagan.",
+      "ru": "Даты приёма на 2027/28 год ещё не объявлены.",
+      "en": "Application dates for 2027/28 are not yet announced."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 7,
+    "official_url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+    "application_url": null,
+    "sources": [
+      "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+      "https://w3.bilkent.edu.tr/international/how-to-apply/"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "bachelor",
+      "merit-based"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "constructor-university-scholarships",
+    "type": "scholarship",
+    "title": {
+      "uz": "Constructor University (Bremen) — stipendiyalar",
+      "ru": "Constructor University (Бремен) — стипендии",
+      "en": "Constructor University (Bremen) — scholarships"
+    },
+    "short_description": {
+      "uz": "Germaniyadagi xususiy ingliz tilli universitetda oʻqish haqining bir qismidan 100% gacha qoplovchi stipendiyalar.",
+      "ru": "Стипендии в частном англоязычном университете в Германии — от части до 100% стоимости обучения.",
+      "en": "Scholarships at a private English-language university in Germany covering from part to 100% of tuition."
+    },
+    "description": {
+      "uz": "Stipendiyalar faqat qabul taklifi olganlarga beriladi. Talant stipendiyasi akademik yutuqlar stipendiyasi bilan birga oʻqish haqining 100% gacha qoplashi mumkin, baʼzi variantlarda 10 000 yevrogacha toʻlovni kechiktirish bilan. Arizada olimpiadalar, loyihalar va yozgi maktablarni koʻrsatish kerak.",
+      "ru": "Стипендии дают только тем, кто получил оферту. Талант-стипендия вместе со стипендией за академические успехи может покрыть до 100% обучения, в некоторых вариантах — с отсрочкой оплаты до 10 000 евро. В заявке нужно указать олимпиады, проекты и летние школы.",
+      "en": "Scholarships are only offered to students holding an admission offer. A talent scholarship combined with the academic achievement scholarship can cover up to 100% of tuition, in some options with a tuition deferral of up to EUR 10,000. The application should list olympiads, projects and summer schools."
+    },
+    "organizer": "Constructor University",
+    "country": "DE",
+    "city": "Bremen",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "general"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Taʼlim ingliz tilida.",
+      "ru": "Обучение на английском.",
+      "en": "Teaching is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027-yil kuzgi qabul muddati hali eʼlon qilinmagan (TBA).",
+      "ru": "Срок на осень 2027 года ещё не объявлен (TBA).",
+      "en": "The deadline for autumn 2027 is not yet announced (TBA)."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://constructor.university/scholarships",
+    "application_url": null,
+    "sources": [
+      "https://constructor.university/scholarships"
+    ],
+    "last_verified_at": "2026-12-10",
+    "verification_status": "needs_check",
+    "tags": [
+      "rolling",
+      "bachelor",
+      "merit-based"
+    ],
+    "status": "published"
+  }
+]

@@ -1,0 +1,3150 @@
+{
+  "checked_at": "2026-12-10T10:29:54.999Z",
+  "results": [
+    {
+      "url": "https://www.imo-official.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.imo-official.org/",
+      "error": null,
+      "slugs": [
+        "imo"
+      ]
+    },
+    {
+      "url": "https://www.imo-official.org/editions/2027/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.imo-official.org/editions/2027/",
+      "error": null,
+      "slugs": [
+        "imo"
+      ]
+    },
+    {
+      "url": "https://www.imo-official.org/regulations/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.imo-official.org/regulations/",
+      "error": null,
+      "slugs": [
+        "imo"
+      ]
+    },
+    {
+      "url": "https://olympcenter.uz/en/olympiads/prestigious",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://olympcenter.uz/en/olympiads/prestigious",
+      "error": null,
+      "slugs": [
+        "imo",
+        "ipho",
+        "icho",
+        "ibo",
+        "ioi"
+      ]
+    },
+    {
+      "url": "https://www.ipho-new.org/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "ERR_HTTP2_STREAM_ERROR",
+      "slugs": [
+        "ipho"
+      ]
+    },
+    {
+      "url": "https://www.ipho-new.org/statutes-syllabus/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "ERR_HTTP2_STREAM_ERROR",
+      "slugs": [
+        "ipho"
+      ]
+    },
+    {
+      "url": "https://www.ichosc.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.ichosc.org/",
+      "error": null,
+      "slugs": [
+        "icho"
+      ]
+    },
+    {
+      "url": "https://www.ibo-info.org/en/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.ibo-info.org/en/",
+      "error": null,
+      "slugs": [
+        "ibo"
+      ]
+    },
+    {
+      "url": "https://www.ibo-info.org/en/contest/future-ibos.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.ibo-info.org/en/contest/future-ibos.html",
+      "error": null,
+      "slugs": [
+        "ibo"
+      ]
+    },
+    {
+      "url": "https://www.ibo-info.org/en/contest/participation.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.ibo-info.org/en/contest/participation.html",
+      "error": null,
+      "slugs": [
+        "ibo"
+      ]
+    },
+    {
+      "url": "https://ioinformatics.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ioinformatics.org/",
+      "error": null,
+      "slugs": [
+        "ioi"
+      ]
+    },
+    {
+      "url": "https://ioi2027.de/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ioi2027.de/",
+      "error": null,
+      "slugs": [
+        "ioi"
+      ]
+    },
+    {
+      "url": "https://ioinformatics.org/page/contests/10",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ioinformatics.org/page/contests/10",
+      "error": null,
+      "slugs": [
+        "ioi"
+      ]
+    },
+    {
+      "url": "https://ioinformatics.org/files/regulations24.pdf",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ioinformatics.org/files/regulations24.pdf",
+      "error": null,
+      "slugs": [
+        "ioi"
+      ]
+    },
+    {
+      "url": "https://www.goethe.de/en/spr/sbp/ind.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.goethe.de/en/spr/sbp/ind.html",
+      "error": null,
+      "slugs": [
+        "ido-german-olympiad"
+      ]
+    },
+    {
+      "url": "https://olympcenter.uz/en/olympiads/international",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://olympcenter.uz/en/olympiads/international",
+      "error": null,
+      "slugs": [
+        "ido-german-olympiad",
+        "elo-english-olympiad",
+        "igeo",
+        "ieo-economics",
+        "iao-astronomy"
+      ]
+    },
+    {
+      "url": "https://elo.international/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "ECONNRESET",
+      "slugs": [
+        "elo-english-olympiad"
+      ]
+    },
+    {
+      "url": "https://geoolympiad.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://geoolympiad.org/",
+      "error": null,
+      "slugs": [
+        "igeo"
+      ]
+    },
+    {
+      "url": "https://daryo.uz/en/2026/01/07/uzbekistan-students-win-210-medals-at-29-international-and-regional-olympiads-in-2025/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://daryo.uz/en/2026/01/07/uzbekistan-students-win-210-medals-at-29-international-and-regional-olympiads-in-2025/",
+      "error": null,
+      "slugs": [
+        "igeo"
+      ]
+    },
+    {
+      "url": "https://ieo-official.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ieo-official.org/",
+      "error": null,
+      "slugs": [
+        "ieo-economics"
+      ]
+    },
+    {
+      "url": "https://2027.ieo-official.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://2027.ieo-official.org/",
+      "error": null,
+      "slugs": [
+        "ieo-economics"
+      ]
+    },
+    {
+      "url": "https://ieo-official.org/countries",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ieo-official.org/countries",
+      "error": null,
+      "slugs": [
+        "ieo-economics"
+      ]
+    },
+    {
+      "url": "http://www.issp.ac.ru/iao/",
+      "ok": true,
+      "status": 200,
+      "final_url": "http://www.issp.ac.ru/iao/",
+      "error": null,
+      "slugs": [
+        "iao-astronomy"
+      ]
+    },
+    {
+      "url": "http://www.issp.ac.ru/iao/2026/",
+      "ok": true,
+      "status": 200,
+      "final_url": "http://www.issp.ac.ru/iao/2026/",
+      "error": null,
+      "slugs": [
+        "iao-astronomy"
+      ]
+    },
+    {
+      "url": "http://www.issp.ac.ru/iao/2026/ia26ag_e.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "http://www.issp.ac.ru/iao/2026/ia26ag_e.html",
+      "error": null,
+      "slugs": [
+        "iao-astronomy"
+      ]
+    },
+    {
+      "url": "https://izho.kz/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://izho.kz/",
+      "error": null,
+      "slugs": [
+        "izho"
+      ]
+    },
+    {
+      "url": "https://izho.kz/press-release-2026-3/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://izho.kz/press-release-2026-3/",
+      "error": null,
+      "slugs": [
+        "izho"
+      ]
+    },
+    {
+      "url": "https://olympcenter.uz/en/olympiads/mintaqaviy",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://olympcenter.uz/en/olympiads/mintaqaviy",
+      "error": null,
+      "slugs": [
+        "izho",
+        "caucasus-math-olympiad",
+        "balkan-math-olympiad",
+        "junior-balkan-math-olympiad",
+        "mendeleev-chemistry-olympiad",
+        "ijso",
+        "apho",
+        "apio",
+        "fipho",
+        "arbicho",
+        "aibo",
+        "khimio",
+        "gerio",
+        "egoi",
+        "egmo",
+        "apmo",
+        "ioai"
+      ]
+    },
+    {
+      "url": "https://cmo.adygmath.ru/en",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cmo.adygmath.ru/en",
+      "error": null,
+      "slugs": [
+        "caucasus-math-olympiad"
+      ]
+    },
+    {
+      "url": "https://hms.gr/43bmo2026/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://hms.gr/43bmo2026/",
+      "error": null,
+      "slugs": [
+        "balkan-math-olympiad"
+      ]
+    },
+    {
+      "url": "https://jbmo2026.ssmr.ro/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://jbmo2026.ssmr.ro/",
+      "error": null,
+      "slugs": [
+        "junior-balkan-math-olympiad"
+      ]
+    },
+    {
+      "url": "https://mendeleevolympiad.org/eng",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://mendeleevolympiad.org/eng",
+      "error": null,
+      "slugs": [
+        "mendeleev-chemistry-olympiad"
+      ]
+    },
+    {
+      "url": "https://ijsoweb.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ijsoweb.org/",
+      "error": null,
+      "slugs": [
+        "ijso"
+      ]
+    },
+    {
+      "url": "https://www.ijsoweb.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.ijsoweb.org/",
+      "error": null,
+      "slugs": [
+        "ijso"
+      ]
+    },
+    {
+      "url": "https://ijsoweb.org/participating-countries",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ijsoweb.org/participating-countries",
+      "error": null,
+      "slugs": [
+        "ijso"
+      ]
+    },
+    {
+      "url": "https://apho2026.kr/en/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://apho2026.kr/en/",
+      "error": null,
+      "slugs": [
+        "apho"
+      ]
+    },
+    {
+      "url": "https://hkoi.org/en/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://hkoi.org/en/",
+      "error": null,
+      "slugs": [
+        "apio"
+      ]
+    },
+    {
+      "url": "https://fipho.uz/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://fipho.uz/",
+      "error": null,
+      "slugs": [
+        "fipho"
+      ]
+    },
+    {
+      "url": "https://olympcenter.uz/en/olympiads",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://olympcenter.uz/en/olympiads",
+      "error": null,
+      "slugs": [
+        "fipho",
+        "arbicho",
+        "khimio"
+      ]
+    },
+    {
+      "url": "https://www.arbicho.uz/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.arbicho.uz/",
+      "error": null,
+      "slugs": [
+        "arbicho"
+      ]
+    },
+    {
+      "url": "https://www.aibo.uz/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.aibo.uz/",
+      "error": null,
+      "slugs": [
+        "aibo"
+      ]
+    },
+    {
+      "url": "https://www.khimio.uz/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.khimio.uz/",
+      "error": null,
+      "slugs": [
+        "khimio"
+      ]
+    },
+    {
+      "url": "https://gerio.uz/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://gerio.uz/",
+      "error": null,
+      "slugs": [
+        "gerio"
+      ]
+    },
+    {
+      "url": "https://egoi.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://egoi.org/",
+      "error": null,
+      "slugs": [
+        "egoi"
+      ]
+    },
+    {
+      "url": "https://www.egmo.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.egmo.org/",
+      "error": null,
+      "slugs": [
+        "egmo"
+      ]
+    },
+    {
+      "url": "https://www.egmo.org/egmos/egmo15/countries/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.egmo.org/egmos/egmo15/countries/",
+      "error": null,
+      "slugs": [
+        "egmo"
+      ]
+    },
+    {
+      "url": "https://apmo.viasm.edu.vn/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://apmo.viasm.edu.vn/",
+      "error": null,
+      "slugs": [
+        "apmo"
+      ]
+    },
+    {
+      "url": "https://ioai-official.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ioai-official.org/",
+      "error": null,
+      "slugs": [
+        "ioai"
+      ]
+    },
+    {
+      "url": "https://olympcenter.uz/en/olympiads/local",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://olympcenter.uz/en/olympiads/local",
+      "error": null,
+      "slugs": [
+        "uz-main-national-olympiad",
+        "uz-olympiad-visually-impaired",
+        "uz-engineering-invention-olympiad",
+        "uz-robo-coding-olympiad",
+        "uz-korean-language-olympiad",
+        "uz-financial-literacy-olympiad",
+        "uz-stem-olympiad",
+        "uz-step-into-invention",
+        "uz-advanced-engineering-school-contest"
+      ]
+    },
+    {
+      "url": "https://olimpiada.uzedu.uz/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://olimpiada.uzedu.uz/",
+      "error": null,
+      "slugs": [
+        "uz-main-national-olympiad"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/euclid",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/euclid",
+      "error": null,
+      "slugs": [
+        "euclid-math-contest"
+      ]
+    },
+    {
+      "url": "https://purplecomet.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://purplecomet.org/",
+      "error": null,
+      "slugs": [
+        "purple-comet-math-meet"
+      ]
+    },
+    {
+      "url": "https://purplecomet.org/information",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://purplecomet.org/information",
+      "error": null,
+      "slugs": [
+        "purple-comet-math-meet"
+      ]
+    },
+    {
+      "url": "https://www.theearthprize.org/competition",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.theearthprize.org/competition",
+      "error": null,
+      "slugs": [
+        "earth-prize"
+      ]
+    },
+    {
+      "url": "https://www.theearthprize.org/onboarding",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.theearthprize.org/onboarding",
+      "error": null,
+      "slugs": [
+        "earth-prize"
+      ]
+    },
+    {
+      "url": "https://www.theearthprize.org/rules",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.theearthprize.org/rules",
+      "error": null,
+      "slugs": [
+        "earth-prize"
+      ]
+    },
+    {
+      "url": "https://diamondchallenge.org/competition/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://diamondchallenge.org/competition/",
+      "error": null,
+      "slugs": [
+        "diamond-challenge"
+      ]
+    },
+    {
+      "url": "https://diamondchallenge.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://diamondchallenge.org/",
+      "error": null,
+      "slugs": [
+        "diamond-challenge"
+      ]
+    },
+    {
+      "url": "https://blueoceancompetition.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://blueoceancompetition.org/",
+      "error": null,
+      "slugs": [
+        "blue-ocean-competition"
+      ]
+    },
+    {
+      "url": "https://blueoceancompetition.org/compete/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://blueoceancompetition.org/compete/",
+      "error": null,
+      "slugs": [
+        "blue-ocean-competition"
+      ]
+    },
+    {
+      "url": "https://technovationchallenge.org/competition/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://technovationchallenge.org/competition/",
+      "error": null,
+      "slugs": [
+        "technovation-challenge"
+      ]
+    },
+    {
+      "url": "https://my.technovation.org/register",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://my.technovation.org/register",
+      "error": null,
+      "slugs": [
+        "technovation-challenge"
+      ]
+    },
+    {
+      "url": "https://technovationchallenge.org/get-involved/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://technovationchallenge.org/get-involved/",
+      "error": null,
+      "slugs": [
+        "technovation-challenge"
+      ]
+    },
+    {
+      "url": "https://www.worldphoto.org/sony-world-photography-awards/youth",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.worldphoto.org/sony-world-photography-awards/youth",
+      "error": null,
+      "slugs": [
+        "sony-world-photography-youth"
+      ]
+    },
+    {
+      "url": "https://www.immerse.education/about/programmes/immerse-essay-competition",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.immerse.education/about/programmes/immerse-essay-competition",
+      "error": null,
+      "slugs": [
+        "ted-summer-school-learning-to-be-heard"
+      ]
+    },
+    {
+      "url": "https://actionfornature.org/eco-hero-awards/apply",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://actionfornature.org/eco-hero-awards/apply",
+      "error": null,
+      "slugs": [
+        "young-eco-hero-awards"
+      ]
+    },
+    {
+      "url": "https://actionfornature.org/eco-hero-awards/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://actionfornature.org/eco-hero-awards/",
+      "error": null,
+      "slugs": [
+        "young-eco-hero-awards"
+      ]
+    },
+    {
+      "url": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/",
+      "error": null,
+      "slugs": [
+        "blue-planet-awareness-contest"
+      ]
+    },
+    {
+      "url": "https://bowseat.org/programs/blue-planet-awareness-contest/rules-eligibility/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://bowseat.org/programs/blue-planet-awareness-contest/rules-eligibility/",
+      "error": null,
+      "slugs": [
+        "blue-planet-awareness-contest"
+      ]
+    },
+    {
+      "url": "https://wsb.wharton.upenn.edu/wharton-data-competition/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://wsb.wharton.upenn.edu/wharton-data-competition/",
+      "error": null,
+      "slugs": [
+        "wharton-data-science-competition"
+      ]
+    },
+    {
+      "url": "https://globalyouth.wharton.upenn.edu/competitions/data-science/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalyouth.wharton.upenn.edu/competitions/data-science/",
+      "error": null,
+      "slugs": [
+        "wharton-data-science-competition"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/pcf",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/pcf",
+      "error": null,
+      "slugs": [
+        "cemc-pascal-cayley-fermat"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/fgh",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/fgh",
+      "error": null,
+      "slugs": [
+        "cemc-fryer-galois-hypatia"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/ccc",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/ccc",
+      "error": null,
+      "slugs": [
+        "cemc-canadian-computing-competition"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/csimc",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/csimc",
+      "error": null,
+      "slugs": [
+        "cemc-canadian-senior-intermediate-math"
+      ]
+    },
+    {
+      "url": "https://cemc.uwaterloo.ca/contests/bcc",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://cemc.uwaterloo.ca/contests/bcc",
+      "error": null,
+      "slugs": [
+        "cemc-beaver-computing-challenge"
+      ]
+    },
+    {
+      "url": "https://breakthroughjuniorchallenge.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://breakthroughjuniorchallenge.org/",
+      "error": null,
+      "slugs": [
+        "breakthrough-junior-challenge"
+      ]
+    },
+    {
+      "url": "https://breakthroughjuniorchallenge.org/rules",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://breakthroughjuniorchallenge.org/rules",
+      "error": null,
+      "slugs": [
+        "breakthrough-junior-challenge"
+      ]
+    },
+    {
+      "url": "https://www.johnlockeinstitute.com/essay-competition",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.johnlockeinstitute.com/essay-competition",
+      "error": null,
+      "slugs": [
+        "john-locke-essay-prize"
+      ]
+    },
+    {
+      "url": "https://geniusolympiad.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://geniusolympiad.org/",
+      "error": null,
+      "slugs": [
+        "genius-olympiad"
+      ]
+    },
+    {
+      "url": "https://geniuscountries.s3.us-east-2.amazonaws.com/GENIUS_Rules.pdf",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://geniuscountries.s3.us-east-2.amazonaws.com/GENIUS_Rules.pdf",
+      "error": null,
+      "slugs": [
+        "genius-olympiad"
+      ]
+    },
+    {
+      "url": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/",
+      "error": null,
+      "slugs": [
+        "wharton-investment-competition"
+      ]
+    },
+    {
+      "url": "https://www.contest.comap.com/highschool/contests/himcm/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.contest.comap.com/highschool/contests/himcm/",
+      "error": null,
+      "slugs": [
+        "himcm"
+      ]
+    },
+    {
+      "url": "https://www.contest.comap.com/highschool/contests/himcm/instructions.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.contest.comap.com/highschool/contests/himcm/instructions.html",
+      "error": null,
+      "slugs": [
+        "himcm"
+      ]
+    },
+    {
+      "url": "https://www.iymc.info/en/rounds",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.iymc.info/en/rounds",
+      "error": null,
+      "slugs": [
+        "iymc"
+      ]
+    },
+    {
+      "url": "https://www.iymc.info/en/age-groups",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.iymc.info/en/age-groups",
+      "error": null,
+      "slugs": [
+        "iymc"
+      ]
+    },
+    {
+      "url": "https://www.spaceappschallenge.org/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+      "slugs": [
+        "nasa-space-apps-challenge"
+      ]
+    },
+    {
+      "url": "https://www.spaceappschallenge.org/2026/local-events/tashkent/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+      "slugs": [
+        "nasa-space-apps-challenge"
+      ]
+    },
+    {
+      "url": "https://www.spaceappschallenge.org/legal/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY",
+      "slugs": [
+        "nasa-space-apps-challenge"
+      ]
+    },
+    {
+      "url": "https://www.uzbcdc.uz/contests/bebras",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.uzbcdc.uz/contests/bebras",
+      "error": null,
+      "slugs": [
+        "bebras-challenge-uzbekistan"
+      ]
+    },
+    {
+      "url": "https://www.bebras.org/countries",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.bebras.org/countries",
+      "error": null,
+      "slugs": [
+        "bebras-challenge-uzbekistan"
+      ]
+    },
+    {
+      "url": "https://www.bebras.org/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.bebras.org/",
+      "error": null,
+      "slugs": [
+        "bebras-challenge-uzbekistan"
+      ]
+    },
+    {
+      "url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/",
+      "error": null,
+      "slugs": [
+        "kidsrights-childrens-peace-prize"
+      ]
+    },
+    {
+      "url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/who-can-be-nominated/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize/who-can-be-nominated/",
+      "error": null,
+      "slugs": [
+        "kidsrights-childrens-peace-prize"
+      ]
+    },
+    {
+      "url": "https://files.kidsrights.org/wp-content/uploads/2025/12/08162625/Nominations-guidance-booklet-2026.pdf",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://files.kidsrights.org/wp-content/uploads/2025/12/08162625/Nominations-guidance-booklet-2026.pdf",
+      "error": null,
+      "slugs": [
+        "kidsrights-childrens-peace-prize"
+      ]
+    },
+    {
+      "url": "https://www.tcr.org/submit",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.tcr.org/submit",
+      "error": null,
+      "slugs": [
+        "concord-review"
+      ]
+    },
+    {
+      "url": "https://www.mercatus.org/emergent-ventures",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.mercatus.org/emergent-ventures",
+      "error": null,
+      "slugs": [
+        "emergent-ventures"
+      ]
+    },
+    {
+      "url": "https://mercatus.tfaforms.net/5099527",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://mercatus.tfaforms.net/5099527",
+      "error": null,
+      "slugs": [
+        "emergent-ventures"
+      ]
+    },
+    {
+      "url": "https://vorislar.uz/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://vorislar.uz/",
+      "error": null,
+      "slugs": [
+        "mirzo-ulugbek-vorislari"
+      ]
+    },
+    {
+      "url": "https://lex.uz/docs/-7190311",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://lex.uz/docs/-7190311",
+      "error": null,
+      "slugs": [
+        "zulfiya-state-prize"
+      ]
+    },
+    {
+      "url": "https://lex.uz/docs/-3418697",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://lex.uz/docs/-3418697",
+      "error": null,
+      "slugs": [
+        "mard-oglon-state-prize"
+      ]
+    },
+    {
+      "url": "https://promys.org/programs/promys/for-students/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://promys.org/programs/promys/for-students/",
+      "error": null,
+      "slugs": [
+        "promys"
+      ]
+    },
+    {
+      "url": "https://promys.org/programs/promys/for-students/for-international-students/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://promys.org/programs/promys/for-students/for-international-students/",
+      "error": null,
+      "slugs": [
+        "promys"
+      ]
+    },
+    {
+      "url": "https://promys.org/programs/promys/for-students/scholarships/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://promys.org/programs/promys/for-students/scholarships/",
+      "error": null,
+      "slugs": [
+        "promys"
+      ]
+    },
+    {
+      "url": "https://ssp.org/getting-started/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ssp.org/getting-started/",
+      "error": null,
+      "slugs": [
+        "summer-science-program"
+      ]
+    },
+    {
+      "url": "https://ssp.org/fees-financial-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ssp.org/fees-financial-aid/",
+      "error": null,
+      "slugs": [
+        "summer-science-program"
+      ]
+    },
+    {
+      "url": "https://ssp.org/application/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://ssp.org/application/",
+      "error": null,
+      "slugs": [
+        "summer-science-program"
+      ]
+    },
+    {
+      "url": "https://rossprogram.org/participants/application/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://rossprogram.org/participants/application/",
+      "error": null,
+      "slugs": [
+        "ross-program"
+      ]
+    },
+    {
+      "url": "https://www.mathcamp.org/admission/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.mathcamp.org/admission/",
+      "error": null,
+      "slugs": [
+        "canada-usa-mathcamp"
+      ]
+    },
+    {
+      "url": "https://www.mathcamp.org/admission/deadlines/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.mathcamp.org/admission/deadlines/",
+      "error": null,
+      "slugs": [
+        "canada-usa-mathcamp"
+      ]
+    },
+    {
+      "url": "https://www.mathcamp.org/admission/tuition/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.mathcamp.org/admission/tuition/",
+      "error": null,
+      "slugs": [
+        "canada-usa-mathcamp"
+      ]
+    },
+    {
+      "url": "https://globalscholars.yale.edu/eligibility",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalscholars.yale.edu/eligibility",
+      "error": null,
+      "slugs": [
+        "yale-young-global-scholars"
+      ]
+    },
+    {
+      "url": "https://globalscholars.yale.edu/application-deadlines",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalscholars.yale.edu/application-deadlines",
+      "error": null,
+      "slugs": [
+        "yale-young-global-scholars"
+      ]
+    },
+    {
+      "url": "https://globalscholars.yale.edu/tuition",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalscholars.yale.edu/tuition",
+      "error": null,
+      "slugs": [
+        "yale-young-global-scholars"
+      ]
+    },
+    {
+      "url": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://techgirlsglobal.org/apply/eligibility-and-application-2/",
+      "error": null,
+      "slugs": [
+        "techgirls"
+      ]
+    },
+    {
+      "url": "https://uz.usembassy.gov/techgirls/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://uz.usembassy.gov/techgirls/",
+      "error": null,
+      "slugs": [
+        "techgirls"
+      ]
+    },
+    {
+      "url": "https://www.spacecamp.no/apply/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "ECONNRESET",
+      "slugs": [
+        "european-space-camp"
+      ]
+    },
+    {
+      "url": "https://www.spacecamp.no/scholarships/",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "ECONNRESET",
+      "slugs": [
+        "european-space-camp"
+      ]
+    },
+    {
+      "url": "https://sumac.spcs.stanford.edu/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sumac.spcs.stanford.edu/",
+      "error": null,
+      "slugs": [
+        "stanford-sumac"
+      ]
+    },
+    {
+      "url": "https://sumac.spcs.stanford.edu/sumac-admissions",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sumac.spcs.stanford.edu/sumac-admissions",
+      "error": null,
+      "slugs": [
+        "stanford-sumac"
+      ]
+    },
+    {
+      "url": "https://sumac.spcs.stanford.edu/sumac-financial-aid",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sumac.spcs.stanford.edu/sumac-financial-aid",
+      "error": null,
+      "slugs": [
+        "stanford-sumac"
+      ]
+    },
+    {
+      "url": "https://sites.lsa.umich.edu/mmss/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sites.lsa.umich.edu/mmss/",
+      "error": null,
+      "slugs": [
+        "michigan-math-science-scholars"
+      ]
+    },
+    {
+      "url": "https://sites.lsa.umich.edu/mmss/apply-to-the-mmss-program/guidelines-for-applying/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sites.lsa.umich.edu/mmss/apply-to-the-mmss-program/guidelines-for-applying/",
+      "error": null,
+      "slugs": [
+        "michigan-math-science-scholars"
+      ]
+    },
+    {
+      "url": "https://sites.lsa.umich.edu/mmss/mmss-program-fees/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://sites.lsa.umich.edu/mmss/mmss-program-fees/",
+      "error": null,
+      "slugs": [
+        "michigan-math-science-scholars"
+      ]
+    },
+    {
+      "url": "https://www.awesomemath.org/summer-program/overview/program-information/",
+      "ok": false,
+      "status": 502,
+      "final_url": "https://www.awesomemath.org/summer-program/overview/program-information/",
+      "error": null,
+      "slugs": [
+        "awesomemath-summer-program"
+      ]
+    },
+    {
+      "url": "https://summer.harvard.edu/high-school-programs/secondary-school-program/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.harvard.edu/high-school-programs/secondary-school-program/",
+      "error": null,
+      "slugs": [
+        "harvard-secondary-school-program"
+      ]
+    },
+    {
+      "url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
+      "error": null,
+      "slugs": [
+        "harvard-pre-college-program"
+      ]
+    },
+    {
+      "url": "https://summer.harvard.edu/high-school-programs/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.harvard.edu/high-school-programs/",
+      "error": null,
+      "slugs": [
+        "harvard-pre-college-program"
+      ]
+    },
+    {
+      "url": "https://summer.uchicago.edu/immersion/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.uchicago.edu/immersion/",
+      "error": null,
+      "slugs": [
+        "uchicago-immersion"
+      ]
+    },
+    {
+      "url": "https://summer.uchicago.edu/pre-college/pre-college-costs/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.uchicago.edu/pre-college/pre-college-costs/",
+      "error": null,
+      "slugs": [
+        "uchicago-immersion"
+      ]
+    },
+    {
+      "url": "https://summer.stanford.edu/applying/dates-and-deadlines",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.stanford.edu/applying/dates-and-deadlines",
+      "error": null,
+      "slugs": [
+        "stanford-summer-session-high-school"
+      ]
+    },
+    {
+      "url": "https://summer.stanford.edu/cost",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.stanford.edu/cost",
+      "error": null,
+      "slugs": [
+        "stanford-summer-session-high-school"
+      ]
+    },
+    {
+      "url": "https://summer.stanford.edu/applying/international-students",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.stanford.edu/applying/international-students",
+      "error": null,
+      "slugs": [
+        "stanford-summer-session-high-school"
+      ]
+    },
+    {
+      "url": "https://summerinstitutes.spcs.stanford.edu/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://summerinstitutes.spcs.stanford.edu/",
+      "error": null,
+      "slugs": [
+        "stanford-pre-collegiate-summer-institutes"
+      ]
+    },
+    {
+      "url": "https://summerinstitutes.spcs.stanford.edu/admissions-si",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://summerinstitutes.spcs.stanford.edu/admissions-si",
+      "error": null,
+      "slugs": [
+        "stanford-pre-collegiate-summer-institutes"
+      ]
+    },
+    {
+      "url": "https://launchx.com/admissions",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.launchx.com/admissions",
+      "error": null,
+      "slugs": [
+        "launchx"
+      ]
+    },
+    {
+      "url": "https://launchx.com/admissions/cost",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.launchx.com/admissions/cost",
+      "error": null,
+      "slugs": [
+        "launchx"
+      ]
+    },
+    {
+      "url": "https://www.cmu.edu/pre-college/admission/index.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.cmu.edu/pre-college/admission/index.html",
+      "error": null,
+      "slugs": [
+        "cmu-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.cmu.edu/pre-college/admission/international-applicants.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.cmu.edu/pre-college/admission/international-applicants.html",
+      "error": null,
+      "slugs": [
+        "cmu-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.cmu.edu/pre-college/cost-financial-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.cmu.edu/pre-college/cost-financial-aid/",
+      "error": null,
+      "slugs": [
+        "cmu-pre-college"
+      ]
+    },
+    {
+      "url": "https://precollege.brown.edu/apply/admissions-decisions",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.brown.edu/apply/admissions-decisions",
+      "error": null,
+      "slugs": [
+        "brown-pre-college"
+      ]
+    },
+    {
+      "url": "https://precollege.brown.edu/costs-aid/program-dates-and-costs",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.brown.edu/costs-aid/program-dates-and-costs",
+      "error": null,
+      "slugs": [
+        "brown-pre-college"
+      ]
+    },
+    {
+      "url": "https://precollege.brown.edu/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.brown.edu/",
+      "error": null,
+      "slugs": [
+        "brown-pre-college"
+      ]
+    },
+    {
+      "url": "https://summer.georgetown.edu/resources/resources-for-international-students/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.georgetown.edu/resources/resources-for-international-students/",
+      "error": null,
+      "slugs": [
+        "georgetown-summer-high-school"
+      ]
+    },
+    {
+      "url": "https://summer.georgetown.edu/costs-scholarships/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.georgetown.edu/costs-scholarships/",
+      "error": null,
+      "slugs": [
+        "georgetown-summer-high-school"
+      ]
+    },
+    {
+      "url": "https://summer.georgetown.edu/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.georgetown.edu/",
+      "error": null,
+      "slugs": [
+        "georgetown-summer-high-school"
+      ]
+    },
+    {
+      "url": "https://summer.jhu.edu/programs-courses/pre-college-programs/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://summer.jhu.edu/programs-courses/pre-college-programs/",
+      "error": null,
+      "slugs": [
+        "jhu-pre-college"
+      ]
+    },
+    {
+      "url": "https://summer.jhu.edu/international-students/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://summer.jhu.edu/international-students/",
+      "error": null,
+      "slugs": [
+        "jhu-pre-college"
+      ]
+    },
+    {
+      "url": "https://precollege.washu.edu/high-school-summer-scholars-program",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.washu.edu/high-school-summer-scholars-program",
+      "error": null,
+      "slugs": [
+        "washu-high-school-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://precollege.washu.edu/fees-scholarships",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.washu.edu/fees-scholarships",
+      "error": null,
+      "slugs": [
+        "washu-high-school-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://precollege.nd.edu/summer-scholars/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.nd.edu/summer-scholars/",
+      "error": null,
+      "slugs": [
+        "notre-dame-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://precollege.nd.edu/summer-scholars/dates-deadlines/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.nd.edu/summer-scholars/dates-deadlines/",
+      "error": null,
+      "slugs": [
+        "notre-dame-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://precollege.nd.edu/summer-scholars/eligibility-and-application-requirements/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.nd.edu/summer-scholars/eligibility-and-application-requirements/",
+      "error": null,
+      "slugs": [
+        "notre-dame-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://precollege.nd.edu/summer-scholars/tuition-fees-and-financial-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.nd.edu/summer-scholars/tuition-fees-and-financial-aid/",
+      "error": null,
+      "slugs": [
+        "notre-dame-summer-scholars"
+      ]
+    },
+    {
+      "url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege-program.html",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege-program.html",
+      "error": null,
+      "slugs": [
+        "nyu-precollege"
+      ]
+    },
+    {
+      "url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege/program-dates.html",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege/program-dates.html",
+      "error": null,
+      "slugs": [
+        "nyu-precollege"
+      ]
+    },
+    {
+      "url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege/tuition-and-scholarships.html",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege/tuition-and-scholarships.html",
+      "error": null,
+      "slugs": [
+        "nyu-precollege"
+      ]
+    },
+    {
+      "url": "https://sps.northwestern.edu/college-preparation/international.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://sps.northwestern.edu/college-preparation/international.html",
+      "error": null,
+      "slugs": [
+        "northwestern-college-prep"
+      ]
+    },
+    {
+      "url": "https://sps.northwestern.edu/college-preparation/admission.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://sps.northwestern.edu/college-preparation/admission.html",
+      "error": null,
+      "slugs": [
+        "northwestern-college-prep"
+      ]
+    },
+    {
+      "url": "https://sps.northwestern.edu/college-preparation/frequently-asked-questions.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://sps.northwestern.edu/college-preparation/frequently-asked-questions.html",
+      "error": null,
+      "slugs": [
+        "northwestern-college-prep"
+      ]
+    },
+    {
+      "url": "https://summer.ucla.edu/summer-programs/summer-college-immersion-program/scip/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.ucla.edu/summer-programs/summer-college-immersion-program/scip/",
+      "error": null,
+      "slugs": [
+        "ucla-summer-college-immersion"
+      ]
+    },
+    {
+      "url": "https://summer.ucla.edu/calendar/key-academic-dates/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://summer.ucla.edu/calendar/key-academic-dates/",
+      "error": null,
+      "slugs": [
+        "ucla-summer-college-immersion"
+      ]
+    },
+    {
+      "url": "https://hs.sas.upenn.edu/summer-programs/academies",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://hs.sas.upenn.edu/summer-programs/academies",
+      "error": null,
+      "slugs": [
+        "penn-summer-academies"
+      ]
+    },
+    {
+      "url": "https://hs.sas.upenn.edu/summer-programs/tuition",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://hs.sas.upenn.edu/summer-programs/tuition",
+      "error": null,
+      "slugs": [
+        "penn-summer-academies"
+      ]
+    },
+    {
+      "url": "https://hs.sas.upenn.edu/summer-programs/application-information",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://hs.sas.upenn.edu/summer-programs/application-information",
+      "error": null,
+      "slugs": [
+        "penn-summer-academies"
+      ]
+    },
+    {
+      "url": "https://precollege.sps.columbia.edu/admissions/applying-pre-college-programs",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.sps.columbia.edu/admissions/applying-pre-college-programs",
+      "error": null,
+      "slugs": [
+        "columbia-pre-college"
+      ]
+    },
+    {
+      "url": "https://globalyouth.wharton.upenn.edu/programs-courses/leadership-in-the-business-world/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalyouth.wharton.upenn.edu/programs-courses/leadership-in-the-business-world/",
+      "error": null,
+      "slugs": [
+        "wharton-leadership-business-world"
+      ]
+    },
+    {
+      "url": "https://globalyouth.wharton.upenn.edu/application-information/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalyouth.wharton.upenn.edu/application-information/",
+      "error": null,
+      "slugs": [
+        "wharton-leadership-business-world"
+      ]
+    },
+    {
+      "url": "https://globalyouth.wharton.upenn.edu/costs-and-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://globalyouth.wharton.upenn.edu/costs-and-aid/",
+      "error": null,
+      "slugs": [
+        "wharton-leadership-business-world"
+      ]
+    },
+    {
+      "url": "https://precollege.berkeley.edu/residential",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://precollege.berkeley.edu/residential",
+      "error": null,
+      "slugs": [
+        "berkeley-pre-college-scholars"
+      ]
+    },
+    {
+      "url": "https://www.kcl.ac.uk/summer/summer-on-campus/pre-university-summer-school",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.kcl.ac.uk/summer/summer-on-campus/pre-university-summer-school",
+      "error": null,
+      "slugs": [
+        "kcl-pre-university-summer-school"
+      ]
+    },
+    {
+      "url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/",
+      "error": null,
+      "slugs": [
+        "imperial-global-summer-school"
+      ]
+    },
+    {
+      "url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/applying/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/applying/",
+      "error": null,
+      "slugs": [
+        "imperial-global-summer-school"
+      ]
+    },
+    {
+      "url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/fees/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/fees/",
+      "error": null,
+      "slugs": [
+        "imperial-global-summer-school"
+      ]
+    },
+    {
+      "url": "https://warwick.ac.uk/study/summer-with-warwick/pre-university-summer-school/dates/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://warwick.ac.uk/study/summer-with-warwick/pre-university-summer-school/dates/",
+      "error": null,
+      "slugs": [
+        "warwick-pre-university-summer-school"
+      ]
+    },
+    {
+      "url": "https://www.immerse.education/summer-schools/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.immerse.education/summer-schools",
+      "error": null,
+      "slugs": [
+        "immerse-education-summer-schools",
+        "ted-summer-school"
+      ]
+    },
+    {
+      "url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/eligibility/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/eligibility/",
+      "error": null,
+      "slugs": [
+        "sciences-po-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/how-to-apply/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/how-to-apply/",
+      "error": null,
+      "slugs": [
+        "sciences-po-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/tuition-fees/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/tuition-fees/",
+      "error": null,
+      "slugs": [
+        "sciences-po-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/on-campus-programme/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.sciencespo.fr/international-short-programmes/en/summer-school/pre-college-programmes/on-campus-programme/",
+      "error": null,
+      "slugs": [
+        "sciences-po-pre-college"
+      ]
+    },
+    {
+      "url": "https://www.ie.edu/ie-summer-school/pre-university/pre-university-summer-program/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.ie.edu/ie-summer-school/pre-university/pre-university-summer-program/",
+      "error": null,
+      "slugs": [
+        "ie-pre-university-summer"
+      ]
+    },
+    {
+      "url": "https://www.ie.edu/ie-summer-school/pre-university/pre-university-summer-program/admissions-and-fees/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.ie.edu/ie-summer-school/pre-university/pre-university-summer-program/admissions-and-fees/",
+      "error": null,
+      "slugs": [
+        "ie-pre-university-summer"
+      ]
+    },
+    {
+      "url": "https://www.unibocconi.it/en/programs/summer-school/high-school-students/info-and-applying",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.unibocconi.it/en/programs/summer-school/high-school-students/info-and-applying",
+      "error": null,
+      "slugs": [
+        "bocconi-summer-school-high-school"
+      ]
+    },
+    {
+      "url": "https://www.unibocconi.it/en/programs/summer-school/summer-school-high-school-students",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.unibocconi.it/en/programs/summer-school/summer-school-high-school-students",
+      "error": null,
+      "slugs": [
+        "bocconi-summer-school-high-school"
+      ]
+    },
+    {
+      "url": "https://www.goethe.de/ins/de/en/jug/djc.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.goethe.de/ins/de/en/jug/djc.html",
+      "error": null,
+      "slugs": [
+        "goethe-youth-camps"
+      ]
+    },
+    {
+      "url": "https://www.pasch-net.de/de/projekte/jugendkurse-in-deutschland.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.pasch-net.de/de/projekte/jugendkurse-in-deutschland.html",
+      "error": null,
+      "slugs": [
+        "pasch-youth-courses"
+      ]
+    },
+    {
+      "url": "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/",
+      "error": null,
+      "slugs": [
+        "technion-ignite"
+      ]
+    },
+    {
+      "url": "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/requirements-timelines/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://int.technion.ac.il/programs/ignite-international-high-school-summer-program/requirements-timelines/",
+      "error": null,
+      "slugs": [
+        "technion-ignite"
+      ]
+    },
+    {
+      "url": "https://extendedlearning.ubc.ca/programs-high-school-students/ubc-future-global-leaders",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://extendedlearning.ubc.ca/programs-high-school-students/ubc-future-global-leaders",
+      "error": null,
+      "slugs": [
+        "ubc-future-global-leaders"
+      ]
+    },
+    {
+      "url": "https://college.harvard.edu/admissions/apply/international-applicants",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://college.harvard.edu/admissions/apply/international-applicants",
+      "error": null,
+      "slugs": [
+        "harvard-financial-aid"
+      ]
+    },
+    {
+      "url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://college.harvard.edu/admissions/apply/first-year-applicants",
+      "error": null,
+      "slugs": [
+        "harvard-financial-aid"
+      ]
+    },
+    {
+      "url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+      "error": null,
+      "slugs": [
+        "harvard-financial-aid"
+      ]
+    },
+    {
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+      "error": null,
+      "slugs": [
+        "mit-financial-aid"
+      ]
+    },
+    {
+      "url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "error": null,
+      "slugs": [
+        "mit-financial-aid"
+      ]
+    },
+    {
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+      "error": null,
+      "slugs": [
+        "mit-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admission.princeton.edu/apply/international-students",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admission.princeton.edu/apply/international-students",
+      "error": null,
+      "slugs": [
+        "princeton-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admission.princeton.edu/apply",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admission.princeton.edu/apply",
+      "error": null,
+      "slugs": [
+        "princeton-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.yale.edu/international",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.yale.edu/international",
+      "error": null,
+      "slugs": [
+        "yale-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.yale.edu/timelines",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.yale.edu/timelines",
+      "error": null,
+      "slugs": [
+        "yale-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.yale.edu/affordability",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.yale.edu/affordability",
+      "error": null,
+      "slugs": [
+        "yale-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.amherst.edu/admission/apply/international",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.amherst.edu/admission/apply/international",
+      "error": null,
+      "slugs": [
+        "amherst-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.amherst.edu/admission",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.amherst.edu/admission",
+      "error": null,
+      "slugs": [
+        "amherst-financial-aid"
+      ]
+    },
+    {
+      "url": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://financialaid.dartmouth.edu/apply-aid/international-students",
+      "error": null,
+      "slugs": [
+        "dartmouth-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.dartmouth.edu/apply-dartmouth",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.dartmouth.edu/apply-dartmouth",
+      "error": null,
+      "slugs": [
+        "dartmouth-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.bowdoin.edu/admissions/apply/index.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.bowdoin.edu/admissions/apply/index.html",
+      "error": null,
+      "slugs": [
+        "bowdoin-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.bowdoin.edu/admissions/apply/dates-deadlines/index.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.bowdoin.edu/admissions/apply/dates-deadlines/index.html",
+      "error": null,
+      "slugs": [
+        "bowdoin-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admission.brown.edu/international/financial-aid",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admission.brown.edu/international/financial-aid",
+      "error": null,
+      "slugs": [
+        "brown-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admission.brown.edu/first-year/regular-decision",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admission.brown.edu/first-year/regular-decision",
+      "error": null,
+      "slugs": [
+        "brown-financial-aid"
+      ]
+    },
+    {
+      "url": "https://finaid.brown.edu/apply/first-year-international",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://finaid.brown.edu/apply/first-year-international",
+      "error": null,
+      "slugs": [
+        "brown-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admission.stanford.edu/apply/international/index.html",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "slugs": [
+        "stanford-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admission.stanford.edu/apply/first-year/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admission.stanford.edu/apply/first-year/",
+      "error": null,
+      "slugs": [
+        "stanford-financial-aid"
+      ]
+    },
+    {
+      "url": "https://undergrad.admissions.columbia.edu/apply/international/aid",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://undergrad.admissions.columbia.edu/apply/international/aid",
+      "error": null,
+      "slugs": [
+        "columbia-financial-aid"
+      ]
+    },
+    {
+      "url": "https://undergrad.admissions.columbia.edu/apply/firstyear",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://undergrad.admissions.columbia.edu/apply/firstyear",
+      "error": null,
+      "slugs": [
+        "columbia-financial-aid"
+      ]
+    },
+    {
+      "url": "https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/",
+      "error": null,
+      "slugs": [
+        "uchicago-financial-aid"
+      ]
+    },
+    {
+      "url": "https://collegeadmissions.uchicago.edu/apply/application/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://collegeadmissions.uchicago.edu/apply/application/",
+      "error": null,
+      "slugs": [
+        "uchicago-financial-aid"
+      ]
+    },
+    {
+      "url": "https://collegeadmissions.uchicago.edu/financial-support/applying-for-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://collegeadmissions.uchicago.edu/financial-support/applying-for-aid/",
+      "error": null,
+      "slugs": [
+        "uchicago-financial-aid"
+      ]
+    },
+    {
+      "url": "https://financialaid.duke.edu/international-students/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://financialaid.duke.edu/international-students/",
+      "error": null,
+      "slugs": [
+        "duke-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.duke.edu/apply/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.duke.edu/apply/",
+      "error": null,
+      "slugs": [
+        "duke-financial-aid"
+      ]
+    },
+    {
+      "url": "https://financialaid.duke.edu/apply-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://financialaid.duke.edu/apply-aid/",
+      "error": null,
+      "slugs": [
+        "duke-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.swarthmore.edu/admissions-aid/international-students",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.swarthmore.edu/admissions-aid/international-students",
+      "error": null,
+      "slugs": [
+        "swarthmore-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.swarthmore.edu/admissions-aid/application-materials-deadlines",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.swarthmore.edu/admissions-aid/application-materials-deadlines",
+      "error": null,
+      "slugs": [
+        "swarthmore-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.pomona.edu/financial-aid/applying-for-aid/international-aid",
+      "error": null,
+      "slugs": [
+        "pomona-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.pomona.edu/admissions/apply/questbridge-applicants/information-questbridge-non-match-finalists",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.pomona.edu/admissions/apply/questbridge-applicants/information-questbridge-non-match-finalists",
+      "error": null,
+      "slugs": [
+        "pomona-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.pomona.edu/financial-aid/applying-aid/application-materials-and-deadlines",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.pomona.edu/financial-aid/applying-aid/application-materials-and-deadlines",
+      "error": null,
+      "slugs": [
+        "pomona-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.vanderbilt.edu/financialaid/undergraduate/international/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.vanderbilt.edu/financialaid/undergraduate/international/",
+      "error": null,
+      "slugs": [
+        "vanderbilt-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.vanderbilt.edu/apply/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.vanderbilt.edu/apply/",
+      "error": null,
+      "slugs": [
+        "vanderbilt-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.vanderbilt.edu/affordability/international-costs-and-finances/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.vanderbilt.edu/affordability/international-costs-and-finances/",
+      "error": null,
+      "slugs": [
+        "vanderbilt-financial-aid"
+      ]
+    },
+    {
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/",
+      "error": null,
+      "slugs": [
+        "northwestern-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.northwestern.edu/apply/application-deadlines.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.northwestern.edu/apply/application-deadlines.html",
+      "error": null,
+      "slugs": [
+        "northwestern-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.hamilton.edu/admission/finaid/international",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.hamilton.edu/admission/finaid/international",
+      "error": null,
+      "slugs": [
+        "hamilton-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.hamilton.edu/admission/apply/first-year",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.hamilton.edu/admission/apply/first-year",
+      "error": null,
+      "slugs": [
+        "hamilton-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.carleton.edu/admissions/apply/steps/international/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.carleton.edu/admissions/apply/steps/international/",
+      "error": null,
+      "slugs": [
+        "carleton-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.carleton.edu/admissions/apply/steps/materials/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.carleton.edu/admissions/apply/steps/materials/",
+      "error": null,
+      "slugs": [
+        "carleton-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.grinnell.edu/admission/apply/tips/intl-aid",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.grinnell.edu/admission/apply/tips/intl-aid",
+      "error": null,
+      "slugs": [
+        "grinnell-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.grinnell.edu/admission/apply/international",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.grinnell.edu/admission/apply/international",
+      "error": null,
+      "slugs": [
+        "grinnell-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.grinnell.edu/admission/apply/first-year/requirements",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.grinnell.edu/admission/apply/first-year/requirements",
+      "error": null,
+      "slugs": [
+        "grinnell-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.smith.edu/admission-aid/tuition-aid-applicants/international-applicants",
+      "error": null,
+      "slugs": [
+        "smith-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.smith.edu/admission-aid/apply-smith/first-year-applicants",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.smith.edu/admission-aid/apply-smith/first-year-applicants",
+      "error": null,
+      "slugs": [
+        "smith-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.davidson.edu/admission-and-financial-aid/financial-aid/applying-aid/international-students",
+      "error": null,
+      "slugs": [
+        "davidson-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.davidson.edu/admission-and-financial-aid/admission-aid-timeline",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.davidson.edu/admission-and-financial-aid/admission-aid-timeline",
+      "error": null,
+      "slugs": [
+        "davidson-financial-aid"
+      ]
+    },
+    {
+      "url": "https://afa.colby.edu/apply/requirements/international-applicants/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://afa.colby.edu/apply/requirements/international-applicants/",
+      "error": null,
+      "slugs": [
+        "colby-financial-aid"
+      ]
+    },
+    {
+      "url": "https://afa.colby.edu/apply/dates-and-deadlines/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://afa.colby.edu/apply/dates-and-deadlines/",
+      "error": null,
+      "slugs": [
+        "colby-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.wellesley.edu/admission-aid/student-financial-services/understanding-financial-aid/apply-for-aid/international-students",
+      "error": null,
+      "slugs": [
+        "wellesley-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
+      "error": null,
+      "slugs": [
+        "wellesley-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.middlebury.edu/office-student-financial-services/common-questions",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.middlebury.edu/office-student-financial-services/common-questions",
+      "error": null,
+      "slugs": [
+        "middlebury-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines",
+      "error": null,
+      "slugs": [
+        "middlebury-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.williams.edu/admission-aid/tuition-aid/requirements-and-deadlines/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.williams.edu/admission-aid/tuition-aid/requirements-and-deadlines/",
+      "error": null,
+      "slugs": [
+        "williams-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.williams.edu/admission-aid/how-to-apply/first-year/",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.williams.edu/admission-aid/how-to-apply/first-year/",
+      "error": null,
+      "slugs": [
+        "williams-financial-aid"
+      ]
+    },
+    {
+      "url": "https://financialaid.rice.edu/apply-aid/international-students",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://financialaid.rice.edu/apply-aid/international-students",
+      "error": null,
+      "slugs": [
+        "rice-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admission.rice.edu/apply/first-year-domestic-applicants",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admission.rice.edu/apply/first-year-domestic-applicants",
+      "error": null,
+      "slugs": [
+        "rice-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.upenn.edu/affording-penn/international-aid",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.upenn.edu/affording-penn/international-aid",
+      "error": null,
+      "slugs": [
+        "penn-financial-aid"
+      ]
+    },
+    {
+      "url": "https://srfs.upenn.edu/financial-aid/international",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://srfs.upenn.edu/financial-aid/international",
+      "error": null,
+      "slugs": [
+        "penn-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants",
+      "error": null,
+      "slugs": [
+        "penn-financial-aid"
+      ]
+    },
+    {
+      "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+      "error": null,
+      "slugs": [
+        "cornell-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.cornell.edu/how-to-apply/first-year-applicants",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.cornell.edu/how-to-apply/first-year-applicants",
+      "error": null,
+      "slugs": [
+        "cornell-financial-aid"
+      ]
+    },
+    {
+      "url": "https://apply.jhu.edu/international-applicants/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://apply.jhu.edu/international-applicants/",
+      "error": null,
+      "slugs": [
+        "jhu-financial-aid"
+      ]
+    },
+    {
+      "url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://apply.jhu.edu/how-to-apply/application-deadlines-requirements/",
+      "error": null,
+      "slugs": [
+        "jhu-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.macalester.edu/financial-aid/apply/international/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.macalester.edu/financial-aid/apply/international/",
+      "error": null,
+      "slugs": [
+        "macalester-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.macalester.edu/admissions/early-action-decision/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.macalester.edu/admissions/early-action-decision/",
+      "error": null,
+      "slugs": [
+        "macalester-financial-aid"
+      ]
+    },
+    {
+      "url": "https://financialaid.washu.edu/apply-for-aid/international-applicant-process/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://financialaid.washu.edu/apply-for-aid/international-applicant-process/",
+      "error": null,
+      "slugs": [
+        "washu-financial-aid"
+      ]
+    },
+    {
+      "url": "https://financialaid.washu.edu/how-washu-helps/need-blind-policy/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://financialaid.washu.edu/how-washu-helps/need-blind-policy/",
+      "error": null,
+      "slugs": [
+        "washu-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.washu.edu/how-to-apply/application-dates-deadlines/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.washu.edu/how-to-apply/application-dates-deadlines/",
+      "error": null,
+      "slugs": [
+        "washu-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.tufts.edu/tuition-and-aid/applying-for-aid/international-student-aid/",
+      "error": null,
+      "slugs": [
+        "tufts-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.tufts.edu/apply/applying-to-tufts/checklist-and-deadlines/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.tufts.edu/apply/applying-to-tufts/checklist-and-deadlines/",
+      "error": null,
+      "slugs": [
+        "tufts-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/international-applicants",
+      "error": null,
+      "slugs": [
+        "caltech-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.admissions.caltech.edu/afford",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.admissions.caltech.edu/afford",
+      "error": null,
+      "slugs": [
+        "caltech-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines",
+      "error": null,
+      "slugs": [
+        "caltech-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.wesleyan.edu/admission/undergraduate-admission/international/",
+      "error": null,
+      "slugs": [
+        "wesleyan-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.wesleyan.edu/admission/affordability-and-aid/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.wesleyan.edu/admission/affordability-and-aid/",
+      "error": null,
+      "slugs": [
+        "wesleyan-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.wesleyan.edu/admission/undergraduate-admission/first-year.html",
+      "error": null,
+      "slugs": [
+        "wesleyan-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.colgate.edu/admission-aid/apply/international-applicants",
+      "error": null,
+      "slugs": [
+        "colgate-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.colgate.edu/admission-aid/apply",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.colgate.edu/admission-aid/apply",
+      "error": null,
+      "slugs": [
+        "colgate-financial-aid"
+      ]
+    },
+    {
+      "url": "https://financialaid.nd.edu/apply-or-renew/international-students/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://financialaid.nd.edu/apply-or-renew/international-students/",
+      "error": null,
+      "slugs": [
+        "notre-dame-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.nd.edu/information-for/international-applicants/application-information/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.nd.edu/information-for/international-applicants/application-information/",
+      "error": null,
+      "slugs": [
+        "notre-dame-financial-aid"
+      ]
+    },
+    {
+      "url": "https://admissions.nd.edu/apply/how-to-apply/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.nd.edu/apply/how-to-apply/",
+      "error": null,
+      "slugs": [
+        "notre-dame-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "error": null,
+      "slugs": [
+        "turkiye-burslari-bachelor"
+      ]
+    },
+    {
+      "url": "https://tbbs.turkiyeburslari.gov.tr/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://tbbs.turkiyeburslari.gov.tr/",
+      "error": null,
+      "slugs": [
+        "turkiye-burslari-bachelor"
+      ]
+    },
+    {
+      "url": "https://turkiyeburslari.gov.tr/scholarshipsprograms",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://turkiyeburslari.gov.tr/scholarshipsprograms",
+      "error": null,
+      "slugs": [
+        "turkiye-burslari-bachelor"
+      ]
+    },
+    {
+      "url": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships",
+      "error": null,
+      "slugs": [
+        "turkiye-burslari-bachelor"
+      ]
+    },
+    {
+      "url": "https://turkiyeburslari.gov.tr/calendar",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://turkiyeburslari.gov.tr/calendar",
+      "error": null,
+      "slugs": [
+        "turkiye-burslari-bachelor"
+      ]
+    },
+    {
+      "url": "https://stipendiumhungaricum.hu/apply/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://stipendiumhungaricum.hu/apply/",
+      "error": null,
+      "slugs": [
+        "stipendium-hungaricum"
+      ]
+    },
+    {
+      "url": "https://stipendiumhungaricum.hu/about/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://stipendiumhungaricum.hu/about/",
+      "error": null,
+      "slugs": [
+        "stipendium-hungaricum"
+      ]
+    },
+    {
+      "url": "https://stipendiumhungaricum.hu/partners/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://stipendiumhungaricum.hu/partners/",
+      "error": null,
+      "slugs": [
+        "stipendium-hungaricum"
+      ]
+    },
+    {
+      "url": "https://stipendiumhungaricum.hu/news/application-is-on-for-the-2026-2027-stipendium-hungaricum-scholarship/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://stipendiumhungaricum.hu/news/application-is-on-for-the-2026-2027-stipendium-hungaricum-scholarship/",
+      "error": null,
+      "slugs": [
+        "stipendium-hungaricum"
+      ]
+    },
+    {
+      "url": "https://www.studyinkorea.go.kr/en/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4522",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.studyinkorea.go.kr/en/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4522",
+      "error": null,
+      "slugs": [
+        "gks-undergraduate"
+      ]
+    },
+    {
+      "url": "https://www.studyinkorea.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000673717&fileSn=1",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.studyinkorea.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000673717&fileSn=1",
+      "error": null,
+      "slugs": [
+        "gks-undergraduate"
+      ]
+    },
+    {
+      "url": "https://www.studyinkorea.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000304613&fileSn=1",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.studyinkorea.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000304613&fileSn=1",
+      "error": null,
+      "slugs": [
+        "gks-undergraduate"
+      ]
+    },
+    {
+      "url": "https://www.uz.emb-japan.go.jp/itpr_ru/programMEXT.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.uz.emb-japan.go.jp/itpr_ru/programMEXT.html",
+      "error": null,
+      "slugs": [
+        "mext-undergraduate"
+      ]
+    },
+    {
+      "url": "https://www.uz.emb-japan.go.jp/files/101093689.pdf",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.uz.emb-japan.go.jp/files/101093689.pdf",
+      "error": null,
+      "slugs": [
+        "mext-undergraduate"
+      ]
+    },
+    {
+      "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+      "error": null,
+      "slugs": [
+        "mext-undergraduate"
+      ]
+    },
+    {
+      "url": "https://www.mae.ro/en/node/10251",
+      "ok": false,
+      "status": null,
+      "final_url": null,
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "slugs": [
+        "romania-mfa-scholarship"
+      ]
+    },
+    {
+      "url": "https://scholarships.studyinromania.gov.ro/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://scholarships.studyinromania.gov.ro/",
+      "error": null,
+      "slugs": [
+        "romania-mfa-scholarship"
+      ]
+    },
+    {
+      "url": "http://www.mae.ro/sites/default/files/file/2026_files/programme_information_-_2026-2027.docx",
+      "ok": false,
+      "status": 503,
+      "final_url": "http://www.mae.ro/sites/default/files/file/2026_files/programme_information_-_2026-2027.docx",
+      "error": null,
+      "slugs": [
+        "romania-mfa-scholarship"
+      ]
+    },
+    {
+      "url": "https://www.studyinnl.org/finances/nl-scholarship",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.studyinnl.org/finances/nl-scholarship",
+      "error": null,
+      "slugs": [
+        "nl-scholarship"
+      ]
+    },
+    {
+      "url": "https://uz.uwc.org/how-to-apply/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://uz.uwc.org/how-to-apply/",
+      "error": null,
+      "slugs": [
+        "uwc-uzbekistan"
+      ]
+    },
+    {
+      "url": "https://future.utoronto.ca/pearson-scholarships",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://future.utoronto.ca/pearson-scholarships",
+      "error": null,
+      "slugs": [
+        "uoft-lester-pearson"
+      ]
+    },
+    {
+      "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+      "error": null,
+      "slugs": [
+        "ubc-international-scholars"
+      ]
+    },
+    {
+      "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/scholarships-and-financial-aid.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid.html",
+      "error": null,
+      "slugs": [
+        "nyu-abu-dhabi-financial-aid"
+      ]
+    },
+    {
+      "url": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/key-dates-and-deadlines.html",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/key-dates-and-deadlines.html",
+      "error": null,
+      "slugs": [
+        "nyu-abu-dhabi-financial-aid"
+      ]
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford",
+      "ok": false,
+      "status": 403,
+      "final_url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford",
+      "error": null,
+      "slugs": [
+        "reach-oxford-scholarship"
+      ]
+    },
+    {
+      "url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs",
+      "error": null,
+      "slugs": [
+        "berea-college-international"
+      ]
+    },
+    {
+      "url": "https://www.berea.edu/admissions/admission-information/apply/deadlines-and-important-dates",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://www.berea.edu/admissions/admission-information/deadlines-and-important-dates",
+      "error": null,
+      "slugs": [
+        "berea-college-international"
+      ]
+    },
+    {
+      "url": "https://admissions.dukekunshan.edu.cn/en/duke-kunshan-university-full-scholarship/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.dukekunshan.edu.cn/en/duke-kunshan-university-full-scholarship/",
+      "error": null,
+      "slugs": [
+        "dku-global-leaders-scholarship"
+      ]
+    },
+    {
+      "url": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+      "error": null,
+      "slugs": [
+        "dku-global-leaders-scholarship"
+      ]
+    },
+    {
+      "url": "https://nu.edu.kz/admissions/how-to-apply/foundation-undergraduate/financial-aid-end-scholarships/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://nu.edu.kz/admissions/how-to-apply/foundation-undergraduate/financial-aid-end-scholarships/",
+      "error": null,
+      "slugs": [
+        "nazarbayev-university-abay-kunanbayev"
+      ]
+    },
+    {
+      "url": "https://admissions.nu.edu.kz/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://admissions.nu.edu.kz/wps/portal",
+      "error": null,
+      "slugs": [
+        "nazarbayev-university-abay-kunanbayev"
+      ]
+    },
+    {
+      "url": "https://nu.edu.kz/other/frequently-asked-questions/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://nu.edu.kz/other/frequently-asked-questions/",
+      "error": null,
+      "slugs": [
+        "nazarbayev-university-abay-kunanbayev"
+      ]
+    },
+    {
+      "url": "https://nu.edu.kz/admissions/international-admission/international-admission_general/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://nu.edu.kz/admissions/international-admission/international-admission_general/",
+      "error": null,
+      "slugs": [
+        "nazarbayev-university-abay-kunanbayev"
+      ]
+    },
+    {
+      "url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://w3.bilkent.edu.tr/international/scholarships-for-international-students/",
+      "error": null,
+      "slugs": [
+        "bilkent-international-scholarships"
+      ]
+    },
+    {
+      "url": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+      "error": null,
+      "slugs": [
+        "bilkent-international-scholarships"
+      ]
+    },
+    {
+      "url": "https://constructor.university/scholarships",
+      "ok": true,
+      "status": 200,
+      "final_url": "https://constructor.university/scholarships",
+      "error": null,
+      "slugs": [
+        "constructor-university-scholarships"
+      ]
+    }
+  ]
+}

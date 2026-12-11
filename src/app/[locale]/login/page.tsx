@@ -1,0 +1,76 @@
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+import { redirect } from "next/navigation";
+import { devLogin } from "@/app/actions/auth";
+import { IconBell, IconCompass, IconStar } from "@/components/icons";
+import { TelegramLogin } from "@/components/TelegramLogin";
+import { devLoginEnabled } from "@/lib/auth/dev";
+import { getCurrentUser } from "@/lib/auth/session";
+import { pageLocale, type SearchParams } from "@/lib/locale";
+import { botId, botUsername, safeReturnPath } from "@/lib/site";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "login" });
+  return { title: t("title"), robots: { index: false } };
+}
+
+export default async function LoginPage({ params, searchParams }: { params: Promise<{ locale: string }>; searchParams: SearchParams }) {
+  const locale = await pageLocale(params);
+  const sp = await searchParams;
+  const t = await getTranslations("login");
+  const next = safeReturnPath(typeof sp.next === "string" ? sp.next : undefined);
+  if (await getCurrentUser()) redirect(next === "/" ? `/${locale}` : next);
+  const bot = botUsername();
+
+  return (
+    <div className="relative">
+      <div aria-hidden className="pointer-events-none absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
+      <div className="container-page relative max-w-5xl py-10 sm:py-16">
+        <div className="grid overflow-hidden rounded-[32px] bg-white shadow-[0_1px_2px_rgb(15_31_25/0.04),0_30px_60px_-30px_rgb(15_31_25/0.25)] md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+          <div className="relative overflow-hidden bg-gradient-to-br from-brand-600 to-brand-900 p-7 text-white sm:p-10">
+            <div aria-hidden className="pointer-events-none absolute -right-16 -bottom-20 size-64 rounded-full bg-accent-400/30 blur-3xl" />
+            <p className="relative text-[11px] font-extrabold tracking-[0.14em] text-white/60 uppercase">{t("eyebrow")}</p>
+            <h1 className="relative mt-3 text-[34px] leading-[1.05] font-extrabold tracking-[-0.04em] sm:text-[44px] [&_em]:font-display [&_em]:font-medium [&_em]:text-accent-300 [&_em]:italic">
+              {t.rich("headline", { em: (c) => <em>{c}</em> })}
+            </h1>
+            <ul className="relative mt-8 space-y-3">
+              {([["site", IconCompass], ["bot", IconBell], ["app", IconStar]] as const).map(([k, Icon]) => (
+                <li key={k} className="flex items-center gap-3 rounded-[16px] bg-white/[0.08] px-4 py-3 ring-1 ring-white/10">
+                  <span className="grid size-9 shrink-0 place-items-center rounded-full bg-white/15"><Icon className="size-[18px]" /></span>
+                  <span className="text-[14px] font-semibold">{t(`place_${k}`)}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="flex flex-col justify-center p-7 text-center sm:p-10">
+            <h2 className="text-[24px] font-extrabold tracking-[-0.03em] text-ink">{t("title")}</h2>
+            {sp.next && <p className="mt-2 text-[14px] font-semibold text-accent-600">{t("required")}</p>}
+            <p className="mt-3 text-[14px] leading-relaxed text-muted">{t("lead")}</p>
+            {sp.error && (
+              <p role="alert" className="mt-4 rounded-[14px] bg-red-50 px-4 py-3 text-sm text-red-800">
+                {sp.error === "rate" ? t("tooMany") : t("failed")}
+              </p>
+            )}
+            <div className="mt-6">
+              {bot ? <TelegramLogin bot={bot} botId={botId()} locale={locale} next={next} labels={{ button: t("button"), fallback: t("fallback") }} /> : <p className="text-sm text-amber-800">{t("notConfigured")}</p>}
+            </div>
+          </div>
+        </div>
+
+        {devLoginEnabled() && (
+          <form action={devLogin} className="mx-auto mt-6 max-w-md space-y-3 rounded-[24px] border-2 border-dashed border-stone-900/10 p-5">
+            <p className="text-[13px] font-bold text-muted">{t("dev")}</p>
+            <input type="hidden" name="locale" value={locale} />
+            <input type="hidden" name="next" value={next} />
+            <div className="grid grid-cols-2 gap-2">
+              <input name="telegram_id" defaultValue="1000001" inputMode="numeric" className="input" aria-label="telegram_id" />
+              <input name="first_name" defaultValue="Test" className="input" aria-label="first_name" />
+            </div>
+            <button className="btn-secondary w-full rounded-[14px]">Dev login</button>
+          </form>
+        )}
+      </div>
+    </div>
+  );
+}

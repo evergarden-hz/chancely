@@ -1,0 +1,602 @@
+{
+  "$comment": "Hand-kept research log. scripts/seed-report.ts merges it into data/REPORT.md. Dates are when the check was made.",
+  "excluded": [
+    {
+      "category": "olympiads",
+      "name": "International French Language Olympiad (IFLO)",
+      "reason": "Uzbekistan has never taken part (olympcenter.uz: \"Has not participated\"); no way in for Uzbek students.",
+      "source": "https://olympcenter.uz/en/olympiads/international",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "European Physics Olympiad (EuPhO)",
+      "reason": "Uzbekistan has never taken part (olympcenter.uz: \"Has not participated\").",
+      "source": "https://olympcenter.uz/en/olympiads/mintaqaviy",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Mathematics Competition (IMC, Kaohsiung)",
+      "reason": "Aimed mainly at primary and lower-secondary students; does not fit grades 9–11.",
+      "source": "https://olympcenter.uz/en/olympiads/mintaqaviy",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "Al-Khwarizmi Junior Talent Olympiad",
+      "reason": "For grades 7–8 only.",
+      "source": "https://olympcenter.uz/en/olympiads/local",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "Olympiad for teachers (olympcenter local #11)",
+      "reason": "For teachers, not students.",
+      "source": "https://olympcenter.uz/en/olympiads/local",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Linguistics Olympiad (IOL)",
+      "reason": "Uzbekistan last took part in 2016; no current national selection found.",
+      "source": "https://ioling.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "European Junior Olympiad in Informatics (EJOI)",
+      "reason": "Uzbekistan is not among the member countries.",
+      "source": "https://ejoi.org/data/countries.json",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Earth Science Olympiad (IESO)",
+      "reason": "The old official domain ieso-info.org now serves unrelated spam and no new official site was found, so nothing could be verified. Not to be confused with iesolympiad.com (environmental science, see below).",
+      "source": "https://ieso-info.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "Physics Cup",
+      "reason": "No new rounds since 2023.",
+      "source": "https://physicscup.ee/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "USA Computing Olympiad (USACO)",
+      "reason": "2026–27 contest schedule not published yet; will be added once it is.",
+      "source": "https://usaco.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "Russian university olympiads (HSE, Phystech, Lomonosov, Innopolis, Tuymaada, Open Olympiad in Informatics)",
+      "reason": "Could not confirm on official pages that citizens of Uzbekistan may take part in the 2026–27 cycle; left out rather than guessed.",
+      "source": "https://olimpiada.ru/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "Step into Invention startup contest; Advanced Engineering School team contest (olympcenter local #5, #6)",
+      "reason": "Not olympiads: moved to the contests & grants part.",
+      "source": "https://olympcenter.uz/en/olympiads/local",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Olympiad on Astronomy and Astrophysics (IOAA)",
+      "reason": "Not in the Science Olympiad Center's list of olympiads Uzbekistan takes part in, and no Uzbekistan team found in IOAA 2025–2026 reports. Will be added if participation is confirmed. Astronomy is covered by IAO, which Uzbekistan hosts in 2026.",
+      "source": "https://ioaastrophysics.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Environmental Science Olympiad (IESO, iesolympiad.com)",
+      "reason": "A private event (International Academic Competitions), not the Earth Science olympiad. The next edition is in July 2029, after current grade 9–11 students finish school.",
+      "source": "https://iesolympiad.com/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Goi Peace Foundation International Essay Contest",
+      "reason": "The contest series ended after 2024; no 2026/2027 call.",
+      "source": "https://www.goipeace.or.jp/en/work/essay-contest/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "World Scholar's Cup",
+      "reason": "No regional round in Uzbekistan; nearest rounds are Almaty (27–28 Feb 2027) and Bishkek (10–11 Mar 2027), which needs travel abroad and fees — revisit if a Tashkent round appears.",
+      "source": "https://www.scholarscup.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Rise (Schmidt Futures / Rhodes Trust)",
+      "reason": "No current application information found on the official site.",
+      "source": "https://www.risefortheworld.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Atlas Fellowship",
+      "reason": "Programme appears to have ended; no open call.",
+      "source": "https://www.atlasfellowship.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "NSS Space Settlement Contest",
+      "reason": "No current deadline or rules for the next cycle found.",
+      "source": "https://nss.org/settlement/nasa/Contest/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "CEMC Team Up Challenge",
+      "reason": "For grades 6–8 only, below the platform's grade range.",
+      "source": "https://cemc.uwaterloo.ca/contests/team-up-challenge",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Commercial contests on uzbcdc.uz (AMO/SIMCC, MathLeague, SASMO)",
+      "reason": "Paid commercial franchises with unclear international status; skipped in favour of free / official contests.",
+      "source": "https://www.uzbcdc.uz/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Jadidlar izidan contest",
+      "reason": "Only a 2024 edition found; not confirmed as recurring.",
+      "source": "https://lex.uz/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Immerse Education Essay Competition 2027",
+      "reason": "The 2027 essay round is closed and the next timeline is unknown; the open Learning to Be Heard challenge on the same page is included instead.",
+      "source": "https://www.immerse.education/about/programmes/immerse-essay-competition",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "contests_grants",
+      "name": "FIRST Global Challenge / WRO Uzbekistan",
+      "reason": "No Uzbekistan national organiser or team selection page found.",
+      "source": "https://first.global/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Research Science Institute (RSI)",
+      "reason": "International students apply only through a partner agency of their country; no route for Uzbekistan found.",
+      "source": "https://www.cee.org/programs/apply-rsi",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "PROMYS Europe",
+      "reason": "Open only to residents of Europe.",
+      "source": "https://promys.org/programs/promys-europe/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Telluride Association Summer Seminar (TASS)",
+      "reason": "Programme paused for summer 2027.",
+      "source": "https://www.tellurideassociation.org/news/tass-pause-2027/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Boston University RISE",
+      "reason": "Domestic (US) students only.",
+      "source": "https://www.bu.edu/summer/high-school-programs/rise-internship-practicum/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Weizmann ISSI",
+      "reason": "Ages 18–20 and selection only through national 'friends of Weizmann' organisations; no route for Uzbekistan.",
+      "source": "https://www.weizmann.ac.il/feinberg/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Sakura Science (high school)",
+      "reason": "Invitation only, through Japanese host institutions; students cannot apply directly.",
+      "source": "https://ssp.jst.go.jp/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Hampshire College Summer Studies in Mathematics (HCSSiM)",
+      "reason": "Hampshire College is closing; 2027 location and dates unclear.",
+      "source": "https://hcssim.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Koç University Summer Academy",
+      "reason": "Day programme without accommodation; not practical for students from Uzbekistan.",
+      "source": "https://www.ku.edu.tr/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Duke Summer Session for high school students",
+      "reason": "Non-residential.",
+      "source": "https://learnmore.duke.edu/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Emory Pre-College",
+      "reason": "International students are not eligible.",
+      "source": "https://precollege.emory.edu/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Nazarbayev University Summer Camp",
+      "reason": "Students from Kazakhstan only.",
+      "source": "https://nu.edu.kz/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Chinese Bridge summer camps",
+      "reason": "Run through Confucius Institutes by invitation; no direct application route found.",
+      "source": "https://www.chinese.cn/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "HKUST summer programmes for secondary students",
+      "reason": "2027 fees and deadlines not yet announced.",
+      "source": "https://hkust.edu.hk/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Tufts Pre-College International Relations Intensive",
+      "reason": "2027 application deadline not published.",
+      "source": "https://precollege.tufts.edu/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Boston University Summer Term (Academic Immersion / Summer Challenge)",
+      "reason": "2027 details and application not published until 15 December 2026; recheck later.",
+      "source": "https://www.bu.edu/summer/high-school-programs/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Cornell Precollege Studies",
+      "reason": "Summer 2027 details not published yet ('check back in December').",
+      "source": "https://sce.cornell.edu/audience/precollege-studies/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Asian Science Camp",
+      "reason": "Eligibility of Uzbekistan seen only in a social-media post; not confirmed on the official site.",
+      "source": "https://asc2026.hku.hk/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Pioneer Research Institute",
+      "reason": "Year-round online research programme, not a summer programme; summer deadline published only in January.",
+      "source": "https://pioneeracademics.com/pioneer-research-institute/admission/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "Czech Government Scholarships – Developing Countries",
+      "reason": "Uzbekistan is not on the 2027/28 list of eligible countries (Ethiopia, Gabon, Mauritania, Zambia, plus master's tracks for a few others).",
+      "source": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "KNB Scholarship (Indonesia)",
+      "reason": "Postgraduate only: applicants must already hold a bachelor's degree.",
+      "source": "https://igts.kemdiktisaintek.go.id/scholarships/knb-scholarship",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "University of Westminster – Serum Institute Pathways to Excellence",
+      "reason": "Undergraduate full scholarship limited to a country list that does not include Uzbekistan.",
+      "source": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships/the-serum-institute-pathways-to-excellence-in-health-and-life-sciences-programme-for-international-students",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "Chinese Government Scholarship (CSC)",
+      "reason": "Open to undergraduates, but the Uzbekistan channel, dates and benefits could not be confirmed on an official page (campuschina.org returned 412). Re-check next cycle.",
+      "source": "https://www.campuschina.org/",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "KAIST international undergraduate scholarship",
+      "reason": "Official pages found describe graduate scholarships and general rules only; undergraduate terms for international applicants not confirmed.",
+      "source": "https://www.kaist.ac.kr/en/html/edu/03100502.html",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "HKU entrance scholarships / Belt and Road Scholarship",
+      "reason": "Scholarship exists for non-local students, but the round dates and the Belt and Road country list could not be read (page timeout). Re-check next cycle.",
+      "source": "https://admissions.hku.hk/fees-and-scholarships/scholarships",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "NTU Nanyang Global Scholarship",
+      "reason": "Open to international students, but the closing date for 'other international qualifications' (Uzbek school certificate) is not published on the page read.",
+      "source": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/nanyang-scholarship",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "Emory University / Vassar College",
+      "reason": "International need-based aid policy not confirmed on an official page during this check.",
+      "source": "https://apply.emory.edu/apply/plans-deadlines",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "category": "scholarships",
+      "name": "Russian Government quota (Rossotrudnichestvo)",
+      "reason": "Official portal education-in-russia.com unreachable and rs.gov.ru behind a browser check; dates for Uzbekistan not confirmed.",
+      "source": "https://rs.gov.ru/en/service/obrazovanie-v-rossii/",
+      "checked_at": "2026-12-10"
+    }
+  ],
+  "unreachable": [
+    {
+      "url": "https://elo.international/",
+      "used_for": "elo-english-olympiad",
+      "error": "connection reset / no response from the container",
+      "note": "Facts taken from olympcenter.uz instead; record is needs_check.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.goethe.de/en/spr/sbp/ind.html",
+      "used_for": "ido-german-olympiad",
+      "error": "HTTP 403 to scripted requests",
+      "note": "Opens in a browser; facts taken from olympcenter.uz.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.ipho-new.org/",
+      "used_for": "ipho",
+      "error": "HTTP/2 stream error in the Node URL checker",
+      "note": "Opens with curl (HTTP 200); statutes read from there.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.ibo-info.org/en/info/members.html",
+      "used_for": "ibo",
+      "error": "page content not readable (rendered list)",
+      "note": "Participation confirmed via olympcenter.uz instead.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://opho.org/",
+      "used_for": "(candidate) Online Physics Olympiad",
+      "error": "connection failure",
+      "note": "Not added: eligibility and dates could not be checked.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://olympiadofmetropolises.ru/",
+      "used_for": "(candidate) Olympiad of Metropolises",
+      "error": "connection failure",
+      "note": "Not added.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://tuymaada-olympiad.ru/",
+      "used_for": "(candidate) Tuymaada olympiad",
+      "error": "connection failure",
+      "note": "Not added.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://inf-open.ru/",
+      "used_for": "(candidate) Open Olympiad in Informatics",
+      "error": "HTTP 502",
+      "note": "Not added.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.apmo-official.org/",
+      "used_for": "apmo",
+      "error": "connection failure",
+      "note": "Used apmo.viasm.edu.vn (current coordinator site) instead.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "http://www.issp.ac.ru/iao/",
+      "used_for": "iao-astronomy",
+      "error": "does not open from the container (DNS / connection failure)",
+      "note": "Read through a web scraping service instead; 2026 page confirms Andijan, 6–14 December.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.conradchallenge.org/",
+      "used_for": "conrad-challenge (excluded)",
+      "error": "DNS/TLS failure from the container and from Firecrawl",
+      "note": "Could not verify, so not included.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://childrensclimateprize.se/",
+      "used_for": "childrens-climate-prize (excluded)",
+      "error": "DNS/TLS failure from the container and from Firecrawl",
+      "note": "Could not verify, so not included.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.cambridgerethink.org/",
+      "used_for": "cambridge-rethink-essay (excluded)",
+      "error": "DNS/TLS failure from the container and from Firecrawl",
+      "note": "Could not verify, so not included.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.nytimes.com/column/learning-student-contests",
+      "used_for": "nyt-student-contests (excluded)",
+      "error": "HTTP 403",
+      "note": "Could not verify, so not included.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.spaceappschallenge.org/",
+      "used_for": "nasa-space-apps-challenge",
+      "error": "TLS certificate chain not verifiable from the container",
+      "note": "Pages read via Firecrawl instead; record is needs_check.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://perimeterinstitute.ca/",
+      "used_for": "ISSYP (Perimeter Institute) — excluded",
+      "error": "Programme page returned 403/404; could not confirm 2027 eligibility.",
+      "note": "Not included.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://sumac.spcs.stanford.edu/",
+      "used_for": "stanford-sumac",
+      "error": "403 to automated requests",
+      "note": "Pages read via Firecrawl.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://summerinstitutes.spcs.stanford.edu/",
+      "used_for": "stanford-pre-collegiate-summer-institutes",
+      "error": "403 to automated requests",
+      "note": "Pages read via Firecrawl.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://sites.lsa.umich.edu/mmss/",
+      "used_for": "michigan-math-science-scholars",
+      "error": "403 to automated requests",
+      "note": "Pages read via Firecrawl.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://summer.jhu.edu/",
+      "used_for": "jhu-pre-college",
+      "error": "403 to automated requests",
+      "note": "Facts taken from Firecrawl search excerpts.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.nyu.edu/admissions/high-school-and-middle-school-programs/high-school-programs/nyu-precollege-program.html",
+      "used_for": "nyu-precollege",
+      "error": "403 to automated requests",
+      "note": "Pages read via Firecrawl.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.imperial.ac.uk/lifelong-learning/for-individuals/global-summer-experiences/global-summer-school/",
+      "used_for": "imperial-global-summer-school",
+      "error": "403 to automated requests",
+      "note": "Pages read via Firecrawl.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://uz.usembassy.gov/techgirls/",
+      "used_for": "techgirls",
+      "error": "403 to automated requests",
+      "note": "Deadline month from search excerpt of this embassy page; record is needs_check.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.awesomemath.org/summer-program/overview/program-information/",
+      "used_for": "awesomemath-summer-program",
+      "error": "Intermittent 502",
+      "note": "Page was read successfully earlier the same day.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://admission.stanford.edu/apply/international/index.html",
+      "used_for": "stanford-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Read through a search index snapshot of the official page.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://undergrad.admissions.columbia.edu/apply/international/aid",
+      "used_for": "columbia-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Read earlier the same day.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://afa.colby.edu/apply/requirements/international-applicants/",
+      "used_for": "colby-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Read through a search index snapshot of the official page.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
+      "used_for": "wellesley-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Read through a search index snapshot of the official page.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.williams.edu/admission-aid/tuition-aid/requirements-and-deadlines/",
+      "used_for": "williams-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Read through a search index snapshot of the official page.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://srfs.upenn.edu/financial-aid/international",
+      "used_for": "penn-financial-aid",
+      "error": "403 to automated checks",
+      "note": "Second source; admissions.upenn.edu pages load.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford",
+      "used_for": "reach-oxford-scholarship",
+      "error": "403 to automated checks",
+      "note": "Read earlier the same day.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.mae.ro/en/node/10251",
+      "used_for": "romania-mfa-scholarship",
+      "error": "Timeout / 503 from this network",
+      "note": "Page and programme .docx read through Firecrawl the same day.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://www.studyinkorea.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000304613&fileSn=1",
+      "used_for": "gks-undergraduate",
+      "error": "Connect timeout",
+      "note": "Benefit table read through a search index snapshot.",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "url": "https://education-in-russia.com/",
+      "used_for": "excluded: Russian Government quota",
+      "error": "No response",
+      "note": "Could not confirm the quota programme for Uzbekistan.",
+      "checked_at": "2026-12-10"
+    }
+  ]
+}

@@ -470,6 +470,18 @@
     "updated": "Updated {date}"
   },
   "applicant": {
+    "review": "✨ Get feedback on this essay",
+    "reviewQuestion": "Essay question (optional)",
+    "reviewHint": "The latest saved version is sent to Claude AI only for this feedback and is not stored by us. It won’t rewrite your text, only point out what to improve. Up to 5 times a day.",
+    "reviewGo": "Get feedback",
+    "reviewWait": "Reading… (~20 seconds)",
+    "reviewError": {
+      "disabled": "The helper isn’t switched on yet.",
+      "tooShort": "The essay is too short: write and save at least 50 words.",
+      "refused": "Can’t give feedback on this text.",
+      "failed": "Something went wrong, try again later.",
+      "rate": "You’ve used today’s 5 reviews, come back tomorrow."
+    },
     "title": "Application data",
     "titleRich": "Fill it in once, use it <em>everywhere</em>.",
     "lead": "Everything application forms usually ask for, in one place. Only you can see this page.",

@@ -19,6 +19,8 @@ import { z } from "zod";
 import { requireUser } from "@/lib/auth/guard";
 import { createExtensionToken, revokeExtensionToken } from "@/lib/extension";
 import { allow } from "@/lib/rate-limit";
+import { db } from "@/lib/db/client";
+import { reviewEnabled, reviewEssay } from "@/lib/essay-review";
 import { GRADE_SUBJECTS, GRADE_YEARS } from "@/lib/schemas/applicant";
 
 export interface ApplicantState {
@@ -139,4 +141,17 @@ export async function revokeExtensionKey(fd: FormData): Promise<void> {
   const id = z.uuid().safeParse(fd.get("id"));
   if (id.success) await revokeExtensionToken(user.id, id.data);
   revalidatePath("/[locale]/apply-profile", "page");
+}
+
+export type ReviewState = { text?: string; error?: "disabled" | "tooShort" | "refused" | "failed" | "rate" } | null;
+
+/** Essay helper: feedback on the latest saved version of the student's own essay, 5 a day. */
+export async function reviewEssayAction(_prev: ReviewState, fd: FormData): Promise<ReviewState> {
+  const user = await requireUser();
+  if (!reviewEnabled()) return { error: "disabled" };
+  const { data } = await db().from("essay_versions").select("body").eq("essay_id", String(fd.get("id") ?? "")).eq("user_id", user.id).order("created_at", { ascending: false }).limit(1).maybeSingle();
+  if (!data) return { error: "failed" };
+  if (!(await allow(`essay_review:${user.id}`, 5, 86_400))) return { error: "rate" };
+  const r = await reviewEssay(data.body as string, String(fd.get("question") ?? "").trim() || null, user.language);
+  return r.ok ? { text: r.text } : { error: r.error };
 }

@@ -189,6 +189,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
             <section className="space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("stories.onOpp")}</h2>
+                <Link href={`/teams?o=${o.slug}`} className="text-[14px] font-bold text-brand-700 hover:underline dark:text-brand-300">{t("teams.onOpp")}</Link>
                 <Link href={user ? `/stories/new?o=${o.slug}` : `/login?next=/${locale}/stories/new?o=${o.slug}`} className="text-[14px] font-bold text-brand-700 hover:underline dark:text-brand-300">{t("stories.share")}</Link>
               </div>
               {stories.length === 0 ? <p className="text-[14px] text-muted">{t("stories.empty")}</p> : stories.map((s) => <StoryCard key={s.id} s={s} back={user ? `/${locale}/opportunities/${o.slug}` : null} />)}

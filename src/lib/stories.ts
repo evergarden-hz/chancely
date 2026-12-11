@@ -90,9 +90,10 @@ export async function askQuestion(userId: string, raw: unknown): Promise<boolean
 export async function answerQuestion(userId: string, raw: unknown): Promise<boolean> {
   const p = AnswerSchema.safeParse(raw);
   if (!p.success) return false;
-  const { data: q } = await db().from("story_questions").select("id, status, stories!inner(user_id)").eq("id", p.data.id).maybeSingle();
-  const owner = (q?.stories as unknown as { user_id: string } | undefined)?.user_id;
-  if (!q || q.status !== "approved" || owner !== userId) return false;
+  const { data: q } = await db().from("story_questions").select("id, status, story_id").eq("id", p.data.id).maybeSingle();
+  if (!q || q.status !== "approved") return false;
+  const { data: own } = await db().from("stories").select("id").eq("id", q.story_id).eq("user_id", userId).maybeSingle();
+  if (!own) return false;
   return !(await db().from("story_questions").update({ answer: p.data.answer, status: "answered" }).eq("id", p.data.id)).error;
 }
 

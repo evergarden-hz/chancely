@@ -23,6 +23,7 @@ export async function Header({ locale }: { locale: string }) {
     ? [
         { href: "/tracker", label: t("tracker") },
         { href: "/plan", label: t("plan") },
+        { href: "/teams", label: t("teams") },
         { href: "/portfolio", label: t("portfolio") },
         { href: "/apply-profile", label: t("applicant") },
         { href: "/profile", label: t("profile") },

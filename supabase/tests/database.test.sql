@@ -2,7 +2,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 
-select plan(83);
+select plan(85);
 
 -- -----------------------------------------------------------------------------
 -- Fixtures (as postgres)
@@ -345,6 +345,15 @@ select throws_ok(
   $$insert into public.stories (user_id, opportunity_id, outcome, year, advice, consent_at, status)
     select '10000000-0000-0000-0000-00000000000a', id, 'won', 2026, 'Long enough advice text here.', now(), 'approved' from public.opportunities limit 1$$,
   '42501', null, 'authors cannot publish their own story');
+reset role;
+
+-- 14. Team search (v2 stage 7)
+insert into public.team_posts (user_id, opportunity_id, kind, role, description)
+  select '10000000-0000-0000-0000-00000000000b', id, 'need_member', 'coder', 'We need someone who codes.' from public.opportunities limit 1;
+set local role authenticated;
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}';
+select is((select count(*)::int from public.team_posts), 0, 'others'' team posts are not readable directly');
+select throws_ok($$insert into public.team_requests (post_id, user_id) select id, '10000000-0000-0000-0000-00000000000a' from public.team_posts$$, '42501', null, 'requests go only through the server');
 reset role;
 
 select * from finish();

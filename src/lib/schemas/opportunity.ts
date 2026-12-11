@@ -21,6 +21,7 @@ import {
   slug,
   todayInTashkent,
 } from "./common";
+import { RequirementsSchema } from "./requirements";
 
 /**
  * Editable fields of an opportunity: what seed files and the admin form contain.
@@ -73,6 +74,10 @@ const opportunityBase = z.strictObject({
   last_verified_at: isoDate.nullable().default(null),
   verification_status: z.enum(VERIFICATION_STATUSES),
 
+  requirements: RequirementsSchema.nullable().default(null),
+  requirements_sources: z.array(httpUrl).max(10).default([]),
+  requirements_verified_at: isoDate.nullable().default(null),
+
   tags: z.array(slug).max(15).default([]),
   status: z.enum(PUBLICATION_STATUSES),
 });
@@ -117,6 +122,11 @@ function crossFieldRules(o: Base, ctx: z.RefinementCtx) {
   // Spec rule 4: only programmes Uzbek students can actually join.
   if (o.status === "published" && !o.open_to_uzbekistan)
     issue("open_to_uzbekistan", "records closed to Uzbekistan citizens must not be published");
+
+  if (o.requirements && (!o.requirements_sources.length || !o.requirements_verified_at))
+    issue("requirements_sources", "requirements need requirements_sources and requirements_verified_at");
+  if (o.requirements_verified_at && o.requirements_verified_at > todayInTashkent())
+    issue("requirements_verified_at", "requirements_verified_at cannot be in the future");
 
   if (new Set(o.subjects).size !== o.subjects.length) issue("subjects", "duplicate subjects");
   if (new Set(o.sources).size !== o.sources.length) issue("sources", "duplicate sources");

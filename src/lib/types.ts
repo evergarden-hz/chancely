@@ -1,3 +1,4 @@
+import type { Requirements } from "./schemas/requirements";
 import type {
   ACHIEVEMENT_TYPES,
   APPLICATION_MODES,
@@ -69,6 +70,9 @@ export interface Opportunity {
   sources: string[];
   last_verified_at: string | null;
   verification_status: (typeof VERIFICATION_STATUSES)[number];
+  requirements: Requirements | null;
+  requirements_sources: string[];
+  requirements_verified_at: string | null;
   link_status: (typeof LINK_STATUSES)[number];
   link_checked_at: string | null;
   tags: string[];

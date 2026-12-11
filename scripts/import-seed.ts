@@ -63,6 +63,9 @@ const COLUMNS: [keyof OpportunityInput, string][] = [
   ["sources", "text[]"],
   ["last_verified_at", "date"],
   ["verification_status", "public.verification_status"],
+  ["requirements", "jsonb"],
+  ["requirements_sources", "text[]"],
+  ["requirements_verified_at", "date"],
   ["tags", "text[]"],
   ["status", "public.publication_status"],
 ];

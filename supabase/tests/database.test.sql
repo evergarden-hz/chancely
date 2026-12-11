@@ -2,7 +2,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 
-select plan(58);
+select plan(61);
 
 -- -----------------------------------------------------------------------------
 -- Fixtures (as postgres)
@@ -247,6 +247,17 @@ set local role authenticated;
 set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000c1","role":"authenticated"}';
 select is((select count(*)::int from public.applicant_profiles), 0, 'admin does not see applicant profiles');
 reset role;
+
+-- 8. Programme requirements (v2 stage 1b): never without a source and a check date
+select throws_ok(
+  $$update public.opportunities set requirements = '{"documents":["transcript"]}' where slug = 'draft-one'$$,
+  '23514', null, 'requirements need a source and a check date');
+select lives_ok(
+  $$update public.opportunities set requirements = '{"documents":["transcript"]}', requirements_sources = array['https://example.org/req'],
+     requirements_verified_at = current_date where slug = 'published-one'$$,
+  'requirements with a source and a date are accepted');
+select is((select requirements->'documents'->>0 from public.opportunities_public where slug = 'published-one'), 'transcript',
+  'the public view exposes requirements');
 
 select * from finish();
 rollback;

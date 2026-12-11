@@ -9,8 +9,9 @@
 | `…0003_rls.sql` | RLS-политики и права (GRANT) |
 | `…0004_storage.sql` | приватный bucket `proofs` для файлов портфолио |
 | `…0007_applicant_profile.sql` | v2: «Данные для заявок» — профиль заявителя, тесты, эссе с версиями, рекомендатели, документы; приватный bucket `applicant-docs` |
+| `…0008_requirements.sql` | v2: требования программ в `opportunities` — `requirements` (jsonb: документы, тесты, эссе с лимитом слов, число рекомендаций, заметки), `requirements_sources`, `requirements_verified_at`; без источника и даты требования не сохраняются. Форма JSON проверяется zod (`src/lib/schemas/requirements.ts`) |
 
-Тесты (pgTAP, 58 проверок) лежат в `supabase/tests/database.test.sql`: ограничения, функции, доступ для anon, пользователя и админа.
+Тесты (pgTAP, 61 проверка) лежат в `supabase/tests/database.test.sql`: ограничения, функции, доступ для anon, пользователя и админа.
 
 ## Таблицы
 

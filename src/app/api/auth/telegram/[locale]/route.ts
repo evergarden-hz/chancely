@@ -1,9 +1,10 @@
 import { type NextRequest, NextResponse } from "next/server";
-import { setSessionCookie, upsertTelegramUser } from "@/lib/auth/session";
+import { getCurrentUser, setSessionCookie, upsertTelegramUser } from "@/lib/auth/session";
 import { verifyLoginWidget } from "@/lib/auth/telegram";
 import { LOCALES } from "@/lib/constants";
 import { allow, clientIp } from "@/lib/rate-limit";
 import { safeReturnPath } from "@/lib/site";
+import { linkTelegram } from "@/lib/users";
 
 /** Redirect target of the Telegram Login Widget. */
 export async function GET(req: NextRequest, ctx: { params: Promise<{ locale: string }> }) {
@@ -16,6 +17,15 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ locale: str
   const fields = Object.fromEntries(req.nextUrl.searchParams.entries());
   const identity = verifyLoginWidget(fields, process.env.TELEGRAM_BOT_TOKEN ?? "");
   if (!identity) return fail("auth");
+
+  // Signed in with Google/email and no Telegram yet (the button on the profile page): link it.
+  const current = await getCurrentUser();
+  if (current && current.telegram_id === null) {
+    const linked = await linkTelegram(current, identity);
+    const res = NextResponse.redirect(new URL(`/${locale}/profile?${linked ? "linked=telegram" : "error=telegram_taken"}`, req.url));
+    res.cookies.delete({ name: "gc_next", path: "/api/auth" });
+    return res;
+  }
 
   const user = await upsertTelegramUser(identity, locale);
   await setSessionCookie(user.id);

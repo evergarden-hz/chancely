@@ -1,5 +1,5 @@
 import { getBot } from "@/bot/bot";
-import { sendDeadlineReminders, sendTrackerReminders } from "@/bot/notify";
+import { sendDeadlineReminders, sendPlanReminders, sendTrackerReminders } from "@/bot/notify";
 import { db, must } from "@/lib/db/client";
 import { isCronRequest } from "@/lib/secret";
 
@@ -11,7 +11,8 @@ export const maxDuration = 60;
  * Daily at 03:00 UTC (08:00 Tashkent), see vercel.json:
  * 1. maintenance: stale records -> needs_check, past deadlines of yearly programmes, archive old one-offs;
  * 2. deadline reminders 30/14/7/3/1 days before;
- * 3. tracker reminders: interview tomorrow, results today.
+ * 3. tracker reminders: interview tomorrow, results today;
+ * 4. plan steps due today + overdue ones moved ahead (one message per user).
  * Also keeps the Supabase Free project from pausing.
  */
 export async function GET(req: Request) {
@@ -21,5 +22,6 @@ export async function GET(req: Request) {
   const api = getBot().api;
   const reminders = await sendDeadlineReminders(api);
   const tracker = await sendTrackerReminders(api);
-  return Response.json({ maintenance, reminders, tracker });
+  const plan = await sendPlanReminders(api);
+  return Response.json({ maintenance, reminders, tracker, plan });
 }

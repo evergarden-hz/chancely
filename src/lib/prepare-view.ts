@@ -1,8 +1,8 @@
 import "server-only";
-import { applicantDataOf } from "./applicant";
+import { applicantDataOf, type ApplicantData } from "./applicant";
 import { countryName, formatDate } from "./format";
 import { achievementsOf } from "./portfolio";
-import { checkRequirements, type ItemStatus, type PrepItem } from "./prepare";
+import { checkRequirements, type ItemStatus, type PrepInput, type PrepItem } from "./prepare";
 import type { Requirements } from "./schemas/requirements";
 import { todayInTashkent } from "./schemas/common";
 import { translator } from "./translator";
@@ -21,7 +21,7 @@ export interface PrepRow {
   fix: "personal" | "tests" | "essays" | "recommenders" | "documents" | "portfolio" | null;
 }
 
-const testName = (t: ReturnType<typeof translator>, test: string, name?: string | null) => (test === "other" && name ? name : t(`testKind.${test}`));
+export const testName = (t: ReturnType<typeof translator>, test: string, name?: string | null) => (test === "other" && name ? name : t(`testKind.${test}`));
 
 /** Requirement lines without a student's data: for the public opportunity page. */
 export function requirementLines(req: Requirements, locale: Locale): string[] {
@@ -69,25 +69,26 @@ function row(item: PrepItem, req: Requirements, locale: Locale): PrepRow {
   }
 }
 
+/** "Data for applications" in the shape checkRequirements wants (also used by the plan). */
+export function prepInputOf(data: ApplicantData, achievements: number): PrepInput {
+  const p = data.profile;
+  return {
+    hasLegalName: !!(p.legal_first_name && p.legal_last_name && p.citizenship),
+    tests: data.tests,
+    essays: data.essays,
+    recommenders: data.recommenders,
+    documentKinds: data.documents.map((d) => d.kind),
+    achievements,
+  };
+}
+
 export async function prepareView(userId: string, o: PublicOpportunity, locale: Locale) {
   const t = translator(locale);
   const [data, achievements] = await Promise.all([applicantDataOf(userId), achievementsOf(userId)]);
   const p = data.profile;
   const req = o.requirements;
   const check = req
-    ? checkRequirements(
-        req,
-        {
-          hasLegalName: !!(p.legal_first_name && p.legal_last_name && p.citizenship),
-          tests: data.tests,
-          essays: data.essays,
-          recommenders: data.recommenders,
-          documentKinds: data.documents.map((d) => d.kind),
-          achievements: achievements.length,
-        },
-        o.application_deadline,
-        todayInTashkent(),
-      )
+    ? checkRequirements(req, prepInputOf(data, achievements.length), o.application_deadline, todayInTashkent())
     : null;
 
   const name = [p.legal_first_name, p.legal_last_name].filter(Boolean).join(" ") || null;

@@ -2,7 +2,7 @@
 begin;
 create extension if not exists pgtap with schema extensions;
 
-select plan(66);
+select plan(70);
 
 -- -----------------------------------------------------------------------------
 -- Fixtures (as postgres)
@@ -276,6 +276,26 @@ select is((select count(*)::int from public.extension_tokens), 1, 'user sees onl
 select is((select token_hash from public.extension_tokens), repeat('a', 64), 'and it is their key');
 select is((select outcome::text from public.saved_opportunities where opportunity_id = '20000000-0000-0000-0000-000000000001'), 'waitlisted',
   'user reads own outcome');
+reset role;
+
+-- 10. Plan steps (v2 stage 3)
+select throws_ok(
+  $$insert into public.plan_steps (user_id, saved_id, kind, due_on)
+    select user_id, id, 'custom', current_date from public.saved_opportunities where user_id = '10000000-0000-0000-0000-00000000000a' limit 1$$,
+  '23514', null, 'an own step needs a title');
+select lives_ok(
+  $$insert into public.plan_steps (user_id, saved_id, kind, ref, due_on)
+    select user_id, id, 'final_check', 'final', current_date from public.saved_opportunities where user_id = '10000000-0000-0000-0000-00000000000a'$$,
+  'auto steps are keyed by ref');
+create temp table t_other_saved as select id from public.saved_opportunities where user_id = '10000000-0000-0000-0000-00000000000b';
+grant select on t_other_saved to authenticated;
+set local role authenticated;
+set local request.jwt.claims = '{"sub":"00000000-0000-0000-0000-0000000000a1","role":"authenticated"}';
+select is((select count(*)::int from public.plan_steps), 2, 'user sees own plan steps');
+select throws_ok(
+  $$insert into public.plan_steps (user_id, saved_id, kind, title, due_on)
+    select '10000000-0000-0000-0000-00000000000a', id, 'custom', 'x', current_date from t_other_saved$$,
+  '42501', null, 'cannot attach a step to someone else''s application');
 reset role;
 
 select * from finish();

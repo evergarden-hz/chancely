@@ -11,6 +11,7 @@ import { formatDate } from "@/lib/format";
 import { pageLocale } from "@/lib/locale";
 import type { T } from "@/lib/translator";
 import { byDeadline } from "@/lib/opportunities";
+import { planProgressOf, syncPlanFor } from "@/lib/plan-view";
 import { trackerItems, type TrackerItem } from "@/lib/tracker";
 import { tr, type Locale } from "@/lib/types";
 
@@ -31,7 +32,8 @@ export default async function TrackerPage({ params }: { params: Promise<{ locale
   const locale = await pageLocale(params);
   const user = await requireUser(`/${locale}/tracker`);
   const t = await getTranslations();
-  const items = await trackerItems(user.id);
+  await syncPlanFor(user.id);
+  const [items, progress] = await Promise.all([trackerItems(user.id), planProgressOf(user.id)]);
   const count = (s: string) => items.filter((i) => i.status === s).length;
 
   return (
@@ -78,7 +80,7 @@ export default async function TrackerPage({ params }: { params: Promise<{ locale
                       <p className="rounded-[16px] border-2 border-dashed border-stone-900/[0.07] px-3 py-6 text-center text-[13px] text-stone-400">{t("tracker.columnEmpty")}</p>
                     ) : (
                       <ul className="space-y-2">
-                        {col.map((i) => <Item key={i.id} item={i} locale={locale} />)}
+                        {col.map((i) => <Item key={i.id} item={i} locale={locale} plan={progress.get(i.id)} />)}
                       </ul>
                     )}
                   </section>
@@ -92,7 +94,7 @@ export default async function TrackerPage({ params }: { params: Promise<{ locale
   );
 }
 
-async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
+async function Item({ item, locale, plan }: { item: TrackerItem; locale: Locale; plan?: [number, number] }) {
   const t = await getTranslations();
   const o = item.opportunity;
   const d = o ? deadlineSummary(o, t as unknown as T, locale) : null;
@@ -121,6 +123,15 @@ async function Item({ item, locale }: { item: TrackerItem; locale: Locale }) {
           {item.interview_on && !item.outcome && <span className="rounded-full bg-accent-100 px-2 py-0.5 text-accent-600">{t("tracker.interviewChip", { date: formatDate(item.interview_on, locale) })}</span>}
           {item.results_on && !item.outcome && <span className="rounded-full bg-brand-50 px-2 py-0.5 text-brand-700 dark:text-brand-300">{t("tracker.resultsChip", { date: formatDate(item.results_on, locale) })}</span>}
         </div>
+      )}
+
+      {plan && (item.status === "interested" || item.status === "preparing") && (
+        <Link href="/plan" className="mt-3 flex items-center gap-2 text-[12px] font-bold text-brand-700 dark:text-brand-300">
+          <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-stone-100">
+            <span className="block h-full rounded-full bg-open" style={{ width: `${Math.round((plan[0] / plan[1]) * 100)}%` }} />
+          </span>
+          {t("plan.progress", { done: plan[0], total: plan[1] })}
+        </Link>
       )}
 
       {item.result && (

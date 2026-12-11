@@ -105,6 +105,8 @@
 
 **`plan_steps`**: `user_id`, `saved_id` (или `trajectory_enrollment_id`), `kind` (`book_test`, `take_test`, `ask_recommendation`, `write_essay`, `translate_docs`, `final_check`, `submit`, `custom`), `title` (jsonb), `due_on`, `done_at`, `auto` (сгенерирован или добавлен вручную). Генерация — чистая функция `buildPlan(requirements, profile, deadline)` в `src/lib/plan.ts` с тестами. Сроки по умолчанию: запись на тест за 10 недель, тест за 6, просьба о рекомендации за 4, эссе за 3, перевод документов за 3, финальная проверка за 3 дня. Если ученик сам поменял дату, пересчёт её не трогает.
 
+> Сделано в этапе 3: `trajectory_enrollment_id` появится с траекториями (этап 4); вместо `translate_docs` один шаг `documents` (все документы, которых нет или которые готовит сам ученик), добавлен `follow_recommendation` (за 2 недели, если рекомендации попрошены, но не получены). Запись на тест — за 10 недель. Напоминания — одно сообщение в день на ученика, пока только в Telegram.
+
 ### 3.3. Этап 5 (экзамены)
 
 **`exam_sessions`**: `test`, `city`, `exam_date`, `registration_deadline`, `source_url`, `verified_at`. **`exam_plans`**: «буду сдавать» (`user_id`, `exam_session_id`). Еженедельная проверка источников (cron раз в неделю) только отмечает «страница изменилась — проверить», данные правит админ: автоматический разбор чужих сайтов ненадёжен, а выдумывать даты нельзя.

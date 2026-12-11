@@ -357,6 +357,111 @@
       "reason": "Official portal education-in-russia.com unreachable and rs.gov.ru behind a browser check; dates for Uzbekistan not confirmed.",
       "source": "https://rs.gov.ru/en/service/obrazovanie-v-rossii/",
       "checked_at": "2026-12-10"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Anson L. Clark Scholars Program (Texas Tech)",
+      "reason": "US citizens or permanent residents only.",
+      "source": "https://www.depts.ttu.edu/clarkscholars/ProgramDetails.php",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Garcia Summer Research Program (Stony Brook)",
+      "reason": "Cannot support visa applications: international students must already be allowed to stay in the US, so not practical from Uzbekistan.",
+      "source": "https://www.stonybrook.edu/garcia/summer-program/apply.html",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "summer_programs",
+      "name": "Perimeter Institute ISSYP",
+      "reason": "Official site not reachable from the checker and the newest official eligibility/date page found is for 2021; current format and 2027 dates unconfirmed.",
+      "source": "https://www2.perimeterinstitute.ca/outreach/students/programs/issyp/issyp-faq",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "contests_grants",
+      "name": "Coolest Projects online showcase (Raspberry Pi Foundation)",
+      "reason": "Entries open 13 January 2027 but the official closing date is not published; add once it is.",
+      "source": "https://online.coolestprojects.org/take-part",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "scholarships",
+      "name": "University of Bologna study grants (Unibo Action 1 & 2)",
+      "reason": "No 2027/28 call found on an official page; third-party sources say the scheme was replaced by a master's-only programme.",
+      "source": "https://www.unibo.it/en",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "scholarships",
+      "name": "Asian University for Women scholarship",
+      "reason": "No published application deadline; dates are set per intake.",
+      "source": "https://asian-university.org/admissions/how-to-apply/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Archived: 27 olympiads entered only through national teams (IMO, IPhO, IChO, IBO, IOI, etc.)",
+      "reason": "User asked to remove olympiads that need national-team selection; set status=archived (not deleted), so they can be restored.",
+      "source": "https://github.com/evergarden-hz/chancely/pull/9",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Náboj Physics / Náboj Chemistry",
+      "reason": "Uzbekistan is not listed among participating countries; teams must compete in their own country.",
+      "source": "https://physics.naboj.org/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "British Physics / Chemistry / Biology Olympiads",
+      "reason": "Only UK schools or approved international schools; BBO charges £50 per school abroad.",
+      "source": "https://www.bpho.org.uk/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "USACO",
+      "reason": "Free and online, but the 2026–27 schedule is not published on usaco.org yet.",
+      "source": "https://usaco.org/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "FEE Economics Olympiad",
+      "reason": "School round is run through national delegations or the Americas Challenge; no route for Uzbekistan.",
+      "source": "https://fee.org/economics-olympiad/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "International Environmental Olympiad (IEnvO)",
+      "reason": "Paused for 2027 (no competition or registration).",
+      "source": "https://www.env-olympiad.com/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Internationale Deutscholympiade",
+      "reason": "Entry only through national selection by the Goethe-Institut; next final in 2028.",
+      "source": "https://www.goethe.de/en/spr/sbp/ind/faq.html",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "olympiads",
+      "name": "Alibaba Global Mathematics Competition",
+      "reason": "2027 edition not confirmed on the official site.",
+      "source": "https://damo.alibaba.com/",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "category": "contests",
+      "name": "Queen's Commonwealth Writing Competition",
+      "reason": "Only for Commonwealth countries; Uzbekistan is not a member.",
+      "source": "https://www.royalcwsociety.org/",
+      "checked_at": "2026-12-11"
     }
   ],
   "unreachable": [

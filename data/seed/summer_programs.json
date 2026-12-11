@@ -2798,5 +2798,213 @@
       "residential"
     ],
     "status": "published"
+  },
+  {
+    "slug": "texas-state-honors-summer-math-camp",
+    "type": "summer_program",
+    "title": {
+      "uz": "Texas State Honors Summer Math Camp (HSMC)",
+      "ru": "Texas State Honors Summer Math Camp (HSMC)",
+      "en": "Texas State Honors Summer Math Camp (HSMC)"
+    },
+    "short_description": {
+      "uz": "Texas State universitetidagi olti haftalik matematika lageri; ehtiyojga qarab toʻliq narxgacha stipendiya bor.",
+      "ru": "Шестинедельный математический лагерь в Texas State University; есть стипендии по нуждаемости вплоть до полной стоимости.",
+      "en": "A six-week residential maths camp at Texas State University, with need-based aid up to the full cost."
+    },
+    "description": {
+      "uz": "HSMC — maktab oʻquvchilari uchun olti haftalik yotoqxonali lager: sonlar nazariyasi, isbot va masalalar yechish, keyingi yillarda tadqiqot loyihalari. 2027-yilda 20-iyundan 31-iyulgacha, narxi 6 600 AQSh dollari (yotoqxona, ovqat va materiallar bilan). Arizada baholar, oʻqituvchi tavsiyasi va toʻrtta qisqa insho kerak; ariza bepul. Moliyaviy yordam olish uchun arizadagi oila daromadi boʻlimini toʻldiring. Lagerda Koreya, Xitoy, Vengriya va boshqa davlatlardan xalqaro oʻquvchilar ham boʻlgan.",
+      "ru": "HSMC — шестинедельный лагерь с проживанием: теория чисел, доказательства и решение задач, для вернувшихся — исследовательские проекты. В 2027 году — с 20 июня по 31 июля, стоимость 6 600 долларов США (проживание, питание и материалы). В заявке нужны оценки, рекомендация учителя и четыре коротких эссе; подача бесплатная. Чтобы получить финансовую помощь, заполните раздел о доходе семьи. В лагере уже учились иностранцы из Кореи, Китая, Венгрии и других стран.",
+      "en": "HSMC is a six-week residential camp covering number theory, proofs and problem solving, with research projects for returning students. In 2027 it runs from 20 June to 31 July and costs USD 6,600 including housing, meals and supplies. The application needs grades, a teacher recommendation and four short essays, and is free to submit. To be considered for aid, complete the family-income section. International students from Korea, China, Hungary and other countries have attended."
+    },
+    "organizer": "Mathworks, Texas State University",
+    "country": "US",
+    "city": "San Marcos",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 6600,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Darslar ingliz tilida.",
+      "ru": "Занятия на английском.",
+      "en": "Taught in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-08",
+    "deadline_note": {
+      "uz": "8-fevralgacha topshirilsa, 22-fevraldagi birinchi qarorda koʻriladi; keyin joy qolguncha qabul davom etadi.",
+      "ru": "Подача до 8 февраля даёт полное рассмотрение в первом раунде (решения 22 февраля); дальше — пока есть места.",
+      "en": "Apply by 8 February for full consideration in the first decisions on 22 February; after that, admission is rolling until full."
+    },
+    "event_start": "2027-06-20",
+    "event_end": "2027-07-31",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.txst.edu/mathworks/mathworks-camps/hsmc.html",
+    "application_url": "https://www.txst.edu/mathworks/camp-applications/application-hsmc-1/application-landing-page-hsmc.html",
+    "sources": [
+      "https://www.txst.edu/mathworks/mathworks-camps/hsmc.html",
+      "https://www.txst.edu/mathworks/camp-applications/application-hsmc-1.html"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "residential",
+      "need-based-aid"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "wolfram-high-school-summer-research",
+    "type": "summer_program",
+    "title": {
+      "uz": "Wolfram High School Summer Research Program",
+      "ru": "Wolfram High School Summer Research Program",
+      "en": "Wolfram High School Summer Research Program"
+    },
+    "short_description": {
+      "uz": "14–17 yoshlilar uchun uch haftalik dasturlash va sunʼiy intellekt boʻyicha tadqiqot dasturi; xalqaro oʻquvchilar qabul qilinadi.",
+      "ru": "Трёхнедельная исследовательская программа по программированию и ИИ для 14–17 лет; принимают иностранцев.",
+      "en": "A three-week computational and AI research programme for ages 14–17; international students are accepted."
+    },
+    "description": {
+      "uz": "Wolfram har yili 80 ga yaqin oʻquvchini qabul qiladi: har biri mentor bilan Wolfram Language yordamida oʻz tadqiqot loyihasini bajaradi. 2027-yilda dastur 28-iyundan 17-iyulgacha Bostondagi Bentley universitetida. Narxi 6 500 AQSh dollari (500 dollar qaytarilmaydigan depozit bilan). Qabul toʻlov qobiliyatiga qaramaydi, ehtiyojga qarab stipendiyalar va dasturlashni kam biladiganlar uchun tayyorlov kursi bor. Barcha ishtirokchilar dastur oxirida 18 yoshga toʻlmagan boʻlishi kerak.",
+      "ru": "Wolfram принимает около 80 школьников в год: каждый с наставником делает собственный исследовательский проект на Wolfram Language. В 2027 году программа идёт с 28 июня по 17 июля в Bentley University (Бостон). Стоимость — 6 500 долларов США, включая невозвратный депозит 500 долларов. Отбор не учитывает платёжеспособность; есть стипендии по нуждаемости и подготовительный курс для тех, кто мало программировал. Участникам должно быть меньше 18 лет на конец программы.",
+      "en": "Wolfram admits about 80 students a year, each doing their own research project in the Wolfram Language with a mentor. In 2027 it runs from 28 June to 17 July at Bentley University near Boston. It costs USD 6,500, including a non-refundable USD 500 deposit. Admission is need-blind, with need-based scholarships and a pre-programme workshop for students with little coding experience. Participants must be under 18 at the end of the programme."
+    },
+    "organizer": "Wolfram Research",
+    "country": "US",
+    "city": "Boston",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "computer_science",
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 17,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 6500,
+    "fee_currency": "USD",
+    "funding": "partial",
+    "language_requirements": {
+      "uz": "Dastur ingliz tilida.",
+      "ru": "Программа на английском.",
+      "en": "The programme is in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-03-15",
+    "deadline_note": {
+      "uz": "Erta qaror: 18-yanvar (natija 15-fevralgacha). Asosiy muddat: 15-mart (natija 23-aprelgacha).",
+      "ru": "Ранняя подача — до 18 января (ответ до 15 февраля). Основной срок — 15 марта (ответ до 23 апреля).",
+      "en": "Early Decision: 18 January (results by 15 February). Regular Decision: 15 March (results by 23 April)."
+    },
+    "event_start": "2027-06-28",
+    "event_end": "2027-07-17",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://education.wolfram.com/summer-research-high-school/",
+    "application_url": null,
+    "sources": [
+      "https://education.wolfram.com/summer-research-high-school/",
+      "https://education.wolfram.com/summer-research-high-school/admission/",
+      "https://education.wolfram.com/summer-research-high-school/faq/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "residential",
+      "need-based-aid",
+      "research",
+      "programming"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "shad-canada",
+    "type": "summer_program",
+    "title": {
+      "uz": "Shad Canada — STEAM va tadbirkorlik yozgi dasturi",
+      "ru": "Shad Canada — летняя программа STEAM и предпринимательства",
+      "en": "Shad Canada"
+    },
+    "short_description": {
+      "uz": "10–11-sinf oʻquvchilari uchun Kanada universitetlarida bir oylik STEAM va tadbirkorlik dasturi; xalqaro oʻquvchilar uchun pullik.",
+      "ru": "Месячная программа STEAM и предпринимательства в университетах Канады для 10–11 классов; для иностранцев платная.",
+      "en": "A month-long STEAM and entrepreneurship programme at Canadian universities for grades 10–11; paid for international students."
+    },
+    "description": {
+      "uz": "Shad Live-in — 2027-yil 4–30-iyul kunlari Kanada universitetlaridan birida yashab oʻqish: maʼruzalar, loyihalar va jamoaviy tadbirkorlik vazifasi. Onlayn Shad Virtual varianti ham bor. Ariza bepul, yakuniy muddat 2027-yil 6-yanvar. Kanada fuqarosi yoki doimiy rezidenti boʻlmaganlar uchun xalqaro narx: Live-in — 12 475, Virtual — 6 750 Kanada dollari; xalqaro ishtirokchilarga moliyaviy yordam berilmaydi. Taklif kelganda 750 dollar depozit toʻlanadi.",
+      "ru": "Shad Live-in — 4–30 июля 2027 года с проживанием в одном из университетов Канады: лекции, проекты и командная предпринимательская задача. Есть и онлайн-вариант Shad Virtual. Подача бесплатная, финальный срок — 6 января 2027 года. Для тех, у кого нет гражданства или ВНЖ Канады, действует международная цена: Live-in — 12 475, Virtual — 6 750 канадских долларов; финансовая помощь иностранцам не предоставляется. После предложения места вносится депозит 750 долларов.",
+      "en": "Shad Live-in runs from 4 to 30 July 2027 on a Canadian university campus, with lectures, projects and a team entrepreneurship challenge; there is also an online Shad Virtual option. Applying is free and the final deadline is 6 January 2027. Applicants without Canadian citizenship or permanent residence pay international fees: CAD 12,475 for Live-in and CAD 6,750 for Virtual, and are not eligible for financial assistance. A CAD 750 deposit secures a place after an offer."
+    },
+    "organizer": "Shad Canada",
+    "country": "CA",
+    "city": null,
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "engineering",
+      "business",
+      "general"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 12475,
+    "fee_currency": "CAD",
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Ingliz tilida erkin soʻzlashish va yozish kerak.",
+      "ru": "Нужен свободный устный и письменный английский.",
+      "en": "Fluent spoken and written English is required."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-06",
+    "deadline_note": {
+      "uz": "Ariza 2027-yil 6-yanvar, 23:59 (Toronto vaqti)gacha.",
+      "ru": "Заявка — до 6 января 2027 года, 23:59 по Торонто.",
+      "en": "Applications close on 6 January 2027 at 23:59 Eastern Time."
+    },
+    "event_start": "2027-07-04",
+    "event_end": "2027-07-30",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.shad.ca/apply/",
+    "application_url": null,
+    "sources": [
+      "https://www.shad.ca/apply/",
+      "https://www.shad.ca/participate/",
+      "https://www.shad.ca/wp-content/uploads/2026/09/2027_Program_Handbook_English.pdf"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "residential",
+      "entrepreneurship"
+    ],
+    "status": "published"
   }
 ]

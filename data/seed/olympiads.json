@@ -58,7 +58,7 @@
       "national-team",
       "prestigious"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "ipho",
@@ -118,7 +118,7 @@
       "national-team",
       "prestigious"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "icho",
@@ -178,7 +178,7 @@
       "national-team",
       "prestigious"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "ibo",
@@ -239,7 +239,7 @@
       "national-team",
       "prestigious"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "ioi",
@@ -301,7 +301,7 @@
       "national-team",
       "prestigious"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "ido-german-olympiad",
@@ -359,7 +359,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "elo-english-olympiad",
@@ -417,7 +417,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "igeo",
@@ -477,7 +477,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "ieo-economics",
@@ -538,7 +538,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "iao-astronomy",
@@ -599,7 +599,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "izho",
@@ -660,7 +660,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "caucasus-math-olympiad",
@@ -719,7 +719,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "balkan-math-olympiad",
@@ -777,7 +777,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "junior-balkan-math-olympiad",
@@ -835,7 +835,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "mendeleev-chemistry-olympiad",
@@ -894,7 +894,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "ijso",
@@ -956,7 +956,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "apho",
@@ -1014,7 +1014,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "apio",
@@ -1072,7 +1072,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "fipho",
@@ -1133,7 +1133,7 @@
       "national-team",
       "hosted-in-uzbekistan"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "arbicho",
@@ -1194,7 +1194,7 @@
       "national-team",
       "hosted-in-uzbekistan"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "aibo",
@@ -1254,7 +1254,7 @@
       "national-team",
       "hosted-in-uzbekistan"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "khimio",
@@ -1316,7 +1316,7 @@
       "national-team",
       "hosted-in-uzbekistan"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "gerio",
@@ -1376,7 +1376,7 @@
       "national-team",
       "hosted-in-uzbekistan"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "egoi",
@@ -1435,7 +1435,7 @@
       "national-team",
       "girls"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "egmo",
@@ -1496,7 +1496,7 @@
       "national-team",
       "girls"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "apmo",
@@ -1554,7 +1554,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "ioai",
@@ -1612,7 +1612,7 @@
     "tags": [
       "national-team"
     ],
-    "status": "published"
+    "status": "archived"
   },
   {
     "slug": "uz-main-national-olympiad",
@@ -2077,6 +2077,1191 @@
     "tags": [
       "open-entry",
       "team"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "kangaroo-uzbekistan",
+    "type": "olympiad",
+    "title": {
+      "uz": "«Kenguru» — xalqaro matematika tanlovi (Oʻzbekiston)",
+      "ru": "«Кенгуру» — международный математический конкурс (Узбекистан)",
+      "en": "Kangaroo — international maths contest (Uzbekistan)"
+    },
+    "short_description": {
+      "uz": "1–11-sinf oʻquvchilari uchun mantiqiy matematika tanlovi; 2027-yilda 26-martda maktablarda oʻtadi.",
+      "ru": "Конкурс по логической математике для 1–11 классов; в 2027 году проходит 26 марта в школах.",
+      "en": "A logic-based maths contest for grades 1–11; in 2027 it is held in schools on 26 March."
+    },
+    "description": {
+      "uz": "«Kenguru» — dunyodagi eng ommaviy matematika tanlovlaridan biri. Oʻzbekistonda uni Olympia tashkil qiladi: roʻyxatdan oʻtish va toʻlov olympia.uz sayti yoki @olympia_uz_bot Telegram-boti orqali. Ishtirok pullik: 2026-yil dekabrida 200 000 soʻm, 2027-yil 1-yanvardan 225 000 soʻm. Har bir ishtirokchi sertifikat va esdalik sovgʻasi oladi, eng yaxshi 10% ga medallar beriladi. Olimpiadalarga yaxshi tayyorgarlik va portfolio uchun qoʻshimcha yutuq.",
+      "ru": "«Кенгуру» — один из самых массовых математических конкурсов в мире. В Узбекистане его проводит Olympia: регистрация и оплата — на сайте olympia.uz или через Telegram-бот @olympia_uz_bot. Участие платное: 200 000 сумов в декабре 2026 года и 225 000 сумов с 1 января 2027 года. Каждый участник получает сертификат и памятный подарок, около 10% лучших — медали. Хорошая разминка перед олимпиадами и строчка в портфолио.",
+      "en": "Kangaroo is one of the largest maths contests in the world. In Uzbekistan it is run by Olympia: registration and payment are on olympia.uz or through the Telegram bot @olympia_uz_bot. Entry is paid: UZS 200,000 in December 2026 and UZS 225,000 from 1 January 2027. Every participant gets a certificate and a small gift, and about the top 10% receive medals. Good practice before olympiads and a line for your portfolio."
+    },
+    "organizer": "Olympia (Kangaroo Uzbekistan)",
+    "country": "UZ",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 1,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": 200000,
+    "fee_currency": "UZS",
+    "funding": "none",
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "Tanlov 2027-yil 26-martda. Roʻyxatdan oʻtishning yopilish sanasi eʼlon qilinmagan; 1-yanvardan narx oshadi.",
+      "ru": "Тур — 26 марта 2027 года. Дата закрытия регистрации не объявлена; с 1 января цена растёт.",
+      "en": "The contest is on 26 March 2027. The registration closing date is not published; the price rises on 1 January."
+    },
+    "event_start": "2027-03-26",
+    "event_end": "2027-03-26",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 3,
+    "official_url": "https://olympia.uz/uz",
+    "application_url": null,
+    "sources": [
+      "https://olympia.uz/uz",
+      "https://t.me/contest_kenguru_uz"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "open-entry"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "iranian-geometry-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Eron geometriya olimpiadasi (IGO)",
+      "ru": "Иранская олимпиада по геометрии (IGO)",
+      "en": "Iranian Geometry Olympiad (IGO)"
+    },
+    "short_description": {
+      "uz": "7–12-sinflar uchun xalqaro geometriya olimpiadasi; rasmiy jamoasi boʻlmagan oʻquvchilar yakka tartibda qatnasha oladi.",
+      "ru": "Международная олимпиада по геометрии для 7–12 классов; можно участвовать индивидуально, без официальной сборной.",
+      "en": "An international geometry olympiad for grades 7–12; students can take part individually without an official national team."
+    },
+    "description": {
+      "uz": "IGO 2014-yildan har yili oʻtkaziladi: toʻrt daraja (7–8, 9–10, 11–12-sinflar va erkin daraja), har birida 5 ta masala va odatda 270 daqiqa. Rasmiy ishtirok mamlakat tashkilotchisi orqali boʻladi, ammo hakamlar «yakka ishtirok» imkonini ham beradi: oʻquvchi tashkiliy qoʻmitaga yozadi, kichik toʻlov toʻlaydi, masalalarni rasmiy kunda yechib, ingliz tilida yozilgan javoblarni skanerlab yuboradi. Natijalar alohida reytingda chiqadi, har bir ishtirokchi sertifikat oladi. 13-IGO 2026-yil 16-oktabrda boʻlib oʻtdi.",
+      "ru": "IGO проходит каждый год с 2014 года: четыре уровня (7–8, 9–10, 11–12 классы и свободный), в каждом 5 задач и обычно 270 минут. Официально участвуют через организатора страны, но жюри предусматривает «индивидуальное участие»: ученик пишет оргкомитету, платит небольшой взнос, решает задачи в официальный день и отправляет скан решений на английском. Результаты идут в отдельный рейтинг, каждый участник получает сертификат. 13-я IGO прошла 16 октября 2026 года.",
+      "en": "IGO has run every year since 2014 at four levels (grades 7–8, 9–10, 11–12 and a free level), each with 5 problems and usually 270 minutes. Official entry is through a country organiser, but the jury also allows individual participation: the student writes to the organising committee, pays a small fee, solves the problems on the official day and sends scanned solutions in English. Results go into a separate ranking and every participant gets a certificate. The 13th IGO took place on 16 October 2026."
+    },
+    "organizer": "IGO Organizing Committee (Iran)",
+    "country": "IR",
+    "city": null,
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 7,
+    "grade_max": 12,
+    "age_min": null,
+    "age_max": 19,
+    "open_to_uzbekistan": true,
+    "cost_type": "paid",
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Yakka ishtirokchilar javoblarni ingliz tilida yozadi.",
+      "ru": "Индивидуальные участники пишут решения на английском.",
+      "en": "Individual participants write their solutions in English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2027-yil sanasi hali eʼlon qilinmagan; olimpiada odatda kuzda (2026-yilda 16-oktabr). Yakka ishtirok uchun oldindan yozing.",
+      "ru": "Дата 2027 года не объявлена; олимпиада обычно осенью (в 2026 году — 16 октября). Для индивидуального участия пишите заранее.",
+      "en": "The 2027 date is not announced; the olympiad is usually in autumn (16 October in 2026). Write early to enter individually."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 9,
+    "official_url": "https://igo-official.com/?lang=en",
+    "application_url": null,
+    "sources": [
+      "https://igo-official.com/?lang=en",
+      "https://igo-official.com/?page_id=4362"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "open-entry"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "naboj-math-uzbekistan",
+    "type": "olympiad",
+    "title": {
+      "uz": "Náboj — jamoaviy matematika musobaqasi (Oʻzbekiston)",
+      "ru": "Náboj — командное соревнование по математике (Узбекистан)",
+      "en": "Náboj — team maths competition (Uzbekistan)"
+    },
+    "short_description": {
+      "uz": "5 kishilik maktab jamoalari uchun bepul xalqaro matematika musobaqasi; 2027-yil 12-martda Toshkent va Samarqandda.",
+      "ru": "Бесплатное международное соревнование по математике для школьных команд из 5 человек; 12 марта 2027 года в Ташкенте и Самарканде.",
+      "en": "A free international maths competition for school teams of five; on 12 March 2027 in Tashkent and Samarkand."
+    },
+    "description": {
+      "uz": "Náboj — Yevropada boshlangan mashhur jamoaviy musobaqa: 120 daqiqada jamoa imkon qadar koʻp masala yechadi, har bir toʻgʻri javobdan keyin yangi masala beriladi. Bir kunda bir necha mamlakatda bir xil masalalar bilan oʻtadi va umumiy xalqaro reyting tuziladi. Jamoa bir maktabdagi 5 nafar oʻquvchidan iborat; yuqori sinflar «Senior» toifasida qatnashadi. Oʻzbekistonda maydonlar Toshkent va Samarqanddagi Samarqand davlat universitetida, ishtirok bepul.",
+      "ru": "Náboj — известное командное соревнование из Европы: за 120 минут команда решает как можно больше задач, за каждый верный ответ получает новую. Оно проходит в один день во многих странах с одинаковыми задачами, и составляется общий международный рейтинг. Команда — 5 учеников одной школы; старшеклассники участвуют в категории «Senior». В Узбекистане площадки — в Ташкенте и в Самаркандском государственном университете, участие бесплатное.",
+      "en": "Náboj is a well-known team competition from Europe: in 120 minutes a team solves as many problems as it can, getting a new one after each correct answer. It runs on the same day in many countries with the same problems and one international ranking. A team is 5 students from one school, and upper-grade students compete in the Senior category. In Uzbekistan the venues are in Tashkent and at Samarkand State University, and entry is free."
+    },
+    "organizer": "Náboj (with local organisers in Uzbekistan)",
+    "country": "UZ",
+    "city": "Tashkent, Samarkand",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Masalalar ingliz tilida (koʻpincha boshqa tillarga ham tarjima qilinadi).",
+      "ru": "Задачи на английском (часто есть переводы на другие языки).",
+      "en": "Problems are in English, often with translations into other languages."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Bir maktabdan 5 kishilik jamoa; roʻyxatdan oʻtkazishni odatda oʻqituvchi qiladi.",
+      "ru": "Команда из 5 учеников одной школы; регистрирует обычно учитель.",
+      "en": "A team of 5 students from one school, usually registered by a teacher."
+    },
+    "application_deadline": "2027-03-03",
+    "deadline_note": {
+      "uz": "Roʻyxatdan oʻtish 2027-yil 8-fevraldan 3-martgacha, 16:00 (Toshkent vaqti). Musobaqa 12-martda.",
+      "ru": "Регистрация с 8 февраля по 3 марта 2027 года до 16:00 по Ташкенту. Соревнование — 12 марта.",
+      "en": "Registration runs from 8 February to 3 March 2027, 16:00 Tashkent time. The competition is on 12 March."
+    },
+    "event_start": "2027-03-12",
+    "event_end": "2027-03-12",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://math.naboj.org/uz/ru/",
+    "application_url": null,
+    "sources": [
+      "https://math.naboj.org/uz/ru/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "team",
+      "free",
+      "open-entry"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "iaac-astronomy-competition",
+    "type": "olympiad",
+    "title": {
+      "uz": "IAAC — xalqaro astronomiya va astrofizika musobaqasi",
+      "ru": "IAAC — Международное соревнование по астрономии и астрофизике",
+      "en": "IAAC — International Astronomy and Astrophysics Competition"
+    },
+    "short_description": {
+      "uz": "Har qanday mamlakatdan oʻquvchilar uchun onlayn astronomiya musobaqasi; saralash bosqichi bepul.",
+      "ru": "Онлайн-соревнование по астрономии для школьников из любой страны; отборочный тур бесплатный.",
+      "en": "An online astronomy competition for students from any country; the qualification round is free."
+    },
+    "description": {
+      "uz": "IAAC uch bosqichdan iborat: uyda yechiladigan saralash bosqichi, nazorat ostidagi Pre-Final va final. Saralash bosqichi bepul, Pre-Final uchun 13 yevro toʻlanadi, moliyaviy yordam bor. Ikki guruh bor: Junior (10-sinfgacha, 16 yoshgacha) va Youth (11–13-sinflar, 19 yoshgacha). Hammasi onlayn, chet elga borish shart emas, gʻoliblar sertifikat va medal oladi.",
+      "ru": "IAAC идёт в три этапа: отборочный тур дома, Pre-Final под наблюдением и финал. Отборочный тур бесплатный, Pre-Final стоит 13 евро, есть финансовая помощь. Две группы: Junior (до 10 класса, до 16 лет) и Youth (11–13 классы, до 19 лет). Всё проходит онлайн, ехать никуда не нужно, победители получают сертификаты и медали.",
+      "en": "IAAC has three rounds: a qualification round solved at home, a supervised Pre-Final and a final. The qualification round is free and the Pre-Final costs 13 EUR, with financial aid available. There are two groups: Junior (up to grade 10, under 16) and Youth (grades 11–13, under 19). Everything is online with no travel needed, and winners receive certificates and medals."
+    },
+    "organizer": "IAAC (International Astronomy and Astrophysics Competition)",
+    "country": "DE",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "astronomy",
+      "physics"
+    ],
+    "grade_min": null,
+    "grade_max": 12,
+    "age_min": null,
+    "age_max": 19,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Masalalar ingliz tilida (koʻpincha boshqa tillarga ham tarjima qilinadi).",
+      "ru": "Задачи на английском (часто есть переводы на другие языки).",
+      "en": "Problems are in English, often with translations into other languages."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-03-14",
+    "deadline_note": {
+      "uz": "Saralash javoblari 2027-yil 14-mart, 23:59 UTC gacha. Pre-Final uchun roʻyxat 20-aprelgacha (13 yevro).",
+      "ru": "Решения отборочного тура — до 14 марта 2027 года, 23:59 UTC. Регистрация на Pre-Final — до 20 апреля (13 евро).",
+      "en": "Qualification answers are due by 14 March 2027, 23:59 UTC. Pre-Final registration closes on 20 April (13 EUR)."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://iaac.space/en/",
+    "application_url": null,
+    "sources": [
+      "https://iaac.space/en/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "free",
+      "open-entry"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ichc-chemistry-competition",
+    "type": "olympiad",
+    "title": {
+      "uz": "IChC — xalqaro kimyo musobaqasi",
+      "ru": "IChC — Международное соревнование по химии",
+      "en": "IChC — International Chemistry Competition"
+    },
+    "short_description": {
+      "uz": "Maktab oʻquvchilari uchun onlayn kimyo musobaqasi; saralash bosqichi bepul va uyda yechiladi.",
+      "ru": "Онлайн-соревнование по химии для школьников; отборочный тур бесплатный и решается дома.",
+      "en": "An online chemistry competition for school students; the qualification round is free and solved at home."
+    },
+    "description": {
+      "uz": "IChC uch bosqichdan iborat: uyda yechiladigan saralash masalalari, nazorat ostidagi yarim final va final. Saralash bosqichi bepul, yarim final uchun 12 yevro toʻlanadi, moliyaviy yordam bor. Barcha bosqichlar onlayn, ishtirok uchun rasmiy terma jamoa shart emas. Yaxshi natija portfolio va xalqaro olimpiadalarga tayyorgarlik uchun foydali.",
+      "ru": "IChC идёт в три этапа: отборочные задачи дома, полуфинал под наблюдением и финал. Отборочный тур бесплатный, полуфинал стоит 12 евро, есть финансовая помощь. Все этапы онлайн, сборная страны для участия не нужна. Хороший результат полезен для портфолио и подготовки к олимпиадам.",
+      "en": "IChC has three rounds: qualification problems at home, a supervised semi-final and a final. The qualification round is free and the semi-final costs 12 EUR, with financial aid available. All rounds are online and no national team is needed. A good result helps your portfolio and olympiad preparation."
+    },
+    "organizer": "IChC (International Chemistry Competition)",
+    "country": "DE",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "chemistry"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Masalalar ingliz tilida (koʻpincha boshqa tillarga ham tarjima qilinadi).",
+      "ru": "Задачи на английском (часто есть переводы на другие языки).",
+      "en": "Problems are in English, often with translations into other languages."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-03",
+    "deadline_note": {
+      "uz": "Saralash javoblari 2027-yil 3-yanvar, 23:59 UTC gacha. Yarim finalga roʻyxat 9-fevralgacha (12 yevro).",
+      "ru": "Решения отборочного тура — до 3 января 2027 года, 23:59 UTC. Регистрация на полуфинал — до 9 февраля (12 евро).",
+      "en": "Qualification answers are due by 3 January 2027, 23:59 UTC. Semi-final registration closes on 9 February (12 EUR)."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://intchc.org/en/index",
+    "application_url": null,
+    "sources": [
+      "https://intchc.org/en/index",
+      "https://intchc.org/en/rounds"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "free",
+      "open-entry"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "ibioc-biology-competition",
+    "type": "olympiad",
+    "title": {
+      "uz": "IBioC — xalqaro biologiya musobaqasi",
+      "ru": "IBioC — Международное соревнование по биологии",
+      "en": "IBioC — International Biology Competition"
+    },
+    "short_description": {
+      "uz": "Maktab va universitet talabalari uchun onlayn biologiya musobaqasi; saralash bosqichi bepul.",
+      "ru": "Онлайн-соревнование по биологии для школьников и студентов; отборочный тур бесплатный.",
+      "en": "An online biology competition for school and university students; the qualification round is free."
+    },
+    "description": {
+      "uz": "Saralash bosqichida 5 ta masalani uyda yechib, javoblarni onlayn (matn yoki rasm koʻrinishida) yuborasiz, oldindan roʻyxatdan oʻtish shart emas. Yarim finalda yangi ilmiy maqola oʻqiladi va 60 daqiqalik nazorat ostidagi imtihon topshiriladi; ishtirok 12 yevro, moliyaviy yordam bor. Har qanday mamlakatdagi maktab oʻquvchilari qatnasha oladi, hammasi onlayn.",
+      "ru": "В отборочном туре решаете 5 задач дома и отправляете ответы онлайн (текстом или фото), заранее регистрироваться не нужно. В полуфинале читаете свежую научную статью и пишете 60-минутный экзамен под наблюдением; участие стоит 12 евро, есть финансовая помощь. Участвовать могут школьники из любой страны, всё проходит онлайн.",
+      "en": "In the qualification round you solve 5 problems at home and submit answers online as text or photos, with no advance registration. The semi-final involves reading a recent research paper and a supervised 60-minute exam, costing 12 EUR with financial aid available. School students from any country can take part, and everything is online."
+    },
+    "organizer": "IBioC (International Biology Competition)",
+    "country": "DE",
+    "city": null,
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "biology"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Masalalar ingliz tilida (koʻpincha boshqa tillarga ham tarjima qilinadi).",
+      "ru": "Задачи на английском (часто есть переводы на другие языки).",
+      "en": "Problems are in English, often with translations into other languages."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-08-01",
+    "deadline_note": {
+      "uz": "Saralash javoblari 2027-yil 1-avgust, 23:59 UTC gacha. Yarim finalga roʻyxat 7-sentabrgacha (12 yevro).",
+      "ru": "Решения отборочного тура — до 1 августа 2027 года, 23:59 UTC. Регистрация на полуфинал — до 7 сентября (12 евро).",
+      "en": "Qualification answers are due by 1 August 2027, 23:59 UTC. Semi-final registration closes on 7 September (12 EUR)."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://www.ibioc.org/en/index",
+    "application_url": null,
+    "sources": [
+      "https://www.ibioc.org/en/index"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "free",
+      "open-entry"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "european-mathematical-cup",
+    "type": "olympiad",
+    "title": {
+      "uz": "Yevropa matematika kubogi (EMC)",
+      "ru": "Европейский математический кубок (EMC)",
+      "en": "European Mathematical Cup (EMC)"
+    },
+    "short_description": {
+      "uz": "Har dekabrda oʻtadigan bepul olimpiada uslubidagi matematika musobaqasi; mahalliy tashkilotchi orqali qatnashiladi.",
+      "ru": "Бесплатное олимпиадное соревнование по математике, проходит каждый декабрь; участие через местного организатора.",
+      "en": "A free olympiad-style maths competition held every December; you take part through a local organiser."
+    },
+    "description": {
+      "uz": "EMC ni Xorvatiya matematika jamiyati tashkil qiladi, Junior va Senior toifalarida 4 ta olimpiada masalasi 4 soatda yechiladi. Oʻquvchilar oʻz shahridagi maktab yoki markazda mahalliy tashkilotchi nazoratida yozadi, ishlar Xorvatiyada tekshiriladi. Ishtirok bepul, Oʻzbekistondan ham oʻquvchilar qatnashgan. Qatnashish uchun maktabingiz yoki olimpiada markazingiz rasmiy saytda mahalliy tashkilotchi sifatida roʻyxatdan oʻtishi kerak.",
+      "ru": "EMC организует Хорватское математическое общество: в категориях Junior и Senior за 4 часа решают 4 олимпиадные задачи. Ученики пишут в своём городе, в школе или центре под контролем местного организатора, а работы проверяют в Хорватии. Участие бесплатное, ученики из Узбекистана уже участвовали. Чтобы участвовать, ваша школа или олимпиадный центр должны зарегистрироваться как местный организатор на официальном сайте.",
+      "en": "EMC is organised by the Croatian Mathematical Society: in the Junior and Senior categories students solve 4 olympiad problems in 4 hours. Students write in their own city, at a school or centre supervised by a local organiser, and papers are marked in Croatia. Entry is free, and students from Uzbekistan have taken part before. To take part, your school or olympiad centre must register as a local organiser on the official website."
+    },
+    "organizer": "Croatian Mathematical Society",
+    "country": "HR",
+    "city": null,
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Masalalar ingliz tilida (koʻpincha boshqa tillarga ham tarjima qilinadi).",
+      "ru": "Задачи на английском (часто есть переводы на другие языки).",
+      "en": "Problems are in English, often with translations into other languages."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Ishtirok faqat mahalliy tashkilotchi (maktab, oʻqituvchi) orqali.",
+      "ru": "Участие только через местного организатора (школу, учителя).",
+      "en": "Entry is only through a local organiser, such as a school or teacher."
+    },
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "15-EMC 2026-yil 12–20-dekabrda. Keyingisi taxminan 2027-yil dekabrida; tashkilotchilar odatda noyabrda roʻyxatdan oʻtadi.",
+      "ru": "15-й EMC — 12–20 декабря 2026 года. Следующий примерно в декабре 2027 года; организаторы обычно регистрируются в ноябре.",
+      "en": "The 15th EMC is on 12–20 December 2026. The next one is expected in December 2027, and organisers usually register in November."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 11,
+    "official_url": "https://emc.mnm.hr/",
+    "application_url": null,
+    "sources": [
+      "https://emc.mnm.hr/",
+      "https://emc.mnm.hr/competition/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "free",
+      "europe"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "formula-of-unity-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "«Birlik formulasi / Uchinchi ming yillik» xalqaro olimpiadasi",
+      "ru": "Международная олимпиада «Формула Единства / Третье тысячелетие»",
+      "en": "Formula of Unity / Third Millennium International Olympiad"
+    },
+    "short_description": {
+      "uz": "5–11-sinflar uchun bepul matematika va fizika olimpiadasi; masalalar oʻzbek tilida ham bor.",
+      "ru": "Бесплатная олимпиада по математике и физике для 5–11 классов; задачи есть и на узбекском.",
+      "en": "A free maths and physics olympiad for grades 5–11; problems are also available in Uzbek."
+    },
+    "description": {
+      "uz": "Olimpiada barcha mamlakatlardagi oʻquvchilar uchun ochiq va bepul. Avval masofaviy saralash bosqichi boʻladi: masalalarni uyda yechib, javoblarni saytga yuklaysiz. Saralashdan oʻtganlar mintaqaviy maydonlarda yuzma-yuz finalda qatnashadi. Matematika saralashi odatda oktabr–noyabrda, fizika esa sentabrdan aprelgacha davom etadi.",
+      "ru": "Олимпиада открыта и бесплатна для школьников всех стран. Сначала идёт дистанционный отборочный тур: решаете задачи дома и загружаете решения на сайт. Прошедшие отбор пишут очный финал на региональных площадках. Отбор по математике обычно в октябре–ноябре, по физике — с сентября по апрель.",
+      "en": "The olympiad is open and free for students from every country. It starts with a remote qualifying round where you solve problems at home and upload solutions to the website. Those who qualify sit an in-person final at regional venues. The maths qualifier usually runs in October–November, and physics runs from September to April."
+    },
+    "organizer": "Formula of Unity / Third Millennium",
+    "country": "RU",
+    "city": null,
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "math",
+      "physics"
+    ],
+    "grade_min": 5,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Masalalar bir necha tilda, jumladan oʻzbek tilida.",
+      "ru": "Задачи на нескольких языках, включая узбекский.",
+      "en": "Problems are in several languages, including Uzbek."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026-yil matematika saralashi 15-oktabr – 17-noyabrda oʻtdi. Keyingi mavsum sanalarini kuzda saytdan tekshiring.",
+      "ru": "Отбор по математике 2026 года шёл 15 октября – 17 ноября. Даты следующего сезона смотрите на сайте осенью.",
+      "en": "The 2026 maths qualifier ran from 15 October to 17 November. Check the website in autumn for next season's dates."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 11,
+    "official_url": "https://formulo.org/ru/olymp/2026-math-ru/",
+    "application_url": null,
+    "sources": [
+      "https://formulo.org/ru/olymp/2026-math-ru/",
+      "https://formulo.org/wp-content/uploads/2026/09/polozheniephys26-27.pdf"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "free",
+      "uzbek-language"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "pushkin-institute-russian-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Pushkin instituti: xorijlik oʻquvchilar uchun rus tili olimpiadasi",
+      "ru": "Международная олимпиада по русскому языку для зарубежных школьников (Институт Пушкина)",
+      "en": "Pushkin Institute International Russian Language Olympiad"
+    },
+    "short_description": {
+      "uz": "14–18 yoshli xorijlik oʻquvchilar uchun bepul rus tili olimpiadasi; final Moskvada.",
+      "ru": "Бесплатная олимпиада по русскому языку для зарубежных школьников 14–18 лет; финал в Москве.",
+      "en": "A free Russian language olympiad for foreign students aged 14–18; the final is in Moscow."
+    },
+    "description": {
+      "uz": "Olimpiadani Moskvadagi Pushkin nomidagi rus tili instituti oʻtkazadi. Roʻyxatdan oʻtish va saralash turlari sentabr–oktabrda onlayn, eng yaxshilar noyabrda Moskvadagi finalga taklif qilinadi. Ishtirok bepul, gʻoliblar institutda bepul onlayn taʼlim imkonini oladi. Rus tili va adabiyotini yaxshi biladigan oʻquvchilar uchun mos.",
+      "ru": "Олимпиаду проводит Государственный институт русского языка имени Пушкина в Москве. Регистрация и отборочные туры проходят онлайн в сентябре–октябре, лучших приглашают на финал в Москву в ноябре. Участие бесплатное, победители получают бесплатное онлайн-обучение в институте. Подходит тем, кто хорошо знает русский язык и литературу.",
+      "en": "The olympiad is run by the Pushkin State Russian Language Institute in Moscow. Registration and qualifying rounds are online in September–October, and the best students are invited to a final in Moscow in November. Entry is free, and winners get free online study at the institute. A good fit for students strong in Russian language and literature."
+    },
+    "organizer": "Pushkin State Russian Language Institute",
+    "country": "RU",
+    "city": "Moscow",
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "languages",
+      "literature"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": 14,
+    "age_max": 18,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026-yilda roʻyxat 14-sentabrgacha, final Moskvada 13–19-noyabrda boʻldi. Keyingi mavsum odatda avgust–sentabrda ochiladi.",
+      "ru": "В 2026 году регистрация шла до 14 сентября, финал в Москве — 13–19 ноября. Следующий сезон обычно открывается в августе–сентябре.",
+      "en": "In 2026 registration closed on 14 September and the final in Moscow ran on 13–19 November. The next season usually opens in August–September."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 9,
+    "official_url": "https://olympiada.pushkininstitute.ru/XXII/",
+    "application_url": null,
+    "sources": [
+      "https://olympiada.pushkininstitute.ru/XXII/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "free",
+      "russian-language"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "spbu-olympiad-foreign-school-students",
+    "type": "olympiad",
+    "title": {
+      "uz": "SPbDU xorijlik oʻquvchilar uchun ochiq xalqaro olimpiadasi",
+      "ru": "Открытая международная олимпиада СПбГУ для иностранных школьников",
+      "en": "St Petersburg University Open International Olympiad for Foreign School Students"
+    },
+    "short_description": {
+      "uz": "38 fan boʻyicha onlayn olimpiada; gʻoliblar SPbDUda kvota boʻyicha bepul oʻqiydi.",
+      "ru": "Онлайн-олимпиада по 38 предметам; победители учатся в СПбГУ бесплатно по квоте.",
+      "en": "An online olympiad in 38 subjects; winners study at St Petersburg University for free on the government quota."
+    },
+    "description": {
+      "uz": "Olimpiada barcha bosqichlari onlayn oʻtadi va 3 tagacha fanni tanlash mumkin: matematika, fizika, biologiya, tibbiyot, iqtisod, huquq, tarix, tillar, rangtasvir, dizayn, akademik qoʻshiqchilik va boshqalar. Roʻyxatdan oʻtish va hujjatlar «Sodrujestvo» platformasida, portfolio va rus tili sinovi ham bor. Gʻoliblar 2027/28 oʻquv yilida Rossiya hukumati kvotasi boʻyicha SPbDUda bepul oʻqish huquqini oladi. Rus tilidagi fanlar uchun rus tilini kamida B1 darajasida bilish kerak.",
+      "ru": "Все этапы проходят онлайн, можно выбрать до трёх предметов: математика, физика, биология, медицина, экономика, юриспруденция, история, языки, живопись, дизайн, академическое пение и другие. Регистрация и документы — на платформе «Содружество», есть конкурс портфолио и испытание по русскому языку. Победители получают право бесплатно учиться в СПбГУ в 2027/28 учебном году по квоте Правительства РФ. Для предметов на русском нужен русский язык не ниже B1.",
+      "en": "All rounds are online and you can choose up to three subjects, including maths, physics, biology, medicine, economics, law, history, languages, painting, design and academic singing. Registration and documents go through the Sodruzhestvo platform, with a portfolio round and a Russian language test. Winners get the right to study at St Petersburg University for free in 2027/28 on the Russian government quota. Subjects taught in Russian need Russian at least at B1 level."
+    },
+    "organizer": "St Petersburg State University",
+    "country": "RU",
+    "city": "Saint Petersburg",
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "math",
+      "physics",
+      "chemistry",
+      "biology",
+      "medicine",
+      "economics",
+      "law",
+      "history",
+      "art",
+      "music"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Olimpiada rus tilida; rus tilini kamida B1 (TRKI-1) darajasida bilish kerak.",
+      "ru": "Олимпиада на русском; нужен русский язык не ниже B1 (ТРКИ-1).",
+      "en": "The olympiad is in Russian; you need Russian at least at B1 (TORFL-1) level."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "Xorijiy fuqarolar va fuqaroligi yoʻq shaxslar; bakalavriatga kiruvchilar uchun.",
+      "ru": "Иностранные граждане и лица без гражданства, поступающие на бакалавриат.",
+      "en": "For foreign citizens and stateless people applying to bachelor's programmes."
+    },
+    "application_deadline": "2027-02-05",
+    "deadline_note": {
+      "uz": "Hujjatlar 2026-yil 2-noyabrdan 2027-yil 5-fevralgacha. Natijalar 17-martgacha.",
+      "ru": "Документы — со 2 ноября 2026 года по 5 февраля 2027 года. Итоги — до 17 марта.",
+      "en": "Documents are accepted from 2 November 2026 to 5 February 2027. Results by 17 March."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://int-olimpiada.spbu.ru/",
+    "application_url": "https://sodrujestvo.org/ru/olympiads/olimpiada-spbgu-dlya-inostrannyh-shkolnikov",
+    "sources": [
+      "https://int-olimpiada.spbu.ru/",
+      "https://sodrujestvo.org/ru/olympiads/olimpiada-spbgu-dlya-inostrannyh-shkolnikov"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "university-admission",
+      "russian-language"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "hse-international-olympiad-foreign",
+    "type": "olympiad",
+    "title": {
+      "uz": "OIU (VShE) xalqaro olimpiadasi — xorijlik oʻquvchilar uchun",
+      "ru": "Международная олимпиада НИУ ВШЭ для иностранных школьников",
+      "en": "HSE University International Olympiad for Foreign School Students"
+    },
+    "short_description": {
+      "uz": "Onlayn olimpiada: gʻolib va sovrindorlar Moskvadagi Oliy iqtisodiyot maktabida kvota boʻyicha bepul oʻqishga tavsiya oladi.",
+      "ru": "Онлайн-олимпиада: победители и призёры получают рекомендацию на бесплатное обучение в ВШЭ по квоте.",
+      "en": "An online olympiad whose winners and prize-winners are recommended for free study at HSE University on the government quota."
+    },
+    "description": {
+      "uz": "Olimpiada 80 ga yaqin taʼlim dasturi boʻyicha oʻtadi: matematika, fizika, kimyo, informatika, iqtisod, huquq, xalqaro munosabatlar, tarix, dizayn, filologiya, sharqshunoslik va boshqalar. Har bir dastur uchun odatda ikki fan boʻyicha test topshiriladi (masalan, matematika va rus tili). Roʻyxatdan oʻtish «Sodrujestvo» platformasida, sinovlar onlayn. 10–11-sinf oʻquvchilari qatnasha oladi, kvotaga esa bitiruvchilar daʼvogar boʻladi.",
+      "ru": "Олимпиада проходит по примерно 80 образовательным программам: математика, физика, химия, информатика, экономика, право, международные отношения, история, дизайн, филология, востоковедение и другие. Для каждой программы обычно сдают тесты по двум предметам (например, математика и русский язык). Регистрация — на платформе «Содружество», испытания онлайн. Участвовать могут ученики 10–11 классов, на квоту претендуют выпускники.",
+      "en": "The olympiad covers about 80 degree programmes, including maths, physics, chemistry, computer science, economics, law, international relations, history, design, philology and Oriental studies. Each programme usually has tests in two subjects, for example maths and Russian. Registration is on the Sodruzhestvo platform and the tests are online. Students in grades 10–11 can take part, and graduating students can compete for quota places."
+    },
+    "organizer": "HSE University",
+    "country": "RU",
+    "city": "Moscow",
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "math",
+      "physics",
+      "chemistry",
+      "computer_science",
+      "geography",
+      "economics",
+      "law",
+      "history",
+      "literature",
+      "art"
+    ],
+    "grade_min": 10,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Olimpiada rus tilida; rus tilini kamida B1 (TRKI-1) darajasida bilish kerak.",
+      "ru": "Олимпиада на русском; нужен русский язык не ниже B1 (ТРКИ-1).",
+      "en": "The olympiad is in Russian; you need Russian at least at B1 (TORFL-1) level."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-02-02",
+    "deadline_note": {
+      "uz": "Roʻyxat 2026-yil 1-noyabrdan 2027-yil 2-fevralgacha. Sinovlar 25-yanvar – 12-fevral.",
+      "ru": "Регистрация с 1 ноября 2026 года по 2 февраля 2027 года. Испытания — 25 января – 12 февраля.",
+      "en": "Registration runs from 1 November 2026 to 2 February 2027. Tests take place 25 January – 12 February."
+    },
+    "event_start": "2027-01-25",
+    "event_end": "2027-02-12",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://admissions.hse.ru/olymp/",
+    "application_url": "https://sodrujestvo.org/ru/olympiads/olimpiada-dlya-inostrannyh-shkolnikov-niu-vshe",
+    "sources": [
+      "https://admissions.hse.ru/olymp/",
+      "https://sodrujestvo.org/ru/olympiads/olimpiada-dlya-inostrannyh-shkolnikov-niu-vshe"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "university-admission",
+      "russian-language"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "hse-international-youth-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Xalqaro yoshlar olimpiadasi (VShE, MOM)",
+      "ru": "Международная олимпиада молодёжи НИУ ВШЭ (МОМ)",
+      "en": "HSE International Youth Olympiad (IYO)"
+    },
+    "short_description": {
+      "uz": "Xorijlik oʻquvchilar uchun rus tilidagi bepul olimpiada; 17 yoʻnalishdan 7 tagacha tanlash mumkin.",
+      "ru": "Бесплатная олимпиада на русском для иностранных школьников; можно выбрать до 7 из 17 направлений.",
+      "en": "A free Russian-language olympiad for foreign school students; you can choose up to 7 of 17 subject areas."
+    },
+    "description": {
+      "uz": "MOM ni Moskvadagi Oliy iqtisodiyot maktabi har yili oʻtkazadi. Yoʻnalishlar orasida matematika, biologiya, tarix, jahon adabiyoti, huquq, iqtisod, psixologiya, IT, dizayn, xorijiy tillar va xalqaro munosabatlar bor. Sinovlar onlayn (prokturing bilan) yoki baʼzi mamlakatlardagi maydonlarda yuzma-yuz oʻtadi. Gʻolib va sovrindorlar VShEda kvota boʻyicha bepul oʻqishga daʼvogar boʻla oladi.",
+      "ru": "МОМ ежегодно проводит НИУ ВШЭ. Среди направлений — математика, биология, история, мировая литература, право, экономика, психология, IT, дизайн, иностранные языки и международные отношения. Испытания проходят онлайн с прокторингом или очно на площадках в ряде стран. Победители и призёры могут претендовать на бесплатное обучение в ВШЭ по квоте.",
+      "en": "The IYO is held every year by HSE University. Subject areas include maths, biology, history, world literature, law, economics, psychology, IT, design, foreign languages and international relations. Tests are online with proctoring or in person at venues in some countries. Winners and prize-winners can compete for free study at HSE on the government quota."
+    },
+    "organizer": "HSE University",
+    "country": "RU",
+    "city": null,
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "math",
+      "biology",
+      "computer_science",
+      "history",
+      "literature",
+      "law",
+      "economics",
+      "social_sciences",
+      "languages",
+      "art"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Olimpiada rus tilida; rus tilini kamida B1 (TRKI-1) darajasida bilish kerak.",
+      "ru": "Олимпиада на русском; нужен русский язык не ниже B1 (ТРКИ-1).",
+      "en": "The olympiad is in Russian; you need Russian at least at B1 (TORFL-1) level."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026-yilda roʻyxat 10-sentabr – 29-oktabr, sinovlar noyabr–dekabrda boʻldi. Keyingi mavsum odatda sentabrda ochiladi.",
+      "ru": "В 2026 году регистрация шла 10 сентября – 29 октября, испытания — в ноябре–декабре. Следующий сезон обычно открывается в сентябре.",
+      "en": "In 2026 registration ran from 10 September to 29 October, with tests in November–December. The next season usually opens in September."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 10,
+    "official_url": "https://olymp.hse.ru/inter/",
+    "application_url": null,
+    "sources": [
+      "https://olymp.hse.ru/inter/",
+      "https://admissions.hse.ru/olymp/"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "free",
+      "university-admission",
+      "russian-language"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "rudn-open-olympiad-foreign",
+    "type": "olympiad",
+    "title": {
+      "uz": "RUDN xorijiy fuqarolar uchun ochiq olimpiadasi",
+      "ru": "Открытая олимпиада РУДН для иностранных граждан",
+      "en": "RUDN University Open Olympiad for Foreign Citizens"
+    },
+    "short_description": {
+      "uz": "Bakalavriatga kiruvchi xorijlik oʻquvchilar uchun onlayn olimpiada; gʻoliblar RUDNda kvota boʻyicha oʻqiydi.",
+      "ru": "Онлайн-олимпиада для иностранных школьников, поступающих на бакалавриат; победители учатся в РУДН по квоте.",
+      "en": "An online olympiad for foreign students applying to bachelor's programmes; winners study at RUDN on the government quota."
+    },
+    "description": {
+      "uz": "Olimpiada uch bosqichli: anketa, onlayn test (prokturing bilan) va suhbat. Ikki tagacha yoʻnalish tanlanadi: biologiya, informatika, matematika, ijtimoiy fanlar, rus tili, fizika yoki kimyo. Gʻoliblar Rossiya hukumati kvotasi boʻyicha RUDNda bepul oʻqiydi, sovrindorlar kontraktga chegirma oladi. Roʻyxat «Sodrujestvo» platformasida.",
+      "ru": "Олимпиада идёт в три этапа: анкета, онлайн-тестирование с прокторингом и интервью. Выбирают до двух направлений: биология, информатика, математика, обществознание, русский язык, физика или химия. Победители бесплатно учатся в РУДН по квоте Правительства РФ, призёры получают скидку на обучение. Регистрация — на платформе «Содружество».",
+      "en": "The olympiad has three stages: a questionnaire, an online proctored test and an interview. You choose up to two subjects from biology, computer science, maths, social studies, Russian, physics and chemistry. Winners study at RUDN for free on the Russian government quota, and prize-winners get a tuition discount. Registration is on the Sodruzhestvo platform."
+    },
+    "organizer": "RUDN University",
+    "country": "RU",
+    "city": "Moscow",
+    "format": "online",
+    "level": "international",
+    "subjects": [
+      "math",
+      "physics",
+      "chemistry",
+      "biology",
+      "computer_science",
+      "social_sciences",
+      "languages"
+    ],
+    "grade_min": 11,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": "full",
+    "language_requirements": {
+      "uz": "Olimpiada rus tilida; rus tilini kamida B1 (TRKI-1) darajasida bilish kerak.",
+      "ru": "Олимпиада на русском; нужен русский язык не ниже B1 (ТРКИ-1).",
+      "en": "The olympiad is in Russian; you need Russian at least at B1 (TORFL-1) level."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2027-01-13",
+    "deadline_note": {
+      "uz": "Anketa 2026-yil 2-dekabrdan 2027-yil 13-yanvargacha toʻldiriladi.",
+      "ru": "Анкету заполняют со 2 декабря 2026 года по 13 января 2027 года.",
+      "en": "The questionnaire is open from 2 December 2026 to 13 January 2027."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://sodrujestvo.org/ru/olympiads/RUDN_Bachelor",
+    "application_url": null,
+    "sources": [
+      "https://sodrujestvo.org/ru/olympiads/RUDN_Bachelor"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "university-admission",
+      "russian-language"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "rosatom-physics-math-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "«Rosatom» fizika-matematika olimpiadasi (MIFI)",
+      "ru": "Отраслевая физико-математическая олимпиада «Росатом» (НИЯУ МИФИ)",
+      "en": "Rosatom Physics and Maths Olympiad (MEPhI)"
+    },
+    "short_description": {
+      "uz": "7–11-sinflar uchun bepul olimpiada; xorijiy fuqarolar ham qatnashadi, saralash turi onlayn.",
+      "ru": "Бесплатная олимпиада для 7–11 классов; иностранцы участвуют, отборочный тур есть онлайн.",
+      "en": "A free olympiad for grades 7–11 open to foreign citizens, with an online qualifying round."
+    },
+    "description": {
+      "uz": "Olimpiadani MIFI milliy tadqiqot yadro universiteti «Rosatom» bilan birga oʻtkazadi, nizomda xorijiy fuqarolar ham ishtirokchi sifatida koʻrsatilgan. Saralash bosqichi yuzma-yuz, aralash yoki masofaviy shaklda boʻladi va eng yaxshi natija hisobga olinadi. Masofaviy tur org.mephi.ru shaxsiy kabinetida 3 soat davom etadi. Final 2027-yil 6–7-fevralda yuzma-yuz maydonlarda; gʻoliblik xorijliklarga Rossiya kvotasi boʻyicha tanlovda qatnashish huquqini beradi.",
+      "ru": "Олимпиаду проводит НИЯУ МИФИ вместе с «Росатомом», в положении прямо указаны иностранные граждане. Отборочный этап бывает очным, очно-заочным и дистанционным, засчитывается лучший результат. Дистанционный тур длится 3 часа в личном кабинете на org.mephi.ru. Финал — 6–7 февраля 2027 года очно на площадках; диплом даёт иностранцам право участвовать в отборе на квоту РФ.",
+      "en": "The olympiad is run by MEPhI with Rosatom, and its rules explicitly include foreign citizens. The qualifying stage can be in person, blended or remote, and the best result counts. The remote round takes 3 hours in your personal account on org.mephi.ru. The final is in person at venues on 6–7 February 2027, and a diploma lets foreign students compete for Russian quota places."
+    },
+    "organizer": "MEPhI (National Research Nuclear University)",
+    "country": "RU",
+    "city": null,
+    "format": "hybrid",
+    "level": "national",
+    "subjects": [
+      "physics",
+      "math"
+    ],
+    "grade_min": 7,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": "free",
+    "fee_amount": 0,
+    "fee_currency": null,
+    "funding": "none",
+    "language_requirements": {
+      "uz": "Olimpiada rus tilida.",
+      "ru": "Олимпиада на русском языке.",
+      "en": "The olympiad is in Russian."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": "2026-12-25",
+    "deadline_note": {
+      "uz": "Masofaviy saralash turi 2026-yil 10–25-dekabr, 23:59 (Moskva vaqti). Final 2027-yil 6–7-fevral.",
+      "ru": "Дистанционный отборочный тур — 10–25 декабря 2026 года до 23:59 мск. Финал — 6–7 февраля 2027 года.",
+      "en": "The remote qualifying round runs 10–25 December 2026 until 23:59 Moscow time. The final is on 6–7 February 2027."
+    },
+    "event_start": "2027-02-06",
+    "event_end": "2027-02-07",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://olymp.mephi.ru/rosatom/about",
+    "application_url": null,
+    "sources": [
+      "https://olymp.mephi.ru/rosatom/about",
+      "https://olymp.mephi.ru/rosatom/stages/qualification",
+      "https://olymp.mephi.ru/rosatom/about/docs/reg"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "online",
+      "free",
+      "russian-language"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "innopolis-open-informatics",
+    "type": "olympiad",
+    "title": {
+      "uz": "Innopolis Open — xalqaro informatika olimpiadasi",
+      "ru": "Innopolis Open — международная олимпиада по информатике",
+      "en": "Innopolis Open — International Informatics Olympiad"
+    },
+    "short_description": {
+      "uz": "7–11-sinflar uchun dasturlash olimpiadasi: ikki onlayn saralash turi va Innopolisda final.",
+      "ru": "Олимпиада по программированию для 7–11 классов: два онлайн-отборочных тура и финал в Иннополисе.",
+      "en": "A programming olympiad for grades 7–11: two online qualifying rounds and a final in Innopolis."
+    },
+    "description": {
+      "uz": "Olimpiadani Innopolis universiteti (Rossiya) oʻtkazadi, har yili Rossiya va boshqa mamlakatlardan 5000 dan ortiq oʻquvchi qatnashadi. Saralash ikki mustaqil onlayn turdan iborat, har biri oldidan sinov turi boʻladi; ekran va veb-kamera yozuvi majburiy. Masalalar rus va ingliz tillarida. Eng yaxshilar fevral oxirida Innopolisdagi yuzma-yuz finalga taklif qilinadi.",
+      "ru": "Олимпиаду проводит Университет Иннополис, каждый год участвуют более 5000 школьников из России и других стран. Отбор — два независимых онлайн-тура, перед каждым есть пробный тур; запись экрана и веб-камеры обязательна. Условия задач — на русском и английском. Лучших приглашают на очный финал в Иннополис в конце февраля.",
+      "en": "The olympiad is run by Innopolis University in Russia, with over 5,000 students from Russia and other countries each year. Qualifying is two independent online rounds, each preceded by a practice round, with screen and webcam recording required. Problems are in Russian and English. The best students are invited to an in-person final in Innopolis in late February."
+    },
+    "organizer": "Innopolis University",
+    "country": "RU",
+    "city": "Innopolis",
+    "format": "hybrid",
+    "level": "international",
+    "subjects": [
+      "computer_science"
+    ],
+    "grade_min": 7,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Masalalar rus va ingliz tillarida.",
+      "ru": "Условия на русском и английском.",
+      "en": "Problems are in Russian and English."
+    },
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026/27 mavsumida saralash turlari 18-oktabr va 22-noyabrda boʻldi, final 2027-yil 26–28-fevralda. Keyingi mavsum odatda sentabrda ochiladi.",
+      "ru": "В сезоне 2026/27 отборочные туры прошли 18 октября и 22 ноября, финал — 26–28 февраля 2027 года. Следующий сезон обычно открывается в сентябре.",
+      "en": "In 2026/27 the qualifying rounds were on 18 October and 22 November, with the final on 26–28 February 2027. The next season usually opens in September."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 10,
+    "official_url": "https://dovuz.innopolis.university/innopolis-open/informatics",
+    "application_url": null,
+    "sources": [
+      "https://dovuz.innopolis.university/innopolis-open/informatics"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "online",
+      "programming"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "cau-international-olympiad",
+    "type": "olympiad",
+    "title": {
+      "uz": "Central Asian University xalqaro olimpiadasi",
+      "ru": "Международная олимпиада Central Asian University",
+      "en": "Central Asian University International Olympiad"
+    },
+    "short_description": {
+      "uz": "9–11-sinflar uchun matematika, fizika va kimyo olimpiadasi Toshkentda; gʻoliblarga 100% gacha grant.",
+      "ru": "Олимпиада по математике, физике и химии для 9–11 классов в Ташкенте; победителям — грант до 100%.",
+      "en": "A maths, physics and chemistry olympiad for grades 9–11 in Tashkent, with up to 100% scholarships for winners."
+    },
+    "description": {
+      "uz": "Olimpiada Toshkentdagi Central Asian University kampusida oʻtadi, 2026-yilda Oʻzbekiston, Qozogʻiston, Qirgʻiziston va Tojikistondan 1500 dan ortiq oʻquvchi qatnashdi. 11-sinflar orasida 1–3-oʻrinlar butun oʻqish davriga 100% grant, 4–6-oʻrinlar 50%, 7–10-oʻrinlar 25% grant oladi. 10-sinf gʻoliblariga grant bitiruvgacha saqlanadi, 9-sinf gʻoliblari «Be Student» dasturiga bepul kiradi.",
+      "ru": "Олимпиада проходит в кампусе Central Asian University в Ташкенте, в 2026 году участвовали более 1500 школьников из Узбекистана, Казахстана, Кыргызстана и Таджикистана. Среди 11-классников 1–3 места получают грант 100% на весь срок обучения, 4–6 места — 50%, 7–10 места — 25%. Грант победителей из 10 класса сохраняется до выпуска, победители из 9 класса бесплатно попадают в программу «Be Student».",
+      "en": "The olympiad takes place on the Central Asian University campus in Tashkent, and in 2026 more than 1,500 students from Uzbekistan, Kazakhstan, Kyrgyzstan and Tajikistan took part. Among grade 11 students, places 1–3 get a 100% scholarship for the whole degree, places 4–6 get 50% and places 7–10 get 25%. Grade 10 winners keep their scholarship until graduation, and grade 9 winners join the Be Student programme for free."
+    },
+    "organizer": "Central Asian University",
+    "country": "UZ",
+    "city": "Tashkent",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "math",
+      "physics",
+      "chemistry"
+    ],
+    "grade_min": 9,
+    "grade_max": 11,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": null,
+    "min_english_level": null,
+    "eligibility_notes": null,
+    "application_deadline": null,
+    "deadline_note": {
+      "uz": "2026-yilda olimpiada 11–13-iyunda boʻldi. 2027-yil sanalari hali eʼlon qilinmagan; bahorda universitet saytini tekshiring.",
+      "ru": "В 2026 году олимпиада прошла 11–13 июня. Даты 2027 года не объявлены; проверяйте сайт университета весной.",
+      "en": "In 2026 the olympiad ran on 11–13 June. The 2027 dates are not announced, so check the university website in spring."
+    },
+    "event_start": null,
+    "event_end": null,
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": 5,
+    "official_url": "https://centralasian.uz/university_community/zph61k0p81-cau-opens-registration-for-the-internati",
+    "application_url": null,
+    "sources": [
+      "https://centralasian.uz/university_community/zph61k0p81-cau-opens-registration-for-the-internati",
+      "https://centralasian.uz/university_community/nzoy16gnj1-over-1500-students-from-central-asia-par"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "needs_check",
+    "tags": [
+      "uzbekistan",
+      "university-admission"
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "fyziklani-prague",
+    "type": "olympiad",
+    "title": {
+      "uz": "Fyziklání — Yevropadagi eng katta jamoaviy fizika musobaqasi",
+      "ru": "Fyziklání — крупнейшее командное соревнование по физике в Европе",
+      "en": "Fyziklani — Europe's largest physics team competition"
+    },
+    "short_description": {
+      "uz": "5 kishigacha boʻlgan maktab jamoalari Pragada 3 soat davomida fizika masalalari yechadi; 2027-yil 12-fevral.",
+      "ru": "Школьные команды до 5 человек 3 часа решают задачи по физике в Праге; 12 февраля 2027 года.",
+      "en": "School teams of up to five solve physics problems for three hours in Prague on 12 February 2027."
+    },
+    "description": {
+      "uz": "Fyziklani ni Karl universiteti talabalari (FYKOS) 20 yildan ortiq oʻtkazadi, 2026-yilda 15 mamlakatdan 1400 ga yaqin ishtirokchi boʻldi. Jamoada 5 tagacha oʻquvchi, koʻpi bilan ikki maktabdan. Masalalar ingliz va chex tillarida, bir vaqtda 7 ta masala ochiq boʻladi. Musobaqa yuzma-yuz Pragada boʻlgani uchun yoʻl va yashash xarajatini oʻzingiz qoplaysiz.",
+      "ru": "Fyziklani больше 20 лет проводят студенты Карлова университета (FYKOS), в 2026 году было около 1400 участников из 15 стран. В команде до 5 школьников, максимум из двух школ. Задачи на английском и чешском, одновременно открыто 7 задач. Соревнование проходит очно в Праге, поэтому дорогу и проживание оплачиваете сами.",
+      "en": "Fyziklani has been run for over 20 years by students at Charles University (FYKOS), and in 2026 it had about 1,400 participants from 15 countries. A team has up to 5 students from at most two schools. Problems are in English and Czech, with 7 problems open at any time. It is held in person in Prague, so you cover your own travel and accommodation."
+    },
+    "organizer": "FYKOS (Charles University)",
+    "country": "CZ",
+    "city": "Prague",
+    "format": "offline",
+    "level": "international",
+    "subjects": [
+      "physics"
+    ],
+    "grade_min": null,
+    "grade_max": null,
+    "age_min": null,
+    "age_max": null,
+    "open_to_uzbekistan": true,
+    "cost_type": null,
+    "fee_amount": null,
+    "fee_currency": null,
+    "funding": null,
+    "language_requirements": {
+      "uz": "Masalalar ingliz yoki chex tilida.",
+      "ru": "Задачи на английском или чешском.",
+      "en": "Problems are in English or Czech."
+    },
+    "min_english_level": null,
+    "eligibility_notes": {
+      "uz": "5 kishigacha jamoa, koʻpi bilan ikki maktabdan; faqat maktab oʻquvchilari.",
+      "ru": "Команда до 5 человек, максимум из двух школ; только школьники.",
+      "en": "Teams of up to 5 school students from at most two schools."
+    },
+    "application_deadline": "2027-02-05",
+    "deadline_note": {
+      "uz": "Roʻyxat 2027-yil 5-fevral, 23:59 (CET) gacha. Musobaqa 12-fevralda.",
+      "ru": "Регистрация до 5 февраля 2027 года, 23:59 CET. Соревнование — 12 февраля.",
+      "en": "Registration closes on 5 February 2027, 23:59 CET. The competition is on 12 February."
+    },
+    "event_start": "2027-02-12",
+    "event_end": "2027-02-12",
+    "is_recurring": true,
+    "application_mode": "direct",
+    "typical_deadline_month": null,
+    "official_url": "https://fyziklani.org/",
+    "application_url": null,
+    "sources": [
+      "https://fyziklani.org/",
+      "https://fyziklani.org/registration",
+      "https://fyziklani.org/about"
+    ],
+    "last_verified_at": "2026-12-11",
+    "verification_status": "verified",
+    "tags": [
+      "team",
+      "europe"
     ],
     "status": "published"
   }

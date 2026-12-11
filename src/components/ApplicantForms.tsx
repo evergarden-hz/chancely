@@ -4,6 +4,7 @@ import { createClient } from "@supabase/supabase-js";
 import { useLocale, useTranslations } from "next-intl";
 import { useActionState, useRef, useState, useTransition } from "react";
 import {
+  reviewEssayAction,
   type ApplicantState,
   deleteAllDocuments,
   deleteApplicantItem,
@@ -265,6 +266,25 @@ function EssayForm({ essay, onDone }: { essay?: ApplicantData["essays"][number];
   );
 }
 
+/** Essay helper (stage 8): feedback on the latest saved version, never a rewrite. */
+function EssayReview({ id }: { id: string }) {
+  const t = useTranslations("applicant");
+  const [state, action, pending] = useActionState(reviewEssayAction, null);
+  return (
+    <details className="mt-4 rounded-[14px] bg-brand-50 p-3">
+      <summary className="cursor-pointer text-[13px] font-bold text-brand-700 dark:text-brand-300">{t("review")}</summary>
+      <form action={action} className="mt-2 space-y-2">
+        <input type="hidden" name="id" value={id} />
+        <input name="question" maxLength={1000} placeholder={t("reviewQuestion")} className="input" />
+        <p className="text-[12px] text-muted">{t("reviewHint")}</p>
+        <button className="btn-secondary h-10" disabled={pending}>{pending ? t("reviewWait") : t("reviewGo")}</button>
+      </form>
+      {state?.error && <p className="mt-2 text-[13px] font-semibold text-urgent">{t(`reviewError.${state.error}`)}</p>}
+      {state?.text && <div className="prose-text mt-3 rounded-[12px] bg-surface p-3 text-[14px] whitespace-pre-line">{state.text}</div>}
+    </details>
+  );
+}
+
 export function EssaysBlock({ essays, dates }: { essays: ApplicantData["essays"]; dates: Record<string, string> }) {
   const t = useTranslations();
   return (
@@ -286,6 +306,7 @@ export function EssaysBlock({ essays, dates }: { essays: ApplicantData["essays"]
                 </summary>
                 <div className="px-3.5 pb-4">
                   <EssayForm essay={e} />
+                  <EssayReview id={e.id} />
                   {e.versions.length > 1 && (
                     <details className="mt-4">
                       <summary className="cursor-pointer text-[13px] font-bold text-brand-700 dark:text-brand-300">{t("applicant.history")}</summary>

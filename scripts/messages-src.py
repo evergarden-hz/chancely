@@ -470,6 +470,18 @@ M = {
     "updated": ("Yangilangan: {date}", "Обновлено: {date}", "Updated {date}"),
   },
   "applicant": {
+    "review": ("✨ Esse boʻyicha fikr olish", "✨ Получить отзыв на эссе", "✨ Get feedback on this essay"),
+    "reviewQuestion": ("Esse savoli (ixtiyoriy)", "Вопрос эссе (по желанию)", "Essay question (optional)"),
+    "reviewHint": ("Oxirgi saqlangan versiya Claude AI’ga faqat fikr olish uchun yuboriladi va bizda saqlanmaydi. Matnni qayta yozmaydi: faqat nimani yaxshilash kerakligini aytadi. Kuniga 5 marta.", "Последняя сохранённая версия отправляется в Claude AI только ради отзыва и у нас не хранится. Текст за тебя не переписывает, только подсказывает, что улучшить. До 5 раз в день.", "The latest saved version is sent to Claude AI only for this feedback and is not stored by us. It won’t rewrite your text, only point out what to improve. Up to 5 times a day."),
+    "reviewGo": ("Fikr olish", "Получить отзыв", "Get feedback"),
+    "reviewWait": ("Oʻqiyapman… (~20 soniya)", "Читаю… (~20 секунд)", "Reading… (~20 seconds)"),
+    "reviewError": {
+      "disabled": ("Yordamchi hali yoqilmagan.", "Помощник пока не включён.", "The helper isn’t switched on yet."),
+      "tooShort": ("Esse juda qisqa: kamida 50 soʻz yozing va saqlang.", "Эссе слишком короткое: напиши и сохрани хотя бы 50 слов.", "The essay is too short: write and save at least 50 words."),
+      "refused": ("Bu matn boʻyicha fikr bera olmayman.", "По этому тексту отзыв дать не получится.", "Can’t give feedback on this text."),
+      "failed": ("Xatolik yuz berdi, keyinroq urinib koʻring.", "Что-то пошло не так, попробуй позже.", "Something went wrong, try again later."),
+      "rate": ("Bugungi 5 ta urinish tugadi, ertaga keling.", "На сегодня 5 отзывов уже было, возвращайся завтра.", "You’ve used today’s 5 reviews, come back tomorrow."),
+    },
     "title": ("Ariza maʼlumotlari", "Данные для заявок", "Application data"),
     "titleRich": ("Bir marta toʻldir — <em>har joyda</em> ishlat.", "Заполни один раз — используй <em>везде</em>.", "Fill it in once, use it <em>everywhere</em>."),
     "lead": ("Arizalarda odatda soʻraladigan hamma narsa bir joyda. Bu sahifani faqat sen koʻrasan.", "Всё, что обычно спрашивают в заявках, в одном месте. Эту страницу видишь только ты.", "Everything application forms usually ask for, in one place. Only you can see this page."),

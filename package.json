@@ -27,6 +27,7 @@
     "seed:report": "tsx scripts/seed-report.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
     "@react-pdf/renderer": "^4.9.2",
     "@supabase/supabase-js": "^2.120.0",
     "grammy": "^1.48.0",

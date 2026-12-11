@@ -470,6 +470,18 @@
     "updated": "Yangilangan: {date}"
   },
   "applicant": {
+    "review": "✨ Esse boʻyicha fikr olish",
+    "reviewQuestion": "Esse savoli (ixtiyoriy)",
+    "reviewHint": "Oxirgi saqlangan versiya Claude AI’ga faqat fikr olish uchun yuboriladi va bizda saqlanmaydi. Matnni qayta yozmaydi: faqat nimani yaxshilash kerakligini aytadi. Kuniga 5 marta.",
+    "reviewGo": "Fikr olish",
+    "reviewWait": "Oʻqiyapman… (~20 soniya)",
+    "reviewError": {
+      "disabled": "Yordamchi hali yoqilmagan.",
+      "tooShort": "Esse juda qisqa: kamida 50 soʻz yozing va saqlang.",
+      "refused": "Bu matn boʻyicha fikr bera olmayman.",
+      "failed": "Xatolik yuz berdi, keyinroq urinib koʻring.",
+      "rate": "Bugungi 5 ta urinish tugadi, ertaga keling."
+    },
     "title": "Ariza maʼlumotlari",
     "titleRich": "Bir marta toʻldir — <em>har joyda</em> ishlat.",
     "lead": "Arizalarda odatda soʻraladigan hamma narsa bir joyda. Bu sahifani faqat sen koʻrasan.",

@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { getCurrentUser } from "@/lib/auth/session";
 import { BRAND } from "@/lib/brand";
 import { logout } from "@/app/actions/auth";
+import { CloseMenus } from "./CloseMenus";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
@@ -33,6 +34,7 @@ export async function Header({ locale }: { locale: string }) {
 
   return (
     <header className="sticky top-0 z-30 px-3 pt-3 sm:px-4">
+      <CloseMenus />
       <div className="mx-auto flex h-[60px] max-w-6xl items-center gap-3 rounded-[20px] bg-surface/85 px-3 shadow-[0_1px_2px_rgb(15_31_25/0.05),0_12px_32px_-18px_rgb(15_31_25/0.25)] ring-1 ring-stone-900/[0.04] backdrop-blur-xl sm:px-4">
         <Link href="/" className="flex items-center gap-2 text-ink" aria-label={BRAND}>
           <Logo className="h-8 w-8" />

@@ -14,6 +14,8 @@ const nextConfig: NextConfig = {
     "/api/tma/portfolio/pdf": ["./assets/fonts/**"],
     // The Chrome extension is zipped on request from extension/.
     "/api/extension/download": ["./extension/**"],
+    // The bot avatar is uploaded from disk by the setup cron.
+    "/api/cron/bot-setup": ["./assets/bot-avatar.jpg"],
   },
   async headers() {
     return [

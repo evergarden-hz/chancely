@@ -1,4 +1,7 @@
-import type { Api } from "grammy";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
+import { InputFile, type Api } from "grammy";
+import { translator } from "./i18n";
 import { LOCALES } from "@/lib/constants";
 import { botCommands } from "./bot";
 
@@ -8,6 +11,7 @@ export type BotSetupResult = {
   webhookChanged: boolean;
   menuButton: string;
   pendingUpdates: number;
+  avatar: string;
   lastError?: string;
 };
 
@@ -40,6 +44,25 @@ export async function configureBot(
   }
   await api.setMyCommands(botCommands("uz"));
   for (const l of LOCALES) await api.setMyCommands(botCommands(l), { language_code: l });
+  // "What can this bot do?" (shown before /start) and the profile bio, in every locale.
+  for (const l of [undefined, ...LOCALES]) {
+    const t = translator(l ?? "uz");
+    const lang = l ? { language_code: l } : {};
+    await api.setMyDescription(t("bot.about"), lang);
+    await api.setMyShortDescription(t("bot.aboutShort"), lang);
+  }
+  // Avatar only when the bot has none: Telegram adds a new photo on every upload.
+  let avatar = "kept";
+  try {
+    const photos = await api.getUserProfilePhotos(me.id, { limit: 1 });
+    if (photos.total_count === 0) {
+      const jpg = await readFile(path.join(process.cwd(), "assets/bot-avatar.jpg"));
+      await api.setMyProfilePhoto({ type: "static", photo: new InputFile(jpg, "avatar.jpg") });
+      avatar = "set";
+    }
+  } catch (e) {
+    avatar = `failed: ${e instanceof Error ? e.message : String(e)}`;
+  }
   const menuButton = `${site}/tma`;
   await api.setChatMenuButton({ menu_button: { type: "web_app", text: "GoChance", web_app: { url: menuButton } } });
 
@@ -50,6 +73,7 @@ export async function configureBot(
     webhookChanged: Boolean(webhookChanged),
     menuButton,
     pendingUpdates: info.pending_update_count,
+    avatar,
     ...(info.last_error_message ? { lastError: info.last_error_message } : {}),
   };
 }

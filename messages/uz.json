@@ -658,6 +658,8 @@
     "tabProfile": "Profil"
   },
   "bot": {
+    "about": "Salom! Bu yerda Oʻzbekiston maktab oʻquvchilari uchun olimpiadalar, yozgi maktablar, stipendiyalar va tanlovlar jamlangan.\n\nNechanchi sinfda oʻqishing va nimaga qiziqishingni ayt, bot senga mos dasturlarni topib beradi. Yoqqanlarini saqlab qoʻy, muddat yaqinlashganda eslatib qoʻyadi.\n\nHammasi bepul. Boshlash uchun «Start»ni bos.",
+    "aboutShort": "Maktab oʻquvchilari uchun olimpiada, stipendiya va yozgi maktablar. Senga mos tanlov va muddat eslatmalari.",
     "loginText": "Saytga kirish uchun tugmani bosing. Havola {minutes} daqiqa ishlaydi, uni hech kimga yubormang.",
     "loginButton": "Saytga kirish",
     "loginUnavailable": "Saytga kirish hozircha mavjud emas.",

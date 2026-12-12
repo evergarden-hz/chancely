@@ -650,6 +650,16 @@ M = {
     "tabProfile": ("Profil", "Профиль", "Profile"),
   },
   "bot": {
+    "about": (
+        "Salom! Bu yerda Oʻzbekiston maktab oʻquvchilari uchun olimpiadalar, yozgi maktablar, stipendiyalar va tanlovlar jamlangan.\n\nNechanchi sinfda oʻqishing va nimaga qiziqishingni ayt, bot senga mos dasturlarni topib beradi. Yoqqanlarini saqlab qoʻy, muddat yaqinlashganda eslatib qoʻyadi.\n\nHammasi bepul. Boshlash uchun «Start»ni bos.",
+        "Привет! Здесь собраны олимпиады, летние школы, стипендии и конкурсы для школьников из Узбекистана.\n\nРасскажи, в каком ты классе и что тебе интересно, и бот подберёт подходящие программы. Понравившиеся можно сохранить, и он заранее напомнит о дедлайне.\n\nВсё бесплатно. Нажми «Старт», чтобы начать.",
+        "Hi! Olympiads, summer schools, scholarships and competitions for school students in Uzbekistan, all in one place.\n\nTell the bot your grade and what you're into, and it will find programmes that fit. Save the ones you like and it will remind you before the deadline.\n\nIt's free. Tap Start to begin.",
+    ),
+    "aboutShort": (
+        "Maktab oʻquvchilari uchun olimpiada, stipendiya va yozgi maktablar. Senga mos tanlov va muddat eslatmalari.",
+        "Олимпиады, стипендии и летние школы для школьников. Подборка под тебя и напоминания о дедлайнах.",
+        "Olympiads, scholarships and summer schools for students. Picks that fit you and deadline reminders.",
+    ),
     "loginText": ("Saytga kirish uchun tugmani bosing. Havola {minutes} daqiqa ishlaydi, uni hech kimga yubormang.", "Нажмите кнопку, чтобы войти на сайт. Ссылка работает {minutes} минут, никому её не пересылайте.", "Tap the button to log in to the site. The link works for {minutes} minutes; don't forward it to anyone."),
     "loginButton": ("Saytga kirish", "Войти на сайт", "Log in to the site"),
     "loginUnavailable": ("Saytga kirish hozircha mavjud emas.", "Вход на сайт пока недоступен.", "Logging in to the site is not available yet."),

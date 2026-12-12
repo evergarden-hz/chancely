@@ -4,7 +4,7 @@ import { answerRequestAction, closePostAction, createPostAction, reportAction, r
 import { Link } from "@/i18n/navigation";
 import { getCurrentUser } from "@/lib/auth/session";
 import { pageLocale, type SearchParams } from "@/lib/locale";
-import { getPublicBySlug } from "@/lib/opportunities";
+import { getPublicBySlug, publicTitles } from "@/lib/opportunities";
 import { myTeams, teamBoard } from "@/lib/teams";
 import { trackerItems } from "@/lib/tracker";
 import { tr } from "@/lib/types";
@@ -21,14 +21,18 @@ export default async function TeamsPage({ params, searchParams }: { params: Prom
   const user = await getCurrentUser();
   const t = await getTranslations("teams");
   const slug = typeof sp.o === "string" ? sp.o : null;
-  const [board, mine, focus, saved] = await Promise.all([
+  const [board, mine, focus, saved, all] = await Promise.all([
     teamBoard(locale, user?.id ?? null, slug),
     user ? myTeams(user.id, locale) : null,
     slug ? getPublicBySlug(slug) : null,
     user ? trackerItems(user.id) : [],
+    user ? publicTitles() : [],
   ]);
   const options = saved.flatMap((i) => (i.opportunity ? [{ slug: i.opportunity.slug, title: tr(i.opportunity.title, locale) }] : []));
   if (focus && !options.some((o) => o.slug === focus.slug)) options.unshift({ slug: focus.slug, title: tr(focus.title, locale) });
+  // Then every other public program, so the form works with an empty tracker too.
+  const taken = new Set(options.map((o) => o.slug));
+  options.push(...all.filter((o) => !taken.has(o.slug)).map((o) => ({ slug: o.slug, title: tr(o.title, locale) })).sort((a, b) => a.title.localeCompare(b.title, locale)));
   const note = sp.posted ? t("posted") : sp.error ? t("error") : null;
   const chip = "rounded-full bg-stone-100 px-2 py-0.5 text-[12px] font-bold text-stone-600";
 

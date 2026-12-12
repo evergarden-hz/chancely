@@ -840,6 +840,8 @@
     "formTitle": "Hikoyangizni ulashing",
     "formLead": "Moderatsiyadan keyin dastur sahifasida chiqadi. Pasport maʼlumotlari, telefon va boshqa shaxsiy narsalarni yozmang.",
     "fOpp": "Dastur",
+    "fOppMine": "Mening trekerimdan",
+    "fOppAll": "Barcha dasturlar",
     "fOutcome": "Natija",
     "fYear": "Yil",
     "fScores": "Ballar (ixtiyoriy)",

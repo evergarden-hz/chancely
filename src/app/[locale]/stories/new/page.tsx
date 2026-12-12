@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { submitStoryAction } from "@/app/actions/stories";
 import { requireUser } from "@/lib/auth/guard";
 import { pageLocale, type SearchParams } from "@/lib/locale";
-import { getPublicBySlug } from "@/lib/opportunities";
+import { publicTitles } from "@/lib/opportunities";
 import { trackerItems } from "@/lib/tracker";
 import { tr } from "@/lib/types";
 
@@ -14,9 +14,13 @@ export default async function NewStoryPage({ params, searchParams }: { params: P
   const user = await requireUser(`/${locale}/stories/new`);
   const t = await getTranslations("stories");
   const sp = await searchParams;
-  const items = (await trackerItems(user.id)).flatMap((i) => (i.opportunity ? [{ slug: i.opportunity.slug, title: tr(i.opportunity.title, locale) }] : []));
-  const pre = typeof sp.o === "string" ? await getPublicBySlug(sp.o) : null;
-  if (pre && !items.some((i) => i.slug === pre.slug)) items.unshift({ slug: pre.slug, title: tr(pre.title, locale) });
+  // Programs from the tracker first, then every other public program, so the list is never empty.
+  const [saved, all] = await Promise.all([trackerItems(user.id), publicTitles()]);
+  const mine = saved.flatMap((i) => (i.opportunity ? [{ slug: i.opportunity.slug, title: tr(i.opportunity.title, locale) }] : []));
+  const mineSlugs = new Set(mine.map((i) => i.slug));
+  const others = all.filter((o) => !mineSlugs.has(o.slug)).map((o) => ({ slug: o.slug, title: tr(o.title, locale) })).sort((a, b) => a.title.localeCompare(b.title, locale));
+  const items = [...mine, ...others];
+  const pre = typeof sp.o === "string" && items.some((i) => i.slug === sp.o) ? { slug: sp.o } : null;
   const year = new Date().getFullYear();
   const label = "block text-[13px] font-bold text-muted";
 
@@ -26,8 +30,10 @@ export default async function NewStoryPage({ params, searchParams }: { params: P
       <p className="mt-2 text-[14px] text-muted">{t("formLead")}</p>
       <form action={submitStoryAction} className="surface mt-6 space-y-4 p-5 sm:p-6">
         <label className={label}>{t("fOpp")}
-          <select name="opportunity_slug" required defaultValue={pre?.slug} className="input mt-1">
-            {items.map((i) => <option key={i.slug} value={i.slug}>{i.title}</option>)}
+          <select name="opportunity_slug" required defaultValue={pre?.slug ?? ""} className="input mt-1">
+            <option value="" disabled>—</option>
+            {mine.length > 0 && <optgroup label={t("fOppMine")}>{mine.map((i) => <option key={i.slug} value={i.slug}>{i.title}</option>)}</optgroup>}
+            <optgroup label={t("fOppAll")}>{others.map((i) => <option key={i.slug} value={i.slug}>{i.title}</option>)}</optgroup>
           </select>
         </label>
         <div className="grid gap-4 sm:grid-cols-2">

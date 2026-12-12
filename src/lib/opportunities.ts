@@ -86,6 +86,11 @@ export async function publicCountries(): Promise<string[]> {
   return [...new Set(rows.map((r) => r.country).filter((c): c is string => !!c))].sort();
 }
 
+/** Slug + title of every public opportunity (story form picker). */
+export async function publicTitles(): Promise<{ slug: string; title: PublicOpportunity["title"] }[]> {
+  return must(await db().from("opportunities_public").select("slug, title").order("slug")) as { slug: string; title: PublicOpportunity["title"] }[];
+}
+
 /** For the sitemap: slug + last change. */
 export async function publicSlugs(): Promise<{ slug: string; updated_at: string }[]> {
   return must(await db().from("opportunities_public").select("slug, updated_at")) as { slug: string; updated_at: string }[];

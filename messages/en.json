@@ -840,6 +840,8 @@
     "formTitle": "Share your story",
     "formLead": "After moderation it appears on the programme page. Don’t include passport details, phone numbers or other personal data.",
     "fOpp": "Programme",
+    "fOppMine": "From my tracker",
+    "fOppAll": "All programmes",
     "fOutcome": "Result",
     "fYear": "Year",
     "fScores": "Scores (optional)",

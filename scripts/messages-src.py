@@ -832,6 +832,8 @@ M = {
     "formTitle": ("Hikoyangizni ulashing", "Расскажи свою историю", "Share your story"),
     "formLead": ("Moderatsiyadan keyin dastur sahifasida chiqadi. Pasport maʼlumotlari, telefon va boshqa shaxsiy narsalarni yozmang.", "После модерации история появится на странице программы. Не пиши паспортные данные, телефон и другое личное.", "After moderation it appears on the programme page. Don’t include passport details, phone numbers or other personal data."),
     "fOpp": ("Dastur", "Программа", "Programme"),
+    "fOppMine": ("Mening trekerimdan", "Из моего трекера", "From my tracker"),
+    "fOppAll": ("Barcha dasturlar", "Все программы", "All programmes"),
     "fOutcome": ("Natija", "Результат", "Result"),
     "fYear": ("Yil", "Год", "Year"),
     "fScores": ("Ballar (ixtiyoriy)", "Баллы (по желанию)", "Scores (optional)"),

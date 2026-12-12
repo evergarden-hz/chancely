@@ -670,6 +670,8 @@ M = {
     "profileSaved": ("Profil saqlandi! Siz uchun eng mos imkoniyatlar:", "Профиль сохранён! Вот что подходит тебе больше всего:", "Profile saved! Here is what fits you best:"),
     "noPicks": ("Hozircha profilingizga mos ochiq imkoniyat topilmadi. Soʻz yozib qidirib koʻring yoki /settings orqali profilni oʻzgartiring.", "Пока не нашлось открытых возможностей под твой профиль. Напиши слово для поиска или измени профиль в /settings.", "No open opportunities match your profile yet. Type a word to search or change your profile in /settings."),
     "morePicks": ("Yana tanlov: /picks", "Ещё подборка: /picks", "More picks: /picks"),
+    "morePicksBtn": ("Yana tanlov", "Ещё подборка", "More picks"),
+    "picksEnd": ("Siz uchun boshqa mos dasturlar qolmadi. /picks — boshidan koʻrsatish.", "Больше подходящих программ нет. /picks — показать с начала.", "No more matching programmes. /picks shows them from the start."),
     "save": ("💾 Saqlash", "💾 Сохранить", "💾 Save"),
     "saved": ("✅ Saqlangan", "✅ Сохранено", "✅ Saved"),
     "notInterested": ("🙅 Qiziq emas", "🙅 Не интересно", "🙅 Not interested"),

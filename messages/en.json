@@ -678,6 +678,8 @@
     "profileSaved": "Profile saved! Here is what fits you best:",
     "noPicks": "No open opportunities match your profile yet. Type a word to search or change your profile in /settings.",
     "morePicks": "More picks: /picks",
+    "morePicksBtn": "More picks",
+    "picksEnd": "No more matching programmes. /picks shows them from the start.",
     "save": "💾 Save",
     "saved": "✅ Saved",
     "notInterested": "🙅 Not interested",

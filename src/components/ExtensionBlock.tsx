@@ -1,5 +1,6 @@
 "use client";
 
+import { ProNote } from "./ProNote";
 import { useTranslations } from "next-intl";
 import { useActionState } from "react";
 import { createExtensionKey, revokeExtensionKey, type ExtensionKeyState } from "@/app/actions/applicant";
@@ -36,7 +37,8 @@ export function ExtensionBlock({ n, keys }: { n: string; keys: ExtensionKeyRow[]
             <CopyField label={t("title")} value={state.token} />
           </div>
         )}
-        {state.error && <p className="mt-3 text-[13px] text-red-700 dark:text-red-400" role="alert">{state.error === "tooMany" ? t("tooMany") : null}</p>}
+        {state.error === "pro" && <ProNote url={state.proUrl ?? null} />}
+        {state.error && state.error !== "pro" && <p className="mt-3 text-[13px] text-red-700 dark:text-red-400" role="alert">{state.error === "tooMany" ? t("tooMany") : null}</p>}
 
         {keys.length > 0 && (
           <div className="mt-4">

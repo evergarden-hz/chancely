@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { ProNote } from "@/components/ProNote";
+import { FREE_PLAN_LIMIT } from "@/lib/pro";
 import { getTranslations } from "next-intl/server";
 import { planStep } from "@/app/actions/plan";
 import { IconArrowRight, IconBell, IconCalendar, IconCheck, IconChevronDown, IconPlus, IconTrash } from "@/components/icons";
@@ -29,6 +31,7 @@ export default async function PlanPage({ params }: { params: Promise<{ locale: s
         <p className="eyebrow">{t("eyebrow")}</p>
         <h1 className="display-2 mt-3">{t.rich("titleRich", { em: (c) => <em>{c}</em> })}</h1>
         <p className="mt-4 max-w-xl text-[16px] leading-relaxed text-muted">{t("lead")}</p>
+        {plan.hidden > 0 && <div className="max-w-xl"><ProNote url={plan.proUrl} text={(await getTranslations("pro"))("planLimit", { n: FREE_PLAN_LIMIT, hidden: plan.hidden })} /></div>}
 
         {plan.rows.length === 0 ? (
           <div className="surface mt-10 grid place-items-center gap-4 p-10 text-center sm:p-14">

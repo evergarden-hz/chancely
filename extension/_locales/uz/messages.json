@@ -51,5 +51,8 @@
   },
   "cantFill": {
     "message": "Bu sahifani toʻldirib boʻlmaydi."
+  },
+  "needPro": {
+    "message": "Kengaytma GoChance Pro bilan ishlaydi. Botda /pro buyrugʻi orqali rasmiylashtiring."
   }
 }

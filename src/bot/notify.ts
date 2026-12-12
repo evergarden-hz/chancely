@@ -3,6 +3,7 @@
  * Every message is first claimed in notification_log (unique per user + dedupe_key), so a
  * re-run of the cron never sends twice. Telegram allows ~30 messages/second; we send ~20.
  */
+import { isPro } from "../lib/pro";
 import { GrammyError, InlineKeyboard, type Api } from "grammy";
 import { db, must } from "../lib/db/client";
 import { formatDate } from "../lib/format";
@@ -144,9 +145,9 @@ export async function sendTrackerReminders(api: Api, today = todayInTashkent()) 
   const stats = { due: 0, sent: 0, failed: 0, blocked: 0, skipped: 0 };
   if (!rows.length) return stats;
   const users = new Map(
-    (must(await db().from("users").select("id, telegram_id, language, notifications_enabled, bot_blocked_at").in("id", [...new Set(rows.map((r) => r.user_id))])) as Pick<
+    (must(await db().from("users").select("id, telegram_id, language, notifications_enabled, bot_blocked_at, pro_until").in("id", [...new Set(rows.map((r) => r.user_id))])) as Pick<
       AppUser,
-      "id" | "telegram_id" | "language" | "notifications_enabled" | "bot_blocked_at"
+      "id" | "telegram_id" | "language" | "notifications_enabled" | "bot_blocked_at" | "pro_until"
     >[]).map((u) => [u.id, u]),
   );
   const opps = new Map(
@@ -161,7 +162,8 @@ export async function sendTrackerReminders(api: Api, today = todayInTashkent()) 
     for (const d of trackerRemindersDue(row, today)) {
       stats.due++;
       // shortcut: email reminders for users without Telegram come with the email channel (plan, decision 5).
-      if (!u || !o || u.telegram_id === null || !u.notifications_enabled || u.bot_blocked_at) {
+      // Interview/results reminders are a GoChance Pro feature.
+      if (!u || !o || u.telegram_id === null || !u.notifications_enabled || u.bot_blocked_at || !isPro(u)) {
         stats.skipped++;
         continue;
       }
@@ -212,9 +214,9 @@ export async function sendPlanReminders(api: Api, today = todayInTashkent()) {
     (must(await db().from("opportunities_public").select("*").in("id", [...new Set(steps.map((s) => savedById.get(s.saved_id)!.opportunity_id))])) as PublicOpportunity[]).map((o) => [o.id, o]),
   );
   const users = new Map(
-    (must(await db().from("users").select("id, telegram_id, language, notifications_enabled, bot_blocked_at").in("id", [...new Set(steps.map((s) => s.user_id))])) as Pick<
+    (must(await db().from("users").select("id, telegram_id, language, notifications_enabled, bot_blocked_at, pro_until").in("id", [...new Set(steps.map((s) => s.user_id))])) as Pick<
       AppUser,
-      "id" | "telegram_id" | "language" | "notifications_enabled" | "bot_blocked_at"
+      "id" | "telegram_id" | "language" | "notifications_enabled" | "bot_blocked_at" | "pro_until"
     >[]).map((u) => [u.id, u]),
   );
 
@@ -239,7 +241,8 @@ export async function sendPlanReminders(api: Api, today = todayInTashkent()) {
     const u = users.get(userId)!;
     stats.users++;
     // shortcut: email for users without Telegram comes with the email channel (plan, decision 5).
-    if (u.telegram_id === null || !u.notifications_enabled || u.bot_blocked_at) {
+    // Plan reminders are a GoChance Pro feature.
+    if (u.telegram_id === null || !u.notifications_enabled || u.bot_blocked_at || !isPro(u)) {
       stats.skipped++;
       continue;
     }

@@ -15,6 +15,9 @@ import { esc, translator } from "./i18n";
 import { sendTestReminders } from "./notify";
 import { LANGUAGE_LABEL, languageKeyboard, onOnboardingButton, onStartLanguage, startOnboarding } from "./onboarding";
 import { postgresStorage } from "./storage";
+import { formatDate } from "../lib/format";
+import { FREE_PLAN_LIMIT, isPro, parseProPayload, PRO_PRICES, proPayload, seasonEnd, type ProPlan } from "../lib/pro";
+import { applyStarPayment } from "../lib/pro-store";
 
 const PAGE = 5;
 
@@ -55,12 +58,46 @@ export function createBot(token: string, opts: { apiRoot?: string } = {}): Bot<B
   // ---------- commands ----------
   bot.command("start", async (ctx) => {
     if (ctx.match.trim() === "login") return sendLoginLink(ctx);
+    if (ctx.match.trim() === "pro") return showPro(ctx);
     await ctx.reply(esc(ctx.t("bot.chooseLanguage")), { parse_mode: "HTML", reply_markup: languageKeyboard("lang:") });
   });
 
   bot.command("login", sendLoginLink);
 
   bot.command("help", (ctx) => ctx.reply(ctx.t("bot.help")));
+
+  // ---------- GoChance Pro (Telegram Stars) ----------
+  bot.command("pro", showPro);
+  bot.command("paysupport", (ctx) => ctx.reply(ctx.t("bot.proSupport")));
+
+  bot.callbackQuery(/^pro:(month|season)$/, async (ctx) => {
+    const plan = ctx.match[1] as ProPlan;
+    await ctx.answerCallbackQuery();
+    const title = ctx.t(plan === "month" ? "bot.proMonthTitle" : "bot.proSeasonTitle");
+    await ctx.replyWithInvoice(title, ctx.t("bot.proInvoiceText"), proPayload(plan, ctx.user.id), "XTR", [{ label: title, amount: PRO_PRICES[plan] }]);
+  });
+
+  bot.on("pre_checkout_query", async (ctx) => {
+    const q = ctx.preCheckoutQuery;
+    const p = parseProPayload(q.invoice_payload);
+    const ok = !!p && p.userId === ctx.user.id && q.currency === "XTR" && q.total_amount === PRO_PRICES[p.plan];
+    await ctx.answerPreCheckoutQuery(ok, ok ? undefined : { error_message: ctx.t("bot.proCheckoutError") });
+  });
+
+  bot.on("message:successful_payment", async (ctx) => {
+    const pay = ctx.message.successful_payment;
+    const p = parseProPayload(pay.invoice_payload);
+    if (!p || pay.currency !== "XTR") return;
+    const until = await applyStarPayment({
+      userId: p.userId,
+      telegramId: ctx.from.id,
+      plan: p.plan,
+      stars: pay.total_amount,
+      chargeId: pay.telegram_payment_charge_id,
+    });
+    ctx.user.pro_until = until.toISOString();
+    await ctx.reply(ctx.t("bot.proThanks", { date: formatDate(until.toISOString().slice(0, 10), ctx.locale) }));
+  });
 
   bot.command("picks", async (ctx) => {
     if (!ctx.user.grade) return void (await ctx.reply(ctx.t("bot.needStart")));
@@ -265,6 +302,18 @@ async function search(ctx: BotContext, q: string, page: number, edit: boolean) {
 }
 
 /** "Log in via the bot" on the site: a one-tap, short-lived login link (/api/auth/bot). */
+async function showPro(ctx: BotContext) {
+  const t = ctx.t;
+  const status = isPro(ctx.user)
+    ? t("bot.proActive", { date: formatDate(ctx.user.pro_until!.slice(0, 10), ctx.locale) })
+    : t("bot.proFree", { n: FREE_PLAN_LIMIT });
+  const kb = new InlineKeyboard()
+    .text(t("bot.proBtnMonth", { n: PRO_PRICES.month }), "pro:month")
+    .row()
+    .text(t("bot.proBtnSeason", { n: PRO_PRICES.season, date: formatDate(seasonEnd().toISOString().slice(0, 10), ctx.locale) }), "pro:season");
+  await ctx.reply(`${t("bot.proAbout", { n: FREE_PLAN_LIMIT })}\n\n${status}`, { reply_markup: kb });
+}
+
 async function sendLoginLink(ctx: BotContext) {
   const url = publicUrl(`${siteUrl()}/api/auth/bot?t=${await createBotLoginToken(ctx.user.id)}`);
   if (!url) return void (await ctx.reply(ctx.t("bot.loginUnavailable")));
@@ -301,6 +350,7 @@ export function botCommands(locale: Locale) {
     { command: "search", description: t("bot.cmdSearch") },
     { command: "saved", description: t("bot.cmdSaved") },
     { command: "settings", description: t("bot.cmdSettings") },
+    { command: "pro", description: t("bot.cmdPro") },
     { command: "start", description: t("bot.cmdStart") },
     { command: "help", description: t("bot.cmdHelp") },
   ];

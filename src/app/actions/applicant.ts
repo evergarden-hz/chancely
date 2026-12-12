@@ -21,6 +21,8 @@ import { createExtensionToken, revokeExtensionToken } from "@/lib/extension";
 import { allow } from "@/lib/rate-limit";
 import { db } from "@/lib/db/client";
 import { reviewEnabled, reviewEssay } from "@/lib/essay-review";
+import { isPro } from "@/lib/pro";
+import { telegramBotLink } from "@/lib/site";
 import { GRADE_SUBJECTS, GRADE_YEARS } from "@/lib/schemas/applicant";
 
 export interface ApplicantState {
@@ -124,12 +126,14 @@ export async function saveDocument(input: { kind: string; title: string; path: s
 
 export interface ExtensionKeyState {
   token?: string;
-  error?: "tooMany" | "rate";
+  error?: "tooMany" | "rate" | "pro";
+  proUrl?: string | null;
 }
 
 /** Chrome extension: a new read-only key, returned once. */
 export async function createExtensionKey(_prev: ExtensionKeyState): Promise<ExtensionKeyState> {
   const user = await requireUser();
+  if (!isPro(user)) return { error: "pro", proUrl: telegramBotLink("pro") };
   if (!(await allow(`extkey:${user.id}`, 10, 3600))) return { error: "rate" };
   const res = await createExtensionToken(user.id);
   revalidatePath("/[locale]/apply-profile", "page");
@@ -143,12 +147,13 @@ export async function revokeExtensionKey(fd: FormData): Promise<void> {
   revalidatePath("/[locale]/apply-profile", "page");
 }
 
-export type ReviewState = { text?: string; error?: "disabled" | "tooShort" | "refused" | "failed" | "rate" } | null;
+export type ReviewState = { text?: string; error?: "disabled" | "tooShort" | "refused" | "failed" | "rate" | "pro"; proUrl?: string | null } | null;
 
 /** Essay helper: feedback on the latest saved version of the student's own essay, 5 a day. */
 export async function reviewEssayAction(_prev: ReviewState, fd: FormData): Promise<ReviewState> {
   const user = await requireUser();
   if (!reviewEnabled()) return { error: "disabled" };
+  if (!isPro(user)) return { error: "pro", proUrl: telegramBotLink("pro") };
   const { data } = await db().from("essay_versions").select("body").eq("essay_id", String(fd.get("id") ?? "")).eq("user_id", user.id).order("created_at", { ascending: false }).limit(1).maybeSingle();
   if (!data) return { error: "failed" };
   if (!(await allow(`essay_review:${user.id}`, 5, 86_400))) return { error: "rate" };

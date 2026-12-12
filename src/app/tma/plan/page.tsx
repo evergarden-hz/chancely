@@ -5,7 +5,8 @@ import { useState } from "react";
 import { useTranslations } from "use-intl";
 import { IconCalendar, IconCheck, IconPlus, IconTrash } from "@/components/icons";
 import type { PlanView } from "@/lib/plan-view";
-import { confirmDialog, haptic } from "../telegram";
+import { confirmDialog, haptic, openTelegramLink } from "../telegram";
+import { FREE_PLAN_LIMIT } from "@/lib/pro";
 import { useMainButton, useTma } from "../TmaRoot";
 import { Empty, ErrorBox, ScreenTitle, Spinner, useApiData } from "../ui";
 
@@ -51,6 +52,11 @@ export default function PlanScreen() {
     <div className="space-y-4">
       <ScreenTitle eyebrow={t("plan.eyebrow")}>{t.rich("plan.titleRich", { em: (c) => <em>{c}</em> })}</ScreenTitle>
       <p className="hint px-1 text-[13px]">{t("plan.remindHint")}</p>
+      {data.hidden > 0 && (
+        <button type="button" className="w-full rounded-[14px] bg-tg-section px-3 py-2 text-left text-[13px] font-semibold" onClick={() => data.proUrl && openTelegramLink(data.proUrl)}>
+          ⭐ {t("pro.planLimit", { n: FREE_PLAN_LIMIT, hidden: data.hidden })} <span className="text-tg-link">{t("pro.cta")}</span>
+        </button>
+      )}
 
       {BUCKETS.map((b) => {
         const rows = data.rows.filter((r) => r.bucket === b && (!r.done || b !== "overdue"));

@@ -38,6 +38,7 @@ interface Data {
   recommenders: Rec[];
   documents: Doc[];
   usedBytes: number;
+  quotaBytes?: number;
   countries: [string, string][];
   dates: Record<string, string>;
   today: string;
@@ -311,9 +312,9 @@ export default function ApplyScreen() {
       </Block>
 
       <Block n="06" title={t("applicant.documents")} hint={t("applicant.documentsHint")}>
-        <p className="text-[12px] font-semibold text-tg-hint">{t("applicant.used", { used: mb(data.usedBytes), total: mb(DOC_QUOTA_BYTES) })}</p>
+        <p className="text-[12px] font-semibold text-tg-hint">{t("applicant.used", { used: mb(data.usedBytes), total: mb(data.quotaBytes ?? DOC_QUOTA_BYTES) })}</p>
         <div className="mt-1.5 mb-3 h-1.5 overflow-hidden rounded-full bg-tg-secondary">
-          <div className="h-full rounded-full bg-accent" style={{ width: `${Math.min(100, (data.usedBytes / DOC_QUOTA_BYTES) * 100)}%` }} />
+          <div className="h-full rounded-full bg-accent" style={{ width: `${Math.min(100, (data.usedBytes / (data.quotaBytes ?? DOC_QUOTA_BYTES)) * 100)}%` }} />
         </div>
         <List empty={!data.documents.length}>
           {data.documents.map((x) => (
@@ -424,7 +425,7 @@ function ItemForm({ form, data, bind, call, onBusy, onDone }: { form: Form; data
         if (!(file instanceof File) || !file.size) throw new Error("errors.invalid");
         if (file.size > DOC_MAX_BYTES) throw new Error("applicant.fileTooBig");
         if (!(PROOF_MIME_TYPES as readonly string[]).includes(file.type)) throw new Error("applicant.fileType");
-        if (data.usedBytes + file.size > DOC_QUOTA_BYTES) throw new Error("applicant.quota");
+        if (data.usedBytes + file.size > (data.quotaBytes ?? DOC_QUOTA_BYTES)) throw new Error("applicant.quota");
         if (docKind === "passport" && !(await confirmDialog(t("applicant.passportWarn")))) return;
         const prep = await call("upload", { data: { file_name: file.name.slice(0, 200) || "file", mime_type: file.type, size: file.size } });
         const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!, { auth: { persistSession: false } });

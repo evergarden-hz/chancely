@@ -546,7 +546,7 @@
     "passportNote": "Pasport skanini yuklamaslik mumkin: maʼlumotlarning oʻzi yetarli.",
     "fileTooBig": "Fayl 10 MB dan katta",
     "fileType": "Faqat PDF, JPG, PNG yoki WebP",
-    "quota": "Joy tugadi: 50 MB gacha. Keraksiz fayllarni oʻchiring.",
+    "quota": "Joy tugadi: bepul versiyada 50 MB gacha, GoChance Pro’da 500 MB gacha. Keraksiz fayllarni oʻchiring yoki botda /pro ni oching.",
     "deleteAll": "Barcha hujjatlarni oʻchirish",
     "deleteAllText": "Barcha fayllar darhol va butunlay oʻchiriladi. Buni qaytarib boʻlmaydi.",
     "deleteConfirm": "Tasdiqlash uchun DELETE deb yozing",
@@ -712,7 +712,7 @@
     "deleteYes": "Ha, oʻchirish",
     "cancel": "Bekor qilish",
     "deleted": "Barcha maʼlumotlaringiz oʻchirildi. Qaytmoqchi boʻlsangiz — /start.",
-    "help": "Buyruqlar:\n/picks — siz uchun tanlov\n/search — qidiruv (yoki shunchaki soʻz yozing)\n/saved — saqlanganlar\n/settings — til, profil, eslatmalar\n/start — boshidan boshlash",
+    "help": "Buyruqlar:\n/picks — siz uchun tanlov\n/search — qidiruv (yoki shunchaki soʻz yozing)\n/saved — saqlanganlar\n/settings — til, profil, eslatmalar\n/start — boshidan boshlash\n/pro — GoChance Pro",
     "reminder": "⏰ {days, plural, one {Muddatgacha # kun qoldi} other {Muddatgacha # kun qoldi}}",
     "reminderDate": "Muddat: {date}",
     "planToday": "📋 Bugungi reja",
@@ -746,7 +746,19 @@
     "cmdSaved": "Saqlanganlar",
     "cmdSettings": "Sozlamalar",
     "cmdHelp": "Yordam",
-    "fallback": "Tushunmadim. /help — buyruqlar roʻyxati."
+    "fallback": "Tushunmadim. /help — buyruqlar roʻyxati.",
+    "cmdPro": "GoChance Pro",
+    "proAbout": "⭐ GoChance Pro\n\nImkoniyatlar bazasi doim bepul. Pro qoʻshadi:\n• esseni sunʼiy intellekt bilan tekshirish\n• cheklovsiz «Mening rejam» (bepul — {n} ta ariza)\n• reja, suhbat va natijalar boʻyicha eslatmalar\n• shakllarni avtomatik toʻldirish kengaytmasi\n• hujjatlar uchun 500 MB (bepul — 50 MB)\n\nShu yerning oʻzida Telegram yulduzlari bilan toʻlash mumkin.",
+    "proFree": "Hozir sizda bepul versiya.",
+    "proActive": "Pro {date} gacha faol. Oldindan uzaytirsangiz, kunlar qoʻshiladi.",
+    "proBtnMonth": "Bir oy — {n} ⭐",
+    "proBtnSeason": "Mavsum {date} gacha — {n} ⭐",
+    "proMonthTitle": "GoChance Pro bir oyga",
+    "proSeasonTitle": "GoChance Pro qabul mavsumiga",
+    "proInvoiceText": "Esse tekshiruvi, cheklovsiz reja, eslatmalar, shakllar uchun kengaytma va hujjatlarga 500 MB.",
+    "proCheckoutError": "Toʻlovni rasmiylashtirib boʻlmadi. /pro ni ochib, qayta urinib koʻring.",
+    "proThanks": "Rahmat! Pro {date} gacha faol. Sayt va mini-ilovada ham ishlaydi.",
+    "proSupport": "Toʻlov boʻyicha savollar: nima boʻlganini shu yerga yozing va Telegram chekini qoʻshing. Toʻlovdan keyin Pro yoqilmasa, yulduzlarni qaytaramiz."
   },
   "prepare": {
     "title": "Arizaga tayyorlanish",
@@ -1029,5 +1041,15 @@
     "project": "Loyiha",
     "bot": "Telegram-bot",
     "about": "{brand} — notijorat loyiha. Maʼlumotlar rasmiy saytlardan olinadi; ariza berishdan oldin sanalarni tashkilotchi saytida tekshiring."
+  },
+  "pro": {
+    "title": "GoChance Pro",
+    "badge": "Pro",
+    "activeUntil": "Pro {date} gacha faol",
+    "upsell": "Bu GoChance Pro funksiyasi.",
+    "cta": "Telegramda rasmiylashtirish",
+    "planLimit": "Bepul versiyada reja eng yaqin {n} ta ariza uchun tuziladi. Yana {hidden} tasi — Pro’da.",
+    "quota": "50 MB dan ortiq hujjatlarni Pro’da saqlash mumkin (500 MB gacha).",
+    "reminders": "Reja qadamlari boʻyicha eslatmalar Pro’da keladi."
   }
 }

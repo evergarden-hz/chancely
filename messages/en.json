@@ -546,7 +546,7 @@
     "passportNote": "You can skip the passport scan: the data above is enough.",
     "fileTooBig": "The file is larger than 10 MB",
     "fileType": "PDF, JPG, PNG or WebP only",
-    "quota": "Out of space: 50 MB max. Delete files you no longer need.",
+    "quota": "Out of space: up to 50 MB on the free version, 500 MB with GoChance Pro. Delete files you don't need or open /pro in the bot.",
     "deleteAll": "Delete all documents",
     "deleteAllText": "All files are deleted right away and for good. This cannot be undone.",
     "deleteConfirm": "Type DELETE to confirm",
@@ -712,7 +712,7 @@
     "deleteYes": "Yes, delete",
     "cancel": "Cancel",
     "deleted": "All your data has been deleted. To come back, send /start.",
-    "help": "Commands:\n/picks — picks for you\n/search — search (or just type a word)\n/saved — saved items\n/settings — language, profile, notifications\n/start — start over",
+    "help": "Commands:\n/picks — picks for you\n/search — search (or just type a word)\n/saved — saved items\n/settings — language, profile, notifications\n/start — start over\n/pro — GoChance Pro",
     "reminder": "⏰ {days, plural, one {# day until the deadline} other {# days until the deadline}}",
     "reminderDate": "Deadline: {date}",
     "planToday": "📋 Today's plan",
@@ -746,7 +746,19 @@
     "cmdSaved": "Saved",
     "cmdSettings": "Settings",
     "cmdHelp": "Help",
-    "fallback": "I didn't get that. /help lists the commands."
+    "fallback": "I didn't get that. /help lists the commands.",
+    "cmdPro": "GoChance Pro",
+    "proAbout": "⭐ GoChance Pro\n\nThe opportunity base is always free. Pro adds:\n• AI essay feedback\n• unlimited \"My plan\" (free: {n} applications)\n• reminders for plan steps, interviews and results\n• the form-fill extension\n• 500 MB for documents (free: 50 MB)\n\nPay with Telegram Stars right here.",
+    "proFree": "You are on the free version.",
+    "proActive": "Pro is active until {date}. You can extend early; the days add up.",
+    "proBtnMonth": "Month — {n} ⭐",
+    "proBtnSeason": "Season until {date} — {n} ⭐",
+    "proMonthTitle": "GoChance Pro for a month",
+    "proSeasonTitle": "GoChance Pro for the admission season",
+    "proInvoiceText": "Essay feedback, unlimited plan, reminders, the form-fill extension and 500 MB for documents.",
+    "proCheckoutError": "Couldn't start the payment. Open /pro and try again.",
+    "proThanks": "Thank you! Pro is active until {date}. It already works on the site and in the mini app.",
+    "proSupport": "Payment questions: write here what happened and attach the Telegram receipt. If Pro didn't turn on after paying, we'll refund the stars."
   },
   "prepare": {
     "title": "Prepare the application",
@@ -1029,5 +1041,15 @@
     "project": "Project",
     "bot": "Telegram bot",
     "about": "{brand} is a non-profit project. Data comes from official websites; check dates on the organiser's site before you apply."
+  },
+  "pro": {
+    "title": "GoChance Pro",
+    "badge": "Pro",
+    "activeUntil": "Pro is active until {date}",
+    "upsell": "This is a GoChance Pro feature.",
+    "cta": "Get it in Telegram",
+    "planLimit": "On the free version the plan covers your {n} nearest applications. {hidden} more with Pro.",
+    "quota": "Store more than 50 MB of documents with Pro (up to 500 MB).",
+    "reminders": "Plan step reminders come with Pro."
   }
 }

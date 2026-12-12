@@ -534,7 +534,7 @@
     "passportNote": "Pasport skanini yuklamaslik mumkin: maʼlumotlarning oʻzi yetarli.",
     "fileTooBig": "Fayl 10 MB dan katta",
     "fileType": "Faqat PDF, JPG, PNG yoki WebP",
-    "quota": "Joy tugadi: bepul versiyada 50 MB gacha, GoChance Pro’da 500 MB gacha. Keraksiz fayllarni oʻchiring yoki botda /pro ni oching.",
+    "quota": "Joy tugadi: 50 MB gacha. Keraksiz fayllarni oʻchiring.",
     "deleteAll": "Barcha hujjatlarni oʻchirish",
     "deleteAllText": "Barcha fayllar darhol va butunlay oʻchiriladi. Buni qaytarib boʻlmaydi.",
     "deleteConfirm": "Tasdiqlash uchun DELETE deb yozing",

@@ -534,7 +534,7 @@
     "passportNote": "You can skip the passport scan: the data above is enough.",
     "fileTooBig": "The file is larger than 10 MB",
     "fileType": "PDF, JPG, PNG or WebP only",
-    "quota": "Out of space: up to 50 MB on the free version, 500 MB with GoChance Pro. Delete files you don't need or open /pro in the bot.",
+    "quota": "Out of space: 50 MB max. Delete files you no longer need.",
     "deleteAll": "Delete all documents",
     "deleteAllText": "All files are deleted right away and for good. This cannot be undone.",
     "deleteConfirm": "Type DELETE to confirm",

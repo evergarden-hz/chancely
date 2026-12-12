@@ -40,7 +40,7 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
           <div className="relative overflow-hidden bg-gradient-to-br from-brand-600 to-brand-900 p-7 text-white sm:p-10">
             <div aria-hidden className="pointer-events-none absolute -right-16 -bottom-20 size-64 rounded-full bg-accent-400/30 blur-3xl" />
             <p className="relative text-[11px] font-extrabold tracking-[0.14em] text-white/60 uppercase">{t("eyebrow")}</p>
-            <h1 className="relative mt-3 text-[34px] leading-[1.05] font-extrabold tracking-[-0.04em] sm:text-[44px] [&_em]:font-display [&_em]:font-medium [&_em]:text-accent-300 [&_em]:italic">
+            <h1 className="relative mt-3 text-[34px] leading-[1.05] font-extrabold tracking-[-0.02em] sm:text-[44px] [&_em]:font-display [&_em]:font-medium [&_em]:text-accent-300">
               {t.rich("headline", { em: (c) => <em>{c}</em> })}
             </h1>
             <ul className="relative mt-8 space-y-3">

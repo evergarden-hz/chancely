@@ -202,7 +202,7 @@ export default function ApplyScreen() {
       <p className="hint px-1 text-[13px]">{t("applicant.private")}</p>
 
       <div className="section flex items-center gap-3 p-4">
-        <span className="text-[28px] font-extrabold tracking-[-0.04em] tabular-nums">{pct}%</span>
+        <span className="text-[28px] font-extrabold tracking-[-0.02em] tabular-nums">{pct}%</span>
         <div className="min-w-0 flex-1">
           <p className="text-[12px] font-bold tracking-[0.06em] text-tg-hint uppercase">{t("applicant.filled")}</p>
           <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-tg-secondary">

@@ -79,7 +79,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
         <div className="relative mt-5 grid overflow-hidden rounded-[32px] bg-surface shadow-[0_1px_2px_rgb(15_31_25/0.04),0_30px_60px_-30px_rgb(15_31_25/0.25)] lg:grid-cols-[minmax(0,1fr)_340px]">
           <div className="relative p-6 sm:p-10">
             <TypeLabel type={o.type} label={t(`type.${o.type}`)} />
-            <h1 className="mt-4 text-[32px] leading-[1.05] font-extrabold tracking-[-0.04em] text-ink sm:text-[48px]">{tr(o.title, locale)}</h1>
+            <h1 className="mt-4 text-[32px] leading-[1.05] font-extrabold tracking-[-0.02em] text-ink sm:text-[48px]">{tr(o.title, locale)}</h1>
             <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-muted">{tr(o.short_description, locale)}</p>
             <div className="mt-6 flex flex-wrap items-center gap-2">
               <span className="rounded-full bg-stone-100 px-3 py-1.5 text-[13px] font-bold text-stone-700">{t(`level.${o.level}`)}</span>

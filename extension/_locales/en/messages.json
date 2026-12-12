@@ -51,8 +51,5 @@
   },
   "cantFill": {
     "message": "This page cannot be filled."
-  },
-  "needPro": {
-    "message": "The extension works with GoChance Pro. Get it in the bot with /pro."
   }
 }

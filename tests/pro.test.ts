@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { extendPro, isPro, parseProPayload, PRO_PRICES, proPayload, seasonEnd } from "../src/lib/pro";
+import { essayPreview, ESSAY_PREVIEW_CHARS, extendPro, isPro, parsePayPayload, payPayload, PRICES, seasonEnd } from "../src/lib/pro";
 
 const now = new Date("2026-12-12T10:00:00Z");
 const DAY = 86_400_000;
@@ -28,8 +28,15 @@ test("a month adds 30 days on top of paid time; a season never shortens it", () 
 
 test("invoice payload round-trips and rejects junk", () => {
   const id = "00000000-0000-0000-0000-000000000001";
-  assert.deepEqual(parseProPayload(proPayload("season", id)), { plan: "season", userId: id });
-  assert.equal(parseProPayload("pro:year:" + id), null);
-  assert.equal(parseProPayload("x"), null);
-  assert.ok(PRO_PRICES.season < PRO_PRICES.month * 4);
+  assert.deepEqual(parsePayPayload(payPayload("season", id)), { product: "season", userId: id });
+  assert.deepEqual(parsePayPayload(payPayload("mock_interview", id)), { product: "mock_interview", userId: id });
+  assert.equal(parsePayPayload("pay:year:" + id), null);
+  assert.equal(parsePayPayload("x"), null);
+  assert.ok(PRICES.season < PRICES.month * 4);
+});
+
+test("free readers get a short preview of a winner's essay", () => {
+  assert.equal(essayPreview("short text"), "short text");
+  const p = essayPreview("word ".repeat(300));
+  assert.ok(p.endsWith("…") && p.length <= ESSAY_PREVIEW_CHARS + 1);
 });

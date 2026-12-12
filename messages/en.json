@@ -470,18 +470,6 @@
     "updated": "Updated {date}"
   },
   "applicant": {
-    "review": "✨ Get feedback on this essay",
-    "reviewQuestion": "Essay question (optional)",
-    "reviewHint": "The latest saved version is sent to Claude AI only for this feedback and is not stored by us. It won’t rewrite your text, only point out what to improve. Up to 5 times a day.",
-    "reviewGo": "Get feedback",
-    "reviewWait": "Reading… (~20 seconds)",
-    "reviewError": {
-      "disabled": "The helper isn’t switched on yet.",
-      "tooShort": "The essay is too short: write and save at least 50 words.",
-      "refused": "Can’t give feedback on this text.",
-      "failed": "Something went wrong, try again later.",
-      "rate": "You’ve used today’s 5 reviews, come back tomorrow."
-    },
     "title": "Application data",
     "titleRich": "Fill it in once, use it <em>everywhere</em>.",
     "lead": "Everything application forms usually ask for, in one place. Only you can see this page.",
@@ -748,17 +736,27 @@
     "cmdHelp": "Help",
     "fallback": "I didn't get that. /help lists the commands.",
     "cmdPro": "GoChance Pro",
-    "proAbout": "⭐ GoChance Pro\n\nThe opportunity base is always free. Pro adds:\n• AI essay feedback\n• unlimited \"My plan\" (free: {n} applications)\n• reminders for plan steps, interviews and results\n• the form-fill extension\n• 500 MB for documents (free: 50 MB)\n\nPay with Telegram Stars right here.",
+    "proAbout": "⭐ GoChance Pro\n\nThe opportunity base is always free. Pro adds:\n• essays of students who were really admitted, with a breakdown of why they worked: {url}\n• an alert about a new matching programme the day it appears (without Pro: in the weekly digest)\n• the auto-plan for any number of applications with step reminders (without Pro: {n} applications, no reminders)\n• the closed Pro chat and a monthly live session with students who got in\n\nYou can also buy an essay review by a mentor or a mock interview.\nPay with Telegram Stars right here.",
     "proFree": "You are on the free version.",
     "proActive": "Pro is active until {date}. You can extend early; the days add up.",
-    "proBtnMonth": "Month — {n} ⭐",
-    "proBtnSeason": "Season until {date} — {n} ⭐",
-    "proMonthTitle": "GoChance Pro for a month",
-    "proSeasonTitle": "GoChance Pro for the admission season",
-    "proInvoiceText": "Essay feedback, unlimited plan, reminders, the form-fill extension and 500 MB for documents.",
+    "proBtnMonth": "Pro for a month — {n} ⭐",
+    "proBtnSeason": "Pro until {date} — {n} ⭐",
     "proCheckoutError": "Couldn't start the payment. Open /pro and try again.",
     "proThanks": "Thank you! Pro is active until {date}. It already works on the site and in the mini app.",
-    "proSupport": "Payment questions: write here what happened and attach the Telegram receipt. If Pro didn't turn on after paying, we'll refund the stars."
+    "proSupport": "Payment questions: write here what happened and attach the Telegram receipt. If something didn't turn on after paying or the mentor didn't get in touch, we'll refund the stars.",
+    "btn_essay_review": "Essay review by a mentor — {n} ⭐",
+    "btn_mock_interview": "Mock interview — {n} ⭐",
+    "payTitle_month": "GoChance Pro for a month",
+    "payTitle_season": "GoChance Pro for the admission season",
+    "payTitle_essay_review": "Essay review by a mentor",
+    "payTitle_mock_interview": "Mock interview",
+    "payText_month": "Admitted students' essays, early alerts, the auto-plan with reminders and the closed Pro chat.",
+    "payText_season": "All of Pro until the end of the admission season: essays, early alerts, the auto-plan and the Pro chat.",
+    "payText_essay_review": "A mentor who got in themselves reads your essay and explains in detail what to strengthen. We'll contact you in Telegram.",
+    "payText_mock_interview": "A 30–40 minute online interview, like a real selection round, with feedback on your answers. We'll contact you in Telegram.",
+    "oneOffThanks": "Thanks for your purchase! A mentor will message you here in Telegram within two days to arrange the details.",
+    "proChat": "Join the Pro chat: {url}",
+    "newAlertTitle": "⚡ New and a match for you (Pro)"
   },
   "prepare": {
     "title": "Prepare the application",
@@ -1043,13 +1041,14 @@
     "about": "{brand} is a non-profit project. Data comes from official websites; check dates on the organiser's site before you apply."
   },
   "pro": {
-    "title": "GoChance Pro",
-    "badge": "Pro",
-    "activeUntil": "Pro is active until {date}",
+    "title": "Admitted students' essays",
+    "lead": "Real motivation letters of students who were selected, with a breakdown of why they worked. Published with the authors' permission, without names.",
+    "empty": "The first essays are coming soon.",
+    "prompt": "Prompt",
+    "analysis": "Why it worked",
+    "readFull": "The full text and breakdown are in GoChance Pro.",
     "upsell": "This is a GoChance Pro feature.",
     "cta": "Get it in Telegram",
-    "planLimit": "On the free version the plan covers your {n} nearest applications. {hidden} more with Pro.",
-    "quota": "Store more than 50 MB of documents with Pro (up to 500 MB).",
-    "reminders": "Plan step reminders come with Pro."
+    "planLimit": "Without Pro the plan covers your {n} nearest applications. {hidden} more with Pro."
   }
 }

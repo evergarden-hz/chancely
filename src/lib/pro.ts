@@ -1,16 +1,24 @@
 /**
- * GoChance Pro (pure part, no I/O). The opportunity base stays free; Pro unlocks the essay
- * check, more than FREE_PLAN_LIMIT applications in "My plan", plan/tracker reminders in the bot,
- * the form-fill extension and PRO_DOC_QUOTA_BYTES of documents. Paid with Telegram Stars.
+ * GoChance Pro (pure part, no I/O). The opportunity base stays free. Pro gives what a chat bot
+ * can't: essays of admitted students with an analysis, same-day alerts about new matching
+ * programmes (free users get the weekly digest), the auto-plan for more than FREE_PLAN_LIMIT
+ * applications with step reminders, and the closed Pro chat with a monthly live session.
+ * One-off purchases: an essay review by a mentor and a mock interview. Paid with Telegram Stars.
  */
 
 export type ProPlan = "month" | "season";
+export type OneOff = "essay_review" | "mock_interview";
+export type Product = ProPlan | OneOff;
 
-/** Prices in Telegram Stars. ~1 star ≈ 250 sum for the buyer, so ~50k sum / ~150k sum. */
-export const PRO_PRICES: Record<ProPlan, number> = { month: 199, season: 599 };
+/** Prices in Telegram Stars (~1 star ≈ 250 sum for the buyer). */
+export const PRICES: Record<Product, number> = { month: 199, season: 599, essay_review: 299, mock_interview: 399 };
+export const PRO_PLANS: readonly ProPlan[] = ["month", "season"];
+export const ONE_OFFS: readonly OneOff[] = ["essay_review", "mock_interview"];
+export const isPlan = (p: Product): p is ProPlan => p === "month" || p === "season";
 
 export const FREE_PLAN_LIMIT = 3;
-export const PRO_DOC_QUOTA_BYTES = 500 * 1024 * 1024;
+/** Free readers see this much of a winner's essay. */
+export const ESSAY_PREVIEW_CHARS = 400;
 
 const DAY = 86_400_000;
 const TASHKENT_OFFSET = 5 * 3600_000;
@@ -36,9 +44,15 @@ export function extendPro(current: string | null | undefined, plan: ProPlan, now
   return new Date(Math.max(base, seasonEnd(now).getTime()));
 }
 
-/** Invoice payload <-> plan. The payload is ours, but still checked on the way back. */
-export const proPayload = (plan: ProPlan, userId: string) => `pro:${plan}:${userId}`;
-export function parseProPayload(p: string): { plan: ProPlan; userId: string } | null {
-  const m = /^pro:(month|season):([0-9a-f-]{36})$/.exec(p);
-  return m ? { plan: m[1] as ProPlan, userId: m[2]! } : null;
+/** Invoice payload <-> product. The payload is ours, but still checked on the way back. */
+export const payPayload = (product: Product, userId: string) => `pay:${product}:${userId}`;
+export function parsePayPayload(p: string): { product: Product; userId: string } | null {
+  const m = /^pay:(month|season|essay_review|mock_interview):([0-9a-f-]{36})$/.exec(p);
+  return m ? { product: m[1] as Product, userId: m[2]! } : null;
+}
+
+export function essayPreview(body: string): string {
+  if (body.length <= ESSAY_PREVIEW_CHARS) return body;
+  const cut = body.slice(0, ESSAY_PREVIEW_CHARS);
+  return `${cut.slice(0, Math.max(cut.lastIndexOf(" "), ESSAY_PREVIEW_CHARS - 40))}…`;
 }

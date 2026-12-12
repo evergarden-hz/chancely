@@ -82,7 +82,7 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
             <TestsBlock tests={data.tests} today={today} dates={dates} />
             <EssaysBlock essays={data.essays} dates={dates} />
             <RecommendersBlock recommenders={data.recommenders} />
-            <DocumentsBlock documents={data.documents} usedBytes={data.usedBytes} quotaBytes={data.quotaBytes} />
+            <DocumentsBlock documents={data.documents} usedBytes={data.usedBytes} />
             <Block n="07" id="achievements" title={t("achievements")}>
               <div className="flex flex-wrap items-center gap-4">
                 <span className="grid size-12 place-items-center rounded-[16px] bg-accent-100 text-accent-600"><IconMedal className="size-6" /></span>

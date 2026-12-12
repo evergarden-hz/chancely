@@ -1,11 +1,9 @@
 "use client";
 
-import { ProNote } from "./ProNote";
 import { createClient } from "@supabase/supabase-js";
 import { useLocale, useTranslations } from "next-intl";
 import { useActionState, useRef, useState, useTransition } from "react";
 import {
-  reviewEssayAction,
   type ApplicantState,
   deleteAllDocuments,
   deleteApplicantItem,
@@ -267,25 +265,6 @@ function EssayForm({ essay, onDone }: { essay?: ApplicantData["essays"][number];
   );
 }
 
-/** Essay helper (stage 8): feedback on the latest saved version, never a rewrite. */
-function EssayReview({ id }: { id: string }) {
-  const t = useTranslations("applicant");
-  const [state, action, pending] = useActionState(reviewEssayAction, null);
-  return (
-    <details className="mt-4 rounded-[14px] bg-brand-50 p-3">
-      <summary className="cursor-pointer text-[13px] font-bold text-brand-700 dark:text-brand-300">{t("review")}</summary>
-      <form action={action} className="mt-2 space-y-2">
-        <input type="hidden" name="id" value={id} />
-        <input name="question" maxLength={1000} placeholder={t("reviewQuestion")} className="input" />
-        <p className="text-[12px] text-muted">{t("reviewHint")}</p>
-        <button className="btn-secondary h-10" disabled={pending}>{pending ? t("reviewWait") : t("reviewGo")}</button>
-      </form>
-      {state?.error === "pro" ? <ProNote url={state.proUrl ?? null} /> : state?.error && <p className="mt-2 text-[13px] font-semibold text-urgent">{t(`reviewError.${state.error}`)}</p>}
-      {state?.text && <div className="prose-text mt-3 rounded-[12px] bg-surface p-3 text-[14px] whitespace-pre-line">{state.text}</div>}
-    </details>
-  );
-}
-
 export function EssaysBlock({ essays, dates }: { essays: ApplicantData["essays"]; dates: Record<string, string> }) {
   const t = useTranslations();
   return (
@@ -307,7 +286,6 @@ export function EssaysBlock({ essays, dates }: { essays: ApplicantData["essays"]
                 </summary>
                 <div className="px-3.5 pb-4">
                   <EssayForm essay={e} />
-                  <EssayReview id={e.id} />
                   {e.versions.length > 1 && (
                     <details className="mt-4">
                       <summary className="cursor-pointer text-[13px] font-bold text-brand-700 dark:text-brand-300">{t("applicant.history")}</summary>
@@ -448,16 +426,16 @@ function DocumentForm({ onDone }: { onDone: () => void }) {
   );
 }
 
-export function DocumentsBlock({ documents, usedBytes, quotaBytes = DOC_QUOTA_BYTES }: { documents: ApplicantData["documents"]; usedBytes: number; quotaBytes?: number }) {
+export function DocumentsBlock({ documents, usedBytes }: { documents: ApplicantData["documents"]; usedBytes: number }) {
   const t = useTranslations();
   const locale = useLocale();
   const [delState, delAction, deleting] = useActionState<ApplicantState, FormData>(deleteAllDocuments, {});
-  const pct = Math.min(100, Math.round((usedBytes / quotaBytes) * 100));
+  const pct = Math.min(100, Math.round((usedBytes / DOC_QUOTA_BYTES) * 100));
   return (
     <Block n="06" id="documents" title={t("applicant.documents")} hint={t("applicant.documentsHint")}>
       <div className="mb-4">
         <div className="flex justify-between text-[12px] font-bold text-muted">
-          <span>{t("applicant.used", { used: mb(usedBytes), total: mb(quotaBytes) })}</span>
+          <span>{t("applicant.used", { used: mb(usedBytes), total: mb(DOC_QUOTA_BYTES) })}</span>
           <span className="tabular-nums">{pct}%</span>
         </div>
         <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-stone-100"><div className={`h-full rounded-full ${pct > 90 ? "bg-urgent" : "bg-brand-500"}`} style={{ width: `${pct}%` }} /></div>

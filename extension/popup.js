@@ -45,7 +45,6 @@ $("fill").onclick = async function () {
     show(false);
     return result(msg("keyRevoked"), "err");
   }
-  if (res.status === 402) return result(msg("needPro"), "err");
   if (!res.ok) return result(msg("network"), "err");
   var profile = (await res.json()).profile;
 

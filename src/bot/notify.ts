@@ -385,6 +385,50 @@ export async function sendWeeklyDigest(api: Api, today = todayInTashkent(), maxU
   return stats;
 }
 
+/**
+ * Daily, GoChance Pro: new programmes that match the student, the day after they appear
+ * (free users see them in the weekly digest). Up to 3 per message, each programme once.
+ */
+export async function sendNewOpportunityAlerts(api: Api, maxUsers = 500) {
+  const users = must(
+    await db()
+      .from("users")
+      .select("*")
+      .gt("pro_until", new Date().toISOString())
+      .eq("notifications_enabled", true)
+      .is("bot_blocked_at", null)
+      .not("telegram_id", "is", null)
+      .not("onboarding_completed_at", "is", null)
+      .limit(maxUsers),
+  ) as AppUser[];
+  const stats = { users: users.length, sent: 0, failed: 0, blocked: 0, skipped: 0, empty: 0 };
+  if (!users.length) return stats;
+  const since = new Date(Date.now() - 2 * 86_400_000).toISOString();
+  const pool = (await listPublic({})).filter((o) => o.created_at >= since);
+  if (!pool.length) return { ...stats, empty: users.length };
+  for (const u of users) {
+    const fresh = (await picksFor(u, 10, pool)).filter((o) => o.deadline_state === "open" || o.deadline_state === "closing_soon").slice(0, 3);
+    const claimed: typeof fresh = [];
+    for (const o of fresh) if ((await claim(u.id, o.id, "new_opportunity", `new:${o.id}`)) !== null) claimed.push(o);
+    if (!claimed.length) {
+      stats.empty++;
+      continue;
+    }
+    const t = translator(u.language);
+    const kb = new InlineKeyboard();
+    const lines = claimed.map((o, i) => {
+      kb.text(String(i + 1), `m:${o.id}`);
+      const deadline = o.application_deadline ? ` — ${formatDate(o.application_deadline, u.language)}` : "";
+      return `<b>${i + 1}.</b> ${esc(tr(o.title, u.language))}${esc(deadline)} · ${o.match.score}%`;
+    });
+    const r = await send(api, u.telegram_id!, [`<b>${esc(t("bot.newAlertTitle"))}</b>`, "", ...lines].join("\n"), kb);
+    stats[r.result]++;
+    if (r.result === "blocked") await db().from("users").update({ bot_blocked_at: new Date().toISOString() }).eq("id", u.id);
+    await sleep(GAP_MS);
+  }
+  return stats;
+}
+
 /** One direct message (team requests): skipped quietly for users without Telegram or with notifications off. */
 export async function notifyUser(api: Api, userId: string, key: "bot.teamRequest" | "bot.teamAccepted", path: string): Promise<void> {
   const { data: u } = await db().from("users").select("telegram_id, language, notifications_enabled, bot_blocked_at").eq("id", userId).maybeSingle();

@@ -1,4 +1,3 @@
-import { isProUser } from "@/lib/pro-store";
 import { extensionProfileOf, userForExtensionToken } from "@/lib/extension";
 import { allow, clientIp } from "@/lib/rate-limit";
 
@@ -23,6 +22,5 @@ export async function GET(req: Request) {
   const token = req.headers.get("authorization")?.replace(/^Bearer\s+/i, "") ?? "";
   const userId = await userForExtensionToken(token);
   if (!userId) return Response.json({ error: "unauthorized" }, { status: 401, headers: CORS });
-  if (!(await isProUser(userId))) return Response.json({ error: "pro" }, { status: 402, headers: CORS });
   return Response.json({ profile: await extensionProfileOf(userId) }, { headers: CORS });
 }

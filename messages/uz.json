@@ -470,18 +470,6 @@
     "updated": "Yangilangan: {date}"
   },
   "applicant": {
-    "review": "✨ Esse boʻyicha fikr olish",
-    "reviewQuestion": "Esse savoli (ixtiyoriy)",
-    "reviewHint": "Oxirgi saqlangan versiya Claude AI’ga faqat fikr olish uchun yuboriladi va bizda saqlanmaydi. Matnni qayta yozmaydi: faqat nimani yaxshilash kerakligini aytadi. Kuniga 5 marta.",
-    "reviewGo": "Fikr olish",
-    "reviewWait": "Oʻqiyapman… (~20 soniya)",
-    "reviewError": {
-      "disabled": "Yordamchi hali yoqilmagan.",
-      "tooShort": "Esse juda qisqa: kamida 50 soʻz yozing va saqlang.",
-      "refused": "Bu matn boʻyicha fikr bera olmayman.",
-      "failed": "Xatolik yuz berdi, keyinroq urinib koʻring.",
-      "rate": "Bugungi 5 ta urinish tugadi, ertaga keling."
-    },
     "title": "Ariza maʼlumotlari",
     "titleRich": "Bir marta toʻldir — <em>har joyda</em> ishlat.",
     "lead": "Arizalarda odatda soʻraladigan hamma narsa bir joyda. Bu sahifani faqat sen koʻrasan.",
@@ -748,17 +736,27 @@
     "cmdHelp": "Yordam",
     "fallback": "Tushunmadim. /help — buyruqlar roʻyxati.",
     "cmdPro": "GoChance Pro",
-    "proAbout": "⭐ GoChance Pro\n\nImkoniyatlar bazasi doim bepul. Pro qoʻshadi:\n• esseni sunʼiy intellekt bilan tekshirish\n• cheklovsiz «Mening rejam» (bepul — {n} ta ariza)\n• reja, suhbat va natijalar boʻyicha eslatmalar\n• shakllarni avtomatik toʻldirish kengaytmasi\n• hujjatlar uchun 500 MB (bepul — 50 MB)\n\nShu yerning oʻzida Telegram yulduzlari bilan toʻlash mumkin.",
+    "proAbout": "⭐ GoChance Pro\n\nImkoniyatlar bazasi doim bepul. Pro qoʻshadi:\n• haqiqatan qabul qilinganlarning esselari va ular nega ishlagani tahlili: {url}\n• yangi mos dastur paydo boʻlgan kuniyoq xabar (Pro’siz — haftalik dayjestda)\n• cheklovsiz tayyorgarlik avtorejasi va qadamlar boʻyicha eslatmalar (Pro’siz — {n} ta ariza, eslatmasiz)\n• yopiq Pro-chat va oyiga bir marta qabul qilinganlar bilan jonli efir\n\nAlohida: esseni mentor tekshiruvi yoki sinov suhbati.\nShu yerning oʻzida Telegram yulduzlari bilan toʻlash mumkin.",
     "proFree": "Hozir sizda bepul versiya.",
     "proActive": "Pro {date} gacha faol. Oldindan uzaytirsangiz, kunlar qoʻshiladi.",
-    "proBtnMonth": "Bir oy — {n} ⭐",
-    "proBtnSeason": "Mavsum {date} gacha — {n} ⭐",
-    "proMonthTitle": "GoChance Pro bir oyga",
-    "proSeasonTitle": "GoChance Pro qabul mavsumiga",
-    "proInvoiceText": "Esse tekshiruvi, cheklovsiz reja, eslatmalar, shakllar uchun kengaytma va hujjatlarga 500 MB.",
+    "proBtnMonth": "Pro bir oyga — {n} ⭐",
+    "proBtnSeason": "Pro {date} gacha — {n} ⭐",
     "proCheckoutError": "Toʻlovni rasmiylashtirib boʻlmadi. /pro ni ochib, qayta urinib koʻring.",
     "proThanks": "Rahmat! Pro {date} gacha faol. Sayt va mini-ilovada ham ishlaydi.",
-    "proSupport": "Toʻlov boʻyicha savollar: nima boʻlganini shu yerga yozing va Telegram chekini qoʻshing. Toʻlovdan keyin Pro yoqilmasa, yulduzlarni qaytaramiz."
+    "proSupport": "Toʻlov boʻyicha savollar: nima boʻlganini shu yerga yozing va Telegram chekini qoʻshing. Toʻlovdan keyin nimadir yoqilmasa yoki mentor bogʻlanmasa, yulduzlarni qaytaramiz.",
+    "btn_essay_review": "Esse mentor nigohida — {n} ⭐",
+    "btn_mock_interview": "Sinov suhbati — {n} ⭐",
+    "payTitle_month": "GoChance Pro bir oyga",
+    "payTitle_season": "GoChance Pro qabul mavsumiga",
+    "payTitle_essay_review": "Esseni mentor tekshiruvi",
+    "payTitle_mock_interview": "Sinov suhbati",
+    "payText_month": "Qabul qilinganlar esselari, erta xabarlar, eslatmali avtoreja va yopiq Pro-chat.",
+    "payText_season": "Qabul mavsumi oxirigacha butun Pro: esselar, erta xabarlar, avtoreja va Pro-chat.",
+    "payText_essay_review": "Oʻzi qabul qilingan mentor esseingizni oʻqib, nimani kuchaytirish kerakligini batafsil tushuntiradi. Telegramda bogʻlanamiz.",
+    "payText_mock_interview": "Haqiqiy tanlovdagidek 30–40 daqiqalik onlayn suhbat va javoblar tahlili. Telegramda bogʻlanamiz.",
+    "oneOffThanks": "Xaridingiz uchun rahmat! Mentor ikki kun ichida shu yerda, Telegramda yozib, tafsilotlarni kelishib oladi.",
+    "proChat": "Pro-chatga kirish: {url}",
+    "newAlertTitle": "⚡ Yangi va sizga mos (Pro)"
   },
   "prepare": {
     "title": "Arizaga tayyorlanish",
@@ -1043,13 +1041,14 @@
     "about": "{brand} — notijorat loyiha. Maʼlumotlar rasmiy saytlardan olinadi; ariza berishdan oldin sanalarni tashkilotchi saytida tekshiring."
   },
   "pro": {
-    "title": "GoChance Pro",
-    "badge": "Pro",
-    "activeUntil": "Pro {date} gacha faol",
+    "title": "Qabul qilinganlar esselari",
+    "lead": "Tanlovdan oʻtganlarning haqiqiy motivatsion xatlari va ular nega ishlagani tahlili. Mualliflar ruxsati bilan, ismsiz.",
+    "empty": "Birinchi esselar tez orada.",
+    "prompt": "Savol",
+    "analysis": "Nega ishladi",
+    "readFull": "Toʻliq matn va tahlil GoChance Pro’da.",
     "upsell": "Bu GoChance Pro funksiyasi.",
     "cta": "Telegramda rasmiylashtirish",
-    "planLimit": "Bepul versiyada reja eng yaqin {n} ta ariza uchun tuziladi. Yana {hidden} tasi — Pro’da.",
-    "quota": "50 MB dan ortiq hujjatlarni Pro’da saqlash mumkin (500 MB gacha).",
-    "reminders": "Reja qadamlari boʻyicha eslatmalar Pro’da keladi."
+    "planLimit": "Pro’siz reja eng yaqin {n} ta ariza uchun tuziladi. Yana {hidden} tasi — Pro’da."
   }
 }

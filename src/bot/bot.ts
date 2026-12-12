@@ -16,7 +16,7 @@ import { sendTestReminders } from "./notify";
 import { LANGUAGE_LABEL, languageKeyboard, onOnboardingButton, onStartLanguage, startOnboarding } from "./onboarding";
 import { postgresStorage } from "./storage";
 import { formatDate } from "../lib/format";
-import { FREE_PLAN_LIMIT, isPro, parseProPayload, PRO_PRICES, proPayload, seasonEnd, type ProPlan } from "../lib/pro";
+import { FREE_PLAN_LIMIT, isPro, parsePayPayload, payPayload, PRICES, seasonEnd, type Product } from "../lib/pro";
 import { applyStarPayment } from "../lib/pro-store";
 
 const PAGE = 5;
@@ -70,33 +70,35 @@ export function createBot(token: string, opts: { apiRoot?: string } = {}): Bot<B
   bot.command("pro", showPro);
   bot.command("paysupport", (ctx) => ctx.reply(ctx.t("bot.proSupport")));
 
-  bot.callbackQuery(/^pro:(month|season)$/, async (ctx) => {
-    const plan = ctx.match[1] as ProPlan;
+  bot.callbackQuery(/^pay:(month|season|essay_review|mock_interview)$/, async (ctx) => {
+    const product = ctx.match[1] as Product;
     await ctx.answerCallbackQuery();
-    const title = ctx.t(plan === "month" ? "bot.proMonthTitle" : "bot.proSeasonTitle");
-    await ctx.replyWithInvoice(title, ctx.t("bot.proInvoiceText"), proPayload(plan, ctx.user.id), "XTR", [{ label: title, amount: PRO_PRICES[plan] }]);
+    const title = ctx.t(`bot.payTitle_${product}`);
+    await ctx.replyWithInvoice(title, ctx.t(`bot.payText_${product}`), payPayload(product, ctx.user.id), "XTR", [{ label: title, amount: PRICES[product] }]);
   });
 
   bot.on("pre_checkout_query", async (ctx) => {
     const q = ctx.preCheckoutQuery;
-    const p = parseProPayload(q.invoice_payload);
-    const ok = !!p && p.userId === ctx.user.id && q.currency === "XTR" && q.total_amount === PRO_PRICES[p.plan];
+    const p = parsePayPayload(q.invoice_payload);
+    const ok = !!p && p.userId === ctx.user.id && q.currency === "XTR" && q.total_amount === PRICES[p.product];
     await ctx.answerPreCheckoutQuery(ok, ok ? undefined : { error_message: ctx.t("bot.proCheckoutError") });
   });
 
   bot.on("message:successful_payment", async (ctx) => {
     const pay = ctx.message.successful_payment;
-    const p = parseProPayload(pay.invoice_payload);
+    const p = parsePayPayload(pay.invoice_payload);
     if (!p || pay.currency !== "XTR") return;
-    const until = await applyStarPayment({
-      userId: p.userId,
-      telegramId: ctx.from.id,
-      plan: p.plan,
-      stars: pay.total_amount,
-      chargeId: pay.telegram_payment_charge_id,
-    });
-    ctx.user.pro_until = until.toISOString();
-    await ctx.reply(ctx.t("bot.proThanks", { date: formatDate(until.toISOString().slice(0, 10), ctx.locale) }));
+    const r = await applyStarPayment({ userId: p.userId, telegramId: ctx.from.id, product: p.product, stars: pay.total_amount, chargeId: pay.telegram_payment_charge_id });
+    if (r.proUntil) {
+      ctx.user.pro_until = r.proUntil.toISOString();
+      const chat = proChatUrl();
+      await ctx.reply(
+        [ctx.t("bot.proThanks", { date: formatDate(r.proUntil.toISOString().slice(0, 10), ctx.locale) }), chat ? ctx.t("bot.proChat", { url: chat }) : ""].filter(Boolean).join("\n\n"),
+      );
+    } else {
+      await ctx.reply(ctx.t("bot.oneOffThanks"));
+      if (!r.duplicate) await notifyAdminsOfPurchase(ctx, p.product, pay.total_amount);
+    }
   });
 
   bot.command("picks", async (ctx) => {
@@ -304,14 +306,30 @@ async function search(ctx: BotContext, q: string, page: number, edit: boolean) {
 /** "Log in via the bot" on the site: a one-tap, short-lived login link (/api/auth/bot). */
 async function showPro(ctx: BotContext) {
   const t = ctx.t;
-  const status = isPro(ctx.user)
-    ? t("bot.proActive", { date: formatDate(ctx.user.pro_until!.slice(0, 10), ctx.locale) })
-    : t("bot.proFree", { n: FREE_PLAN_LIMIT });
+  const day = (d: string | Date) => formatDate((typeof d === "string" ? d : d.toISOString()).slice(0, 10), ctx.locale);
+  const pro = isPro(ctx.user);
+  const chat = proChatUrl();
+  const status = pro ? [t("bot.proActive", { date: day(ctx.user.pro_until!) }), chat ? t("bot.proChat", { url: chat }) : ""].filter(Boolean).join("\n") : t("bot.proFree");
   const kb = new InlineKeyboard()
-    .text(t("bot.proBtnMonth", { n: PRO_PRICES.month }), "pro:month")
+    .text(t("bot.proBtnMonth", { n: PRICES.month }), "pay:month")
     .row()
-    .text(t("bot.proBtnSeason", { n: PRO_PRICES.season, date: formatDate(seasonEnd().toISOString().slice(0, 10), ctx.locale) }), "pro:season");
-  await ctx.reply(`${t("bot.proAbout", { n: FREE_PLAN_LIMIT })}\n\n${status}`, { reply_markup: kb });
+    .text(t("bot.proBtnSeason", { n: PRICES.season, date: day(seasonEnd()) }), "pay:season")
+    .row()
+    .text(t("bot.btn_essay_review", { n: PRICES.essay_review }), "pay:essay_review")
+    .row()
+    .text(t("bot.btn_mock_interview", { n: PRICES.mock_interview }), "pay:mock_interview");
+  await ctx.reply(`${t("bot.proAbout", { n: FREE_PLAN_LIMIT, url: `${siteUrl()}/${ctx.locale}/essays` })}\n\n${status}`, { reply_markup: kb, link_preview_options: { is_disabled: true } });
+}
+
+const proChatUrl = () => (process.env.PRO_CHAT_URL?.startsWith("https://t.me/") ? process.env.PRO_CHAT_URL : null);
+
+/** One-off purchase: tell the admins who to contact (they arrange it in Telegram). */
+async function notifyAdminsOfPurchase(ctx: BotContext, product: Product, stars: number) {
+  const who = ctx.from!.username ? `@${ctx.from!.username}` : `tg://user?id=${ctx.from!.id}`;
+  const text = `💫 ${product === "essay_review" ? "Essay review" : "Mock interview"} — ${stars} ⭐\n${ctx.from!.first_name ?? ""} ${who} (id ${ctx.from!.id})`;
+  for (const id of (process.env.ADMIN_TELEGRAM_IDS ?? "").split(",").map((x) => Number(x.trim())).filter((n) => Number.isSafeInteger(n) && n > 0)) {
+    await ctx.api.sendMessage(id, text).catch(() => undefined);
+  }
 }
 
 async function sendLoginLink(ctx: BotContext) {

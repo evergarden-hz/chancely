@@ -1,6 +1,4 @@
 import "server-only";
-import { PRO_DOC_QUOTA_BYTES } from "./pro";
-import { isProUser } from "./pro-store";
 import { randomUUID } from "node:crypto";
 import { z } from "zod";
 import { emptyUserFolder } from "./account";
@@ -87,14 +85,13 @@ export function citizenshipOptions(current: string | null, locale: Locale): [str
 
 export async function applicantDataOf(userId: string) {
   const q = (table: string, cols = "*") => db().from(table).select(cols).eq("user_id", userId);
-  const [profile, tests, essays, versions, recommenders, documents, quotaBytes] = await Promise.all([
+  const [profile, tests, essays, versions, recommenders, documents] = await Promise.all([
     q("applicant_profiles").maybeSingle(),
     q("test_scores").order("taken_on", { ascending: false, nullsFirst: false }),
     q("essays").order("updated_at", { ascending: false }),
     q("essay_versions", "id, essay_id, body, words, created_at").order("created_at", { ascending: false }),
     q("recommenders").order("created_at"),
     q("documents", "id, kind, title, file_name, size_bytes, created_at").order("created_at", { ascending: false }),
-    docQuotaOf(userId),
   ]);
   const allVersions = must(versions) as unknown as ({ essay_id: string } & Essay["versions"][number])[];
   const docs = must(documents) as unknown as ApplicantDocument[];
@@ -108,7 +105,6 @@ export async function applicantDataOf(userId: string) {
     recommenders: must(recommenders) as unknown as Recommender[],
     documents: docs,
     usedBytes: docs.reduce((s, d) => s + d.size_bytes, 0),
-    quotaBytes,
   };
 }
 export type ApplicantData = Awaited<ReturnType<typeof applicantDataOf>>;
@@ -177,11 +173,6 @@ export const deleteEssayFor = (userId: string, id: unknown) => deleteOwn("essays
 
 const EXT: Record<string, string> = { "application/pdf": "pdf", "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" };
 
-/** 50 MB free, 500 MB with GoChance Pro. */
-async function docQuotaOf(userId: string): Promise<number> {
-  return (await isProUser(userId)) ? PRO_DOC_QUOTA_BYTES : DOC_QUOTA_BYTES;
-}
-
 async function usedBytes(userId: string): Promise<number> {
   const rows = must(await db().from("documents").select("size_bytes").eq("user_id", userId)) as { size_bytes: number }[];
   return rows.reduce((s, r) => s + r.size_bytes, 0);
@@ -190,8 +181,7 @@ async function usedBytes(userId: string): Promise<number> {
 export async function prepareDocumentUploadFor(userId: string, input: unknown): Promise<{ path: string; token: string } | { error: ApplicantError }> {
   const parsed = DocumentUploadSchema.safeParse(input);
   if (!parsed.success) return { error: parsed.error.issues.some((i) => i.path[0] === "size") ? "fileTooBig" : "fileType" };
-  const [used, quota] = await Promise.all([usedBytes(userId), docQuotaOf(userId)]);
-  if (used + parsed.data.size > quota) return { error: "quota" };
+  if ((await usedBytes(userId)) + parsed.data.size > DOC_QUOTA_BYTES) return { error: "quota" };
   const path = `${userId}/${randomUUID()}.${EXT[parsed.data.mime_type]}`;
   const { data, error } = await db().storage.from(DOCS_BUCKET).createSignedUploadUrl(path);
   return error || !data ? { error: "generic" } : { path, token: data.token };

@@ -61,11 +61,13 @@ export default async function Home({ params, searchParams }: { params: Promise<{
       )}
 
       {/* ───────────── Hero ───────────── */}
-      <section className="relative overflow-hidden">
-        <div aria-hidden className="pointer-events-none absolute -top-40 -left-40 size-[560px] rounded-full bg-brand-200/50 blur-[120px]" />
-        <div aria-hidden className="pointer-events-none absolute top-20 -right-40 size-[520px] rounded-full bg-accent-300/30 blur-[120px]" />
+      <section className="relative">
+        <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
+          <div className="absolute -top-40 -left-40 size-[560px] rounded-full bg-brand-200/50 blur-[120px]" />
+          <div className="absolute top-20 -right-40 size-[520px] rounded-full bg-accent-300/30 blur-[120px]" />
+        </div>
         <div className="container-page relative grid items-center gap-8 pt-10 pb-10 sm:pt-16 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-6 lg:pt-20 lg:pb-16">
-          <div>
+          <div data-enter>
             <p className="inline-flex items-center gap-2 rounded-full bg-surface py-1 pr-3.5 pl-1 text-[13px] font-semibold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)]">
               <span className="rounded-full bg-accent-500 px-2 py-0.5 text-[11px] font-extrabold text-white">{t("home.badgeNew")}</span>
               {t("home.badge", { count: total })}

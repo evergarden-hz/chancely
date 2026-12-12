@@ -4,8 +4,8 @@
  * Dark values switch on [data-scheme="dark"] (the Mini App sets it from Telegram's theme).
  */
 @theme {
-  --color-olympiad: #6b3a72;
-  --color-olympiad-soft: #f4e9f3;
+  --color-olympiad: #8d2f4f;
+  --color-olympiad-soft: #f8e6ec;
   --color-contest: #8a560d;
   --color-contest-soft: #fbefdc;
   --color-summer: #a2432a;
@@ -20,8 +20,8 @@
 }
 
 [data-scheme="dark"] {
-  --color-olympiad: #e2b6e8;
-  --color-olympiad-soft: rgb(160 90 170 / 0.22);
+  --color-olympiad: #f4a9c0;
+  --color-olympiad-soft: rgb(200 70 110 / 0.22);
   --color-contest: #f1c27a;
   --color-contest-soft: rgb(220 150 40 / 0.2);
   --color-summer: #f3a58e;

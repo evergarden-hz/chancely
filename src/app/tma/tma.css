@@ -21,8 +21,8 @@
     --fb-bg: #212121;
     --fb-text: #ffffff;
     --fb-hint: #aaaaaa;
-    --fb-link: #8774e1;
-    --fb-button: #8774e1;
+    --fb-link: #5aa7e8;
+    --fb-button: #5aa7e8;
     --fb-button-text: #ffffff;
     --fb-secondary-bg: #181818;
     --fb-separator: #303030;
@@ -61,14 +61,26 @@ body {
   @apply rounded-[20px] bg-tg-section;
 }
 @utility field {
-  @apply w-full rounded-[14px] border border-tg-separator bg-tg-bg px-3.5 py-2.5 text-[15px] text-tg-text outline-none placeholder:text-tg-hint focus:border-tg-button;
+  @apply w-full rounded-[14px] border border-tg-separator bg-tg-bg px-3.5 py-2.5 text-[15px] text-tg-text outline-none placeholder:text-tg-hint transition-[border-color,box-shadow] focus:border-tg-button focus:shadow-[0_0_0_3px_color-mix(in_srgb,var(--color-tg-button)_18%,transparent)];
 }
 @utility pill {
-  @apply inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-colors;
+  @apply inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-[background-color,color,transform] duration-150 active:scale-[0.97];
 }
 @utility tg-btn {
-  @apply inline-flex min-h-12 items-center justify-center gap-1.5 rounded-[14px] px-4 py-2.5 text-[15px] font-bold transition-opacity active:opacity-70 disabled:opacity-50;
+  @apply inline-flex min-h-12 items-center justify-center gap-1.5 rounded-[14px] px-4 py-2.5 text-[15px] font-bold transition-[opacity,transform] duration-150 active:scale-[0.98] active:opacity-80 disabled:opacity-50;
 }
 @utility hint {
   @apply text-sm text-tg-hint;
 }
+
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+time, .tabular { font-variant-numeric: tabular-nums; }
+@keyframes enter-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+[data-enter] > * { animation: enter-up 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; animation-delay: calc(var(--i, 0) * 60ms); }
+@media (prefers-reduced-motion: reduce) { [data-enter] > * { animation: none; } }
+[data-enter] > :nth-child(2) { --i: 1; }
+[data-enter] > :nth-child(3) { --i: 2; }
+[data-enter] > :nth-child(4) { --i: 3; }
+[data-enter] > :nth-child(5) { --i: 4; }
+[data-enter] > :nth-child(n+6) { --i: 5; }

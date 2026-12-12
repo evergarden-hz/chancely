@@ -32,7 +32,9 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
 
   return (
     <div className="relative">
-      <div aria-hidden className="pointer-events-none absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
+        <div className="absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
+      </div>
       <div className="container-page relative max-w-5xl py-10 sm:py-16">
         <div className="grid overflow-hidden rounded-[32px] bg-surface shadow-[0_1px_2px_rgb(15_31_25/0.04),0_30px_60px_-30px_rgb(15_31_25/0.25)] md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
           <div className="relative overflow-hidden bg-gradient-to-br from-brand-600 to-brand-900 p-7 text-white sm:p-10">

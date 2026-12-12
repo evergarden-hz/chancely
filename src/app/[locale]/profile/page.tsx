@@ -28,7 +28,9 @@ export default async function ProfilePage({ params, searchParams }: { params: Pr
 
   return (
     <div className="relative overflow-x-clip">
-      <div aria-hidden className="pointer-events-none absolute -top-40 -right-40 size-[520px] rounded-full bg-accent-300/25 blur-[120px]" />
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
+        <div className="absolute -top-40 -right-40 size-[520px] rounded-full bg-accent-300/25 blur-[120px]" />
+      </div>
       <div className="container-page relative py-8 sm:py-14">
         <p className="eyebrow">{t("title")}</p>
         <h1 className="display-2 mt-3">{t.rich("titleRich", { em: (c) => <em>{c}</em> })}</h1>

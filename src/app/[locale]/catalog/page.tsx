@@ -99,9 +99,11 @@ export default async function Catalog({ params, searchParams }: { params: Promis
 
   return (
     <CatalogNav filters={f}>
-      <section className="relative overflow-hidden">
-        <div aria-hidden className="pointer-events-none absolute -top-48 -left-32 size-[480px] rounded-full bg-brand-200/40 blur-[110px]" />
-        <div aria-hidden className="pointer-events-none absolute -top-20 right-0 size-[380px] rounded-full bg-accent-300/25 blur-[110px]" />
+      <section className="relative">
+        <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
+          <div className="absolute -top-48 -left-32 size-[480px] rounded-full bg-brand-200/40 blur-[110px]" />
+          <div className="absolute -top-20 right-0 size-[380px] rounded-full bg-accent-300/25 blur-[110px]" />
+        </div>
         <div className="container-page relative pt-8 pb-6 sm:pt-14">
           <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
             <div>

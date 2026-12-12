@@ -47,7 +47,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
       <body className="flex min-h-dvh flex-col">
         <NextIntlClientProvider>
           <Header locale={locale} />
-          <main className="flex-1">{children}</main>
+          <main className="-mt-[72px] flex-1 pt-[72px]">{children}</main>
           <Footer />
         </NextIntlClientProvider>
       </body>

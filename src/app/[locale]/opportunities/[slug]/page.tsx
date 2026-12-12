@@ -67,7 +67,9 @@ export default async function OpportunityPage({ params }: { params: Params }) {
 
   return (
     <div className="relative">
-      <div aria-hidden className="pointer-events-none absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
+        <div className="absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
+      </div>
       <div className="container-page relative py-6 sm:py-10">
         <Link href="/catalog" className="inline-flex items-center gap-1.5 rounded-full bg-surface px-3.5 py-1.5 text-[13px] font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)] hover:bg-brand-50">
           <IconArrowRight className="size-4 rotate-180" /> {t("opp.backToCatalog")}

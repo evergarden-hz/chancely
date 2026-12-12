@@ -37,7 +37,9 @@ export default async function PortfolioPage({ params, searchParams }: { params: 
 
   return (
     <div className="relative">
-      <div aria-hidden className="pointer-events-none absolute -top-40 -left-40 size-[520px] rounded-full bg-accent-300/25 blur-[120px]" />
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
+        <div className="absolute -top-40 -left-40 size-[520px] rounded-full bg-accent-300/25 blur-[120px]" />
+      </div>
       <div className="container-page relative py-8 sm:py-14">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>

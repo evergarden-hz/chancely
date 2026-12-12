@@ -92,7 +92,7 @@ export default function ProfileScreen() {
             <p className="truncate text-[18px] font-extrabold tracking-[-0.02em]">{name}</p>
             {data.profile.username && <p className="truncate text-[13px] text-white/65">@{data.profile.username}</p>}
           </div>
-          <span className="ml-auto text-[28px] font-extrabold tracking-[-0.04em] tabular-nums">{pct}%</span>
+          <span className="ml-auto text-[28px] font-extrabold tracking-[-0.02em] tabular-nums">{pct}%</span>
         </div>
         <div className="relative mt-4 h-2 overflow-hidden rounded-full bg-white/15">
           <div className="h-full rounded-full bg-accent transition-[width] duration-500" style={{ width: `${pct}%` }} />

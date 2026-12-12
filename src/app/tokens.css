@@ -4,30 +4,30 @@
  * Dark values switch on [data-scheme="dark"] (the Mini App sets it from Telegram's theme).
  */
 @theme {
-  --color-olympiad: #8d2f4f;
-  --color-olympiad-soft: #f8e6ec;
-  --color-contest: #8a560d;
-  --color-contest-soft: #fbefdc;
-  --color-summer: #a2432a;
-  --color-summer-soft: #fbe7df;
-  --color-scholarship: #1d5d78;
-  --color-scholarship-soft: #e1eff4;
+  --color-olympiad: #c2185b;
+  --color-olympiad-soft: #ffe1ec;
+  --color-contest: #a85a00;
+  --color-contest-soft: #ffefc2;
+  --color-summer: #0b8466;
+  --color-summer-soft: #d4f7ea;
+  --color-scholarship: #1259e6;
+  --color-scholarship-soft: #dfeaff;
 
-  --color-urgent: #b4321f;
-  --color-urgent-soft: #fbe5e0;
-  --color-open: #1d6b4f;
-  --color-open-soft: #e2f1ea;
+  --color-urgent: #e5381f;
+  --color-urgent-soft: #ffe2dc;
+  --color-open: #11834a;
+  --color-open-soft: #d9f8e6;
 }
 
 [data-scheme="dark"] {
-  --color-olympiad: #f4a9c0;
-  --color-olympiad-soft: rgb(200 70 110 / 0.22);
+  --color-olympiad: #ff8ab5;
+  --color-olympiad-soft: rgb(255 70 140 / 0.2);
   --color-contest: #f1c27a;
   --color-contest-soft: rgb(220 150 40 / 0.2);
-  --color-summer: #f3a58e;
-  --color-summer-soft: rgb(220 100 70 / 0.2);
-  --color-scholarship: #9dd1e6;
-  --color-scholarship-soft: rgb(60 150 190 / 0.2);
+  --color-summer: #4fe0b5;
+  --color-summer-soft: rgb(40 210 160 / 0.18);
+  --color-scholarship: #8ab8ff;
+  --color-scholarship-soft: rgb(60 120 255 / 0.22);
   --color-urgent: #ff9a88;
   --color-urgent-soft: rgb(230 80 60 / 0.2);
   --color-open: #8fd9b6;

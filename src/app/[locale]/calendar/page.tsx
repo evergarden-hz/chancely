@@ -70,7 +70,7 @@ export default async function CalendarPage({ params, searchParams }: { params: P
                 <IconChevronRight className="size-5 rotate-180" />
               </Link>
               <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink capitalize">
-                {monthName(month, locale)} <span className="font-display font-medium text-brand-600 dark:text-brand-300 italic">{year}</span>
+                {monthName(month, locale)} <span className="font-display font-medium text-brand-600 dark:text-brand-300">{year}</span>
               </h2>
               <Link href={`/calendar?month=${shift(ym, 1)}`} className="grid size-10 place-items-center rounded-full bg-stone-100 text-ink hover:bg-stone-200" aria-label={t("catalog.next")}>
                 <IconChevronRight className="size-5" />

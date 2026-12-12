@@ -24,10 +24,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 const em = { em: (c: ReactNode) => <em>{c}</em> };
 
 const DOT: Record<string, string> = {
-  olympiad: "bg-[#d9a6e0]",
-  contest_grant: "bg-[#f2c46b]",
+  olympiad: "bg-[#ff8ab5]",
+  contest_grant: "bg-[#ffc533]",
   summer_program: "bg-accent-400",
-  scholarship: "bg-[#8cc7df]",
+  scholarship: "bg-[#8ab8ff]",
 };
 
 function topCountries(list: PublicOpportunity[], locale: Locale, n: number): string[] {
@@ -86,7 +86,12 @@ export default async function Home({ params, searchParams }: { params: Promise<{
             </div>
           </div>
 
-          <DepartureBoard t={tt} locale={locale} list={upcoming.slice(0, 5)} />
+          <div className="relative">
+            <span aria-hidden className="sticker pointer-events-none absolute z-10 grid size-12 place-items-center rounded-2xl bg-surface text-2xl shadow-[0_0_0_2px_var(--color-edge),0_4px_0_var(--color-edge-strong)] sm:size-14 sm:text-3xl -top-5 left-4 sm:-top-7 sm:-left-5" style={{ "--r": "-10deg", "--d": "0.35s" } as React.CSSProperties}>🏆</span>
+            <span aria-hidden className="sticker pointer-events-none absolute z-10 grid size-12 place-items-center rounded-2xl bg-surface text-2xl shadow-[0_0_0_2px_var(--color-edge),0_4px_0_var(--color-edge-strong)] sm:size-14 sm:text-3xl -top-6 right-6 sm:-top-8 sm:right-10" style={{ "--r": "8deg", "--d": "0.5s" } as React.CSSProperties}>🎓</span>
+            <span aria-hidden className="sticker pointer-events-none absolute z-10 grid size-12 place-items-center rounded-2xl bg-surface text-2xl shadow-[0_0_0_2px_var(--color-edge),0_4px_0_var(--color-edge-strong)] sm:size-14 sm:text-3xl -bottom-5 -right-1 sm:-bottom-7 sm:-right-4" style={{ "--r": "-6deg", "--d": "0.65s" } as React.CSSProperties}>🚀</span>
+            <DepartureBoard t={tt} locale={locale} list={upcoming.slice(0, 5)} />
+          </div>
         </div>
 
         <StatsBand
@@ -118,7 +123,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
             type="summer_program"
             count={counts.summer_program}
             label={t("typePlural.summer_program")}
-            className="bg-gradient-to-br from-[#fde3cf] to-[#f7b98a] dark:from-[#3d2419] dark:to-[#6e3a20]"
+            className="bg-gradient-to-br from-[#c9f7e6] to-[#7fe3c2] dark:from-[#0d3b31] dark:to-[#0f5a47]"
             numClass="text-summer"
           >
             <Chips items={topCountries(of("summer_program"), locale, 4)} tone="bg-white/60 text-ink dark:bg-white/10" />
@@ -204,7 +209,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
         <div className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-brand-600 via-brand-700 to-brand-900 px-6 py-14 text-center text-white shadow-[0_40px_80px_-40px_rgb(24_83_63/0.8)] sm:px-12 sm:py-20">
           <div aria-hidden className="pointer-events-none absolute -top-24 -right-16 size-72 rounded-full bg-white/[0.07]" />
           <div aria-hidden className="pointer-events-none absolute -bottom-32 -left-20 size-80 rounded-full bg-accent-400/25 blur-3xl" />
-          <h2 className="relative text-[34px] leading-[1.05] font-extrabold tracking-[-0.04em] sm:text-6xl [&_em]:font-display [&_em]:font-medium [&_em]:text-accent-300 [&_em]:italic">
+          <h2 className="relative text-[34px] leading-[1.05] font-extrabold tracking-[-0.02em] sm:text-6xl [&_em]:font-display [&_em]:font-medium [&_em]:text-accent-300">
             {t.rich("home.ctaTitle", em)}
           </h2>
           <div className="relative mx-auto mt-8 flex max-w-2xl flex-wrap justify-center gap-2">
@@ -222,7 +227,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
               {t("home.browse")} <IconArrowRight className="size-[18px]" />
             </Link>
           </div>
-          <p className="relative mt-5 text-[13px] text-brand-100/80">{t("home.ctaNote")}</p>
+          <p className="relative mt-5 text-[13px] text-white/75">{t("home.ctaNote")}</p>
         </div>
       </section>
     </>
@@ -280,14 +285,14 @@ function BentoOlympiad({ t, locale, count, list }: { t: T; locale: Locale; count
   return (
     <Link
       href="/catalog?type=olympiad"
-      className="group relative flex min-h-[260px] flex-col overflow-hidden rounded-[28px] bg-[#13241d] p-6 text-white transition-transform duration-300 hover:-translate-y-1 sm:p-7 lg:col-span-2"
+      className="group relative flex min-h-[260px] flex-col overflow-hidden rounded-[28px] bg-gradient-to-br from-[#ff5c8a] to-[#ff7a45] p-6 text-white shadow-[0_6px_0_#c93a63] transition-transform duration-300 hover:-translate-y-1 sm:p-7 lg:col-span-2"
     >
-      <div aria-hidden className="pointer-events-none absolute -top-20 -right-10 size-72 rounded-full bg-olympiad/40 blur-[90px]" />
+      <div aria-hidden className="pointer-events-none absolute -top-20 -right-10 size-72 rounded-full bg-[#ffd65c]/40 blur-[90px]" />
       <div aria-hidden className="pointer-events-none absolute -bottom-24 left-10 size-60 rounded-full bg-accent-500/20 blur-[80px]" />
       <div className="relative grid gap-6 sm:grid-cols-[auto_1fr] sm:items-end">
         <div>
           <span className="text-[20px] font-extrabold tracking-[-0.02em]">{t("typePlural.olympiad")}</span>
-          <span className="mt-1 block text-[64px] leading-none font-extrabold tracking-[-0.05em] text-[#e9c6ee] tabular-nums">{count}</span>
+          <span className="mt-1 block text-[64px] leading-none font-extrabold tracking-[-0.05em] text-white tabular-nums">{count}</span>
         </div>
         <ul className="space-y-2 rounded-[18px] bg-white/[0.06] p-3 ring-1 ring-white/10 backdrop-blur">
           {list.map((o) => {
@@ -342,7 +347,7 @@ function DepartureBoard({ t, locale, list }: { t: T; locale: Locale; list: Publi
   return (
     <div className="relative mx-auto w-full max-w-[560px] lg:mr-0">
       <div aria-hidden className="absolute inset-x-8 -bottom-4 h-10 rounded-[28px] bg-brand-900/20 blur-2xl" />
-      <div className="relative overflow-hidden rounded-[28px] bg-[#13241d] p-4 text-white shadow-[0_40px_80px_-40px_rgb(13_46_35/0.9)] sm:p-5">
+      <div className="relative overflow-hidden rounded-[28px] bg-[#14213d] p-4 text-white shadow-[0_40px_80px_-40px_rgb(20_33_61/0.9)] sm:p-5">
         <div aria-hidden className="pointer-events-none absolute -top-24 -right-16 size-64 rounded-full bg-brand-500/30 blur-[80px]" />
         <div className="relative flex items-center justify-between gap-3 px-1">
           <p className="flex items-center gap-2 text-[12px] font-extrabold tracking-[0.14em] text-white/90 uppercase">
@@ -374,8 +379,8 @@ function DepartureBoard({ t, locale, list }: { t: T; locale: Locale; list: Publi
                     {digits.map((d, i) => (
                       <span
                         key={i}
-                        className={`relative grid h-8 w-[20px] place-items-center rounded-[5px] bg-[#0b1813] text-[17px] font-extrabold tabular-nums shadow-[inset_0_-1px_0_rgb(255_255_255/0.06)] after:absolute after:inset-x-0 after:top-1/2 after:h-px after:bg-black/60 ${
-                          i < digits.length - String(days).length ? "text-white/15" : closing ? "text-accent-300" : "text-[#e8efe9]"
+                        className={`relative grid h-8 w-[20px] place-items-center rounded-[5px] bg-[#0b142a] text-[17px] font-extrabold tabular-nums shadow-[inset_0_-1px_0_rgb(255_255_255/0.06)] after:absolute after:inset-x-0 after:top-1/2 after:h-px after:bg-black/60 ${
+                          i < digits.length - String(days).length ? "text-white/15" : closing ? "text-accent-300" : "text-[#eef3fb]"
                         }`}
                       >
                         {d}
@@ -394,7 +399,7 @@ function DepartureBoard({ t, locale, list }: { t: T; locale: Locale; list: Publi
                   </span>
                   <span
                     className={`mr-1.5 hidden rounded-[7px] px-2 sm:inline-block py-1 text-[10px] font-extrabold tracking-[0.08em] whitespace-nowrap uppercase ${
-                      closing ? "bg-accent-500 text-white" : "bg-brand-500/25 text-[#bfe3cf]"
+                      closing ? "bg-accent-500 text-white" : "bg-brand-500/25 text-[#b5d2ff]"
                     }`}
                   >
                     {closing ? t("home.boardClosing") : t("home.boardOpen")}

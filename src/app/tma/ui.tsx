@@ -64,7 +64,7 @@ export function ScreenTitle({ eyebrow, children }: { eyebrow?: string; children:
   return (
     <header className="px-1 pt-1 pb-1">
       {eyebrow && <p className="text-[12px] font-extrabold tracking-[0.12em] text-accent uppercase">{eyebrow}</p>}
-      <h1 className="mt-1 text-[32px] leading-[1] font-extrabold tracking-[-0.045em] [&_em]:font-display [&_em]:font-medium [&_em]:tracking-[-0.02em] [&_em]:text-tg-accent [&_em]:italic">{children}</h1>
+      <h1 className="mt-1 text-[32px] leading-[1] font-extrabold tracking-[-0.02em] [&_em]:font-display [&_em]:font-medium [&_em]:tracking-[-0.02em] [&_em]:text-tg-accent">{children}</h1>
     </header>
   );
 }

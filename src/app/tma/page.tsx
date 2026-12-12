@@ -182,7 +182,7 @@ export default function CatalogScreen() {
           <option value="en">EN</option>
         </select>
         <p className="text-[15px] text-tg-hint">{hello}</p>
-        <h1 className="mt-1 text-[36px] leading-[1] font-extrabold tracking-[-0.045em] [&_em]:font-display [&_em]:font-medium [&_em]:tracking-[-0.02em] [&_em]:text-tg-accent [&_em]:italic">{t.rich("tma.headline", { em: (c) => <em>{c}</em> })}</h1>
+        <h1 className="mt-1 text-[36px] leading-[1] font-extrabold tracking-[-0.02em] [&_em]:font-display [&_em]:font-medium [&_em]:tracking-[-0.02em] [&_em]:text-tg-accent">{t.rich("tma.headline", { em: (c) => <em>{c}</em> })}</h1>
       </header>
 
       <div className="flex gap-2">

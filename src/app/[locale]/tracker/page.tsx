@@ -106,7 +106,7 @@ async function Item({ item, locale, plan }: { item: TrackerItem; locale: Locale;
       {o && d ? (
         <div className="flex gap-3">
           <span className={`flex w-12 shrink-0 flex-col items-center justify-center rounded-[12px] py-2 text-center ${STUB[d.stub.tone]}`}>
-            <span className="text-[20px] leading-none font-extrabold tracking-[-0.04em] tabular-nums">{d.stub.value}</span>
+            <span className="text-[20px] leading-none font-extrabold tracking-[-0.02em] tabular-nums">{d.stub.value}</span>
             <span className="mt-1 text-[9px] leading-tight font-semibold">{d.stub.unit}</span>
           </span>
           <div className="min-w-0">

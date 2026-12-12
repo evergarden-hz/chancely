@@ -111,6 +111,8 @@ export interface AppUser {
   role: (typeof USER_ROLES)[number];
   onboarding_completed_at: string | null;
   bot_blocked_at: string | null;
+  /** GoChance Pro is active while this is in the future (Telegram Stars). */
+  pro_until?: string | null;
   created_at: string;
 }
 

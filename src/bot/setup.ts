@@ -34,11 +34,12 @@ export async function configureBot(
   const webhook = `${site}/api/telegram/webhook`;
   const before = await api.getWebhookInfo();
   // Telegram never reveals the stored secret, so `force` re-sends it after the secret was changed.
-  const webhookChanged = opts.force || before.url !== webhook;
+  const updates = ["message", "callback_query", "pre_checkout_query"];
+  const webhookChanged = opts.force || before.url !== webhook || !updates.every((u) => before.allowed_updates?.includes(u as never));
   if (webhookChanged) {
     await api.setWebhook(webhook, {
       secret_token: secret,
-      allowed_updates: ["message", "callback_query"],
+      allowed_updates: updates as ("message" | "callback_query" | "pre_checkout_query")[],
       drop_pending_updates: opts.dropPendingUpdates ?? false,
     });
   }

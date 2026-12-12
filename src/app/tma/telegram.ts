@@ -65,6 +65,13 @@ export function openLink(url: string): void {
   else window.open(url, "_blank", "noopener,noreferrer");
 }
 
+/** t.me links open inside Telegram (e.g. the bot's /pro screen). */
+export function openTelegramLink(url: string): void {
+  const w = tg();
+  if (w?.initData) w.openTelegramLink(url);
+  else window.open(url, "_blank", "noopener,noreferrer");
+}
+
 export function confirmDialog(message: string): Promise<boolean> {
   return new Promise((resolve) => {
     try {

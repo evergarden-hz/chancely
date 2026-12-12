@@ -10,6 +10,9 @@ import { z } from "zod";
 import { addDays, isoDate, nonEmpty, todayInTashkent } from "./schemas/common";
 import { trackerItems, type TrackerItem } from "./tracker";
 import { translator } from "./translator";
+import { FREE_PLAN_LIMIT } from "./pro";
+import { isProUser } from "./pro-store";
+import { telegramBotLink } from "./site";
 import { tr, type Locale } from "./types";
 
 /** Applications that get a plan: still being prepared, with an exact deadline not yet passed. */
@@ -23,7 +26,7 @@ const STEP_COLS = "id, saved_id, kind, ref, title, params, due_on, due_edited, d
 
 /** Regenerate the auto steps of every active application from requirements + "Data for applications". */
 export async function syncPlanFor(userId: string, today = todayInTashkent()): Promise<void> {
-  const active = planned(await trackerItems(userId), today);
+  const { active } = await activeFor(userId, today);
   if (!active.length) return;
   const [data, achievements, stored] = await Promise.all([
     applicantDataOf(userId),
@@ -87,11 +90,22 @@ export function stepTitle(s: Pick<PlanStep, "kind" | "title" | "params">, req: T
   }
 }
 
+/**
+ * Applications in the plan. Free users get the FREE_PLAN_LIMIT nearest deadlines; `hidden`
+ * counts the rest (they stay in the tracker, they just get no plan until Pro).
+ */
+async function activeFor(userId: string, today: string) {
+  const [items, pro] = await Promise.all([trackerItems(userId), isProUser(userId)]);
+  const all = planned(items, today).sort((a, b) => a.opportunity!.application_deadline!.localeCompare(b.opportunity!.application_deadline!));
+  const active = pro ? all : all.slice(0, FREE_PLAN_LIMIT);
+  return { active, hidden: all.length - active.length };
+}
+
 /** "My plan": open steps of active applications, plus what was ticked in the last 7 days. */
 export async function planFor(userId: string, locale: Locale, today = todayInTashkent()) {
   await syncPlanFor(userId, today);
-  const active = planned(await trackerItems(userId), today);
-  if (!active.length) return { rows: [] as PlanRow[], applications: [] as { id: string; title: string }[] };
+  const { active, hidden } = await activeFor(userId, today);
+  if (!active.length) return { rows: [] as PlanRow[], applications: [] as { id: string; title: string }[], hidden, proUrl: null as string | null };
   const steps = must(await db().from("plan_steps").select(STEP_COLS).eq("user_id", userId).in("saved_id", active.map((a) => a.id)).order("due_on")) as PlanStep[];
   const bySaved = new Map(active.map((a) => [a.id, a]));
   const since = `${addDays(today, -7)}T00:00:00Z`;
@@ -112,7 +126,7 @@ export async function planFor(userId: string, locale: Locale, today = todayInTas
         opportunity: { title: tr(o.title, locale), slug: o.slug, deadline: formatDate(o.application_deadline, locale) },
       };
     });
-  return { rows, applications: active.map((a) => ({ id: a.id, title: tr(a.opportunity!.title, locale) })) };
+  return { rows, applications: active.map((a) => ({ id: a.id, title: tr(a.opportunity!.title, locale) })), hidden, proUrl: hidden ? telegramBotLink("pro") : null };
 }
 export type PlanView = Awaited<ReturnType<typeof planFor>>;
 

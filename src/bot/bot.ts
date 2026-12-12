@@ -160,6 +160,12 @@ export function createBot(token: string, opts: { apiRoot?: string } = {}): Bot<B
   });
 
   // Search paging.
+  bot.callbackQuery(/^p:(\d{1,3})$/, async (ctx) => {
+    await ctx.answerCallbackQuery();
+    await ctx.editMessageReplyMarkup().catch(() => undefined);
+    await sendPicks(ctx, Number(ctx.match[1]));
+  });
+
   bot.callbackQuery(/^q:(\d{1,3})$/, async (ctx) => {
     const q = (await ctx.session).q;
     await ctx.answerCallbackQuery();
@@ -224,13 +230,19 @@ export function createBot(token: string, opts: { apiRoot?: string } = {}): Bot<B
   return bot;
 }
 
-async function sendPicks(ctx: BotContext) {
-  const picks = await picksFor(ctx.user, 5);
-  if (!picks.length) return void (await ctx.reply(ctx.t("bot.noPicks")));
+const PICKS = 5;
+
+/** Picks from `offset`: "More picks" pages on to the next five instead of repeating the first ones. */
+async function sendPicks(ctx: BotContext, offset = 0) {
+  const all = await picksFor(ctx.user, offset + PICKS + 1);
+  const picks = all.slice(offset, offset + PICKS);
+  if (!picks.length) return void (await ctx.reply(ctx.t(offset ? "bot.picksEnd" : "bot.noPicks")));
   for (const o of picks) {
     await ctx.reply(cardText(o, ctx.t, ctx.locale, o.match), { parse_mode: "HTML", reply_markup: cardKeyboard(o, ctx.t, false), link_preview_options: { is_disabled: true } });
   }
-  await ctx.reply(ctx.t("bot.morePicks"));
+  if (all.length > offset + PICKS) {
+    await ctx.reply(ctx.t("bot.morePicks"), { reply_markup: new InlineKeyboard().text(ctx.t("bot.morePicksBtn"), `p:${offset + PICKS}`) });
+  } else await ctx.reply(ctx.t("bot.picksEnd"));
 }
 
 async function search(ctx: BotContext, q: string, page: number, edit: boolean) {

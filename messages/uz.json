@@ -678,6 +678,8 @@
     "profileSaved": "Profil saqlandi! Siz uchun eng mos imkoniyatlar:",
     "noPicks": "Hozircha profilingizga mos ochiq imkoniyat topilmadi. Soʻz yozib qidirib koʻring yoki /settings orqali profilni oʻzgartiring.",
     "morePicks": "Yana tanlov: /picks",
+    "morePicksBtn": "Yana tanlov",
+    "picksEnd": "Siz uchun boshqa mos dasturlar qolmadi. /picks — boshidan koʻrsatish.",
     "save": "💾 Saqlash",
     "saved": "✅ Saqlangan",
     "notInterested": "🙅 Qiziq emas",

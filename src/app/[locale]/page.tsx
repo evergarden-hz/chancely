@@ -106,6 +106,8 @@ export default async function Home({ params, searchParams }: { params: Promise<{
         />
       </section>
 
+      {!isPro(user) && <ProPromo url={telegramBotLink("pro")} />}
+
       {/* ───────────── Categories bento ───────────── */}
       <section className="container-page mt-20 sm:mt-28">
         <p className="eyebrow">{t("home.categoriesEyebrow")}</p>
@@ -171,8 +173,6 @@ export default async function Home({ params, searchParams }: { params: Promise<{
           </div>
         </section>
       )}
-
-      {!isPro(user) && <ProPromo url={telegramBotLink("pro")} />}
 
       {/* ───────────── Path ───────────── */}
       <section className="mt-24 bg-surface py-20 sm:mt-32 sm:py-28">

@@ -3,7 +3,8 @@ import { deadlineSummary, type DeadlineSummary } from "../deadline";
 import { countryName, formatDate } from "../format";
 import type { MatchResult } from "../matching";
 import { opportunityFacts } from "../opportunity-facts";
-import { siteUrl } from "../site";
+import { isPro } from "../pro";
+import { siteUrl, telegramBotLink } from "../site";
 import { MESSAGES, translator, type T } from "../translator";
 import { tr, type Achievement, type AppUser, type Locale, type PublicOpportunity, type SavedOpportunity } from "../types";
 
@@ -63,6 +64,9 @@ export interface TmaMe {
   language: Locale;
   grade: number | null;
   hasProfile: boolean;
+  /** Pro subscribers never see the Pro promo. */
+  pro: boolean;
+  proUrl: string | null;
 }
 
 export function placeOf(o: PublicOpportunity, t: T, locale: Locale): string {
@@ -124,7 +128,7 @@ export function toAchievement(a: Achievement, locale: Locale) {
 }
 
 export function meOf(user: AppUser, hasProfile: boolean): TmaMe {
-  return { firstName: user.first_name, language: user.language, grade: user.grade, hasProfile };
+  return { firstName: user.first_name, language: user.language, grade: user.grade, hasProfile, pro: isPro(user), proUrl: telegramBotLink("pro") };
 }
 
 /** Namespaces the Mini App renders on the client. */
@@ -132,7 +136,7 @@ const CLIENT_NAMESPACES = [
   "tma", "nav", "type", "typePlural", "subject", "format", "level", "funding", "cost", "mode", "deadline",
   "verification", "status", "achievementType", "reason", "catalog", "opp", "tracker", "portfolio", "errors",
   "profile", "outcome", "plan", "goal", "region", "budget", "english", "prepare", "prepStatus",
-  "applicant", "testKind", "essayTag", "recommenderStatus", "documentKind", "exams", "trajectories",
+  "pro", "applicant", "testKind", "essayTag", "recommenderStatus", "documentKind", "exams", "trajectories",
 ] as const;
 
 export function clientMessages(locale: Locale): Record<string, unknown> {

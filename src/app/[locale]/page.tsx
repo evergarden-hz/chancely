@@ -5,6 +5,8 @@ import { IconArrowRight, IconBell, IconSearch, IconStar, IconFile, TYPE_ICON } f
 import { OpportunityCard } from "@/components/OpportunityCard";
 import { Link } from "@/i18n/navigation";
 import { getCurrentUser } from "@/lib/auth/session";
+import { isPro } from "@/lib/pro";
+import { ProPromo } from "@/components/ProPromo";
 import { OPPORTUNITY_TYPES } from "@/lib/constants";
 import { deadlineSummary } from "@/lib/deadline";
 import { countryName, INTL_LOCALE } from "@/lib/format";
@@ -169,6 +171,8 @@ export default async function Home({ params, searchParams }: { params: Promise<{
           </div>
         </section>
       )}
+
+      {!isPro(user) && <ProPromo url={telegramBotLink("pro")} />}
 
       {/* ───────────── Path ───────────── */}
       <section className="mt-24 bg-surface py-20 sm:mt-32 sm:py-28">

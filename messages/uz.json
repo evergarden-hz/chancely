@@ -1049,6 +1049,9 @@
     "readFull": "Toʻliq matn va tahlil GoChance Pro’da.",
     "upsell": "Bu GoChance Pro funksiyasi.",
     "cta": "Telegramda rasmiylashtirish",
-    "planLimit": "Pro’siz reja eng yaqin {n} ta ariza uchun tuziladi. Yana {hidden} tasi — Pro’da."
+    "planLimit": "Pro’siz reja eng yaqin {n} ta ariza uchun tuziladi. Yana {hidden} tasi — Pro’da.",
+    "promoTitle": "GoChance Pro:",
+    "promoText": "qabul qilinganlarning tahlilli esselari, yangi dasturlar haqida o'sha kuniyoq xabar va barcha arizalar uchun reja. Oyiga 199 ⭐ dan.",
+    "promoHide": "Yashirish"
   }
 }

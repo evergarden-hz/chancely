@@ -61,7 +61,7 @@ const TYPE_ON: Record<string, string> = {
 };
 
 /** The quiet Pro card sits after this many catalogue cards (never on top, never a popup). */
-const PROMO_AFTER = 6;
+const PROMO_AFTER = 3;
 
 function ProPromoCard({ url }: { url: string }) {
   const t = useTranslations("pro");

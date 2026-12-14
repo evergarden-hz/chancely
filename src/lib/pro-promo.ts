@@ -3,7 +3,7 @@
  * Browser-only (localStorage); shared by the site and the Mini App.
  */
 const KEY = "gc-pro-promo-hidden-at";
-export const PROMO_SNOOZE_DAYS = 30;
+export const PROMO_SNOOZE_DAYS = 2;
 
 export function promoSnoozed(now = Date.now()): boolean {
   try {

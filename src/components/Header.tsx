@@ -2,6 +2,8 @@ import { getTranslations } from "next-intl/server";
 import { Suspense } from "react";
 import { Link } from "@/i18n/navigation";
 import { getCurrentUser } from "@/lib/auth/session";
+import { isPro } from "@/lib/pro";
+import { telegramBotLink } from "@/lib/site";
 import { BRAND } from "@/lib/brand";
 import { logout } from "@/app/actions/auth";
 import { CloseMenus } from "./CloseMenus";
@@ -12,6 +14,7 @@ import { ThemeToggle } from "./ThemeToggle";
 export async function Header({ locale }: { locale: string }) {
   const t = await getTranslations("nav");
   const user = await getCurrentUser();
+  const proUrl = isPro(user) ? null : telegramBotLink("pro");
 
   const main = [
     { href: "/catalog", label: t("catalog") },
@@ -68,6 +71,11 @@ export async function Header({ locale }: { locale: string }) {
         </nav>
 
         <div className="ml-auto flex items-center gap-2 xl:ml-0">
+          {proUrl && (
+            <a href={proUrl} target="_blank" rel="noopener" title="GoChance Pro" className="inline-flex min-h-9 items-center gap-1 rounded-full bg-accent-400 px-3 text-[13px] font-extrabold whitespace-nowrap text-ink transition-transform hover:-translate-y-px">
+              ⭐ Pro
+            </a>
+          )}
           <Suspense>
             <LanguageSwitcher />
           </Suspense>

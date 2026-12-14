@@ -10,14 +10,14 @@ export function ProPromo({ url }: { url: string | null }) {
   useEffect(() => setShow(!promoSnoozed()), []);
   if (!url || !show) return null;
   return (
-    <section className="container-page mt-16" aria-label="GoChance Pro">
-      <div className="flex flex-col gap-3 rounded-[18px] bg-brand-50 px-5 py-4 sm:flex-row sm:items-center sm:gap-5">
+    <section className="container-page mt-12" aria-label="GoChance Pro">
+      <div className="flex flex-col gap-3 rounded-[18px] bg-accent-100 px-5 py-4 ring-1 ring-accent-300 dark:bg-accent-500/15 sm:flex-row sm:items-center sm:gap-5">
         <span aria-hidden className="text-[22px]">⭐</span>
         <p className="flex-1 text-[14px] leading-snug text-ink">
           <b className="font-extrabold">{t("promoTitle")}</b> {t("promoText")}
         </p>
         <div className="flex shrink-0 items-center gap-4">
-          <a href={url} target="_blank" rel="noopener" className="text-[14px] font-extrabold text-brand-700 underline dark:text-brand-300">{t("cta")}</a>
+          <a href={url} target="_blank" rel="noopener" className="btn-primary min-h-10 rounded-[12px] px-4 text-[14px]">{t("cta")}</a>
           <button
             type="button"
             className="text-[13px] font-semibold text-muted hover:text-ink"

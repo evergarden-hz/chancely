@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useTranslations } from "use-intl";
 import { IconClose, IconFilters, IconSearch, IconSparkle, TYPE_ICON } from "@/components/icons";
 import {
@@ -16,7 +16,8 @@ import {
 } from "@/lib/catalog-filters";
 import { OPPORTUNITY_FORMATS, OPPORTUNITY_TYPES, SUBJECTS } from "@/lib/constants";
 import type { TmaCard, TmaSaved } from "@/lib/tma/present";
-import { haptic } from "./telegram";
+import { promoSnoozed, snoozePromo } from "@/lib/pro-promo";
+import { haptic, openTelegramLink } from "./telegram";
 import { useMainButton, useTma } from "./TmaRoot";
 import { Empty, ErrorBox, OpportunityCard } from "./ui";
 
@@ -58,6 +59,30 @@ const TYPE_ON: Record<string, string> = {
   summer_program: "bg-summer text-white",
   scholarship: "bg-scholarship text-white",
 };
+
+/** The quiet Pro card sits after this many catalogue cards (never on top, never a popup). */
+const PROMO_AFTER = 6;
+
+function ProPromoCard({ url }: { url: string }) {
+  const t = useTranslations("pro");
+  const [show, setShow] = useState(false);
+  useEffect(() => setShow(!promoSnoozed()), []);
+  if (!show) return null;
+  return (
+    <div className="flex items-start gap-3 rounded-[14px] bg-tg-section px-3.5 py-3 text-[13px] leading-snug">
+      <span aria-hidden className="text-[18px]">⭐</span>
+      <div className="flex-1">
+        <p>
+          <b className="font-extrabold">{t("promoTitle")}</b> {t("promoText")}
+        </p>
+        <div className="mt-2 flex gap-4 font-bold">
+          <button type="button" className="text-tg-link" onClick={() => { haptic.select(); openTelegramLink(url); }}>{t("cta")}</button>
+          <button type="button" className="text-tg-hint" onClick={() => { snoozePromo(); setShow(false); }}>{t("promoHide")}</button>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export default function CatalogScreen() {
   const t = useTranslations();
@@ -277,8 +302,11 @@ export default function CatalogScreen() {
         <>
           <p className="px-1 text-[13px] font-bold tracking-[0.08em] text-tg-hint uppercase">{t("catalog.found", { count: page.total })}</p>
           <div className="space-y-2.5">
-            {page.items.map((c) => (
-              <OpportunityCard key={c.id} card={c} onToggleSave={() => void toggleSave(c)} />
+            {page.items.map((c, i) => (
+              <Fragment key={c.id}>
+                <OpportunityCard card={c} onToggleSave={() => void toggleSave(c)} />
+                {i === PROMO_AFTER - 1 && !me.pro && me.proUrl && <ProPromoCard url={me.proUrl} />}
+              </Fragment>
             ))}
           </div>
           <div ref={sentinel} aria-hidden />

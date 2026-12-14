@@ -1049,6 +1049,9 @@
     "readFull": "The full text and breakdown are in GoChance Pro.",
     "upsell": "This is a GoChance Pro feature.",
     "cta": "Get it in Telegram",
-    "planLimit": "Without Pro the plan covers your {n} nearest applications. {hidden} more with Pro."
+    "planLimit": "Without Pro the plan covers your {n} nearest applications. {hidden} more with Pro.",
+    "promoTitle": "GoChance Pro:",
+    "promoText": "essays of admitted students with analysis, same-day alerts on new programmes and a plan for all your applications. From 199 ⭐ a month.",
+    "promoHide": "Hide"
   }
 }

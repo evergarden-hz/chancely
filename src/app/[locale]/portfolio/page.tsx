@@ -37,9 +37,6 @@ export default async function PortfolioPage({ params, searchParams }: { params: 
 
   return (
     <div className="relative">
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
-        <div className="absolute -top-40 -left-40 size-[520px] rounded-full bg-accent-300/25 blur-[120px]" />
-      </div>
       <div className="container-page relative py-8 sm:py-14">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
@@ -48,7 +45,7 @@ export default async function PortfolioPage({ params, searchParams }: { params: 
             <p className="mt-4 max-w-xl text-[16px] leading-relaxed text-muted">{t("lead")}</p>
           </div>
           {items.length > 0 && (
-            <a href={`/api/portfolio/pdf?locale=${locale}`} className="btn-primary h-12 rounded-[14px] px-6">
+            <a href={`/api/portfolio/pdf?locale=${locale}`} className="btn-primary h-12 rounded-none px-6">
               <IconFile className="size-[18px]" /> {t("pdf")}
             </a>
           )}
@@ -59,7 +56,7 @@ export default async function PortfolioPage({ params, searchParams }: { params: 
             {items.length > 0 && (
               <dl className="mb-6 grid grid-cols-3 gap-2">
                 {([[items.length, t("statAll")], [withProof, t("statProof")], [intl, t("statIntl")]] as const).map(([n, l], i) => (
-                  <div key={l} className="rounded-[20px] bg-surface px-4 py-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.2)] sm:px-5">
+                  <div key={l} className="rounded-none bg-surface px-4 py-4 shadow-[inset_0_0_0_1px_var(--color-edge)] sm:px-5">
                     <dd className={`text-[34px] leading-none font-extrabold tracking-[-0.05em] tabular-nums ${i === 0 ? "text-accent-500" : "text-brand-700 dark:text-brand-300"}`}>{n}</dd>
                     <dt className="mt-1 text-[13px] font-semibold text-muted">{l}</dt>
                   </div>
@@ -79,7 +76,7 @@ export default async function PortfolioPage({ params, searchParams }: { params: 
           </div>
 
           <aside className="surface p-5 sm:p-6 lg:sticky lg:top-24">
-            <h2 className="flex items-center gap-2 text-[20px] font-extrabold tracking-[-0.03em] text-ink">
+            <h2 className="flex items-center gap-2 text-[20px] tracking-[-0.03em] text-ink">
               <span className="grid size-8 place-items-center rounded-full bg-brand-700 text-white"><IconPlus className="size-4" /></span>
               {t("add")}
             </h2>

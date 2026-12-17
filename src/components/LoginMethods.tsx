@@ -22,9 +22,9 @@ export async function LoginMethods({ user, locale, linked, error }: { user: AppU
 
   return (
     <section className="surface space-y-4 p-5">
-      <h2 className="text-[16px] font-extrabold tracking-[-0.02em] text-ink">{t("loginMethods")}</h2>
-      {linked && <p role="status" className="rounded-[12px] bg-brand-50 px-3 py-2 text-[13px] text-brand-900">{t("linkedOk")}</p>}
-      {errorText && <p role="alert" className="rounded-[12px] bg-red-50 px-3 py-2 text-[13px] text-red-800">{errorText}</p>}
+      <h2 className="text-[16px] tracking-[-0.02em] text-ink">{t("loginMethods")}</h2>
+      {linked && <p role="status" className="rounded-none bg-brand-50 px-3 py-2 text-[13px] text-brand-900">{t("linkedOk")}</p>}
+      {errorText && <p role="alert" className="rounded-none bg-red-50 px-3 py-2 text-[13px] text-red-800">{errorText}</p>}
       <div className="space-y-2">
         {row(t("methodTelegram"), user.telegram_id === null ? null : user.telegram_username ? `@${user.telegram_username}` : "✓")}
         {row(t("methodEmail"), user.auth_user_id ? user.email ?? "✓" : null)}

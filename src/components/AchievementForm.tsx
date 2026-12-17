@@ -82,10 +82,10 @@ export function AchievementForm({ initial, today, onDone }: { initial?: Achievem
       </label>
       <label className="block">
         <span className="label">{t("portfolio.proof")}</span>
-        <input type="file" name="file" accept={PROOF_MIME_TYPES.join(",")} className="block w-full rounded-[14px] border-2 border-dashed border-stone-900/10 p-2 text-[13px] text-muted file:mr-3 file:rounded-[10px] file:border-0 file:bg-brand-50 file:px-3 file:py-2 file:font-bold file:text-brand-700" />
+        <input type="file" name="file" accept={PROOF_MIME_TYPES.join(",")} className="block w-full rounded-none border-2 border-dashed border-stone-900/10 p-2 text-[13px] text-muted file:mr-3 file:rounded-none file:border-0 file:bg-brand-50 file:px-3 file:py-2 file:font-bold file:text-brand-700" />
       </label>
       <div className="flex items-center gap-3">
-        <button className="btn-primary h-12 rounded-[14px] px-6" disabled={pending}>{t("portfolio.save")}</button>
+        <button className="btn-primary h-12 rounded-none px-6" disabled={pending}>{t("portfolio.save")}</button>
         <span aria-live="polite" className="text-sm">
           {state.ok && !pending && <span className="font-semibold text-open">{t("profile.saved")}</span>}
           {state.error && (

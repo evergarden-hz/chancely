@@ -36,7 +36,7 @@ export default async function EssaysPage({ params }: { params: Promise<{ locale:
         <ul className="mt-10 max-w-3xl space-y-6">
           {essays.map((e) => (
             <li key={e.id} className="surface p-5 sm:p-7">
-              <h2 className="text-[18px] font-extrabold text-ink">
+              <h2 className="text-[18px] text-ink">
                 {e.opportunity ? <Link href={`/opportunities/${e.opportunity.slug}`} className="hover:underline">{e.program}</Link> : e.program}
                 {e.year ? <span className="ml-2 text-[14px] font-semibold text-muted">{e.year}</span> : null}
               </h2>
@@ -47,8 +47,8 @@ export default async function EssaysPage({ params }: { params: Promise<{ locale:
                 <ProNote url={proUrl} text={t("readFull")} />
               ) : (
                 e.analysis && (
-                  <div className="mt-5 rounded-[14px] bg-brand-50 p-4">
-                    <h3 className="text-[14px] font-extrabold text-brand-700 dark:text-brand-300">{t("analysis")}</h3>
+                  <div className="mt-5 rounded-none bg-brand-50 p-4">
+                    <h3 className="text-[14px] font-medium text-brand-700 dark:text-brand-300">{t("analysis")}</h3>
                     <p className="mt-2 text-[14px] leading-relaxed whitespace-pre-line text-ink">{e.analysis}</p>
                   </div>
                 )

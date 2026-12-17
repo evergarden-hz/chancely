@@ -1,35 +1,35 @@
 /*
  * Shared design tokens: imported by the website (globals.css) and the Mini App (tma.css).
- * Category colours are muted on purpose: they label, they don't shout.
+ * Category colours are muted, inky tones on purpose: they label, they don't shout.
  * Dark values switch on [data-scheme="dark"] (the Mini App sets it from Telegram's theme).
  */
 @theme {
-  --color-olympiad: #c2185b;
-  --color-olympiad-soft: #ffe1ec;
-  --color-contest: #a85a00;
-  --color-contest-soft: #ffefc2;
-  --color-summer: #0b8466;
-  --color-summer-soft: #d4f7ea;
-  --color-scholarship: #1259e6;
-  --color-scholarship-soft: #dfeaff;
+  --color-olympiad: #9b2f45;
+  --color-olympiad-soft: #f3dde0;
+  --color-contest: #8a5a08;
+  --color-contest-soft: #f2e6c9;
+  --color-summer: #2c6b57;
+  --color-summer-soft: #d9e9df;
+  --color-scholarship: #2f4f8f;
+  --color-scholarship-soft: #dde3ef;
 
-  --color-urgent: #e5381f;
-  --color-urgent-soft: #ffe2dc;
-  --color-open: #11834a;
-  --color-open-soft: #d9f8e6;
+  --color-urgent: #b3261e;
+  --color-urgent-soft: #f5dcd6;
+  --color-open: #3f6c35;
+  --color-open-soft: #e2ecd6;
 }
 
 [data-scheme="dark"] {
-  --color-olympiad: #ff8ab5;
-  --color-olympiad-soft: rgb(255 70 140 / 0.2);
-  --color-contest: #f1c27a;
+  --color-olympiad: #e69aa8;
+  --color-olympiad-soft: rgb(230 120 140 / 0.16);
+  --color-contest: #e2bd78;
   --color-contest-soft: rgb(220 150 40 / 0.2);
-  --color-summer: #4fe0b5;
+  --color-summer: #8fcfb6;
   --color-summer-soft: rgb(40 210 160 / 0.18);
-  --color-scholarship: #8ab8ff;
-  --color-scholarship-soft: rgb(60 120 255 / 0.22);
-  --color-urgent: #ff9a88;
+  --color-scholarship: #a9bce6;
+  --color-scholarship-soft: rgb(120 150 220 / 0.18);
+  --color-urgent: #f0a093;
   --color-urgent-soft: rgb(230 80 60 / 0.2);
-  --color-open: #8fd9b6;
+  --color-open: #b4d79a;
   --color-open-soft: rgb(60 170 120 / 0.2);
 }

@@ -16,7 +16,7 @@ export async function StoryCard({ s, opp, back }: { s: PublicStory; opp?: { slug
   return (
     <article className="surface space-y-3 p-5">
       <p className="flex flex-wrap items-center gap-2 text-[13px]">
-        <span className="rounded-full bg-open-soft px-2 py-0.5 font-bold text-open">{t(`outcome_${s.outcome}`)} · {s.year}</span>
+        <span className="rounded-none bg-open-soft px-2 py-0.5 font-bold text-open">{t(`outcome_${s.outcome}`)} · {s.year}</span>
         <span className="font-semibold text-muted">{s.name ?? t("anonymous")}</span>
         {opp && <Link href={`/opportunities/${opp.slug}`} className="font-bold text-brand-700 hover:underline dark:text-brand-300">{opp.title}</Link>}
       </p>

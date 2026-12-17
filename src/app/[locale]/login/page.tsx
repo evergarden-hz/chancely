@@ -32,20 +32,17 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
 
   return (
     <div className="relative">
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
-        <div className="absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
-      </div>
       <div className="container-page relative max-w-5xl py-10 sm:py-16">
-        <div className="grid overflow-hidden rounded-[32px] bg-surface shadow-[0_1px_2px_rgb(15_31_25/0.04),0_30px_60px_-30px_rgb(15_31_25/0.25)] md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-          <div className="relative overflow-hidden bg-gradient-to-br from-brand-600 to-brand-900 p-7 text-white sm:p-10">
+        <div className="grid overflow-hidden rounded-none bg-surface shadow-[inset_0_0_0_1px_var(--color-edge)] md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+          <div className="relative overflow-hidden bg-brand-800 p-7 text-white sm:p-10">
             <div aria-hidden className="pointer-events-none absolute -right-16 -bottom-20 size-64 rounded-full bg-accent-400/30 blur-3xl" />
             <p className="relative text-[11px] font-extrabold tracking-[0.14em] text-white/60 uppercase">{t("eyebrow")}</p>
-            <h1 className="relative mt-3 text-[34px] leading-[1.05] font-extrabold tracking-[-0.02em] sm:text-[44px] [&_em]:font-display [&_em]:font-medium [&_em]:text-accent-300">
+            <h1 className="relative mt-3 text-[34px] leading-[1.05] tracking-[-0.02em] sm:text-[44px] [&_em]:font-display [&_em]:font-medium [&_em]:text-accent-300">
               {t.rich("headline", { em: (c) => <em>{c}</em> })}
             </h1>
             <ul className="relative mt-8 space-y-3">
               {([["site", IconCompass], ["bot", IconBell], ["app", IconStar]] as const).map(([k, Icon]) => (
-                <li key={k} className="flex items-center gap-3 rounded-[16px] bg-white/[0.08] px-4 py-3 ring-1 ring-white/10">
+                <li key={k} className="flex items-center gap-3 rounded-none bg-white/[0.08] px-4 py-3 ring-1 ring-white/10">
                   <span className="grid size-9 shrink-0 place-items-center rounded-full bg-white/15"><Icon className="size-[18px]" /></span>
                   <span className="text-[14px] font-semibold">{t(`place_${k}`)}</span>
                 </li>
@@ -53,14 +50,14 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
             </ul>
           </div>
           <div className="flex flex-col justify-center p-7 text-center sm:p-10">
-            <h2 className="text-[24px] font-extrabold tracking-[-0.03em] text-ink">{t("title")}</h2>
+            <h2 className="text-[24px] tracking-[-0.03em] text-ink">{t("title")}</h2>
             {sp.next && <p className="mt-2 text-[14px] font-semibold text-accent-600">{t("required")}</p>}
             <p className="mt-3 text-[14px] leading-relaxed text-muted">{t("lead")}</p>
             {errorText && (
-              <p role="alert" className="mt-4 rounded-[14px] bg-red-50 px-4 py-3 text-sm text-red-800">{errorText}</p>
+              <p role="alert" className="mt-4 rounded-none bg-red-50 px-4 py-3 text-sm text-red-800">{errorText}</p>
             )}
             {sp.notice === "confirmed" && (
-              <p role="status" className="mt-4 rounded-[14px] bg-brand-50 px-4 py-3 text-sm text-brand-900">{t("confirmed")}</p>
+              <p role="status" className="mt-4 rounded-none bg-brand-50 px-4 py-3 text-sm text-brand-900">{t("confirmed")}</p>
             )}
             <div className="mt-6">
               <EmailAuthForm locale={locale} next={next} />
@@ -87,7 +84,7 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
         </div>
 
         {devLoginEnabled() && (
-          <form action={devLogin} className="mx-auto mt-6 max-w-md space-y-3 rounded-[24px] border-2 border-dashed border-stone-900/10 p-5">
+          <form action={devLogin} className="mx-auto mt-6 max-w-md space-y-3 rounded-none border-2 border-dashed border-stone-900/10 p-5">
             <p className="text-[13px] font-bold text-muted">{t("dev")}</p>
             <input type="hidden" name="locale" value={locale} />
             <input type="hidden" name="next" value={next} />
@@ -95,7 +92,7 @@ export default async function LoginPage({ params, searchParams }: { params: Prom
               <input name="telegram_id" defaultValue="1000001" inputMode="numeric" className="input" aria-label="telegram_id" />
               <input name="first_name" defaultValue="Test" className="input" aria-label="first_name" />
             </div>
-            <button className="btn-secondary w-full rounded-[14px]">Dev login</button>
+            <button className="btn-secondary w-full rounded-none">Dev login</button>
           </form>
         )}
       </div>

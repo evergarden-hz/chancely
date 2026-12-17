@@ -38,7 +38,7 @@ export function SuggestForm({ about }: { about?: string }) {
         <textarea name="comment" rows={4} maxLength={2000} className="input" />
       </label>
       <div className="flex items-center gap-3">
-        <button className="btn-primary h-12 rounded-[14px] px-7" disabled={pending}>{t("suggest.send")}</button>
+        <button className="btn-primary h-12 rounded-none px-7" disabled={pending}>{t("suggest.send")}</button>
         {state.error && <span className="text-sm text-red-700">{t(`errors.${state.error}`)}</span>}
       </div>
     </form>

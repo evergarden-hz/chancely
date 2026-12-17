@@ -62,66 +62,60 @@ export default async function OpportunityPage({ params }: { params: Params }) {
 
   const hiddenId = <input type="hidden" name="opportunity_id" value={o.id} />;
   const d = deadlineSummary(o, t as unknown as T, locale);
-  const stubTone = { urgent: "from-accent-400 to-accent-600", open: "from-brand-600 to-brand-800", muted: "from-stone-500 to-stone-700" }[d.stub.tone];
+  const stubTone = { urgent: "bg-[#9b2f22]", open: "bg-[#232220] dark:bg-brand-200", muted: "bg-stone-600" }[d.stub.tone];
   const applyHref = o.application_url ?? o.official_url;
 
   return (
     <div className="relative">
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
-        <div className="absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
-      </div>
       <div className="container-page relative py-6 sm:py-10">
-        <Link href="/catalog" className="inline-flex items-center gap-1.5 rounded-full bg-surface px-3.5 py-1.5 text-[13px] font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)] hover:bg-brand-50">
+        <Link href="/catalog" className="inline-flex items-center gap-1.5 rounded-none bg-surface px-3.5 py-1.5 text-[13px] font-bold text-ink shadow-[inset_0_0_0_1px_var(--color-edge)] hover:bg-brand-50">
           <IconArrowRight className="size-4 rotate-180" /> {t("opp.backToCatalog")}
         </Link>
 
         {/* ── boarding pass ── */}
-        <div className="relative mt-5 grid overflow-hidden rounded-[32px] bg-surface shadow-[0_1px_2px_rgb(15_31_25/0.04),0_30px_60px_-30px_rgb(15_31_25/0.25)] lg:grid-cols-[minmax(0,1fr)_340px]">
+        <div className="relative mt-5 grid overflow-hidden rounded-none bg-surface shadow-[inset_0_0_0_1px_var(--color-edge)] lg:grid-cols-[minmax(0,1fr)_340px]">
           <div className="relative p-6 sm:p-10">
             <TypeLabel type={o.type} label={t(`type.${o.type}`)} />
-            <h1 className="mt-4 text-[32px] leading-[1.05] font-extrabold tracking-[-0.02em] text-ink sm:text-[48px]">{tr(o.title, locale)}</h1>
+            <h1 className="mt-4 text-[32px] leading-[1.05] tracking-[-0.02em] text-ink sm:text-[48px]">{tr(o.title, locale)}</h1>
             <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-muted">{tr(o.short_description, locale)}</p>
             <div className="mt-6 flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-stone-100 px-3 py-1.5 text-[13px] font-bold text-stone-700">{t(`level.${o.level}`)}</span>
+              <span className="rounded-none bg-stone-100 px-3 py-1.5 text-[13px] font-bold text-stone-700">{t(`level.${o.level}`)}</span>
               {o.verification_status === "verified" ? (
-                <span className="inline-flex items-center gap-1 rounded-full bg-open-soft px-3 py-1.5 text-[13px] font-bold text-open">
+                <span className="inline-flex items-center gap-1 rounded-none bg-open-soft px-3 py-1.5 text-[13px] font-bold text-open">
                   <IconCheck className="size-3.5" /> {t("verification.verified")}
                 </span>
               ) : (
-                <span className="rounded-full bg-urgent-soft px-3 py-1.5 text-[13px] font-bold text-urgent">{t("verification.needs_check")}</span>
+                <span className="rounded-none bg-urgent-soft px-3 py-1.5 text-[13px] font-bold text-urgent">{t("verification.needs_check")}</span>
               )}
               {match?.eligible && <MatchBadge match={match} />}
             </div>
             {o.verification_status !== "verified" && (
-              <p className="mt-5 rounded-[14px] bg-amber-50 px-4 py-3 text-sm text-amber-900">{t("verification.needsCheckHint")}</p>
+              <p className="mt-5 rounded-none bg-amber-50 px-4 py-3 text-sm text-amber-900">{t("verification.needsCheckHint")}</p>
             )}
           </div>
 
           {/* stub */}
-          <div className={`relative flex flex-col justify-between gap-6 bg-gradient-to-br p-6 text-white sm:p-8 ${stubTone}`}>
-            <span aria-hidden className="absolute inset-x-6 top-0 border-t-2 border-dashed border-white/30 lg:inset-x-auto lg:inset-y-6 lg:left-0 lg:border-t-0 lg:border-l-2" />
-            <span aria-hidden className="absolute -top-4 -left-4 size-8 rounded-full bg-paper max-lg:hidden" />
-            <span aria-hidden className="absolute -bottom-4 -left-4 size-8 rounded-full bg-paper max-lg:hidden" />
+          <div className={`relative flex flex-col justify-between gap-6 p-6 text-white sm:p-8 ${stubTone}`}>
             <div>
-              <p className="text-[11px] font-extrabold tracking-[0.14em] text-white/70 uppercase">{t("deadline.label")}</p>
+              <p className="font-serif text-[16px] text-white/75 italic">{t("deadline.label")}</p>
               <p className="mt-2 flex items-end gap-3">
-                <span className="text-[72px] leading-[0.85] font-extrabold tracking-[-0.06em] tabular-nums">{d.stub.value}</span>
+                <span className="font-serif text-[80px] leading-[0.85] tracking-[-0.04em] tabular-nums">{d.stub.value}</span>
                 <span className="pb-1 text-[14px] leading-tight font-bold text-white/85">{d.stub.unit}</span>
               </p>
               <p className="mt-4 text-[15px] font-bold">{d.main}</p>
               {tr(o.deadline_note, locale) && <p className="mt-2 text-[12px] leading-snug text-white/70">{tr(o.deadline_note, locale)}</p>}
               {o.application_deadline && o.days_left !== null && o.days_left >= 0 && (
-                <div className="mt-4 inline-flex rounded-[12px] bg-black/15 px-3 py-2 text-white">
+                <div className="mt-4 inline-flex rounded-none bg-black/15 px-3 py-2 text-white">
                   <Countdown deadline={o.application_deadline} />
                 </div>
               )}
             </div>
             <div className="grid gap-2">
-              <a href={applyHref} target="_blank" rel="noopener noreferrer" className="btn h-12 rounded-[14px] bg-white text-[15px] text-brand-900 hover:bg-white/90">
+              <a href={applyHref} target="_blank" rel="noopener noreferrer" className="btn-primary h-12 text-[15px] hover:bg-white hover:text-[#232220]">
                 {o.application_url ? t("opp.apply") : t("opp.official")} <IconExternal className="size-4" />
               </a>
               {o.application_url && (
-                <a href={o.official_url} target="_blank" rel="noopener noreferrer" className="btn h-11 rounded-[14px] bg-white/10 text-[14px] text-white ring-1 ring-white/25 hover:bg-white/20">
+                <a href={o.official_url} target="_blank" rel="noopener noreferrer" className="btn h-11 rounded-none bg-white/10 text-[14px] text-white ring-1 ring-white/25 hover:bg-white/20">
                   {t("opp.official")} <IconExternal className="size-4" />
                 </a>
               )}
@@ -133,7 +127,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
           <article className="min-w-0 space-y-6">
             <dl className="grid gap-2 sm:grid-cols-2">
               {facts.map(([k, v], i) => (
-                <div key={k} className={`rounded-[20px] bg-surface px-5 py-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.2)] ${i === 0 || v.length > 60 ? "sm:col-span-2" : ""}`}>
+                <div key={k} className={`rounded-none bg-surface px-5 py-4 shadow-[inset_0_0_0_1px_var(--color-edge)] ${i === 0 || v.length > 60 ? "sm:col-span-2" : ""}`}>
                   <dt className="text-[12px] font-bold tracking-[0.06em] text-muted uppercase">{k}</dt>
                   <dd className="mt-1 text-[15px] font-semibold text-ink">{v}</dd>
                 </div>
@@ -145,7 +139,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
               <div className="prose-text mt-3 text-[16px]">{tr(o.description, locale)}</div>
               {o.eligibility_notes && (
                 <>
-                  <h2 className="mt-8 text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("opp.eligibility")}</h2>
+                  <h2 className="mt-8 text-[22px] tracking-[-0.03em] text-ink">{t("opp.eligibility")}</h2>
                   <p className="prose-text mt-2 text-[16px]">{tr(o.eligibility_notes, locale)}</p>
                 </>
               )}
@@ -153,7 +147,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
 
             {o.requirements && (
               <section className="surface p-6 sm:p-8">
-                <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("prepare.publicTitle")}</h2>
+                <h2 className="text-[22px] tracking-[-0.03em] text-ink">{t("prepare.publicTitle")}</h2>
                 <ul className="mt-3 space-y-2">
                   {requirementLines(o.requirements, locale).map((line, i) => (
                     <li key={i} className="flex gap-2.5 text-[15px] text-ink">
@@ -170,11 +164,11 @@ export default async function OpportunityPage({ params }: { params: Params }) {
             )}
 
             <section className="surface p-6 sm:p-8">
-              <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("opp.sources")}</h2>
+              <h2 className="text-[22px] tracking-[-0.03em] text-ink">{t("opp.sources")}</h2>
               <ul className="mt-3 space-y-2">
                 {o.sources.map((s) => (
                   <li key={s}>
-                    <a href={s} target="_blank" rel="noopener noreferrer nofollow" className="flex items-center gap-2 rounded-[12px] bg-stone-50 px-3 py-2.5 text-[14px] font-semibold text-brand-700 dark:text-brand-300 hover:bg-brand-50">
+                    <a href={s} target="_blank" rel="noopener noreferrer nofollow" className="flex items-center gap-2 rounded-none bg-stone-50 px-3 py-2.5 text-[14px] font-semibold text-brand-700 dark:text-brand-300 hover:bg-brand-50">
                       <IconGlobe className="size-4 shrink-0" />
                       <span className="min-w-0 truncate">{s.replace(/^https?:\/\//, "")}</span>
                       <IconExternal className="ml-auto size-4 shrink-0 opacity-60" />
@@ -190,7 +184,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
 
             <section className="space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("stories.onOpp")}</h2>
+                <h2 className="text-[22px] tracking-[-0.03em] text-ink">{t("stories.onOpp")}</h2>
                 <Link href={`/teams?o=${o.slug}`} className="text-[14px] font-bold text-brand-700 hover:underline dark:text-brand-300">{t("teams.onOpp")}</Link>
                 <Link href={user ? `/stories/new?o=${o.slug}` : `/login?next=/${locale}/stories/new?o=${o.slug}`} className="text-[14px] font-bold text-brand-700 hover:underline dark:text-brand-300">{t("stories.share")}</Link>
               </div>
@@ -200,7 +194,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
 
           <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
             <Link href={`/opportunities/${o.slug}/prepare`} className="surface flex items-center gap-3 p-5 transition-shadow hover:shadow-[0_0_0_2px_var(--color-brand-500)]">
-              <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-brand-50 text-brand-700 dark:text-brand-300"><IconCheck className="size-5" /></span>
+              <span className="grid size-11 shrink-0 place-items-center rounded-none bg-brand-50 text-brand-700 dark:text-brand-300"><IconCheck className="size-5" /></span>
               <span className="min-w-0 flex-1">
                 <span className="block text-[16px] font-extrabold tracking-[-0.02em] text-ink">{t("prepare.button")}</span>
                 <span className="block text-[13px] text-muted">{t("prepare.buttonHint")}</span>
@@ -212,14 +206,14 @@ export default async function OpportunityPage({ params }: { params: Params }) {
                 <div className="grid gap-2">
                   <form action={toggleSaved}>
                     {hiddenId}
-                    <button className={`btn h-12 w-full rounded-[14px] ${saved ? "bg-brand-700 text-white hover:bg-brand-800" : "bg-stone-100 text-ink hover:bg-stone-200"}`} aria-pressed={!!saved}>
+                    <button className={`btn h-12 w-full rounded-none ${saved ? "bg-brand-700 text-white hover:bg-brand-800" : "bg-stone-100 text-ink hover:bg-stone-200"}`} aria-pressed={!!saved}>
                       {saved ? <IconStarFilled className="size-[18px] text-accent-300" /> : <IconStar className="size-[18px]" />}
                       {saved ? t("opp.saved") : t("opp.save")}
                     </button>
                   </form>
                   <form action={toggleRemind}>
                     {hiddenId}
-                    <button className={`btn h-12 w-full rounded-[14px] ${saved?.remind ? "bg-accent-100 text-accent-600 hover:bg-accent-300/40" : "bg-stone-100 text-ink hover:bg-stone-200"}`} aria-pressed={!!saved?.remind}>
+                    <button className={`btn h-12 w-full rounded-none ${saved?.remind ? "bg-accent-100 text-accent-600 hover:bg-accent-300/40" : "bg-stone-100 text-ink hover:bg-stone-200"}`} aria-pressed={!!saved?.remind}>
                       {saved?.remind ? <IconBell className="size-[18px]" /> : <IconBellOff className="size-[18px]" />}
                       {saved?.remind ? t("opp.reminding") : t("opp.remind")}
                     </button>
@@ -229,7 +223,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
               ) : (
                 <div>
                   <p className="text-[15px] font-semibold text-ink">{t("opp.loginToSave")}</p>
-                  <Link href={`/login?next=${encodeURIComponent(`/${locale}/opportunities/${o.slug}`)}`} className="btn-primary mt-4 h-12 w-full rounded-[14px]">
+                  <Link href={`/login?next=${encodeURIComponent(`/${locale}/opportunities/${o.slug}`)}`} className="btn-primary mt-4 h-12 w-full rounded-none">
                     {t("nav.login")} <IconArrowRight className="size-4" />
                   </Link>
                 </div>
@@ -237,7 +231,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
             </div>
 
             {match && match.reasons.length > 0 && (
-              <div className="rounded-[24px] bg-[#13241d] p-5 text-white">
+              <div className="rounded-none bg-[#13241d] p-5 text-white">
                 <p className="text-[11px] font-extrabold tracking-[0.14em] text-white/60 uppercase">{t("opp.whyYou")}</p>
                 {match.eligible && <p className="mt-1 text-[40px] leading-none font-extrabold tracking-[-0.05em] text-[#bfe3cf] tabular-nums">{match.score}%</p>}
                 <div className="mt-3 [&_li]:text-white/85 [&_ul]:gap-y-2 [&_ul]:text-[13px]">

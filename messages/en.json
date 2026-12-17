@@ -885,7 +885,7 @@
   "trajectories": {
     "title": "Ready-made paths",
     "eyebrow": "Paths",
-    "titleRich": "From grade 10 <em>to your goal</em>.",
+    "titleRich": "From grade 10 to your <em>goal</em>.",
     "lead": "A plan by half-years: what to sit, where to take part and when to apply. Every step links to a verified programme.",
     "steps": "{n, plural, one {# step} other {# steps}}",
     "mine": "In your plan",
@@ -915,7 +915,7 @@
   "exams": {
     "title": "Exam calendar",
     "eyebrow": "Exams",
-    "titleRich": "Exam dates <em>from official sources</em>.",
+    "titleRich": "Exam dates from <em>official</em> sources.",
     "lead": "SAT, IELTS, Duolingo and DTM: when to sit them and when registration closes. Every date shows its source and when it was checked.",
     "summaryTitle": "What your applications need",
     "summaryEmpty": "Your saved applications don’t list exam requirements yet.",
@@ -958,7 +958,7 @@
   "plan": {
     "title": "My plan",
     "eyebrow": "Plan",
-    "titleRich": "Step by step <em>to the deadline</em>.",
+    "titleRich": "Step by step to the <em>deadline</em>.",
     "lead": "Steps for all your saved applications: only what is still missing. Dates are counted back from the deadline and you can change them.",
     "remindHint": "The bot reminds you on the day a step is due. An overdue step moves 3 days ahead.",
     "empty": "No plan yet. Save an opportunity with an exact deadline and its steps will appear here.",

@@ -42,9 +42,10 @@
   --color-tg-accent: var(--tg-theme-accent-text-color, var(--tg-theme-link-color, var(--fb-link)));
   --color-tg-subtitle: var(--tg-theme-subtitle-text-color, var(--tg-theme-hint-color, var(--fb-hint)));
   --color-tg-destructive: var(--tg-theme-destructive-text-color, var(--fb-destructive));
-  --color-accent: #ffc533;
+  --color-accent: #d4fa64;
   --color-tg-separator: var(--tg-theme-section-separator-color, var(--fb-separator));
-  --font-display: var(--font-unbounded), var(--font-onest), sans-serif;
+  --font-display: var(--font-serif4), Georgia, serif;
+  --font-serif: var(--font-serif4), Georgia, serif;
   --font-sans: var(--font-onest), -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -58,22 +59,22 @@ body {
 }
 
 @utility section {
-  @apply rounded-[24px] bg-tg-section shadow-[0_0_0_1.5px_color-mix(in_srgb,var(--color-tg-text)_7%,transparent),0_4px_0_color-mix(in_srgb,var(--color-tg-text)_7%,transparent)];
+  @apply rounded-none bg-tg-section shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--color-tg-text)_10%,transparent)];
 }
 @utility field {
-  @apply w-full rounded-[14px] border border-tg-separator bg-tg-bg px-3.5 py-2.5 text-[15px] text-tg-text outline-none placeholder:text-tg-hint transition-[border-color,box-shadow] focus:border-tg-button focus:shadow-[0_0_0_3px_color-mix(in_srgb,var(--color-tg-button)_18%,transparent)];
+  @apply w-full rounded-none border border-tg-separator bg-tg-bg px-3.5 py-2.5 text-[15px] text-tg-text outline-none placeholder:text-tg-hint transition-[border-color,box-shadow] focus:border-tg-button focus:shadow-[0_0_0_3px_color-mix(in_srgb,var(--color-tg-button)_18%,transparent)];
 }
 @utility pill {
-  @apply inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-[background-color,color,transform] duration-150 active:scale-[0.97];
+  @apply inline-flex shrink-0 items-center gap-1 rounded-none px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-[background-color,color,transform] duration-150 active:scale-[0.97];
 }
 @utility tg-btn {
-  @apply inline-flex min-h-12 items-center justify-center gap-1.5 rounded-[14px] px-4 py-2.5 text-[15px] font-bold shadow-[0_4px_0_rgb(0_0_0/0.22)] transition-[opacity,transform,box-shadow] duration-150 active:translate-y-[3px] active:shadow-[0_1px_0_rgb(0_0_0/0.22)] disabled:opacity-50;
+  @apply inline-flex min-h-12 items-center justify-center gap-1.5 rounded-none px-4 py-2.5 text-[15px] font-semibold transition-[opacity,transform] duration-150 active:scale-[0.98] disabled:opacity-50;
 }
 @utility hint {
   @apply text-sm text-tg-hint;
 }
 
-h1 { font-family: var(--font-display); letter-spacing: -0.02em !important; }
+h1 { font-family: var(--font-display); font-weight: 400 !important; letter-spacing: -0.02em !important; }
 h1, h2, h3 { text-wrap: balance; }
 h1 em { font-style: normal; }
 p { text-wrap: pretty; }

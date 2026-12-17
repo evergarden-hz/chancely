@@ -53,7 +53,7 @@ export default function PlanScreen() {
       <ScreenTitle eyebrow={t("plan.eyebrow")}>{t.rich("plan.titleRich", { em: (c) => <em>{c}</em> })}</ScreenTitle>
       <p className="hint px-1 text-[13px]">{t("plan.remindHint")}</p>
       {data.hidden > 0 && (
-        <button type="button" className="w-full rounded-[14px] bg-tg-section px-3 py-2 text-left text-[13px] font-semibold" onClick={() => data.proUrl && openTelegramLink(data.proUrl)}>
+        <button type="button" className="w-full rounded-none bg-tg-section px-3 py-2 text-left text-[13px] font-semibold" onClick={() => data.proUrl && openTelegramLink(data.proUrl)}>
           ⭐ {t("pro.planLimit", { n: FREE_PLAN_LIMIT, hidden: data.hidden })} <span className="text-tg-link">{t("pro.cta")}</span>
         </button>
       )}
@@ -63,7 +63,7 @@ export default function PlanScreen() {
         if (!rows.length) return null;
         return (
           <section key={b}>
-            <h2 className={`mb-1.5 px-1 text-[13px] font-extrabold tracking-[0.04em] uppercase ${b === "overdue" ? "text-urgent" : "text-tg-hint"}`}>{t(`plan.${b}`)}</h2>
+            <h2 className={`mb-1.5 px-1 text-[13px] tracking-[0.04em] uppercase ${b === "overdue" ? "text-urgent" : "text-tg-hint"}`}>{t(`plan.${b}`)}</h2>
             <ul className="section divide-y divide-tg-separator/60">
               {rows.map((r) => (
                 <li key={r.id} className={`flex gap-3 p-3.5 ${r.done ? "opacity-60" : ""}`}>
@@ -91,7 +91,7 @@ export default function PlanScreen() {
                           />
                           {r.custom && (
                             <button
-                              className="grid size-10 place-items-center rounded-[12px] bg-tg-secondary text-tg-destructive"
+                              className="grid size-10 place-items-center rounded-none bg-tg-secondary text-tg-destructive"
                               aria-label={t("plan.delete")}
                               onClick={async () => (await confirmDialog(t("plan.delete"))) && void post({ action: "delete", id: r.id })}
                             >
@@ -112,7 +112,7 @@ export default function PlanScreen() {
       })}
 
       <section className="section space-y-2 p-4">
-        <h2 className="text-[16px] font-extrabold">{t("plan.addTitle")}</h2>
+        <h2 className="text-[16px]">{t("plan.addTitle")}</h2>
         <input className="field" value={draft.title} maxLength={200} placeholder={t("plan.addPh")} aria-label={t("plan.addTitle")} onChange={(e) => setDraft({ ...draft, title: e.target.value })} />
         <select className="field" value={draft.saved_id || data.applications[0]!.id} aria-label={t("plan.addFor")} onChange={(e) => setDraft({ ...draft, saved_id: e.target.value })}>
           {data.applications.map((a) => <option key={a.id} value={a.id}>{a.title}</option>)}

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Onest, Unbounded } from "next/font/google";
+import { Onest, Source_Serif_4 } from "next/font/google";
 import Script from "next/script";
 import type { ReactNode } from "react";
 import { BRAND } from "@/lib/brand";
@@ -8,7 +8,7 @@ import { TmaRoot } from "./TmaRoot";
 import "./tma.css";
 
 const onest = Onest({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-onest", display: "swap" });
-const unbounded = Unbounded({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-unbounded", display: "swap", weight: ["500", "600", "700", "800"] });
+const serif = Source_Serif_4({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-serif4", display: "swap", axes: ["opsz"], style: ["normal", "italic"] });
 
 /** Telegram Mini App: its own root layout (no site header/footer, Telegram theme, no locale prefix). */
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export const viewport: Viewport = {
 
 export default function TmaLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="uz" className={`${onest.variable} ${unbounded.variable}`} suppressHydrationWarning>
+    <html lang="uz" className={`${onest.variable} ${serif.variable}`} suppressHydrationWarning>
       <head>
         <Script src="https://telegram.org/js/telegram-web-app.js" strategy="beforeInteractive" />
       </head>

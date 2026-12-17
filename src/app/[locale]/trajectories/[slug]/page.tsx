@@ -30,20 +30,20 @@ export default async function TrajectoryPage({ params }: { params: Params }) {
       <Link href="/trajectories" className="text-[13px] font-bold text-brand-700 hover:underline dark:text-brand-300">← {t("back")}</Link>
       <h1 className="display-2 mt-3">{v.title}</h1>
       <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-muted">{v.summary}</p>
-      {v.variesByYear && <p className="mt-3 max-w-2xl rounded-[14px] bg-accent-100 px-4 py-2.5 text-[13px] text-accent-600">{t("varies")}</p>}
+      {v.variesByYear && <p className="mt-3 max-w-2xl rounded-none bg-accent-100 px-4 py-2.5 text-[13px] text-accent-600">{t("varies")}</p>}
 
       <div className="mt-8 grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-10">
         <ol className="space-y-5">
           {v.terms.map((term) => (
             <li key={term.term} className={term.past ? "opacity-55" : ""}>
-              <h2 className="mb-2 flex items-center gap-2 text-[15px] font-extrabold text-ink">
+              <h2 className="mb-2 flex items-center gap-2 text-[15px] text-ink">
                 {t(`t${term.term}`)}
-                {term.current && user?.grade != null && <span className="rounded-full bg-brand-600 px-2 py-0.5 text-[11px] text-white">{t("now")}</span>}
+                {term.current && user?.grade != null && <span className="rounded-none bg-brand-600 px-2 py-0.5 text-[11px] text-white">{t("now")}</span>}
                 {term.past && <span className="text-[12px] text-muted">· {t("past")}</span>}
               </h2>
               <ul className="space-y-2">
                 {term.steps.map((s, i) => (
-                  <li key={i} className="flex gap-3 rounded-[16px] bg-surface p-3.5 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_24px_-18px_rgb(15_31_25/0.25)]">
+                  <li key={i} className="flex gap-3 rounded-none bg-surface p-3.5 shadow-[inset_0_0_0_1px_var(--color-edge)]">
                     <span className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-full bg-brand-50 text-brand-700 dark:text-brand-300">
                       {s.kind === "note" ? <IconSparkle className="size-4" /> : <IconCalendar className="size-4" />}
                     </span>

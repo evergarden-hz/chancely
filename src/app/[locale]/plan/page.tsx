@@ -26,9 +26,6 @@ export default async function PlanPage({ params }: { params: Promise<{ locale: s
 
   return (
     <div className="relative overflow-x-clip">
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
-        <div className="absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
-      </div>
       <div className="container-page relative py-8 sm:py-14">
         <p className="eyebrow">{t("eyebrow")}</p>
         <h1 className="display-2 mt-3">{t.rich("titleRich", { em: (c) => <em>{c}</em> })}</h1>
@@ -39,7 +36,7 @@ export default async function PlanPage({ params }: { params: Promise<{ locale: s
           <div className="surface mt-10 grid place-items-center gap-4 p-10 text-center sm:p-14">
             <span className="grid size-16 place-items-center rounded-full bg-brand-50 text-brand-700 dark:text-brand-300"><IconCalendar className="size-8" /></span>
             <p className="max-w-md text-[16px] text-muted">{t("empty")}</p>
-            <Link href="/catalog" className="btn-primary h-12 rounded-[14px] px-6">{(await getTranslations("home"))("browse")} <IconArrowRight className="size-4" /></Link>
+            <Link href="/catalog" className="btn-primary h-12 rounded-none px-6">{(await getTranslations("home"))("browse")} <IconArrowRight className="size-4" /></Link>
           </div>
         ) : (
           <div className="mt-10 grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-10">
@@ -49,11 +46,11 @@ export default async function PlanPage({ params }: { params: Promise<{ locale: s
                 if (b === "overdue" && !rows.length) return null;
                 return (
                   <section key={b}>
-                    <h2 className={`mb-2 flex items-center gap-2 text-[15px] font-extrabold ${b === "overdue" ? "text-urgent" : "text-ink"}`}>
-                      {t(b)} <span className="rounded-full bg-surface px-2 py-0.5 text-[12px] text-muted tabular-nums">{rows.filter((r) => !r.done).length}</span>
+                    <h2 className={`mb-2 flex items-center gap-2 text-[15px] ${b === "overdue" ? "text-urgent" : "text-ink"}`}>
+                      {t(b)} <span className="rounded-none bg-surface px-2 py-0.5 text-[12px] text-muted tabular-nums">{rows.filter((r) => !r.done).length}</span>
                     </h2>
                     {rows.length === 0 ? (
-                      <p className="rounded-[16px] border-2 border-dashed border-stone-900/[0.07] px-4 py-5 text-center text-[13px] text-stone-400">{t("nothing")}</p>
+                      <p className="rounded-none border-2 border-dashed border-stone-900/[0.07] px-4 py-5 text-center text-[13px] text-stone-400">{t("nothing")}</p>
                     ) : (
                       <ul className="space-y-2">{rows.map((r) => <Step key={r.id} r={r} overdue={b === "overdue"} />)}</ul>
                     )}
@@ -65,7 +62,7 @@ export default async function PlanPage({ params }: { params: Promise<{ locale: s
             <aside className="space-y-3 lg:sticky lg:top-24">
               <form action={planStep} className="surface space-y-2 p-5">
                 <input type="hidden" name="action" value="add" />
-                <h2 className="text-[15px] font-extrabold text-ink">{t("addTitle")}</h2>
+                <h2 className="text-[15px] text-ink">{t("addTitle")}</h2>
                 <input name="title" required maxLength={200} placeholder={t("addPh")} aria-label={t("addTitle")} className="input" />
                 <label className="block text-[12px] font-bold text-muted">
                   {t("addFor")}
@@ -79,7 +76,7 @@ export default async function PlanPage({ params }: { params: Promise<{ locale: s
                 </label>
                 <button className="btn-primary w-full"><IconPlus className="size-4" /> {t("add")}</button>
               </form>
-              <p className="flex gap-2 rounded-[18px] bg-accent-100 px-4 py-3 text-[13px] leading-snug text-accent-600">
+              <p className="flex gap-2 rounded-none bg-accent-100 px-4 py-3 text-[13px] leading-snug text-accent-600">
                 <IconBell className="mt-0.5 size-4 shrink-0" /> {t("remindHint")}
               </p>
             </aside>
@@ -94,7 +91,7 @@ async function Step({ r, overdue }: { r: PlanRow; overdue: boolean }) {
   const t = await getTranslations("plan");
   const id = <input type="hidden" name="id" value={r.id} />;
   return (
-    <li className={`flex gap-3 rounded-[18px] bg-surface p-3.5 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_24px_-18px_rgb(15_31_25/0.25)] ${r.done ? "opacity-60" : ""}`}>
+    <li className={`flex gap-3 rounded-none bg-surface p-3.5 shadow-[inset_0_0_0_1px_var(--color-edge)] ${r.done ? "opacity-60" : ""}`}>
       <form action={planStep}>
         <input type="hidden" name="action" value="done" />
         {id}
@@ -124,13 +121,13 @@ async function Step({ r, overdue }: { r: PlanRow; overdue: boolean }) {
                 <input type="hidden" name="action" value="move" />
                 {id}
                 <input type="date" name="due_on" required defaultValue={r.due} aria-label={t("changeDate")} className="input h-10 w-auto" />
-                <button className="btn-secondary h-10 rounded-[12px] px-3 text-[13px]">{t("save")}</button>
+                <button className="btn-secondary h-10 rounded-none px-3 text-[13px]">{t("save")}</button>
               </form>
               {r.custom && (
                 <form action={planStep}>
                   <input type="hidden" name="action" value="delete" />
                   {id}
-                  <button className="inline-flex h-10 items-center gap-1 rounded-[12px] px-3 text-[13px] font-bold text-red-700 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-950"><IconTrash className="size-4" /> {t("delete")}</button>
+                  <button className="inline-flex h-10 items-center gap-1 rounded-none px-3 text-[13px] font-bold text-red-700 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-950"><IconTrash className="size-4" /> {t("delete")}</button>
                 </form>
               )}
             </div>

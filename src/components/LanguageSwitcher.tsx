@@ -14,7 +14,7 @@ export function LanguageSwitcher() {
   const search = useSearchParams();
 
   return (
-    <div role="group" aria-label={t("language")} className="flex rounded-[11px] bg-stone-100 p-[3px]">
+    <div role="group" aria-label={t("language")} className="flex rounded-none bg-stone-100 p-[3px]">
       {LOCALES.map((l) => (
         <button
           key={l}
@@ -25,7 +25,7 @@ export function LanguageSwitcher() {
             const qs = search.toString();
             router.replace(qs ? `${pathname}?${qs}` : pathname, { locale: l });
           }}
-          className={`rounded-[8px] px-2 py-1 text-[11px] font-extrabold tracking-wide uppercase transition-colors ${
+          className={`rounded-none px-2 py-1 text-[11px] font-extrabold tracking-wide uppercase transition-colors ${
             l === locale ? "bg-brand-700 text-white shadow-sm" : "text-stone-500 hover:text-ink"
           }`}
         >

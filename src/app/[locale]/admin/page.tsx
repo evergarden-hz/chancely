@@ -162,7 +162,7 @@ async function Exams({ toCheck }: { toCheck: Awaited<ReturnType<typeof examsToCh
   return (
     <div className="space-y-6">
       <section>
-        <h2 className="mb-2 font-bold">Страница с датами изменилась — проверить</h2>
+        <h2 className="mb-2">Страница с датами изменилась — проверить</h2>
         {toCheck.length === 0 ? (
           <p className="text-sm text-stone-600">Изменений нет. Страницы проверяются автоматически раз в неделю.</p>
         ) : (
@@ -182,7 +182,7 @@ async function Exams({ toCheck }: { toCheck: Awaited<ReturnType<typeof examsToCh
       </section>
 
       <section>
-        <h2 className="mb-2 font-bold">Добавить или обновить сессию</h2>
+        <h2 className="mb-2">Добавить или обновить сессию</h2>
         <form action={examAdmin} className="card flex flex-wrap items-end gap-2 p-3 text-sm">
           <input type="hidden" name="action" value="add_session" />
           <label>Экзамен<select name="test" className="input mt-1">{TESTS_WITH_CALENDAR.map((t) => <option key={t} value={t}>{t.toUpperCase()}</option>)}</select></label>
@@ -195,7 +195,7 @@ async function Exams({ toCheck }: { toCheck: Awaited<ReturnType<typeof examsToCh
       </section>
 
       <section>
-        <h2 className="mb-2 font-bold">Сессии впереди</h2>
+        <h2 className="mb-2">Сессии впереди</h2>
         <ul className="divide-y divide-stone-200 text-sm">
           {sessions.map((s) => (
             <li key={s.id} className="flex flex-wrap items-center justify-between gap-2 py-2">
@@ -243,7 +243,7 @@ async function StoriesQueue() {
   return (
     <div className="space-y-6 text-sm">
       <section>
-        <h2 className="mb-2 font-bold">Истории ({q.stories.length})</h2>
+        <h2 className="mb-2">Истории ({q.stories.length})</h2>
         {q.stories.length === 0 && <p className="text-stone-600">Нет новых историй.</p>}
         {q.stories.map((s) => (
           <div key={String(s.id)} className="card mb-2 space-y-1 p-3">
@@ -254,7 +254,7 @@ async function StoriesQueue() {
         ))}
       </section>
       <section>
-        <h2 className="mb-2 font-bold">Вопросы и ответы ({q.questions.length})</h2>
+        <h2 className="mb-2">Вопросы и ответы ({q.questions.length})</h2>
         {q.questions.map((x) => (
           <div key={x.id} className="card mb-2 p-3">
             <p><b>{x.status === "pending" ? "Вопрос" : "Ответ автора"}:</b> {x.question}</p>

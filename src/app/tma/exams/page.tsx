@@ -35,7 +35,7 @@ export default function ExamsScreen() {
       <ScreenTitle eyebrow={t("eyebrow")}>{t.rich("titleRich", { em: (c) => <em>{c}</em> })}</ScreenTitle>
 
       <section className="section p-4">
-        <h2 className="text-[16px] font-extrabold">{t("summaryTitle")}</h2>
+        <h2 className="text-[16px]">{t("summaryTitle")}</h2>
         {needed.length === 0 ? (
           <p className="hint mt-1 text-[13px]">{t("summaryEmpty")}</p>
         ) : (
@@ -77,7 +77,7 @@ function Card({ c, today, post }: { c: ExamCard; today: string; post: (b: Record
   return (
     <section className="section p-4">
       <div className="flex items-start justify-between gap-2">
-        <h2 className="text-[18px] font-extrabold">{c.name}</h2>
+        <h2 className="text-[18px]">{c.name}</h2>
         <a href={c.bookingUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-[13px] font-bold text-tg-link">
           {t("book")} <IconExternal className="size-3.5" />
         </a>
@@ -87,7 +87,7 @@ function Card({ c, today, post }: { c: ExamCard; today: string; post: (b: Record
       {c.schedule === "sessions" ? (
         <ul className="mt-3 space-y-1">
           {c.sessions.slice(0, 5).map((s) => (
-            <li key={s.id} className={`flex flex-wrap items-baseline gap-x-2 rounded-[10px] px-2.5 py-1.5 text-[13px] ${c.plan?.session_id === s.id ? "bg-tg-button/10" : "bg-tg-secondary"}`}>
+            <li key={s.id} className={`flex flex-wrap items-baseline gap-x-2 rounded-none px-2.5 py-1.5 text-[13px] ${c.plan?.session_id === s.id ? "bg-tg-button/10" : "bg-tg-secondary"}`}>
               <IconCalendar className="size-3.5 self-center text-tg-hint" />
               <b>{s.dateText}</b>
               <span className={s.soon ? "font-bold text-urgent" : "hint"}>{s.registration}</span>
@@ -95,7 +95,7 @@ function Card({ c, today, post }: { c: ExamCard; today: string; post: (b: Record
           ))}
         </ul>
       ) : (
-        <p className="hint mt-3 rounded-[10px] bg-tg-secondary px-2.5 py-1.5 text-[13px]">{t(c.schedule === "on_demand" ? "onDemand" : "annual")}</p>
+        <p className="hint mt-3 rounded-none bg-tg-secondary px-2.5 py-1.5 text-[13px]">{t(c.schedule === "on_demand" ? "onDemand" : "annual")}</p>
       )}
 
       <div className="mt-3 space-y-2">

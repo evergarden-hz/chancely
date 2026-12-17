@@ -87,7 +87,7 @@ export function TelegramLogin({
         <a
           href={authHref ?? "#"}
           aria-disabled={!authHref}
-          className="inline-flex w-full items-center justify-center gap-3 rounded-[14px] bg-white px-5 py-3 text-[15px] font-bold text-ink shadow-[0_0_0_1px_rgb(15_31_25/0.15)] transition-colors hover:bg-stone-50"
+          className="inline-flex w-full items-center justify-center gap-3 rounded-none bg-white px-5 py-3 text-[15px] font-bold text-ink shadow-[inset_0_0_0_1px_var(--color-edge)] transition-colors hover:bg-stone-50"
         >
           <svg aria-hidden viewBox="0 0 24 24" className="size-5">
             <circle cx="12" cy="12" r="12" fill="#2AABEE" />
@@ -101,7 +101,7 @@ export function TelegramLogin({
       {authHref && !compact && (
         <div className="space-y-2">
           <p className="text-[13px] text-muted">{labels.fallback}</p>
-          <a href={authHref} className="btn-primary inline-flex rounded-[14px] px-5 py-3 text-[15px] font-bold">
+          <a href={authHref} className="btn-primary inline-flex rounded-none px-5 py-3 text-[15px] font-bold">
             {labels.button}
           </a>
         </div>

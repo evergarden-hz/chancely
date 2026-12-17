@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { BRAND } from "@/lib/brand";
 import { telegramBotLink } from "@/lib/site";
-import { Logo } from "./Logo";
+import { Wordmark } from "./Logo";
 
 export async function Footer() {
   const t = await getTranslations();
@@ -13,25 +13,25 @@ export async function Footer() {
     { title: t("footer.project"), links: [{ href: "/privacy", label: t("nav.privacy") }, ...(tg ? [{ href: tg, label: t("footer.bot"), external: true }] : [])] },
   ];
   return (
-    <footer className="mt-24 overflow-hidden">
+    <footer className="overflow-hidden px-3 pb-3 sm:px-4 sm:pb-4">
+      <div className="mx-auto max-w-[1440px] overflow-hidden rounded-[36px] bg-brand-800 pt-16 text-white">
       <div className="container-page grid gap-10 pb-6 sm:grid-cols-[1.4fr_repeat(3,1fr)]">
         <div>
-          <Link href="/" className="flex items-center gap-2 text-ink">
-            <Logo className="h-8 w-8" />
-            <span className="text-[17px] font-extrabold tracking-[-0.02em]">Go<span className="text-brand-600 dark:text-brand-300">Chance</span></span>
+          <Link href="/" className="[&_span]:!text-white">
+            <Wordmark />
           </Link>
-          <p className="mt-3 max-w-xs text-[13px] leading-relaxed text-muted">{t("footer.about", { brand: BRAND })}</p>
+          <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-white/70">{t("footer.about", { brand: BRAND })}</p>
         </div>
         {cols.map((c) => (
           <nav key={c.title} aria-label={c.title}>
-            <p className="text-[13px] font-extrabold text-ink">{c.title}</p>
+            <p className="font-mono text-[11px] tracking-[0.08em] text-accent-400 uppercase">{c.title}</p>
             <ul className="mt-3 space-y-2.5">
               {c.links.map((l) => (
                 <li key={l.href}>
                   {l.external ? (
-                    <a href={l.href} target="_blank" rel="noopener noreferrer" className="text-[14px] text-muted hover:text-ink">{l.label}</a>
+                    <a href={l.href} target="_blank" rel="noopener noreferrer" className="text-[15px] text-white/85 hover:text-accent-400">{l.label}</a>
                   ) : (
-                    <Link href={l.href} className="text-[14px] text-muted hover:text-ink">{l.label}</Link>
+                    <Link href={l.href} className="text-[15px] text-white/85 hover:text-accent-400">{l.label}</Link>
                   )}
                 </li>
               ))}
@@ -41,10 +41,11 @@ export async function Footer() {
       </div>
       <p
         aria-hidden
-        className="pointer-events-none -mb-[0.18em] text-center text-[22vw] leading-none font-extrabold tracking-[-0.06em] text-transparent select-none [-webkit-text-stroke:1.5px_rgb(42_122_93/0.28)] lg:text-[250px]"
+        className="pointer-events-none mt-10 -mb-[0.16em] text-center font-display text-[24vw] leading-none font-bold tracking-[-0.01em] text-accent-400 select-none lg:text-[300px]"
       >
         {BRAND}
       </p>
+      </div>
     </footer>
   );
 }

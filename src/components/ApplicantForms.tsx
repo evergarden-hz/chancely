@@ -154,7 +154,7 @@ export function PersonalForm({ profile, countries }: { profile: ApplicantData["p
         </div>
       </Block>
 
-      <div className="sticky bottom-3 z-10 flex items-center gap-3 rounded-[20px] bg-surface/90 p-3 shadow-[0_20px_40px_-20px_rgb(15_31_25/0.35),0_0_0_1px_rgb(15_31_25/0.06)] backdrop-blur">
+      <div className="sticky bottom-3 z-10 flex items-center gap-3 rounded-[20px] bg-surface/90 p-3 ring-1 ring-edge backdrop-blur">
         <button className="btn-primary h-12 rounded-[14px] px-7 text-[15px]" disabled={pending}>{t("applicant.save")}</button>
         <Status state={state} pending={pending} t={t} />
       </div>
@@ -247,7 +247,7 @@ function EssayForm({ essay, onDone }: { essay?: ApplicantData["essays"][number];
       </Field>
       <div className="flex flex-wrap gap-2">
         {ESSAY_TAGS.map((g) => (
-          <label key={g} className="inline-flex cursor-pointer items-center rounded-full bg-surface px-3 py-1.5 text-[13px] font-semibold text-ink shadow-[0_0_0_1px_rgb(15_31_25/0.1)] select-none has-checked:bg-brand-700 has-checked:text-white has-focus-visible:ring-2 has-focus-visible:ring-brand-500">
+          <label key={g} className="inline-flex cursor-pointer items-center rounded-full bg-surface px-3 py-1.5 text-[13px] font-semibold text-ink ring-1 ring-edge select-none has-checked:bg-brand-700 has-checked:text-white has-focus-visible:ring-2 has-focus-visible:ring-brand-500">
             <input type="checkbox" name="tags" value={g} defaultChecked={essay?.tags.includes(g)} className="sr-only" />
             {t(`essayTag.${g}`)}
           </label>

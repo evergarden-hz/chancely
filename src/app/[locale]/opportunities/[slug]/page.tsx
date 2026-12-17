@@ -62,21 +62,18 @@ export default async function OpportunityPage({ params }: { params: Params }) {
 
   const hiddenId = <input type="hidden" name="opportunity_id" value={o.id} />;
   const d = deadlineSummary(o, t as unknown as T, locale);
-  const stubTone = { urgent: "from-accent-400 to-accent-600", open: "from-brand-600 to-brand-800", muted: "from-stone-500 to-stone-700" }[d.stub.tone];
+  const stubTone = { urgent: "bg-[#fa4b00]", open: "bg-brand-800", muted: "bg-stone-600" }[d.stub.tone];
   const applyHref = o.application_url ?? o.official_url;
 
   return (
     <div className="relative">
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
-        <div className="absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
-      </div>
       <div className="container-page relative py-6 sm:py-10">
-        <Link href="/catalog" className="inline-flex items-center gap-1.5 rounded-full bg-surface px-3.5 py-1.5 text-[13px] font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)] hover:bg-brand-50">
+        <Link href="/catalog" className="inline-flex items-center gap-1.5 rounded-full bg-surface px-3.5 py-1.5 text-[13px] font-bold text-ink ring-1 ring-edge hover:bg-brand-50">
           <IconArrowRight className="size-4 rotate-180" /> {t("opp.backToCatalog")}
         </Link>
 
         {/* ── boarding pass ── */}
-        <div className="relative mt-5 grid overflow-hidden rounded-[32px] bg-surface shadow-[0_1px_2px_rgb(15_31_25/0.04),0_30px_60px_-30px_rgb(15_31_25/0.25)] lg:grid-cols-[minmax(0,1fr)_340px]">
+        <div className="relative mt-5 grid overflow-hidden rounded-[32px] bg-surface  lg:grid-cols-[minmax(0,1fr)_340px]">
           <div className="relative p-6 sm:p-10">
             <TypeLabel type={o.type} label={t(`type.${o.type}`)} />
             <h1 className="mt-4 text-[32px] leading-[1.05] font-extrabold tracking-[-0.02em] text-ink sm:text-[48px]">{tr(o.title, locale)}</h1>
@@ -98,7 +95,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
           </div>
 
           {/* stub */}
-          <div className={`relative flex flex-col justify-between gap-6 bg-gradient-to-br p-6 text-white sm:p-8 ${stubTone}`}>
+          <div className={`relative flex flex-col justify-between gap-6 p-6 text-white sm:p-8 ${stubTone}`}>
             <span aria-hidden className="absolute inset-x-6 top-0 border-t-2 border-dashed border-white/30 lg:inset-x-auto lg:inset-y-6 lg:left-0 lg:border-t-0 lg:border-l-2" />
             <span aria-hidden className="absolute -top-4 -left-4 size-8 rounded-full bg-paper max-lg:hidden" />
             <span aria-hidden className="absolute -bottom-4 -left-4 size-8 rounded-full bg-paper max-lg:hidden" />
@@ -133,7 +130,7 @@ export default async function OpportunityPage({ params }: { params: Params }) {
           <article className="min-w-0 space-y-6">
             <dl className="grid gap-2 sm:grid-cols-2">
               {facts.map(([k, v], i) => (
-                <div key={k} className={`rounded-[20px] bg-surface px-5 py-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.2)] ${i === 0 || v.length > 60 ? "sm:col-span-2" : ""}`}>
+                <div key={k} className={`rounded-[20px] bg-surface px-5 py-4  ${i === 0 || v.length > 60 ? "sm:col-span-2" : ""}`}>
                   <dt className="text-[12px] font-bold tracking-[0.06em] text-muted uppercase">{k}</dt>
                   <dd className="mt-1 text-[15px] font-semibold text-ink">{v}</dd>
                 </div>

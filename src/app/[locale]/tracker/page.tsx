@@ -38,9 +38,6 @@ export default async function TrackerPage({ params }: { params: Promise<{ locale
 
   return (
     <div className="relative">
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
-        <div className="absolute -top-40 -left-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
-      </div>
       <div className="container-page relative py-8 sm:py-14">
         <p className="eyebrow">{t("tracker.eyebrow")}</p>
         <h1 className="display-2 mt-3">{t.rich("tracker.titleRich", { em: (c) => <em>{c}</em> })}</h1>
@@ -57,7 +54,7 @@ export default async function TrackerPage({ params }: { params: Promise<{ locale
             {/* journey */}
             <ol className="mt-10 grid grid-cols-2 gap-2 sm:grid-cols-4">
               {APPLICATION_STATUSES.map((status, i) => (
-                <li key={status} className="relative rounded-[20px] bg-surface px-5 py-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.2)]">
+                <li key={status} className="relative rounded-[20px] bg-surface px-5 py-4 ">
                   <span className="text-[12px] font-bold text-muted">0{i + 1}</span>
                   <span className={`block text-[40px] leading-none font-extrabold tracking-[-0.05em] tabular-nums ${COLUMN[status]!.num}`}>{count(status)}</span>
                   <span className="mt-1 block text-[14px] font-bold text-ink">{t(`status.${status}`)}</span>
@@ -102,7 +99,7 @@ async function Item({ item, locale, plan }: { item: TrackerItem; locale: Locale;
   const d = o ? deadlineSummary(o, t as unknown as T, locale) : null;
   const hiddenId = <input type="hidden" name="opportunity_id" value={item.opportunity_id} />;
   return (
-    <li className="rounded-[18px] bg-surface p-3.5 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_24px_-18px_rgb(15_31_25/0.25)]">
+    <li className="rounded-[18px] bg-surface p-3.5 ">
       {o && d ? (
         <div className="flex gap-3">
           <span className={`flex w-12 shrink-0 flex-col items-center justify-center rounded-[12px] py-2 text-center ${STUB[d.stub.tone]}`}>

@@ -88,7 +88,7 @@ export function SearchBox({ label }: { label: string }) {
         placeholder={label}
         maxLength={100}
         enterKeyHint="search"
-        className="h-14 w-full rounded-[18px] bg-surface pr-4 pl-13 text-[16px] shadow-[0_1px_2px_rgb(15_31_25/0.05),0_12px_32px_-18px_rgb(15_31_25/0.2)] ring-1 ring-stone-900/[0.06] outline-none placeholder:text-stone-400 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/10"
+        className="h-14 w-full rounded-[18px] bg-surface pr-4 pl-13 text-[16px]  ring-1 ring-stone-900/[0.06] outline-none placeholder:text-stone-400 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/10"
       />
     </label>
   );
@@ -115,7 +115,7 @@ export function TypeSwitches({ options }: { options: Option[] }) {
             data-on={on.has(v)}
             aria-pressed={on.has(v)}
             onClick={() => go(toggleValue(filters, "type", v))}
-            className={`inline-flex shrink-0 items-center gap-2 rounded-[14px] border border-transparent bg-surface py-2.5 pr-4 pl-3 text-sm font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)] transition-colors hover:bg-stone-50 data-[on=true]:text-white data-[on=true]:shadow-none ${tone[v] ?? ""}`}
+            className={`inline-flex shrink-0 items-center gap-2 rounded-[14px] border border-transparent bg-surface py-2.5 pr-4 pl-3 text-sm font-bold text-ink ring-1 ring-edge transition-colors hover:bg-stone-50 data-[on=true]:text-white data-[on=true]:shadow-none ${tone[v] ?? ""}`}
           >
             {Icon && <Icon className="size-[18px]" />}
             {label}
@@ -182,7 +182,7 @@ export function FilterSheet({ groups, labels, total }: { groups: FilterGroup[]; 
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="inline-flex h-11 items-center gap-2 rounded-[14px] bg-surface px-4 text-sm font-bold text-ink shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)] lg:hidden"
+        className="inline-flex h-11 items-center gap-2 rounded-[14px] bg-surface px-4 text-sm font-bold text-ink ring-1 ring-edge lg:hidden"
       >
         <IconFilters className="size-[18px]" />
         {labels.filters}
@@ -261,7 +261,7 @@ export function SortSwitch({ labels, canMatch }: { labels: ControlLabels; canMat
     </button>
   );
   return (
-    <div className="inline-flex rounded-[14px] bg-surface p-1 shadow-[0_1px_2px_rgb(15_31_25/0.05),0_0_0_1px_rgb(15_31_25/0.06)]">
+    <div className="inline-flex rounded-[14px] bg-surface p-1 ring-1 ring-edge">
       {item("deadline", labels.sortDeadline)}
       {item("match", labels.sortMatch, !canMatch)}
     </div>

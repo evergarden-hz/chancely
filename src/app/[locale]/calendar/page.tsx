@@ -54,9 +54,6 @@ export default async function CalendarPage({ params, searchParams }: { params: P
 
   return (
     <div className="relative">
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
-        <div className="absolute -top-40 -right-40 size-[520px] rounded-full bg-accent-300/25 blur-[120px]" />
-      </div>
       <div className="container-page relative py-8 sm:py-14">
         <p className="eyebrow">{t("calendar.eyebrow")}</p>
         <h1 className="display-2 mt-3">{t.rich("calendar.titleRich", { em: (c) => <em>{c}</em> })}</h1>
@@ -158,7 +155,7 @@ async function Row({ o, locale }: { o: PublicOpportunity; locale: Locale }) {
     <li>
       <Link
         href={`/opportunities/${o.slug}`}
-        className="group flex items-center gap-4 rounded-[18px] bg-surface py-3.5 pr-4 pl-3 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.25)] transition-transform hover:-translate-y-0.5"
+        className="group flex items-center gap-4 rounded-[18px] bg-surface py-3.5 pr-4 pl-3  transition-transform hover:-translate-y-0.5"
       >
         <span className={`w-1 self-stretch rounded-full ${DOT[o.type]}`} />
         <span className="min-w-0 flex-1">

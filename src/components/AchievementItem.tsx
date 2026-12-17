@@ -22,7 +22,7 @@ export function AchievementItem({ a, dateLabel, today }: { a: Achievement; dateL
 
   const tone = TONE[a.type] ?? TONE.other!;
   return (
-    <li className="group flex gap-4 rounded-[22px] bg-surface p-4 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_30px_-20px_rgb(15_31_25/0.25)] sm:p-5">
+    <li className="group flex gap-4 rounded-[22px] bg-surface p-4  sm:p-5">
       <span className={`grid size-12 shrink-0 place-items-center rounded-[16px] ${tone}`}>
         <IconMedal className="size-6" />
       </span>

@@ -48,9 +48,6 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
 
   return (
     <div className="relative overflow-x-clip">
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
-        <div className="absolute -top-40 -right-40 size-[520px] rounded-full bg-accent-300/25 blur-[120px]" />
-      </div>
       <div className="container-page relative py-8 sm:py-14">
         <p className="eyebrow">{t("title")}</p>
         <h1 className="display-2 mt-3">{t.rich("titleRich", { em: (c) => <em>{c}</em> })}</h1>
@@ -58,7 +55,7 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
 
         <div className="mt-10 grid items-start gap-6 lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-10">
           <aside className="space-y-3 lg:sticky lg:top-24">
-            <div className="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-brand-600 to-brand-900 p-6 text-white">
+            <div className="relative overflow-hidden rounded-[28px] bg-brand-800 p-6 text-white">
               <div aria-hidden className="pointer-events-none absolute -right-10 -bottom-16 size-48 rounded-full bg-accent-400/30 blur-3xl" />
               <div className="relative flex items-baseline justify-between text-[13px] font-bold">
                 <span className="text-white/80">{t("filled")}</span>
@@ -69,7 +66,7 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
               </div>
               <p className="relative mt-4 text-[12px] leading-snug text-white/75">{t("private")}</p>
             </div>
-            <nav aria-label={t("sections")} className="hidden rounded-[22px] bg-surface p-2 shadow-[0_1px_2px_rgb(15_31_25/0.04)] lg:block">
+            <nav aria-label={t("sections")} className="hidden rounded-[22px] bg-surface p-2  lg:block">
               {nav.map(([id, label, done]) => (
                 <a key={id} href={`#${id}`} className="flex items-center gap-2 rounded-[12px] px-3 py-2 text-[14px] font-semibold text-stone-600 hover:bg-stone-50 hover:text-ink">
                   <span className={`size-2 rounded-full ${done ? "bg-open" : "bg-stone-300"}`} />

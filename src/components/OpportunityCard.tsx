@@ -19,7 +19,7 @@ export async function OpportunityCard({ o, locale, match }: { o: PublicOpportuni
       stub={d.stub}
       pageBg="bg-paper"
       edge="border-transparent"
-      className="h-full border-transparent bg-surface shadow-[0_1px_2px_rgb(15_31_25/0.04),0_14px_36px_-20px_rgb(15_31_25/0.18)] transition-[box-shadow,transform] duration-300 ease-out hover:-translate-y-0.5 hover:shadow-[0_2px_4px_rgb(15_31_25/0.04),0_24px_48px_-20px_rgb(15_31_25/0.28)]"
+      className="h-full border-transparent bg-surface transition-[box-shadow,transform] duration-200 ease-out hover:-translate-y-0.5 hover:ring-2 hover:ring-brand-800 dark:hover:ring-accent-400"
     >
       <div className="flex items-start justify-between gap-2">
         <TypeLabel type={o.type} label={t(`type.${o.type}`)} />

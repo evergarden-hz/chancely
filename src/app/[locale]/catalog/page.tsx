@@ -100,10 +100,6 @@ export default async function Catalog({ params, searchParams }: { params: Promis
   return (
     <CatalogNav filters={f}>
       <section className="relative">
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
-          <div className="absolute -top-48 -left-32 size-[480px] rounded-full bg-brand-200/40 blur-[110px]" />
-          <div className="absolute -top-20 right-0 size-[380px] rounded-full bg-accent-300/25 blur-[110px]" />
-        </div>
         <div className="container-page relative pt-8 pb-6 sm:pt-14">
           <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
             <div>
@@ -111,7 +107,7 @@ export default async function Catalog({ params, searchParams }: { params: Promis
               <h1 className="display-2 mt-3">{t.rich("catalog.titleRich", { em: (c) => <em>{c}</em> })}</h1>
               <p className="mt-4 hidden max-w-xl text-[16px] leading-relaxed text-muted sm:block">{t("catalog.lead")}</p>
             </div>
-            <p className="rounded-full bg-surface px-4 py-2 text-[14px] font-bold text-ink tabular-nums shadow-[0_1px_2px_rgb(15_31_25/0.06),0_0_0_1px_rgb(15_31_25/0.06)]" aria-live="polite">
+            <p className="rounded-full bg-surface px-4 py-2 text-[14px] font-bold text-ink tabular-nums ring-1 ring-edge" aria-live="polite">
               {t("catalog.found", { count: items.length })}
             </p>
           </div>

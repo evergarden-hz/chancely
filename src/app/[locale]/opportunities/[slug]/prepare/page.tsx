@@ -43,9 +43,6 @@ export default async function PreparePage({ params }: { params: Params }) {
 
   return (
     <div className="relative overflow-x-clip">
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-[72px] bottom-0 overflow-hidden [mask-image:linear-gradient(to_bottom,black_50%,transparent)]">
-        <div className="absolute -top-40 -right-40 size-[520px] rounded-full bg-brand-200/40 blur-[120px]" />
-      </div>
       <div className="container-page relative py-10 sm:py-14">
         <Link href={`/opportunities/${o.slug}`} className="inline-flex items-center gap-1.5 text-[13px] font-bold text-muted hover:text-ink">
           <IconArrowRight className="size-4 rotate-180" /> {tr(o.title, locale)}

@@ -8,64 +8,71 @@
 @custom-variant dark (&:where([data-scheme="dark"], [data-scheme="dark"] *));
 
 /*
- * Brand: "playful". Juicy azure primary on warm cream, sunflower accent, chunky 3D controls
- * (a solid bottom edge that sinks on press), rounded display type (Unbounded).
- * Azure 700 on white is 7.4:1; sunflower is a fill and marker colour, accent-600 is the text tone.
+ * Brand: "cream + violet". A warm blush-cream field, dense violet condensed display type (Oswald),
+ * Inter for the UI, and discrete high-saturation campaign surfaces (lime, wallet blue, orchid, coral,
+ * deep teal) used as whole flat panels, never as glows. Pill buttons, rounded cards, no shadows.
+ * Violet 700 on cream is 11:1; lime is a fill colour only, accent-600 is its text tone.
  */
 @theme {
-  --color-brand-50: #eef5ff;
-  --color-brand-100: #d9e8ff;
-  --color-brand-200: #b5d2ff;
-  --color-brand-300: #84b4ff;
-  --color-brand-400: #4d8eff;
-  --color-brand-500: #2370ff;
-  --color-brand-600: #1259e6;
-  --color-brand-700: #0d47c2;
-  --color-brand-800: #0e3a9a;
-  --color-brand-900: #0f2d70;
-  --color-accent-100: #fff3cc;
-  --color-accent-300: #ffd65c;
-  --color-accent-400: #ffc533;
-  --color-accent-500: #ff9f1a;
-  --color-accent-600: #b35f00;
-  --color-pop-pink: #ff5c8a;
-  --color-pop-mint: #22c993;
-  --color-pop-sun: #ffc533;
-  --color-paper: #fff8ec;
-  --color-ink: #14213d;
-  --color-muted: #56607a;
+  --color-brand-50: #f6effb;
+  --color-brand-100: #ecdcf7;
+  --color-brand-200: #d9b8ef;
+  --color-brand-300: #bf8ae3;
+  --color-brand-400: #9a55cc;
+  --color-brand-500: #6f22a8;
+  --color-brand-600: #561487;
+  --color-brand-700: #460c70;
+  --color-brand-800: #3d065f;
+  --color-brand-900: #2a0442;
+  --color-accent-100: #effccf;
+  --color-accent-300: #cdf77a;
+  --color-accent-400: #baf24a;
+  --color-accent-500: #9fd62c;
+  --color-accent-600: #4b6b00;
+  --color-pop-blue: #639af9;
+  --color-pop-orchid: #d075ff;
+  --color-pop-coral: #fa4b00;
+  --color-pop-peach: #ffc0a5;
+  --color-pop-teal: #013330;
+  --color-pop-lime: #baf24a;
+  --color-paper: #fff1eb;
+  --color-band: #ffe4d8;
+  --color-ink: #242628;
+  --color-muted: #5d6066;
   --color-surface: #ffffff;
-  --color-edge: #14213d14;
-  --color-edge-strong: #e7dfcf;
-  --font-sans: var(--font-onest), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-display: var(--font-unbounded), var(--font-onest), ui-sans-serif, system-ui, sans-serif;
+  --color-edge: #2426281a;
+  --color-edge-strong: #e9e4e0;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: var(--font-oswald), "Arial Narrow", ui-sans-serif, sans-serif;
+  --font-mono: var(--font-jbmono), ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-/* Dark: deep navy night with the same juicy colours. */
+/* Dark: a deep violet night, same campaign colours. */
 html[data-scheme="dark"] {
   color-scheme: dark;
-  --color-paper: #0b1326;
-  --color-surface: #141e38;
-  --color-ink: #eef3fb;
-  --color-muted: #a1acc4;
-  --color-edge: #ffffff17;
-  --color-edge-strong: #0a1020;
-  --color-brand-50: #15234a;
-  --color-brand-100: #1a2c5c;
-  --color-brand-200: #243b78;
-  --color-brand-300: #8ab8ff;
-  --color-accent-100: rgb(255 197 51 / 0.16);
-  --color-accent-600: #ffc533;
-  --color-stone-50: #18233f;
-  --color-stone-100: #1e2a49;
-  --color-stone-200: #283557;
-  --color-stone-300: #36446a;
-  --color-stone-400: #66739a;
-  --color-stone-500: #8a96b6;
-  --color-stone-600: #aab4cd;
-  --color-stone-700: #c7cee0;
-  --color-stone-800: #dde2ee;
-  --color-stone-900: #eef1f8;
+  --color-paper: #140a1b;
+  --color-band: #1d1027;
+  --color-surface: #22132e;
+  --color-ink: #fff1eb;
+  --color-muted: #b6a9bf;
+  --color-edge: #ffffff1a;
+  --color-edge-strong: #33213f;
+  --color-brand-50: #2a1739;
+  --color-brand-100: #341c47;
+  --color-brand-200: #46265f;
+  --color-brand-300: #d9b8ef;
+  --color-accent-100: rgb(186 242 74 / 0.16);
+  --color-accent-600: #baf24a;
+  --color-stone-50: #1d1027;
+  --color-stone-100: #271834;
+  --color-stone-200: #332241;
+  --color-stone-300: #463355;
+  --color-stone-400: #6e5c7c;
+  --color-stone-500: #8f7f9b;
+  --color-stone-600: #b1a3bb;
+  --color-stone-700: #cfc4d5;
+  --color-stone-800: #e6dde9;
+  --color-stone-900: #fff1eb;
 }
 
 @layer base {
@@ -76,17 +83,13 @@ html[data-scheme="dark"] {
   }
   body {
     @apply bg-paper text-ink antialiased;
-    background-image: radial-gradient(rgb(20 33 61 / 0.07) 1px, transparent 1px);
-    background-size: 22px 22px;
-  }
-  html[data-scheme="dark"] body {
-    background-image: radial-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px);
   }
   :focus-visible {
-    @apply outline-3 outline-offset-2 outline-brand-400;
+    @apply outline-2 outline-offset-2 outline-brand-500;
   }
   h1, h2 {
     font-family: var(--font-display);
+    font-weight: 600;
     text-wrap: balance;
   }
   h3 {
@@ -97,46 +100,29 @@ html[data-scheme="dark"] {
   }
   ::selection {
     background: var(--color-accent-300);
-    color: #14213d;
+    color: #242628;
   }
   time, .tabular {
     font-variant-numeric: tabular-nums;
   }
 }
 
-/*
- * Motion layer: the hero enters once on load, children in order. Stickers bob gently.
- * Under reduced motion nothing moves and nothing stays hidden.
- */
+/* Motion layer: the hero fades up once on load, children in order. Quiet, no bounce. */
 @keyframes enter-up {
-  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: none; }
 }
-@keyframes bob {
-  0%, 100% { transform: translateY(0) rotate(var(--r, -6deg)); }
-  50% { transform: translateY(-8px) rotate(calc(var(--r, -6deg) * -0.5)); }
-}
-@keyframes pop-in {
-  0% { opacity: 0; transform: scale(0.4) rotate(var(--r, -6deg)); }
-  70% { opacity: 1; transform: scale(1.08) rotate(var(--r, -6deg)); }
-  100% { transform: scale(1) rotate(var(--r, -6deg)); }
-}
 [data-enter] > * {
-  animation: enter-up 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
-  animation-delay: calc(var(--i, 0) * 70ms + 40ms);
+  animation: enter-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: calc(var(--i, 0) * 90ms + 40ms);
 }
 [data-enter] > :nth-child(2) { --i: 1; }
 [data-enter] > :nth-child(3) { --i: 2; }
 [data-enter] > :nth-child(4) { --i: 3; }
 [data-enter] > :nth-child(5) { --i: 4; }
 [data-enter] > :nth-child(n+6) { --i: 5; }
-.sticker {
-  animation: pop-in 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both, bob 4s ease-in-out 0.8s infinite;
-  animation-delay: var(--d, 0.3s), calc(var(--d, 0.3s) + 0.6s);
-}
 @media (prefers-reduced-motion: reduce) {
-  [data-enter] > *, .sticker { animation: none; }
-  .sticker { transform: rotate(var(--r, -6deg)); }
+  [data-enter] > * { animation: none; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
 
@@ -144,65 +130,82 @@ html[data-scheme="dark"] {
   @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
 }
 
-/* Chunky 3D controls: a solid bottom edge that sinks on press. */
+/* Pill controls, flat colour, no shadows. Primary is ink; lime is the loud promo variant. */
 @utility btn {
-  @apply relative inline-flex min-h-11 items-center justify-center gap-2 rounded-[14px] px-5 py-2 text-sm font-bold transition-[transform,box-shadow,background-color,filter] duration-150 ease-out select-none hover:-translate-y-px active:translate-y-[3px] disabled:pointer-events-none disabled:opacity-50;
+  @apply relative inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-2 text-[15px] font-semibold transition-[background-color,color,transform] duration-150 ease-out select-none active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50;
 }
 
 @utility btn-primary {
-  @apply btn bg-brand-500 text-white shadow-[0_4px_0_var(--color-brand-800)] hover:bg-brand-400 hover:shadow-[0_5px_0_var(--color-brand-800)] active:shadow-[0_1px_0_var(--color-brand-800)];
+  @apply btn bg-ink text-white hover:bg-brand-800 dark:bg-accent-400 dark:text-[#242628] dark:hover:bg-accent-300;
+}
+
+@utility btn-lime {
+  @apply btn bg-accent-400 text-[#242628] hover:bg-accent-300;
 }
 
 @utility btn-secondary {
-  @apply btn bg-surface text-ink shadow-[0_0_0_2px_var(--color-edge),0_4px_0_var(--color-edge-strong)] hover:bg-stone-50 active:shadow-[0_0_0_2px_var(--color-edge),0_1px_0_var(--color-edge-strong)];
+  @apply btn bg-surface text-ink ring-1 ring-edge hover:bg-stone-100;
 }
 
 @utility btn-danger {
-  @apply btn bg-[#ef4136] text-white shadow-[0_4px_0_#a8231b] active:shadow-[0_1px_0_#a8231b];
+  @apply btn bg-[#d93a00] text-white hover:bg-[#b83100];
 }
 
 @utility card {
-  @apply rounded-[24px] bg-surface shadow-[0_0_0_2px_var(--color-edge),0_5px_0_var(--color-edge-strong)];
+  @apply rounded-2xl bg-surface;
 }
 
 @utility chip {
-  @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-bold;
+  @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
 }
 
 @utility input {
-  @apply block min-h-12 w-full rounded-[14px] border-0 bg-surface px-4 py-2.5 text-[15px] text-ink shadow-[0_0_0_2px_var(--color-edge)] transition-shadow placeholder:text-stone-400 hover:shadow-[0_0_0_2px_var(--color-brand-200)] focus:shadow-[0_0_0_2px_var(--color-brand-500),0_0_0_6px_rgb(35_112_255/0.18)] focus:outline-none;
+  @apply block min-h-12 w-full rounded-xl border-0 bg-surface px-4 py-2.5 text-[15px] text-ink ring-1 ring-edge-strong transition-shadow placeholder:text-stone-400 hover:ring-brand-200 focus:ring-2 focus:ring-brand-500 focus:outline-none;
 }
 
 @utility label {
-  @apply mb-1.5 block text-[13px] font-bold text-ink;
+  @apply mb-1.5 block text-[13px] font-semibold text-ink;
 }
 
 @utility h1 {
-  @apply font-display text-[30px] leading-[1.08] font-extrabold tracking-[-0.02em] text-ink sm:text-[44px];
+  @apply font-display text-[38px] leading-[0.98] font-semibold tracking-[-0.01em] text-brand-800 sm:text-[56px] dark:text-ink;
 }
 
 @utility h2 {
-  @apply font-display text-[22px] leading-tight font-bold tracking-[-0.015em] text-ink sm:text-[28px];
+  @apply font-display text-[28px] leading-[1.02] font-semibold tracking-[-0.005em] text-brand-800 sm:text-[38px] dark:text-ink;
 }
 
 @utility display-1 {
-  @apply font-display text-[40px] leading-[1.02] font-extrabold tracking-[-0.03em] text-ink sm:text-6xl lg:text-[72px];
+  @apply font-display text-[64px] leading-[0.9] font-bold tracking-[-0.015em] text-brand-800 sm:text-[104px] lg:text-[150px] dark:text-ink;
 }
 
 @utility display-2 {
-  @apply font-display text-[30px] leading-[1.06] font-extrabold tracking-[-0.025em] text-ink sm:text-[44px] lg:text-[50px];
+  @apply font-display text-[42px] leading-[0.95] font-semibold tracking-[-0.01em] text-brand-800 sm:text-[64px] lg:text-[80px] dark:text-ink;
 }
 
+/* Small mono kicker in a white pill. */
 @utility eyebrow {
-  @apply inline-flex items-center gap-1.5 rounded-full bg-accent-100 px-2.5 py-1 text-[11px] font-extrabold tracking-[0.1em] text-accent-600 uppercase;
+  @apply inline-flex items-center gap-1.5 rounded-full bg-surface px-3 py-1 font-mono text-[11px] font-medium tracking-[0.08em] text-ink uppercase;
 }
 
 @utility surface {
-  @apply rounded-[28px] bg-surface shadow-[0_0_0_2px_var(--color-edge),0_6px_0_var(--color-edge-strong)];
+  @apply rounded-[20px] bg-surface;
+}
+
+@utility band {
+  @apply bg-band;
+}
+
+@utility mark {
+  @apply rounded-full bg-accent-400 px-2 text-[#242628];
+}
+
+@utility lead {
+  @apply text-[18px] leading-[1.5] text-ink sm:text-[21px];
 }
 
 @layer components {
-  /* <em> inside headings: a hand-drawn marker swipe behind the word. */
+  /* <em> inside headings: the word sits on a tilted lime sticker. */
   .display-1 em,
   .display-2 em,
   .h1 em,
@@ -210,27 +213,29 @@ html[data-scheme="dark"] {
   .accent-em em {
     font-style: normal;
     color: inherit;
-    background: linear-gradient(transparent 62%, var(--color-accent-300) 62%, var(--color-accent-300) 90%, transparent 90%);
-    border-radius: 4px;
-    padding: 0 0.06em;
-    box-decoration-break: clone;
-    -webkit-box-decoration-break: clone;
+    display: inline-block;
+    line-height: 0.92;
+    padding: 0.03em 0.1em 0.06em;
+    background: var(--color-accent-400);
+    border-radius: 0.14em;
   }
   html[data-scheme="dark"] .display-1 em,
   html[data-scheme="dark"] .display-2 em,
   html[data-scheme="dark"] .h1 em,
   html[data-scheme="dark"] .h2 em,
   html[data-scheme="dark"] .accent-em em {
-    color: var(--color-accent-300);
-    background: none;
+    color: #242628;
   }
+  /* Warm variant: an orchid sticker. */
   .em-warm em {
-    background: linear-gradient(transparent 62%, var(--color-pop-pink) 62%, var(--color-pop-pink) 90%, transparent 90%);
-    color: inherit;
+    background: var(--color-pop-orchid) !important;
+    color: #242628 !important;
   }
-  html[data-scheme="dark"] .em-warm em {
-    color: var(--color-pop-pink);
-    background: none;
+  /* On a dark campaign panel: lime text, no sticker. */
+  .em-lime em {
+    background: none !important;
+    color: var(--color-accent-400) !important;
+    padding: 0;
   }
 }
 

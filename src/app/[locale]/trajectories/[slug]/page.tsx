@@ -43,7 +43,7 @@ export default async function TrajectoryPage({ params }: { params: Params }) {
               </h2>
               <ul className="space-y-2">
                 {term.steps.map((s, i) => (
-                  <li key={i} className="flex gap-3 rounded-[16px] bg-surface p-3.5 shadow-[0_1px_2px_rgb(15_31_25/0.04),0_10px_24px_-18px_rgb(15_31_25/0.25)]">
+                  <li key={i} className="flex gap-3 rounded-[16px] bg-surface p-3.5 ">
                     <span className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-full bg-brand-50 text-brand-700 dark:text-brand-300">
                       {s.kind === "note" ? <IconSparkle className="size-4" /> : <IconCalendar className="size-4" />}
                     </span>

@@ -11,7 +11,7 @@ const LANG_NAME: Record<string, string> = { uz: "Oʻzbekcha", ru: "Русски�
 
 function Check({ name, value, checked, label }: { name: string; value: string; checked: boolean; label: string }) {
   return (
-    <label className="group inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-surface px-3.5 py-2 text-[14px] font-semibold text-ink shadow-[0_0_0_1px_rgb(15_31_25/0.1)] transition-colors select-none hover:bg-stone-50 has-checked:bg-brand-700 has-checked:text-white has-checked:shadow-none has-focus-visible:ring-2 has-focus-visible:ring-brand-500 has-focus-visible:ring-offset-2">
+    <label className="group inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-surface px-3.5 py-2 text-[14px] font-semibold text-ink ring-1 ring-edge transition-colors select-none hover:bg-stone-50 has-checked:bg-brand-700 has-checked:text-white has-checked:shadow-none has-focus-visible:ring-2 has-focus-visible:ring-brand-500 has-focus-visible:ring-offset-2">
       <input type="checkbox" name={name} value={value} defaultChecked={checked} className="sr-only" />
       <IconCheck className="-ml-1 hidden size-4 group-has-checked:block" />
       {label}
@@ -121,7 +121,7 @@ export function ProfileForm({ user, countries, locale }: { user: AppUser; countr
           </div>
         </Block>
 
-        <div className="sticky bottom-3 z-10 flex items-center gap-3 rounded-[20px] bg-surface/90 p-3 shadow-[0_20px_40px_-20px_rgb(15_31_25/0.35),0_0_0_1px_rgb(15_31_25/0.06)] backdrop-blur">
+        <div className="sticky bottom-3 z-10 flex items-center gap-3 rounded-[20px] bg-surface/90 p-3 ring-1 ring-edge backdrop-blur">
           <button className="btn-primary h-12 rounded-[14px] px-7 text-[15px]" disabled={pending}>{t("profile.save")}</button>
           <span aria-live="polite" className="text-[14px] font-semibold">
             {state.ok && !pending && <span className="inline-flex items-center gap-1 text-open"><IconCheck className="size-4" /> {t("profile.saved")}</span>}

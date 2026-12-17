@@ -1,12 +1,20 @@
-/** GoChance mark: a radar sweep with a forward arrow. */
+/** GoChance mark: a violet tile with a bold lime "go" arrow and an orchid spark. */
 export function Logo({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" className={className} aria-hidden>
-      <rect width="32" height="32" rx="9" fill="#2370ff" />
-      <circle cx="16" cy="16" r="9.5" fill="none" stroke="#fff" strokeOpacity=".35" strokeWidth="2" />
-      <circle cx="16" cy="16" r="4.5" fill="none" stroke="#fff" strokeOpacity=".6" strokeWidth="2" />
-      <path d="M16 16 L24 9" stroke="#ffc533" strokeWidth="3" strokeLinecap="round" />
-      <path d="M19.5 8.2 L24.6 8.4 L24.4 13.5" fill="none" stroke="#ffc533" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <rect width="32" height="32" rx="10" fill="#3d065f" />
+      <path d="M9.5 22.5 21 11M12.5 10.5h9v9" fill="none" stroke="#baf24a" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="10" cy="10" r="2.6" fill="#d075ff" />
     </svg>
+  );
+}
+
+/** Logo + condensed wordmark. */
+export function Wordmark({ className = "" }: { className?: string }) {
+  return (
+    <span className={`inline-flex items-center gap-2 ${className}`}>
+      <Logo className="h-9 w-9" />
+      <span className="font-display text-[24px] leading-none font-bold tracking-[-0.005em] text-brand-800 dark:text-ink">GoChance</span>
+    </span>
   );
 }

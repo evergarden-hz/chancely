@@ -84,7 +84,7 @@ export default function ProfileScreen() {
     <div className="space-y-3">
       <ScreenTitle eyebrow={t("profile.title")}>{t.rich("profile.titleRich", { em: (c) => <em>{c}</em> })}</ScreenTitle>
 
-      <div className="relative overflow-hidden rounded-[24px] bg-gradient-to-br from-[#1f6b52] to-[#0d2e23] p-5 text-white">
+      <div className="relative overflow-hidden rounded-[24px] bg-[#013330] p-5 text-white">
         <div aria-hidden className="pointer-events-none absolute -right-10 -bottom-14 size-40 rounded-full bg-accent/35 blur-3xl" />
         <div className="relative flex items-center gap-3">
           <span className="grid size-12 place-items-center rounded-full bg-white/15 text-[20px] font-extrabold ring-4 ring-white/10">{name.slice(0, 1).toUpperCase()}</span>

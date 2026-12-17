@@ -842,7 +842,7 @@ M = {
   "stories": {
     "title": ("Bitiruvchilar hikoyalari", "Истории выпускников", "Graduate stories"),
     "eyebrow": ("Hikoyalar", "Истории", "Stories"),
-    "titleRich": ("Oʻtganlar <em>qanday oʻtgan</em>.", "Как прошли <em>те, кто прошёл</em>.", "How those who got in <em>did it</em>."),
+    "titleRich": ("Oʻtganlar <em>qanday oʻtgan</em>.", "Как прошли те, кто <em>прошёл</em>.", "How those who got in <em>did it</em>."),
     "lead": ("Haqiqiy tajriba: ballar, esse, xatolar va maslahatlar. Har bir hikoya moderatsiyadan oʻtadi.", "Реальный опыт: баллы, эссе, ошибки и советы. Каждая история проходит модерацию.", "Real experience: scores, essays, mistakes and advice. Every story is moderated."),
     "empty": ("Hozircha hikoyalar yoʻq. Birinchi boʻling!", "Историй пока нет. Расскажи первым!", "No stories yet. Be the first!"),
     "onOpp": ("Oʻtganlar hikoyalari", "Истории тех, кто прошёл", "Stories from those who made it"),
@@ -889,7 +889,7 @@ M = {
   "trajectories": {
     "title": ("Tayyor yoʻllar", "Готовые траектории", "Ready-made paths"),
     "eyebrow": ("Yoʻllar", "Траектории", "Paths"),
-    "titleRich": ("10-sinfdan <em>maqsadgacha</em>.", "С 10 класса <em>до цели</em>.", "From grade 10 <em>to your goal</em>."),
+    "titleRich": ("10-sinfdan <em>maqsadgacha</em>.", "С 10 класса до <em>цели</em>.", "From grade 10 to your <em>goal</em>."),
     "lead": ("Yarim yillar boʻyicha reja: nimani topshirish, qayerda qatnashish, qachon ariza berish. Har bir qadam tekshirilgan dasturga olib boradi.", "План по полугодиям: что сдавать, где участвовать и когда подаваться. Каждый шаг ведёт на проверенную программу.", "A plan by half-years: what to sit, where to take part and when to apply. Every step links to a verified programme."),
     "steps": ("{n} ta qadam", "{n, plural, one {# шаг} few {# шага} other {# шагов}}", "{n, plural, one {# step} other {# steps}}"),
     "mine": ("Rejangizda", "В твоём плане", "In your plan"),
@@ -919,7 +919,7 @@ M = {
   "exams": {
     "title": ("Imtihonlar taqvimi", "Календарь экзаменов", "Exam calendar"),
     "eyebrow": ("Imtihonlar", "Экзамены", "Exams"),
-    "titleRich": ("Imtihon sanalari, <em>rasmiy manbadan</em>.", "Даты экзаменов <em>из официальных источников</em>.", "Exam dates <em>from official sources</em>."),
+    "titleRich": ("Imtihon sanalari, <em>rasmiy</em> manbadan.", "Даты экзаменов из <em>официальных</em> источников.", "Exam dates from <em>official</em> sources."),
     "lead": ("SAT, IELTS, Duolingo va DTM: qachon topshirish va qachongacha roʻyxatdan oʻtish kerak. Har bir sana yonida manba va tekshirilgan kun.", "SAT, IELTS, Duolingo и DTM: когда сдавать и до какого числа регистрироваться. У каждой даты есть источник и день проверки.", "SAT, IELTS, Duolingo and DTM: when to sit them and when registration closes. Every date shows its source and when it was checked."),
     "summaryTitle": ("Arizalaringizga nima kerak", "Что нужно для твоих заявок", "What your applications need"),
     "summaryEmpty": ("Saqlangan arizalarda imtihon talablari hali yoʻq.", "В сохранённых заявках пока нет требований к экзаменам.", "Your saved applications don’t list exam requirements yet."),
@@ -962,7 +962,7 @@ M = {
   "plan": {
     "title": ("Mening rejam", "Мой план", "My plan"),
     "eyebrow": ("Reja", "План", "Plan"),
-    "titleRich": ("Qadam-baqadam <em>muddatgacha</em>.", "Шаг за шагом <em>до дедлайна</em>.", "Step by step <em>to the deadline</em>."),
+    "titleRich": ("Qadam-baqadam <em>muddatgacha</em>.", "Шаг за шагом до <em>дедлайна</em>.", "Step by step to the <em>deadline</em>."),
     "lead": ("Barcha saqlangan arizalar boʻyicha qadamlar: faqat hali yetishmayotgan narsalar. Sanalar muddatdan orqaga hisoblangan, ularni oʻzgartirish mumkin.", "Шаги по всем сохранённым заявкам: только то, чего ещё не хватает. Даты посчитаны назад от дедлайна, их можно менять.", "Steps for all your saved applications: only what is still missing. Dates are counted back from the deadline and you can change them."),
     "remindHint": ("Bot qadam muddati kuni eslatadi. Kechikkan qadamni 3 kunga surib qoʻyadi.", "Бот напомнит о шаге в день срока. Просроченный шаг перенесёт на 3 дня вперёд.", "The bot reminds you on the day a step is due. An overdue step moves 3 days ahead."),
     "empty": ("Hozircha reja yoʻq. Aniq muddati bor imkoniyatni saqlang — qadamlar shu yerda paydo boʻladi.", "Плана пока нет. Сохрани возможность с точным дедлайном, и шаги появятся здесь.", "No plan yet. Save an opportunity with an exact deadline and its steps will appear here."),

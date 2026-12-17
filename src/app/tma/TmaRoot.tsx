@@ -205,7 +205,7 @@ function TabBar() {
       className="pointer-events-none fixed inset-x-0 z-20 flex justify-center px-4"
       style={{ bottom: "calc(var(--tg-safe-area-inset-bottom, env(safe-area-inset-bottom)) + 10px)" }}
     >
-      <div className="pointer-events-auto flex gap-1 rounded-none border border-tg-separator/70 bg-tg-bg/90 p-1.5 shadow-[0_12px_32px_-12px_rgb(0_0_0/0.35)] backdrop-blur-xl">
+      <div className="pointer-events-auto flex gap-1 rounded-full border border-tg-separator/70 bg-tg-bg/90 p-1.5  backdrop-blur-xl">
         {TABS.map((tab) => {
           const active = tab.href === "/tma" ? pathname === "/tma" || pathname.startsWith("/tma/o/") : pathname.startsWith(tab.href);
           return (

@@ -26,13 +26,13 @@ export default async function TrajectoriesPage({ params }: { params: Promise<{ l
         {list.map((x) => (
           <li key={x.slug}>
             <Link href={`/trajectories/${x.slug}`} className="surface group flex h-full gap-4 p-5 transition-transform hover:-translate-y-0.5">
-              <span className="grid size-11 shrink-0 place-items-center rounded-none bg-brand-50 text-brand-700 dark:text-brand-300"><IconCompass className="size-6" /></span>
+              <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-brand-50 text-brand-700 dark:text-brand-300"><IconCompass className="size-6" /></span>
               <span className="min-w-0 flex-1">
                 <span className="block text-[17px] leading-snug font-extrabold text-ink">{x.title}</span>
                 <span className="mt-1 block text-[14px] leading-snug text-muted">{x.summary}</span>
                 <span className="mt-2 flex flex-wrap items-center gap-2 text-[12px] font-bold text-stone-500">
                   {t("steps", { n: x.steps })}
-                  {x.enrolled && <span className="rounded-none bg-open-soft px-2 py-0.5 text-open">{t("mine")}</span>}
+                  {x.enrolled && <span className="rounded-full bg-open-soft px-2 py-0.5 text-open">{t("mine")}</span>}
                 </span>
               </span>
               <IconArrowRight className="mt-1 size-5 shrink-0 text-stone-400 transition-transform group-hover:translate-x-0.5" />

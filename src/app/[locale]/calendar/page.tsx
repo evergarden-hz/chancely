@@ -66,7 +66,7 @@ export default async function CalendarPage({ params, searchParams }: { params: P
               <Link href={`/calendar?month=${shift(ym, -1)}`} className="grid size-10 place-items-center rounded-full bg-stone-100 text-ink hover:bg-stone-200" aria-label={t("catalog.prev")}>
                 <IconChevronRight className="size-5 rotate-180" />
               </Link>
-              <h2 className="text-[22px] tracking-[-0.03em] text-ink capitalize">
+              <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink capitalize">
                 {monthName(month, locale)} <span className="font-display font-medium text-brand-600 dark:text-brand-300">{year}</span>
               </h2>
               <Link href={`/calendar?month=${shift(ym, 1)}`} className="grid size-10 place-items-center rounded-full bg-stone-100 text-ink hover:bg-stone-200" aria-label={t("catalog.next")}>
@@ -81,7 +81,7 @@ export default async function CalendarPage({ params, searchParams }: { params: P
                 const ts = types(date);
                 const isToday = date === today;
                 const past = date < today;
-                const cls = `relative flex aspect-square flex-col items-center justify-center rounded-none text-[15px] font-bold tabular-nums transition-colors ${
+                const cls = `relative flex aspect-square flex-col items-center justify-center rounded-[12px] text-[15px] font-bold tabular-nums transition-colors ${
                   isToday ? "bg-brand-700 text-white" : ts.length ? "bg-brand-50 text-ink hover:bg-brand-100" : past ? "text-stone-300" : "text-ink"
                 }`;
                 const dots = ts.length > 0 && (
@@ -126,8 +126,8 @@ export default async function CalendarPage({ params, searchParams }: { params: P
             </ol>
 
             {usual.length > 0 && (
-              <section className="mt-10 rounded-none border-2 border-dashed border-stone-900/10 p-5 sm:p-6">
-                <h3 className="flex items-center gap-2 text-[15px] font-medium text-ink">
+              <section className="mt-10 rounded-[24px] border-2 border-dashed border-stone-900/10 p-5 sm:p-6">
+                <h3 className="flex items-center gap-2 text-[15px] font-extrabold text-ink">
                   <IconClock className="size-[18px] text-accent-500" /> {t("calendar.usually")}
                 </h3>
                 <ul className="mt-4 space-y-2">
@@ -155,7 +155,7 @@ async function Row({ o, locale }: { o: PublicOpportunity; locale: Locale }) {
     <li>
       <Link
         href={`/opportunities/${o.slug}`}
-        className="group flex items-center gap-4 rounded-none bg-surface py-3.5 pr-4 pl-3 shadow-[inset_0_0_0_1px_var(--color-edge)] transition-transform hover:-translate-y-0.5"
+        className="group flex items-center gap-4 rounded-[18px] bg-surface py-3.5 pr-4 pl-3  transition-transform hover:-translate-y-0.5"
       >
         <span className={`w-1 self-stretch rounded-full ${DOT[o.type]}`} />
         <span className="min-w-0 flex-1">

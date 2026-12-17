@@ -26,7 +26,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
           <ol className="space-y-1">
             {c.sections.map((s, i) => (
               <li key={s.h}>
-                <a href={`#s${i + 1}`} className="flex gap-2 rounded-none px-3 py-2 text-[14px] font-semibold text-muted hover:bg-surface hover:text-ink">
+                <a href={`#s${i + 1}`} className="flex gap-2 rounded-[12px] px-3 py-2 text-[14px] font-semibold text-muted hover:bg-surface hover:text-ink">
                   <span className="text-accent-500 tabular-nums">{String(i + 1).padStart(2, "0")}</span> {s.h}
                 </a>
               </li>
@@ -37,7 +37,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
           <p className="text-[17px] leading-relaxed text-ink">{c.intro.replace("{brand}", BRAND)}</p>
           {c.sections.map((s, i) => (
             <section key={s.h} id={`s${i + 1}`} className="mt-10 scroll-mt-28">
-              <h2 className="flex items-baseline gap-3 text-[22px] tracking-[-0.03em] text-ink">
+              <h2 className="flex items-baseline gap-3 text-[22px] font-extrabold tracking-[-0.03em] text-ink">
                 <span className="text-[14px] text-accent-500 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
                 {s.h}
               </h2>

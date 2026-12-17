@@ -41,7 +41,7 @@ export default async function TeamsPage({ params, searchParams }: { params: Prom
       <p className="eyebrow">{t("eyebrow")}</p>
       <h1 className="display-2 mt-3">{t.rich("titleRich", { em: (c) => <em>{c}</em> })}</h1>
       <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-muted">{t("lead")}</p>
-      {note && <p className="mt-4 max-w-xl rounded-none bg-brand-50 px-4 py-2.5 text-[14px] text-ink">{note}</p>}
+      {note && <p className="mt-4 max-w-xl rounded-[14px] bg-brand-50 px-4 py-2.5 text-[14px] text-ink">{note}</p>}
       {focus && (
         <p className="mt-4 flex flex-wrap gap-3 text-[14px] font-bold">
           <span className="text-ink">{t("for", { title: tr(focus.title, locale) })}</span>
@@ -55,7 +55,7 @@ export default async function TeamsPage({ params, searchParams }: { params: Prom
           {board.map((p) => (
             <article key={p.id} className="surface space-y-2 p-5">
               <p className="flex flex-wrap items-center gap-2 text-[13px]">
-                <span className="rounded-none bg-open-soft px-2 py-0.5 font-bold text-open">{t(`kind_${p.kind}`)}</span>
+                <span className="rounded-full bg-open-soft px-2 py-0.5 font-bold text-open">{t(`kind_${p.kind}`)}</span>
                 <b className="text-ink">{p.role}</b>
                 {p.grade && <span className={chip}>{t("grade", { n: p.grade })}</span>}
                 {p.city && <span className={chip}>{p.city}</span>}
@@ -98,7 +98,7 @@ export default async function TeamsPage({ params, searchParams }: { params: Prom
             <p className="surface p-5 text-[14px] text-muted">{t("needUsername")}</p>
           ) : options.length > 0 && (
             <form action={createPostAction} className="surface space-y-3 p-5">
-              <h2 className="text-[16px] text-ink">{t("newTitle")}</h2>
+              <h2 className="text-[16px] font-extrabold text-ink">{t("newTitle")}</h2>
               <select name="opportunity_slug" defaultValue={focus?.slug} aria-label={t("fOpp")} className="input">
                 {options.map((o) => <option key={o.slug} value={o.slug}>{o.title}</option>)}
               </select>
@@ -119,13 +119,13 @@ export default async function TeamsPage({ params, searchParams }: { params: Prom
 
           {mine && mine.posts.length > 0 && (
             <section className="surface space-y-3 p-5">
-              <h2 className="text-[16px] text-ink">{t("mine")}</h2>
+              <h2 className="text-[16px] font-extrabold text-ink">{t("mine")}</h2>
               {mine.posts.map((p) => (
                 <div key={p.id} className="space-y-2 border-t border-stone-900/[0.06] pt-3 text-[13px] first:border-0 first:pt-0">
                   <p className="font-bold text-ink">{p.role} · {p.opp?.title}</p>
                   {p.requests.length === 0 && <p className="text-muted">{t("noRequests")}</p>}
                   {p.requests.map((r) => (
-                    <div key={r.id} className="rounded-none bg-card p-2.5">
+                    <div key={r.id} className="rounded-[12px] bg-card p-2.5">
                       <p className="text-ink">{r.name ?? "—"}{r.grade ? `, ${t("grade", { n: r.grade })}` : ""}</p>
                       {r.message && <p className="text-muted">{r.message}</p>}
                       {r.contact ? <p className="font-bold text-open">{t("contact", { u: r.contact })}</p> : r.status === "pending" ? (
@@ -150,7 +150,7 @@ export default async function TeamsPage({ params, searchParams }: { params: Prom
 
           {mine && mine.sent.length > 0 && (
             <section className="surface space-y-2 p-5 text-[13px]">
-              <h2 className="text-[16px] text-ink">{t("sent")}</h2>
+              <h2 className="text-[16px] font-extrabold text-ink">{t("sent")}</h2>
               {mine.sent.map((r) => (
                 <p key={r.id}>
                   <b className="text-ink">{r.role}</b> · {r.opp?.title} · {r.contact ? <b className="text-open">{t("contact", { u: r.contact })}</b> : t(`asked_${r.status}`)}

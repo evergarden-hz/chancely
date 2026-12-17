@@ -2,7 +2,7 @@ import "../globals.css";
 import type { Metadata, Viewport } from "next";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Onest, Source_Serif_4 } from "next/font/google";
+import { Inter, JetBrains_Mono, Oswald } from "next/font/google";
 import { notFound } from "next/navigation";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
@@ -11,14 +11,15 @@ import { BRAND } from "@/lib/brand";
 import { siteUrl } from "@/lib/site";
 import { THEME_SCRIPT } from "@/lib/theme";
 
-const onest = Onest({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-onest", display: "swap" });
-const serif = Source_Serif_4({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-serif4", display: "swap", axes: ["opsz"], style: ["normal", "italic"] });
+const inter = Inter({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-inter", display: "swap" });
+const oswald = Oswald({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-oswald", display: "swap", weight: ["500", "600", "700"] });
+const mono = JetBrains_Mono({ subsets: ["latin", "cyrillic"], variable: "--font-jbmono", display: "swap", weight: ["400", "500"] });
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-export const viewport: Viewport = { themeColor: "#eeeae3", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#fff1eb", width: "device-width", initialScale: 1 };
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -40,7 +41,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
 
   return (
     // The theme script sets data-scheme on <html> before React hydrates, hence suppressHydrationWarning.
-    <html lang={locale} className={`${onest.variable} ${serif.variable}`} suppressHydrationWarning>
+    <html lang={locale} className={`${inter.variable} ${oswald.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>

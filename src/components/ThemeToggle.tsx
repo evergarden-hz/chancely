@@ -25,7 +25,7 @@ export function ThemeToggle() {
           /* private mode: the choice lasts for this page only */
         }
       }}
-      className="grid size-9 shrink-0 place-items-center rounded-none text-stone-600 transition-colors hover:bg-stone-100 hover:text-ink"
+      className="grid size-9 shrink-0 place-items-center rounded-[11px] text-stone-600 transition-colors hover:bg-stone-100 hover:text-ink"
     >
       <IconMoon className="size-[18px] dark:hidden" />
       <IconSun className="hidden size-[18px] dark:block" />

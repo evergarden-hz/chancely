@@ -69,7 +69,7 @@ function ProPromoCard({ url }: { url: string }) {
   useEffect(() => setShow(!promoSnoozed()), []);
   if (!show) return null;
   return (
-    <div className="flex items-start gap-3 rounded-none bg-tg-section px-3.5 py-3 text-[13px] leading-snug">
+    <div className="flex items-start gap-3 rounded-[14px] bg-tg-section px-3.5 py-3 text-[13px] leading-snug">
       <span aria-hidden className="text-[18px]">⭐</span>
       <div className="flex-1">
         <p>
@@ -200,14 +200,14 @@ export default function CatalogScreen() {
           aria-label={t("nav.language")}
           value={me.language}
           onChange={(e) => void setLanguage(e.target.value)}
-          className="absolute top-0 right-0 appearance-none rounded-none bg-tg-section px-3 py-1.5 text-[12px] font-bold tracking-wide text-tg-hint uppercase"
+          className="absolute top-0 right-0 appearance-none rounded-full bg-tg-section px-3 py-1.5 text-[12px] font-bold tracking-wide text-tg-hint uppercase"
         >
           <option value="uz">UZ</option>
           <option value="ru">RU</option>
           <option value="en">EN</option>
         </select>
         <p className="text-[15px] text-tg-hint">{hello}</p>
-        <h1 className="mt-1 text-[36px] leading-[1] tracking-[-0.02em] [&_em]:font-display [&_em]:font-medium [&_em]:tracking-[-0.02em] [&_em]:text-tg-accent">{t.rich("tma.headline", { em: (c) => <em>{c}</em> })}</h1>
+        <h1 className="mt-1 text-[36px] leading-[1] font-extrabold tracking-[-0.02em] [&_em]:font-display [&_em]:font-medium [&_em]:tracking-[-0.02em] [&_em]:text-tg-accent">{t.rich("tma.headline", { em: (c) => <em>{c}</em> })}</h1>
       </header>
 
       <div className="flex gap-2">
@@ -249,7 +249,7 @@ export default function CatalogScreen() {
               type="button"
               aria-pressed={on}
               onClick={() => update(toggleValue(filters, "type", ty))}
-              className={`flex flex-col items-start gap-6 rounded-none p-3.5 text-left transition-colors ${on ? TYPE_ON[ty] : "bg-tg-section text-tg-text"}`}
+              className={`flex flex-col items-start gap-6 rounded-[20px] p-3.5 text-left transition-colors ${on ? TYPE_ON[ty] : "bg-tg-section text-tg-text"}`}
             >
               <Icon className={`size-6 ${on ? "" : TYPE_TEXT[ty]}`} />
               <span className="text-[14px] leading-tight font-bold tracking-[-0.01em]">{t(`typePlural.${ty}`)}</span>
@@ -260,7 +260,7 @@ export default function CatalogScreen() {
 
       <div className="-mx-4 flex gap-2 overflow-x-auto px-4 [scrollbar-width:none]">
         {me.hasProfile && (
-          <div className="flex shrink-0 rounded-none bg-tg-section p-1">
+          <div className="flex shrink-0 rounded-full bg-tg-section p-1">
             {(["match", "deadline"] as const).map((s) => (
               <button
                 key={s}
@@ -381,7 +381,7 @@ function ActiveRow({ filters, update }: { filters: Filters; update: (f: Filters)
           key={`${key}:${value}`}
           type="button"
           onClick={() => update(removeValue(filters, key, value))}
-          className="inline-flex items-center gap-1 rounded-none bg-tg-button/12 py-1 pr-2 pl-3 text-[13px] font-medium text-tg-link"
+          className="inline-flex items-center gap-1 rounded-full bg-tg-button/12 py-1 pr-2 pl-3 text-[13px] font-medium text-tg-link"
           aria-label={`${t("catalog.removeFilter")}: ${label(key, value, memory.countries)}`}
         >
           {label(key, value, memory.countries)}
@@ -468,10 +468,10 @@ function FilterSheet({
   return (
     <div className="fixed inset-0 z-40" role="dialog" aria-modal="true" aria-label={t("catalog.filters")}>
       <div className="absolute inset-0 bg-black/40" onClick={onClose} />
-      <div className="absolute inset-x-0 bottom-0 flex max-h-[90dvh] flex-col rounded-t-none bg-tg-secondary">
+      <div className="absolute inset-x-0 bottom-0 flex max-h-[90dvh] flex-col rounded-t-[26px] bg-tg-secondary">
         <span className="mx-auto mt-2.5 block h-1 w-10 rounded-full bg-tg-hint/40" aria-hidden />
         <div className="flex items-center justify-between px-4 pt-3 pb-2">
-          <h2 className="text-[26px] tracking-[-0.035em]">{t("catalog.filters")}</h2>
+          <h2 className="text-[26px] font-extrabold tracking-[-0.035em]">{t("catalog.filters")}</h2>
           <button type="button" onClick={() => setDraft(clearFilters(draft))} className="px-2 py-1 text-[15px] font-medium text-tg-link">
             {t("catalog.reset")}
           </button>
@@ -510,7 +510,7 @@ function Skeleton() {
   return (
     <div className="space-y-2.5" aria-hidden>
       {[0, 1, 2, 3].map((i) => (
-        <div key={i} className="flex h-[118px] overflow-hidden rounded-none bg-tg-section">
+        <div key={i} className="flex h-[118px] overflow-hidden rounded-[20px] bg-tg-section">
           <div className="w-[76px] animate-pulse bg-tg-hint/10" />
           <div className="flex-1 space-y-2.5 p-3.5">
             <div className="h-3 w-24 animate-pulse rounded bg-tg-hint/15" />

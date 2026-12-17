@@ -29,7 +29,7 @@ export default async function ExamsPage({ params }: { params: Promise<{ locale: 
         <p className="mt-4 max-w-xl text-[16px] leading-relaxed text-muted">{t("lead")}</p>
 
         <section className="surface mt-8 p-5 sm:p-6">
-          <h2 className="text-[17px] text-ink">{t("summaryTitle")}</h2>
+          <h2 className="text-[17px] font-extrabold text-ink">{t("summaryTitle")}</h2>
           {!user ? (
             <p className="mt-2 text-[14px] text-muted">
               {t("summaryLogin")}{" "}
@@ -51,7 +51,7 @@ export default async function ExamsPage({ params }: { params: Promise<{ locale: 
           {view.cards.map((c) => <Card key={c.test} c={c} signedIn={!!user} locale={locale} />)}
         </div>
 
-        <p className="mt-6 flex max-w-xl gap-2 rounded-none bg-accent-100 px-4 py-3 text-[13px] leading-snug text-accent-600">
+        <p className="mt-6 flex max-w-xl gap-2 rounded-[18px] bg-accent-100 px-4 py-3 text-[13px] leading-snug text-accent-600">
           <IconBell className="mt-0.5 size-4 shrink-0" /> {t("remindHint")}
         </p>
       </div>
@@ -63,7 +63,7 @@ async function NeedLine({ c, total }: { c: ExamCard; total: number }) {
   const t = await getTranslations("exams");
   const n = c.need!;
   return (
-    <li className="rounded-none bg-card p-3.5 ring-1 ring-stone-900/[0.05]">
+    <li className="rounded-[16px] bg-card p-3.5 ring-1 ring-stone-900/[0.05]">
       <p className="flex flex-wrap items-center gap-2 text-[15px] font-extrabold text-ink">
         {c.name}{n.min !== null && <span className="text-muted">{t("minScore", { min: n.min })}</span>}
         <span className={`ml-auto rounded-full px-2 py-0.5 text-[12px] font-bold ${n.enough ? "bg-open-soft text-open" : "bg-urgent-soft text-urgent"}`}>
@@ -85,8 +85,8 @@ async function Card({ c, signedIn, locale }: { c: ExamCard; signedIn: boolean; l
   return (
     <section id={c.test} className="surface flex flex-col p-5 sm:p-6">
       <div className="flex items-start justify-between gap-3">
-        <h2 className="text-[20px] text-ink">{c.name}</h2>
-        <a href={c.bookingUrl} target="_blank" rel="noreferrer" className="btn-secondary h-10 shrink-0 rounded-none px-3 text-[13px]">
+        <h2 className="text-[20px] font-extrabold text-ink">{c.name}</h2>
+        <a href={c.bookingUrl} target="_blank" rel="noreferrer" className="btn-secondary h-10 shrink-0 rounded-[12px] px-3 text-[13px]">
           {t("book")} <IconExternal className="size-3.5" />
         </a>
       </div>
@@ -95,7 +95,7 @@ async function Card({ c, signedIn, locale }: { c: ExamCard; signedIn: boolean; l
       {c.schedule === "sessions" ? (
         <ul className="mt-4 space-y-1.5">
           {c.sessions.slice(0, 6).map((s) => (
-            <li key={s.id} className={`flex flex-wrap items-baseline gap-x-2 rounded-none px-3 py-2 text-[14px] ${c.plan?.session_id === s.id ? "bg-brand-50 ring-1 ring-brand-200 dark:ring-brand-700" : "bg-card"}`}>
+            <li key={s.id} className={`flex flex-wrap items-baseline gap-x-2 rounded-[12px] px-3 py-2 text-[14px] ${c.plan?.session_id === s.id ? "bg-brand-50 ring-1 ring-brand-200 dark:ring-brand-700" : "bg-card"}`}>
               <IconCalendar className="size-4 self-center text-stone-400" />
               <b className="text-ink">{s.dateText}</b>
               <span className={`text-[13px] ${s.soon ? "font-bold text-urgent" : "text-muted"}`}>{s.registration}</span>
@@ -103,7 +103,7 @@ async function Card({ c, signedIn, locale }: { c: ExamCard; signedIn: boolean; l
           ))}
         </ul>
       ) : (
-        <p className="mt-4 rounded-none bg-card px-3 py-2 text-[14px] text-muted">{t(c.schedule === "on_demand" ? "onDemand" : "annual")}</p>
+        <p className="mt-4 rounded-[12px] bg-card px-3 py-2 text-[14px] text-muted">{t(c.schedule === "on_demand" ? "onDemand" : "annual")}</p>
       )}
 
       <div className="mt-4 flex-1" />
@@ -130,15 +130,15 @@ async function PlanBox({ c }: { c: ExamCard }) {
         {c.schedule === "on_demand" && <option value="own">{t("pickOwn")}</option>}
       </select>
       {c.schedule === "on_demand" && <input type="date" name="own_date" min={todayInTashkent()} defaultValue={c.plan?.own_date ?? ""} aria-label={t("pickOwn")} className="input h-10 w-auto" />}
-      <button className="btn-primary h-10 rounded-none px-4 text-[13px]">{c.plan ? t("save") : t("willTake")}</button>
+      <button className="btn-primary h-10 rounded-[12px] px-4 text-[13px]">{c.plan ? t("save") : t("willTake")}</button>
     </form>
   );
-  if (!c.plan) return <div className="rounded-none border-2 border-dashed border-stone-900/[0.08] p-3">{picker}</div>;
+  if (!c.plan) return <div className="rounded-[16px] border-2 border-dashed border-stone-900/[0.08] p-3">{picker}</div>;
   return (
-    <div className="rounded-none bg-brand-50 p-3.5">
+    <div className="rounded-[16px] bg-brand-50 p-3.5">
       <p className="flex flex-wrap items-center gap-2 text-[14px] font-bold text-ink">
         {c.plan.dateText ? t("myPlan", { date: c.plan.dateText }) : t("myPlanNoDate")}
-        {c.plan.registered && <span className="inline-flex items-center gap-1 rounded-none bg-open-soft px-2 py-0.5 text-[12px] text-open"><IconCheck className="size-3.5" /> {t("registeredYes")}</span>}
+        {c.plan.registered && <span className="inline-flex items-center gap-1 rounded-full bg-open-soft px-2 py-0.5 text-[12px] text-open"><IconCheck className="size-3.5" /> {t("registeredYes")}</span>}
       </p>
       <div className="mt-2 flex flex-wrap items-center gap-2">
         <form action={examPlan}>

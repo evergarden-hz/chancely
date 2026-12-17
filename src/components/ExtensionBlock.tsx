@@ -20,14 +20,14 @@ export function ExtensionBlock({ n, keys }: { n: string; keys: ExtensionKeyRow[]
   return (
     <Block n={n} id="extension" title={t("title")} hint={t("limits")}>
       <p className="text-[14px] leading-relaxed text-muted">{t("lead")}</p>
-      <a href="/api/extension/download" download className="btn-secondary mt-4 rounded-none">{t("download")}</a>
+      <a href="/api/extension/download" download className="btn-secondary mt-4 rounded-[14px]">{t("download")}</a>
       <ol className="mt-4 list-decimal space-y-1 pl-5 text-[14px] text-ink">
         {(["step1", "step2", "step3", "step4"] as const).map((s) => <li key={s}>{t(s)}</li>)}
       </ol>
 
-      <div className="mt-5 rounded-none bg-stone-50 p-4">
+      <div className="mt-5 rounded-[18px] bg-stone-50 p-4">
         <form action={create} className="flex flex-wrap items-center gap-3">
-          <button className="btn-primary rounded-none" disabled={pending}><IconPlus className="size-4" /> {t("create")}</button>
+          <button className="btn-primary rounded-[14px]" disabled={pending}><IconPlus className="size-4" /> {t("create")}</button>
           <p className="min-w-[12rem] flex-1 text-[12px] text-muted">{t("readOnly")}</p>
         </form>
         {state.token && (
@@ -40,17 +40,17 @@ export function ExtensionBlock({ n, keys }: { n: string; keys: ExtensionKeyRow[]
 
         {keys.length > 0 && (
           <div className="mt-4">
-            <h3 className="text-[13px] font-medium text-ink">{t("keys")}</h3>
+            <h3 className="text-[13px] font-extrabold text-ink">{t("keys")}</h3>
             <ul className="mt-2 space-y-1.5">
               {keys.map((k) => (
-                <li key={k.id} className="flex items-center gap-3 rounded-none bg-surface px-3 py-2 text-[13px]">
+                <li key={k.id} className="flex items-center gap-3 rounded-[12px] bg-surface px-3 py-2 text-[13px]">
                   <span className="min-w-0 flex-1">
                     <span className="block font-semibold text-ink">{t("created", { date: k.created })}</span>
                     <span className="block text-muted">{k.used ? t("used", { date: k.used }) : t("unused")}</span>
                   </span>
                   <form action={revokeExtensionKey}>
                     <input type="hidden" name="id" value={k.id} />
-                    <button className="inline-flex items-center gap-1 rounded-none px-2.5 py-1 font-bold text-red-700 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-950"><IconTrash className="size-3.5" /> {t("revoke")}</button>
+                    <button className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-bold text-red-700 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-950"><IconTrash className="size-3.5" /> {t("revoke")}</button>
                   </form>
                 </li>
               ))}

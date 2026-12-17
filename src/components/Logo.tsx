@@ -1,31 +1,20 @@
-/**
- * GoChance mark: a hand-drawn loop circling a lime dot — "we circle the chance for you".
- * The loop follows the text colour; the dot is always the brand lime.
- */
+/** GoChance mark: a violet tile with a bold lime "go" arrow and an orchid spark. */
 export function Logo({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" className={className} aria-hidden>
-      <path
-        d="M22.5 5.2C15.8 2.6 5.6 5 4.2 14.2 2.9 22.6 10 28.4 17.6 27.6 25.3 26.8 29.4 20.4 27.9 13.6 26.6 7.6 20.6 4.4 14.2 5.6"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-      />
-      <circle cx="16" cy="16.4" r="5.2" fill="#d4fa64" />
-      <circle cx="16" cy="16.4" r="5.2" fill="none" stroke="currentColor" strokeWidth="1.2" />
+      <rect width="32" height="32" rx="10" fill="#3d065f" />
+      <path d="M9.5 22.5 21 11M12.5 10.5h9v9" fill="none" stroke="#baf24a" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="10" cy="10" r="2.6" fill="#d075ff" />
     </svg>
   );
 }
 
-/** Logo + wordmark: "Go" upright, "Chance" in serif italic. */
+/** Logo + condensed wordmark. */
 export function Wordmark({ className = "" }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-2 ${className}`}>
-      <Logo className="h-8 w-8" />
-      <span className="font-serif text-[22px] leading-none tracking-[-0.02em]">
-        Go<span className="italic">Chance</span>
-      </span>
+      <Logo className="h-9 w-9" />
+      <span className="font-display text-[24px] leading-none font-bold tracking-[-0.005em] text-brand-800 dark:text-ink">GoChance</span>
     </span>
   );
 }

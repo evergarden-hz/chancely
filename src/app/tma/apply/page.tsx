@@ -206,7 +206,7 @@ export default function ApplyScreen() {
         <div className="min-w-0 flex-1">
           <p className="text-[12px] font-bold tracking-[0.06em] text-tg-hint uppercase">{t("applicant.filled")}</p>
           <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-tg-secondary">
-            <div className="h-full rounded-none bg-accent" style={{ width: `${pct}%` }} />
+            <div className="h-full rounded-full bg-accent" style={{ width: `${pct}%` }} />
           </div>
         </div>
       </div>
@@ -266,7 +266,7 @@ export default function ApplyScreen() {
             <Row key={x.id} onDelete={() => void remove("deleteTest", x.id)}>
               <p className="font-bold">
                 {x.test === "other" ? x.test_name : t(`testKind.${x.test}`)} · <span className="tabular-nums">{x.score}</span>
-                {x.valid_until && x.valid_until < data.today && <span className="ml-2 rounded-none bg-tg-destructive/15 px-2 py-0.5 text-[11px] font-bold text-tg-destructive">{t("applicant.expired")}</span>}
+                {x.valid_until && x.valid_until < data.today && <span className="ml-2 rounded-full bg-tg-destructive/15 px-2 py-0.5 text-[11px] font-bold text-tg-destructive">{t("applicant.expired")}</span>}
               </p>
               <p className="hint text-[12px]">
                 {[x.sub_scores, x.taken_on && data.dates[x.taken_on], x.valid_until && `${t("applicant.validUntil")}: ${data.dates[x.valid_until]}`].filter(Boolean).join(" · ")}
@@ -313,7 +313,7 @@ export default function ApplyScreen() {
       <Block n="06" title={t("applicant.documents")} hint={t("applicant.documentsHint")}>
         <p className="text-[12px] font-semibold text-tg-hint">{t("applicant.used", { used: mb(data.usedBytes), total: mb(DOC_QUOTA_BYTES) })}</p>
         <div className="mt-1.5 mb-3 h-1.5 overflow-hidden rounded-full bg-tg-secondary">
-          <div className="h-full rounded-none bg-accent" style={{ width: `${Math.min(100, (data.usedBytes / DOC_QUOTA_BYTES) * 100)}%` }} />
+          <div className="h-full rounded-full bg-accent" style={{ width: `${Math.min(100, (data.usedBytes / DOC_QUOTA_BYTES) * 100)}%` }} />
         </div>
         <List empty={!data.documents.length}>
           {data.documents.map((x) => (
@@ -354,7 +354,7 @@ function Block({ n, title, hint, children }: { n: string; title: string; hint?: 
       <div className="flex items-baseline gap-2.5">
         <span className="text-[12px] font-extrabold text-accent tabular-nums">{n}</span>
         <div>
-          <h2 className="text-[18px] tracking-[-0.02em]">{title}</h2>
+          <h2 className="text-[18px] font-extrabold tracking-[-0.02em]">{title}</h2>
           {hint && <p className="hint text-[12px]">{hint}</p>}
         </div>
       </div>
@@ -553,7 +553,7 @@ function ItemForm({ form, data, bind, call, onBusy, onDone }: { form: Form; data
               <input name="title" maxLength={200} placeholder={t("applicant.docTitlePh")} className="field" />
             </Field>
             <Field label={t("applicant.file")}>
-              <input name="file" type="file" required accept={PROOF_MIME_TYPES.join(",")} className="mt-1 block w-full text-sm text-tg-hint file:mr-3 file:rounded-none file:border-0 file:bg-tg-button file:px-3 file:py-1.5 file:text-sm file:font-semibold file:text-tg-button-text" />
+              <input name="file" type="file" required accept={PROOF_MIME_TYPES.join(",")} className="mt-1 block w-full text-sm text-tg-hint file:mr-3 file:rounded-[10px] file:border-0 file:bg-tg-button file:px-3 file:py-1.5 file:text-sm file:font-semibold file:text-tg-button-text" />
             </Field>
             <p className="hint text-[12px]">{t("applicant.documentsHint")}</p>
           </>

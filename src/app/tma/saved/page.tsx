@@ -50,7 +50,7 @@ export default function SavedScreen() {
       <ScreenTitle eyebrow={t("tracker.title")}>{t.rich("tracker.titleRich", { em: (c) => <em>{c}</em> })}</ScreenTitle>
       {items.length > 0 && (
         <Link href="/tma/plan" onClick={() => haptic.select()} className="section flex items-center gap-3 p-4">
-          <span className="grid size-11 shrink-0 place-items-center rounded-none bg-accent/15 text-accent"><IconCalendar className="size-[22px]" /></span>
+          <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-accent/15 text-accent"><IconCalendar className="size-[22px]" /></span>
           <span className="min-w-0 flex-1">
             <span className="block text-[16px] font-extrabold tracking-[-0.02em]">{t("plan.entry")}</span>
             <span className="hint block text-[12px]">{t("plan.entryHint")}</span>
@@ -59,7 +59,7 @@ export default function SavedScreen() {
         </Link>
       )}
       <Link href="/tma/trajectories" onClick={() => haptic.select()} className="section flex items-center gap-3 p-4">
-        <span className="grid size-11 shrink-0 place-items-center rounded-none bg-open/15 text-open"><IconCompass className="size-[22px]" /></span>
+        <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-open/15 text-open"><IconCompass className="size-[22px]" /></span>
         <span className="min-w-0 flex-1">
           <span className="block text-[16px] font-extrabold tracking-[-0.02em]">{t("trajectories.entry")}</span>
           <span className="hint block text-[12px]">{t("trajectories.entryHint")}</span>
@@ -67,7 +67,7 @@ export default function SavedScreen() {
         <IconChevronRight className="size-5 shrink-0 text-tg-hint" />
       </Link>
       <Link href="/tma/exams" onClick={() => haptic.select()} className="section flex items-center gap-3 p-4">
-        <span className="grid size-11 shrink-0 place-items-center rounded-none bg-brand-500/15 text-brand-600"><IconCalendar className="size-[22px]" /></span>
+        <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-brand-500/15 text-brand-600"><IconCalendar className="size-[22px]" /></span>
         <span className="min-w-0 flex-1">
           <span className="block text-[16px] font-extrabold tracking-[-0.02em]">{t("exams.entry")}</span>
           <span className="hint block text-[12px]">{t("exams.entryHint")}</span>
@@ -100,7 +100,7 @@ export default function SavedScreen() {
       ) : !data?.items.length ? (
         <Empty icon={<IconStar />} text={t("tma.savedEmpty")} action={<Link href="/tma" className="tg-btn bg-tg-button text-tg-button-text">{t("tma.toCatalog")}</Link>} />
       ) : shown.length === 0 ? (
-        <p className="rounded-none border-2 border-dashed border-tg-hint/25 px-4 py-8 text-center text-[14px] text-tg-hint">{t("tracker.columnEmpty")}</p>
+        <p className="rounded-[20px] border-2 border-dashed border-tg-hint/25 px-4 py-8 text-center text-[14px] text-tg-hint">{t("tracker.columnEmpty")}</p>
       ) : (
         <div className="space-y-2.5">
           {shown.map((i) => (
@@ -158,10 +158,10 @@ function TrackerItem({ item, onPost, onRemove }: { item: Item; onPost: (b: Recor
     <div className="mt-3 space-y-2 border-t border-tg-separator pt-3">
       {(sv.outcome || sv.submitted_on || sv.interview_on || sv.results_on) && (
         <div className="flex flex-wrap gap-1.5 text-[12px] font-bold">
-          {sv.outcome && <span className="rounded-none bg-tg-secondary px-2 py-0.5 text-tg-text">{t(`outcome.${sv.outcome}`)}</span>}
-          {sv.submitted_on && <span className="rounded-none bg-tg-secondary px-2 py-0.5 text-tg-hint">{t("tracker.submittedChip", { date: day(sv.submitted_on) })}</span>}
-          {sv.interview_on && !sv.outcome && <span className="rounded-none bg-accent/15 px-2 py-0.5 text-accent">{t("tracker.interviewChip", { date: day(sv.interview_on) })}</span>}
-          {sv.results_on && !sv.outcome && <span className="rounded-none bg-tg-secondary px-2 py-0.5 text-tg-link">{t("tracker.resultsChip", { date: day(sv.results_on) })}</span>}
+          {sv.outcome && <span className="rounded-full bg-tg-secondary px-2 py-0.5 text-tg-text">{t(`outcome.${sv.outcome}`)}</span>}
+          {sv.submitted_on && <span className="rounded-full bg-tg-secondary px-2 py-0.5 text-tg-hint">{t("tracker.submittedChip", { date: day(sv.submitted_on) })}</span>}
+          {sv.interview_on && !sv.outcome && <span className="rounded-full bg-accent/15 px-2 py-0.5 text-accent">{t("tracker.interviewChip", { date: day(sv.interview_on) })}</span>}
+          {sv.results_on && !sv.outcome && <span className="rounded-full bg-tg-secondary px-2 py-0.5 text-tg-link">{t("tracker.resultsChip", { date: day(sv.results_on) })}</span>}
         </div>
       )}
       <div className="flex items-center gap-2">
@@ -170,7 +170,7 @@ function TrackerItem({ item, onPost, onRemove }: { item: Item; onPost: (b: Recor
           id={`st-${item.opportunityId}`}
           value={item.saved.status}
           onChange={(e) => void run({ action: "update", status: e.target.value })}
-          className="h-10 min-w-0 flex-1 rounded-none bg-tg-secondary px-3 text-sm font-bold text-tg-text"
+          className="h-10 min-w-0 flex-1 rounded-[12px] bg-tg-secondary px-3 text-sm font-bold text-tg-text"
         >
           {APPLICATION_STATUSES.map((s) => (
             <option key={s} value={s}>{t(`status.${s}`)}</option>
@@ -178,7 +178,7 @@ function TrackerItem({ item, onPost, onRemove }: { item: Item; onPost: (b: Recor
         </select>
         {item.card && (
           <button
-            className={`grid size-10 shrink-0 place-items-center rounded-none ${item.saved.remind ? "bg-accent/15 text-accent" : "bg-tg-secondary text-tg-hint"}`}
+            className={`grid size-10 shrink-0 place-items-center rounded-[12px] ${item.saved.remind ? "bg-accent/15 text-accent" : "bg-tg-secondary text-tg-hint"}`}
             aria-pressed={item.saved.remind}
             aria-label={item.saved.remind ? t("opp.reminding") : t("opp.remind")}
             onClick={() => void run({ action: "remind" })}
@@ -186,7 +186,7 @@ function TrackerItem({ item, onPost, onRemove }: { item: Item; onPost: (b: Recor
             {item.saved.remind ? <IconBell className="size-[18px]" /> : <IconBellOff className="size-[18px]" />}
           </button>
         )}
-        <button className="grid size-10 shrink-0 place-items-center rounded-none bg-tg-secondary text-tg-destructive" onClick={onRemove} aria-label={t("tracker.remove")}>
+        <button className="grid size-10 shrink-0 place-items-center rounded-[12px] bg-tg-secondary text-tg-destructive" onClick={onRemove} aria-label={t("tracker.remove")}>
           <IconTrash className="size-[18px]" />
         </button>
       </div>

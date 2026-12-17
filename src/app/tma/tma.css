@@ -42,11 +42,11 @@
   --color-tg-accent: var(--tg-theme-accent-text-color, var(--tg-theme-link-color, var(--fb-link)));
   --color-tg-subtitle: var(--tg-theme-subtitle-text-color, var(--tg-theme-hint-color, var(--fb-hint)));
   --color-tg-destructive: var(--tg-theme-destructive-text-color, var(--fb-destructive));
-  --color-accent: #d4fa64;
+  --color-accent: #baf24a;
   --color-tg-separator: var(--tg-theme-section-separator-color, var(--fb-separator));
-  --font-display: var(--font-serif4), Georgia, serif;
-  --font-serif: var(--font-serif4), Georgia, serif;
-  --font-sans: var(--font-onest), -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-oswald), "Arial Narrow", sans-serif;
+  --font-mono: var(--font-jbmono), ui-monospace, monospace;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "SF Pro Text", Roboto, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
 html,
@@ -59,22 +59,22 @@ body {
 }
 
 @utility section {
-  @apply rounded-none bg-tg-section shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--color-tg-text)_10%,transparent)];
+  @apply rounded-[20px] bg-tg-section;
 }
 @utility field {
-  @apply w-full rounded-none border border-tg-separator bg-tg-bg px-3.5 py-2.5 text-[15px] text-tg-text outline-none placeholder:text-tg-hint transition-[border-color,box-shadow] focus:border-tg-button focus:shadow-[0_0_0_3px_color-mix(in_srgb,var(--color-tg-button)_18%,transparent)];
+  @apply w-full rounded-xl border border-tg-separator bg-tg-bg px-3.5 py-2.5 text-[15px] text-tg-text outline-none placeholder:text-tg-hint transition-[border-color,box-shadow] focus:border-tg-button focus:shadow-[0_0_0_3px_color-mix(in_srgb,var(--color-tg-button)_18%,transparent)];
 }
 @utility pill {
-  @apply inline-flex shrink-0 items-center gap-1 rounded-none px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-[background-color,color,transform] duration-150 active:scale-[0.97];
+  @apply inline-flex shrink-0 items-center gap-1 rounded-full px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-[background-color,color,transform] duration-150 active:scale-[0.97];
 }
 @utility tg-btn {
-  @apply inline-flex min-h-12 items-center justify-center gap-1.5 rounded-none px-4 py-2.5 text-[15px] font-semibold transition-[opacity,transform] duration-150 active:scale-[0.98] disabled:opacity-50;
+  @apply inline-flex min-h-12 items-center justify-center gap-1.5 rounded-full px-5 py-2.5 text-[15px] font-semibold transition-[opacity,transform] duration-150 active:scale-[0.97] disabled:opacity-50;
 }
 @utility hint {
   @apply text-sm text-tg-hint;
 }
 
-h1 { font-family: var(--font-display); font-weight: 400 !important; letter-spacing: -0.02em !important; }
+h1 { font-family: var(--font-display); font-weight: 600 !important; letter-spacing: -0.01em !important; }
 h1, h2, h3 { text-wrap: balance; }
 h1 em { font-style: normal; }
 p { text-wrap: pretty; }

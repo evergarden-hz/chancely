@@ -48,7 +48,7 @@ export default function PrepareScreen() {
 
       <section className="section p-4">
         <div className="flex items-baseline justify-between gap-2">
-          <h2 className="text-[18px] tracking-[-0.02em]">{t("prepare.requirements")}</h2>
+          <h2 className="text-[18px] font-extrabold tracking-[-0.02em]">{t("prepare.requirements")}</h2>
           {data.rows && <span className="hint text-[13px] font-bold tabular-nums">{t("prepare.ready", { done: data.done, total: data.total })}</span>}
         </div>
         {data.rows ? (
@@ -75,7 +75,7 @@ export default function PrepareScreen() {
               ))}
             </ul>
             {data.notes && (
-              <div className="mt-2 rounded-none bg-accent/12 p-3">
+              <div className="mt-2 rounded-[14px] bg-accent/12 p-3">
                 <p className="text-[12px] font-extrabold text-accent">{t("prepare.notes")}</p>
                 <p className="mt-1 text-[13px] leading-relaxed">{data.notes}</p>
               </div>
@@ -88,7 +88,7 @@ export default function PrepareScreen() {
       </section>
 
       <section className="section p-4">
-        <h2 className="text-[18px] tracking-[-0.02em]">{t("prepare.fields")}</h2>
+        <h2 className="text-[18px] font-extrabold tracking-[-0.02em]">{t("prepare.fields")}</h2>
         <p className="hint text-[12px]">{t("prepare.fieldsHint")}</p>
         <div className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-1.5">
           {data.fields.map(([label, value], i) => (
@@ -96,7 +96,7 @@ export default function PrepareScreen() {
               key={i}
               disabled={!value}
               onClick={() => value && void copy(i, value)}
-              className="flex items-center gap-3 rounded-none bg-tg-secondary px-3 py-2.5 text-left"
+              className="flex items-center gap-3 rounded-[12px] bg-tg-secondary px-3 py-2.5 text-left"
             >
               <span className="min-w-0 flex-1">
                 <span className="hint block text-[11px] font-bold">{label}</span>

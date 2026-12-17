@@ -35,7 +35,7 @@ export default async function ProfilePage({ params, searchParams }: { params: Pr
 
         <div className="mt-10 grid items-start gap-6 lg:grid-cols-[300px_minmax(0,1fr)] lg:gap-10">
           <aside className="space-y-3 lg:sticky lg:top-24">
-            <div className="relative overflow-hidden rounded-none bg-brand-800 p-6 text-white">
+            <div className="relative overflow-hidden rounded-[28px] bg-brand-800 p-6 text-white">
               <div aria-hidden className="pointer-events-none absolute -right-10 -bottom-16 size-48 rounded-full bg-accent-400/30 blur-3xl" />
               <span className="relative grid size-16 place-items-center rounded-full bg-white/15 text-[28px] font-extrabold ring-4 ring-white/10">{name.slice(0, 1).toUpperCase()}</span>
               <p className="relative mt-4 text-[22px] font-extrabold tracking-[-0.03em]">{name}</p>
@@ -46,7 +46,7 @@ export default async function ProfilePage({ params, searchParams }: { params: Pr
                   <span className="text-[20px] font-extrabold tabular-nums">{pct}%</span>
                 </div>
                 <div className="mt-2 h-2 overflow-hidden rounded-full bg-white/15">
-                  <div className="h-full rounded-none bg-accent-400" style={{ width: `${pct}%` }} />
+                  <div className="h-full rounded-full bg-accent-400" style={{ width: `${pct}%` }} />
                 </div>
                 <p className="mt-3 text-[12px] leading-snug text-white/70">{pct < 100 ? t("completenessHint") : t("completenessDone")}</p>
               </div>

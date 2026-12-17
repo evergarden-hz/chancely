@@ -55,13 +55,13 @@ export default async function PreparePage({ params }: { params: Params }) {
           <div className="min-w-0 space-y-6">
             <section className="surface p-6 sm:p-8">
               <div className="flex flex-wrap items-end justify-between gap-3">
-                <h2 className="text-[22px] tracking-[-0.03em] text-ink">{t("prepare.requirements")}</h2>
+                <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("prepare.requirements")}</h2>
                 {v.rows && <p className="text-[14px] font-bold text-muted tabular-nums">{t("prepare.ready", { done: v.done, total: v.total })}</p>}
               </div>
               {v.rows ? (
                 <>
                   <div className="mt-3 h-2 overflow-hidden rounded-full bg-stone-100">
-                    <div className="h-full rounded-none bg-brand-500" style={{ width: `${pct}%` }} />
+                    <div className="h-full rounded-full bg-brand-500" style={{ width: `${pct}%` }} />
                   </div>
                   <ul className="mt-5 divide-y divide-stone-900/[0.06]">
                     {v.rows.map((r, i) => (
@@ -85,7 +85,7 @@ export default async function PreparePage({ params }: { params: Params }) {
                     ))}
                   </ul>
                   {v.notes && (
-                    <div className="mt-4 rounded-none bg-accent-100 p-4">
+                    <div className="mt-4 rounded-[16px] bg-accent-100 p-4">
                       <p className="text-[13px] font-extrabold text-accent-600">{t("prepare.notes")}</p>
                       <p className="mt-1 text-[14px] leading-relaxed text-ink">{v.notes}</p>
                     </div>
@@ -105,7 +105,7 @@ export default async function PreparePage({ params }: { params: Params }) {
             </section>
 
             <section className="surface p-6 sm:p-8">
-              <h2 className="text-[22px] tracking-[-0.03em] text-ink">{t("prepare.achievements")}</h2>
+              <h2 className="text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("prepare.achievements")}</h2>
               {v.achievements.length ? (
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {v.achievements.map((a, i) => <li key={i} className="chip bg-stone-100 py-1.5 text-[13px] font-semibold text-ink">{a}</li>)}
@@ -119,14 +119,14 @@ export default async function PreparePage({ params }: { params: Params }) {
 
           <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
             <section className="surface p-5">
-              <h2 className="text-[18px] tracking-[-0.02em] text-ink">{t("prepare.fields")}</h2>
+              <h2 className="text-[18px] font-extrabold tracking-[-0.02em] text-ink">{t("prepare.fields")}</h2>
               <p className="mt-1 text-[13px] text-muted">{t("prepare.fieldsHint")}</p>
               <div className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-2">
                 {v.fields.map(([label, value], i) => <CopyField key={i} label={label} value={value} />)}
               </div>
               <Link href="/apply-profile" className="mt-3 inline-block text-[13px] font-bold text-brand-700 dark:text-brand-300 hover:underline">{t("prepare.fix")} →</Link>
             </section>
-            <a href={o.application_url ?? o.official_url} target="_blank" rel="noopener noreferrer" className="btn-primary h-12 w-full rounded-none text-[15px]">
+            <a href={o.application_url ?? o.official_url} target="_blank" rel="noopener noreferrer" className="btn-primary h-12 w-full rounded-[14px] text-[15px]">
               {t("prepare.goApply")} <IconExternal className="size-4" />
             </a>
           </aside>

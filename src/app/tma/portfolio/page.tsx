@@ -97,11 +97,11 @@ export default function PortfolioScreen() {
           {data.items.map((a) => (
             <li key={a.id} className="section p-4">
               <div className="flex items-start gap-3">
-                <span className="grid size-11 shrink-0 place-items-center rounded-none bg-accent/15 text-accent"><IconMedal className="size-[22px]" /></span>
+                <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-accent/15 text-accent"><IconMedal className="size-[22px]" /></span>
                 <div className="min-w-0 flex-1">
-                  <h3 className="text-[16px] leading-snug font-medium tracking-[-0.02em]">{a.title}</h3>
+                  <h3 className="text-[16px] leading-snug font-extrabold tracking-[-0.02em]">{a.title}</h3>
                   <p className="hint mt-0.5 text-[13px]">{a.meta}</p>
-                  {a.result && <span className="mt-2 inline-block rounded-none bg-accent/15 px-2.5 py-1 text-[12px] font-bold text-accent">{a.result}</span>}
+                  {a.result && <span className="mt-2 inline-block rounded-full bg-accent/15 px-2.5 py-1 text-[12px] font-bold text-accent">{a.result}</span>}
                   {a.description && <p className="mt-2 text-sm whitespace-pre-line text-tg-subtitle">{a.description}</p>}
                   {a.hasProof && (
                     <p className="hint mt-2 inline-flex items-center gap-1 text-[12px] font-semibold"><IconFile className="size-3.5" /> {t("tma.proofAttached")}</p>
@@ -236,7 +236,7 @@ function AchievementForm({ bind, onBusy, onDone }: { bind: React.RefObject<{ sub
         </label>
         <label className="block">
           <span className="hint">{t("portfolio.proof")}</span>
-          <input name="proof" type="file" accept={PROOF_MIME_TYPES.join(",")} className="mt-1 block w-full text-sm text-tg-hint file:mr-3 file:rounded-none file:border-0 file:bg-tg-button file:px-3 file:py-1.5 file:text-sm file:font-semibold file:text-tg-button-text" />
+          <input name="proof" type="file" accept={PROOF_MIME_TYPES.join(",")} className="mt-1 block w-full text-sm text-tg-hint file:mr-3 file:rounded-[10px] file:border-0 file:bg-tg-button file:px-3 file:py-1.5 file:text-sm file:font-semibold file:text-tg-button-text" />
         </label>
       </div>
       {status && <p className="hint px-1">{status}</p>}

@@ -63,22 +63,22 @@ export default function OpportunityScreen() {
   return (
     <article className="space-y-3">
       {/* boarding pass */}
-      <div className="overflow-hidden rounded-none bg-tg-section">
+      <div className="overflow-hidden rounded-[24px] bg-tg-section">
         <div className="p-5">
           <div className="flex flex-wrap items-center gap-2">
             <TypeLabel type={item.type} label={t(`type.${item.type}`)} />
             {item.match && <MatchBadge score={item.match.score} />}
           </div>
-          <h1 className="mt-3 text-[26px] leading-[1.08] tracking-[-0.035em]">{item.title}</h1>
+          <h1 className="mt-3 text-[26px] leading-[1.08] font-extrabold tracking-[-0.035em]">{item.title}</h1>
           {item.short && <p className="mt-2 text-[15px] leading-snug text-tg-subtitle">{item.short}</p>}
           <div className="mt-4 flex flex-wrap gap-1.5">
-            <span className="rounded-none bg-tg-hint/12 px-2.5 py-1 text-[12px] font-bold text-tg-subtitle">{item.level}</span>
+            <span className="rounded-full bg-tg-hint/12 px-2.5 py-1 text-[12px] font-bold text-tg-subtitle">{item.level}</span>
             {item.verified ? (
-              <span className="inline-flex items-center gap-1 rounded-none bg-open-soft px-2.5 py-1 text-[12px] font-bold text-open">
+              <span className="inline-flex items-center gap-1 rounded-full bg-open-soft px-2.5 py-1 text-[12px] font-bold text-open">
                 <IconCheck className="size-3.5" /> {t("verification.verified")}
               </span>
             ) : (
-              <span className="rounded-none bg-urgent-soft px-2.5 py-1 text-[12px] font-bold text-urgent">{t("verification.needs_check")}</span>
+              <span className="rounded-full bg-urgent-soft px-2.5 py-1 text-[12px] font-bold text-urgent">{t("verification.needs_check")}</span>
             )}
           </div>
         </div>
@@ -94,7 +94,7 @@ export default function OpportunityScreen() {
         </div>
       </div>
       {item.deadlineNote && <p className="hint px-1 text-[13px]">{item.deadlineNote}</p>}
-      {!item.verified && <p className="rounded-none bg-urgent-soft px-4 py-3 text-[13px] text-urgent">{t("verification.needsCheckHint")}</p>}
+      {!item.verified && <p className="rounded-[16px] bg-urgent-soft px-4 py-3 text-[13px] text-urgent">{t("verification.needsCheckHint")}</p>}
 
       <div className="grid grid-cols-1 gap-2">
         <button className="tg-btn bg-tg-button text-tg-button-text" onClick={link(item.applyUrl ?? item.officialUrl)}>
@@ -121,7 +121,7 @@ export default function OpportunityScreen() {
       </div>
 
       <Link href={`/tma/o/${item.slug}/prepare`} onClick={() => haptic.select()} className="section flex items-center gap-3 p-4">
-        <span className="grid size-10 shrink-0 place-items-center rounded-none bg-accent/15 text-accent"><IconCheck className="size-5" /></span>
+        <span className="grid size-10 shrink-0 place-items-center rounded-[12px] bg-accent/15 text-accent"><IconCheck className="size-5" /></span>
         <span className="min-w-0 flex-1">
           <span className="block text-[15px] font-extrabold">{t("prepare.button")}</span>
           <span className="hint block text-[12px]">{t("prepare.buttonHint")}</span>
@@ -130,7 +130,7 @@ export default function OpportunityScreen() {
       </Link>
 
       {item.reasons.length > 0 && (
-        <div className="rounded-none bg-open-soft p-4">
+        <div className="rounded-[20px] bg-open-soft p-4">
           <p className="text-[11px] font-extrabold tracking-[0.12em] text-open uppercase">{t("opp.whyYou")}</p>
           <ul className="mt-2 space-y-1.5">
             {item.reasons.map((r) => (
@@ -142,7 +142,7 @@ export default function OpportunityScreen() {
 
       <dl className="grid grid-cols-2 gap-2">
         {item.facts.map(([k, v], i) => (
-          <div key={k} className={`rounded-none bg-tg-section px-4 py-3 ${i === 0 || v.length > 28 ? "col-span-2" : ""}`}>
+          <div key={k} className={`rounded-[18px] bg-tg-section px-4 py-3 ${i === 0 || v.length > 28 ? "col-span-2" : ""}`}>
             <dt className="text-[11px] font-bold tracking-[0.06em] text-tg-hint uppercase">{k}</dt>
             <dd className="mt-0.5 text-[15px] font-semibold">{v}</dd>
           </div>
@@ -154,18 +154,18 @@ export default function OpportunityScreen() {
         <p className="mt-2 text-[15px] leading-relaxed whitespace-pre-line">{item.description}</p>
         {item.eligibility && (
           <>
-            <h2 className="mt-5 text-[18px] tracking-[-0.02em]">{t("opp.eligibility")}</h2>
+            <h2 className="mt-5 text-[18px] font-extrabold tracking-[-0.02em]">{t("opp.eligibility")}</h2>
             <p className="mt-1 text-[15px] leading-relaxed whitespace-pre-line">{item.eligibility}</p>
           </>
         )}
       </section>
 
       <section className="section p-5">
-        <h2 className="text-[18px] tracking-[-0.02em]">{t("opp.sources")}</h2>
+        <h2 className="text-[18px] font-extrabold tracking-[-0.02em]">{t("opp.sources")}</h2>
         <ul className="mt-2 space-y-1.5">
           {item.sources.map((s) => (
             <li key={s}>
-              <button className="flex w-full items-center gap-2 rounded-none bg-tg-secondary px-3 py-2.5 text-left text-[13px] font-semibold text-tg-link" onClick={link(s)}>
+              <button className="flex w-full items-center gap-2 rounded-[12px] bg-tg-secondary px-3 py-2.5 text-left text-[13px] font-semibold text-tg-link" onClick={link(s)}>
                 <IconGlobe className="size-4 shrink-0" />
                 <span className="min-w-0 truncate">{s.replace(/^https?:\/\//, "")}</span>
               </button>

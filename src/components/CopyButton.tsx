@@ -18,7 +18,7 @@ export function CopyField({ label, value }: { label: string; value: string | nul
         setCopied(true);
         setTimeout(() => setCopied(false), 1500);
       }}
-      className="group flex w-full items-center gap-3 rounded-none bg-stone-50 px-4 py-3 text-left transition-colors hover:bg-brand-50 disabled:cursor-default disabled:hover:bg-stone-50"
+      className="group flex w-full items-center gap-3 rounded-[14px] bg-stone-50 px-4 py-3 text-left transition-colors hover:bg-brand-50 disabled:cursor-default disabled:hover:bg-stone-50"
     >
       <span className="min-w-0 flex-1">
         <span className="block text-[12px] font-bold text-muted">{label}</span>

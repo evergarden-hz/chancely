@@ -50,82 +50,77 @@ export default async function Home({ params, searchParams }: { params: Promise<{
     <>
       {sp.forbidden && (
         <div className="container-page mt-4">
-          <p className="bg-amber-50 px-4 py-3 text-sm text-amber-900">{t("errors.forbidden")}</p>
+          <p className="rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-900">{t("errors.forbidden")}</p>
         </div>
       )}
 
       {/* ───────────── Hero ───────────── */}
-      <section className="container-page pt-12 pb-14 sm:pt-20 lg:pt-24">
+      <section className="container-page pt-12 pb-12 sm:pt-20 lg:pt-24">
         <div data-enter>
           <p className="eyebrow">
-            <span className="mark not-italic">{t("home.badgeNew")}</span> {t("home.badge", { count: total })}
+            <span className="size-1.5 rounded-full bg-pop-coral" /> {t("home.badge", { count: total })}
           </p>
-          <h1 className="display-1 mt-6 max-w-[15ch]">{t.rich("home.title", em)}</h1>
-        </div>
-        <div className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-16">
-          <div>
+          <h1 className="display-1 mt-6 max-w-[11ch]">{t.rich("home.title", em)}</h1>
+          <div className="mt-8 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
             <p className="lead max-w-xl">{t("home.lead")}</p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/catalog" className="btn-primary h-13 px-6 text-[15px]">
+            <div className="flex shrink-0 flex-wrap gap-3">
+              <Link href="/catalog" className="btn-primary h-14 px-7 text-[16px]">
                 {t("home.browse")} <IconArrowRight className="size-[18px]" />
               </Link>
               {tg && (
-                <a href={tg} className="btn-secondary h-13 px-6 text-[15px]" target="_blank" rel="noopener noreferrer">
+                <a href={tg} className="btn-secondary h-14 px-7 text-[16px]" target="_blank" rel="noopener noreferrer">
                   <TelegramIcon /> {t("nav.openTelegram")}
                 </a>
               )}
             </div>
           </div>
-          <DeadlineIndex t={tt} locale={locale} list={upcoming.slice(0, 5)} />
         </div>
       </section>
 
-      <StatsBand
-        items={[
-          [total, t("home.statTotal")],
-          [countries, t("home.statCountries")],
-          [free, t("home.statFree")],
-          [closingSoon, t("home.statSoon")],
-        ]}
-      />
+      <section className="container-page grid gap-3 sm:gap-4 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+        <DeadlineBoard t={tt} locale={locale} list={upcoming.slice(0, 5)} />
+        <div className="grid grid-cols-2 gap-3 sm:gap-4">
+          {([
+            [total, t("home.statTotal"), "bg-accent-400 text-[#242628]"],
+            [countries, t("home.statCountries"), "bg-pop-blue text-[#242628]"],
+            [free, t("home.statFree"), "bg-pop-orchid text-[#242628]"],
+            [closingSoon, t("home.statSoon"), "bg-pop-peach text-[#242628]"],
+          ] as const).map(([n, label, tone]) => (
+            <div key={label} className={`flex min-h-[170px] flex-col justify-between rounded-[28px] p-5 sm:p-6 ${tone}`}>
+              <span className="font-display text-[64px] leading-[0.85] font-bold tabular-nums sm:text-[84px]">{n}</span>
+              <span className="text-[14px] leading-snug font-medium">{label}</span>
+            </div>
+          ))}
+        </div>
+      </section>
 
       {!isPro(user) && <ProPromo url={telegramBotLink("pro")} />}
 
       {/* ───────────── Categories ───────────── */}
-      <section className="band mt-20 py-20 sm:mt-28 sm:py-28">
-        <div className="container-page">
-          <p className="eyebrow">{t("home.categoriesEyebrow")}</p>
-          <h2 className="display-2 mt-3 max-w-3xl">{t.rich("home.categoriesTitle", em)}</h2>
-          <div className="mt-14 grid gap-x-12 gap-y-14 md:grid-cols-2">
-            <Category type="olympiad" count={counts.olympiad} t={tt}>
-              <ul className="space-y-1.5">
-                {of("olympiad").slice(0, 3).map((o) => (
-                  <li key={o.id} className="truncate">{tr(o.title, locale)}</li>
-                ))}
-              </ul>
-            </Category>
-            <Category type="contest_grant" count={counts.contest_grant} t={tt}>
-              <ul className="space-y-1.5">
-                {of("contest_grant").slice(0, 3).map((o) => (
-                  <li key={o.id} className="truncate">{tr(o.title, locale)}</li>
-                ))}
-              </ul>
-            </Category>
-            <Category type="summer_program" count={counts.summer_program} t={tt}>
-              <p>{topCountries(of("summer_program"), locale, 5).join(" · ")}</p>
-            </Category>
-            <Category type="scholarship" count={counts.scholarship} t={tt}>
-              <p>{topCountries(of("scholarship"), locale, 6).join(" · ")}</p>
-            </Category>
-          </div>
+      <section className="container-page mt-24 sm:mt-32">
+        <p className="eyebrow">{t("home.categoriesEyebrow")}</p>
+        <h2 className="display-2 mt-4 max-w-4xl">{t.rich("home.categoriesTitle", em)}</h2>
+        <div className="mt-10 grid gap-3 sm:gap-4 md:grid-cols-2">
+          <Category type="olympiad" count={counts.olympiad} t={tt} tone="bg-pop-orchid text-[#242628]">
+            <TitleList items={of("olympiad").slice(0, 3).map((o) => tr(o.title, locale))} />
+          </Category>
+          <Category type="contest_grant" count={counts.contest_grant} t={tt} tone="bg-pop-coral text-white">
+            <TitleList items={of("contest_grant").slice(0, 3).map((o) => tr(o.title, locale))} />
+          </Category>
+          <Category type="summer_program" count={counts.summer_program} t={tt} tone="bg-accent-400 text-[#242628]">
+            <Pills items={topCountries(of("summer_program"), locale, 5)} />
+          </Category>
+          <Category type="scholarship" count={counts.scholarship} t={tt} tone="bg-pop-blue text-[#242628]">
+            <Pills items={topCountries(of("scholarship"), locale, 6)} />
+          </Category>
         </div>
       </section>
 
       {user && !profile && (
-        <section className="container-page mt-16">
-          <div className="flex flex-col gap-4 border-y border-edge-strong py-6 sm:flex-row sm:items-center sm:justify-between">
-            <p className="max-w-xl font-serif text-[19px] text-ink">{t("home.fillProfile")}</p>
-            <Link href="/profile" className="btn-primary shrink-0 px-5">{t("home.toProfile")}</Link>
+        <section className="container-page mt-12">
+          <div className="surface flex flex-col gap-4 p-6 sm:flex-row sm:items-center sm:justify-between">
+            <p className="max-w-xl text-[16px] font-medium text-ink">{t("home.fillProfile")}</p>
+            <Link href="/profile" className="btn-primary shrink-0">{t("home.toProfile")}</Link>
           </div>
         </section>
       )}
@@ -152,37 +147,35 @@ export default async function Home({ params, searchParams }: { params: Promise<{
       {/* ───────────── Path ───────────── */}
       <section className="container-page mt-24 sm:mt-32">
         <p className="eyebrow">{t("home.pathEyebrow")}</p>
-        <h2 className="display-2 mt-3 max-w-3xl">{t.rich("home.pathTitle", em)}</h2>
-        <ol className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+        <h2 className="display-2 mt-4 max-w-4xl">{t.rich("home.pathTitle", em)}</h2>
+        <ol className="mt-10 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
           {(["s1", "s2", "s3", "s4"] as const).map((k, i) => (
-            <li key={k} className="border-t border-ink pt-5">
-              <span className="font-serif text-[15px] text-muted italic tabular-nums">0{i + 1}</span>
-              <h3 className="mt-3 text-[26px] leading-[1.15] tracking-[-0.015em] text-ink">{t(`home.${k}t`)}</h3>
-              <p className="mt-3 max-w-[280px] text-[15px] leading-relaxed text-muted">{t(`home.${k}d`)}</p>
+            <li key={k} className="flex flex-col rounded-[28px] bg-surface p-6">
+              <span className={`grid size-11 place-items-center rounded-full font-mono text-[14px] font-medium ${["bg-accent-400 text-[#242628]", "bg-pop-blue text-[#242628]", "bg-pop-orchid text-[#242628]", "bg-brand-800 text-white"][i]}`}>0{i + 1}</span>
+              <h3 className="mt-8 font-display text-[30px] leading-none font-semibold text-brand-800 dark:text-ink">{t(`home.${k}t`)}</h3>
+              <p className="mt-3 text-[15px] leading-relaxed text-muted">{t(`home.${k}d`)}</p>
             </li>
           ))}
         </ol>
       </section>
 
       {/* ───────────── CTA ───────────── */}
-      <section className="-mb-24 mt-24 bg-[#232220] py-20 text-[#eeeae3] sm:mt-32 sm:py-28 dark:bg-band dark:text-ink">
-        <div className="container-page">
-          <h2 className="em-lime display-2 max-w-4xl !text-[#eeeae3] dark:!text-ink">{t.rich("home.ctaTitle", em)}</h2>
-          <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
+      <section className="container-page mt-24 sm:mt-32">
+        <div className="rounded-[36px] bg-accent-400 px-6 py-14 text-center text-[#242628] sm:px-12 sm:py-20">
+          <h2 className="display-2 mx-auto max-w-4xl !text-brand-800 [&_em]:!bg-brand-800 [&_em]:!text-accent-400">{t.rich("home.ctaTitle", em)}</h2>
+          <div className="mx-auto mt-8 flex max-w-2xl flex-wrap justify-center gap-2">
             {OPPORTUNITY_TYPES.map((type) => (
-              <li key={type}>
-                <Link href={`/catalog?type=${type}`} className="font-serif text-[22px] underline decoration-white/30 underline-offset-[6px] transition-colors hover:decoration-accent-300 sm:text-[26px]">
-                  {t(`typePlural.${type}`)}
-                </Link>
-              </li>
+              <Link key={type} href={`/catalog?type=${type}`} className="rounded-full bg-white/60 px-4 py-2 text-[15px] font-semibold transition-colors hover:bg-white">
+                {t(`typePlural.${type}`)}
+              </Link>
             ))}
-          </ul>
-          <div className="mt-12 flex flex-wrap items-center gap-x-6 gap-y-4">
-            <Link href="/catalog" className="btn-primary h-13 px-6 text-[15px] hover:bg-[#eeeae3] hover:text-[#232220]">
+          </div>
+          <div className="mt-8">
+            <Link href="/catalog" className="btn h-14 bg-brand-800 px-7 text-[16px] text-white hover:bg-[#242628]">
               {t("home.browse")} <IconArrowRight className="size-[18px]" />
             </Link>
-            <p className="font-serif text-[15px] italic opacity-70">{t("home.ctaNote")}</p>
           </div>
+          <p className="mt-5 text-[13px] font-medium opacity-70">{t("home.ctaNote")}</p>
         </div>
       </section>
     </>
@@ -194,58 +187,77 @@ function SectionHead({ eyebrow, title, href, more }: { eyebrow: string; title: R
     <div className="flex flex-wrap items-end justify-between gap-4">
       <div>
         <p className="eyebrow">{eyebrow}</p>
-        <h2 className="display-2 mt-3">{title}</h2>
+        <h2 className="display-2 mt-4">{title}</h2>
       </div>
-      <Link href={href} className="mark inline-flex items-center gap-1.5 py-0.5 text-[15px] font-medium transition-colors hover:bg-ink hover:text-accent-300">
+      <Link href={href} className="btn-secondary min-h-11">
         {more} <IconArrowRight className="size-4" />
       </Link>
     </div>
   );
 }
 
-function Category({ type, count, t, children }: { type: OpportunityType; count: number; t: T; children: ReactNode }) {
+function Category({ type, count, t, tone, children }: { type: OpportunityType; count: number; t: T; tone: string; children: ReactNode }) {
   return (
-    <Link href={`/catalog?type=${type}`} className="group block border-t border-ink pt-5">
-      <p className="font-serif text-[15px] text-muted italic">
-        {t(`type.${type}`)} · <span className="tabular-nums">{count}</span>
-      </p>
-      <h3 className="mt-2 flex items-baseline justify-between gap-4 text-[32px] leading-[1.1] tracking-[-0.02em] text-ink sm:text-[40px]">
-        <span className="underline decoration-transparent decoration-1 underline-offset-[8px] transition-colors group-hover:decoration-ink">{t(`typePlural.${type}`)}</span>
-        <IconArrowRight className="size-6 shrink-0 -translate-x-2 opacity-0 transition-[opacity,transform] group-hover:translate-x-0 group-hover:opacity-100" />
-      </h3>
-      <div className="mt-4 text-[15px] leading-relaxed text-stone-600">{children}</div>
+    <Link href={`/catalog?type=${type}`} className={`group flex min-h-[300px] flex-col rounded-[36px] p-7 transition-transform duration-200 hover:-translate-y-1 sm:p-9 ${tone}`}>
+      <div className="flex items-start justify-between gap-4">
+        <h3 className="font-display text-[44px] leading-[0.92] font-bold sm:text-[60px]">{t(`typePlural.${type}`)}</h3>
+        <span className="grid size-12 shrink-0 place-items-center rounded-full bg-[#242628] text-white transition-transform group-hover:rotate-[-45deg]">
+          <IconArrowRight className="size-5" />
+        </span>
+      </div>
+      <p className="mt-2 font-mono text-[13px] font-medium uppercase opacity-80 tabular-nums">{count} · {t(`type.${type}`)}</p>
+      <div className="mt-auto pt-8">{children}</div>
     </Link>
   );
 }
 
-/** Hero: an index of the nearest deadlines, set like a table of contents. */
-function DeadlineIndex({ t, locale, list }: { t: T; locale: Locale; list: PublicOpportunity[] }) {
+function TitleList({ items }: { items: string[] }) {
+  return (
+    <ul className="space-y-2">
+      {items.map((x) => (
+        <li key={x} className="truncate rounded-full bg-white/35 px-4 py-2 text-[14px] font-medium">{x}</li>
+      ))}
+    </ul>
+  );
+}
+
+function Pills({ items }: { items: string[] }) {
+  return (
+    <div className="flex flex-wrap gap-1.5">
+      {items.map((c) => (
+        <span key={c} className="rounded-full bg-white/45 px-3.5 py-1.5 text-[14px] font-semibold">{c}</span>
+      ))}
+    </div>
+  );
+}
+
+/** Hero: the nearest deadlines on a deep-teal campaign panel. */
+function DeadlineBoard({ t, locale, list }: { t: T; locale: Locale; list: PublicOpportunity[] }) {
   const today = new Intl.DateTimeFormat(INTL_LOCALE[locale], { day: "numeric", month: "long", timeZone: "Asia/Tashkent" }).format(new Date());
   return (
-    <div>
-      <div className="flex items-baseline justify-between gap-3 border-b border-ink pb-3">
-        <p className="font-serif text-[17px] text-ink italic">{t("home.boardTitle")}</p>
-        <p className="text-[13px] text-muted tabular-nums">{t("home.boardToday", { date: today })}</p>
+    <div className="rounded-[36px] bg-pop-teal p-5 text-white sm:p-7">
+      <div className="flex items-center justify-between gap-3">
+        <p className="font-display text-[30px] leading-none font-semibold">{t("home.boardTitle")}</p>
+        <p className="rounded-full bg-white/10 px-3 py-1 font-mono text-[11px] tracking-[0.06em] text-white/80 uppercase">{t("home.boardToday", { date: today })}</p>
       </div>
-      <ul>
+      <ul className="mt-5 space-y-2">
         {list.map((o) => {
           const days = o.days_left ?? 0;
           const closing = days <= 14;
           return (
-            <li key={o.id} className="border-b border-edge">
-              <Link href={`/opportunities/${o.slug}`} className="group grid grid-cols-[64px_minmax(0,1fr)] items-baseline gap-x-4 py-4 sm:grid-cols-[72px_minmax(0,1fr)_auto]">
-                <span className="font-serif text-[34px] leading-none tracking-[-0.03em] text-ink tabular-nums" aria-label={t("home.stamp", { days })}>
+            <li key={o.id}>
+              <Link href={`/opportunities/${o.slug}`} className="grid grid-cols-[64px_minmax(0,1fr)] items-center gap-x-4 rounded-[20px] bg-white/[0.07] px-4 py-3 transition-colors hover:bg-white/[0.14] sm:grid-cols-[72px_minmax(0,1fr)_auto]">
+                <span className="font-display text-[42px] leading-none font-bold text-accent-400 tabular-nums" aria-label={t("home.stamp", { days })}>
                   {days}
-                  <span className="ml-1 text-[13px] tracking-normal text-muted">{t("home.boardDays").toLowerCase()}</span>
                 </span>
                 <span className="min-w-0">
-                  <span className="line-clamp-2 text-[16px] leading-snug font-medium text-ink group-hover:underline group-hover:underline-offset-4">{tr(o.title, locale)}</span>
-                  <span className="mt-1 block truncate font-serif text-[14px] text-muted italic">
+                  <span className="line-clamp-2 text-[15px] leading-snug font-semibold sm:truncate">{tr(o.title, locale)}</span>
+                  <span className="mt-0.5 block truncate text-[12px] text-white/60">
                     {t(`type.${o.type}`)}
-                    {o.country ? `, ${countryName(o.country, locale)}` : ""}
+                    {o.country ? ` · ${countryName(o.country, locale)}` : ""}
                   </span>
                 </span>
-                <span className={`col-start-2 mt-2 justify-self-start text-[12px] font-semibold sm:col-start-auto sm:mt-0 ${closing ? "mark" : "text-muted"}`}>
+                <span className={`hidden rounded-full px-3 py-1 text-[11px] font-semibold whitespace-nowrap sm:inline-block ${closing ? "bg-pop-coral text-white" : "bg-white/12 text-white/80"}`}>
                   {closing ? t("home.boardClosing") : t("home.boardOpen")}
                 </span>
               </Link>
@@ -253,28 +265,16 @@ function DeadlineIndex({ t, locale, list }: { t: T; locale: Locale; list: Public
           );
         })}
       </ul>
-    </div>
-  );
-}
-
-function StatsBand({ items }: { items: [number, string][] }) {
-  return (
-    <div className="container-page">
-      <dl className="grid grid-cols-2 border-t border-ink lg:grid-cols-4">
-        {items.map(([n, label], i) => (
-          <div key={label} className={`py-6 pr-4 ${i % 2 ? "pl-5 sm:pl-7" : ""} ${i % 2 ? "border-l border-edge" : ""} ${i === 2 ? "lg:border-l lg:pl-7" : ""} ${i > 1 ? "border-t border-edge lg:border-t-0" : ""}`}>
-            <dd className="font-serif text-[52px] leading-none tracking-[-0.04em] text-ink tabular-nums sm:text-[68px]">{n}</dd>
-            <dt className="mt-3 text-[14px] text-muted">{label}</dt>
-          </div>
-        ))}
-      </dl>
+      <Link href="/calendar" className="mt-4 inline-flex min-h-11 items-center gap-1.5 rounded-full bg-accent-400 px-5 text-[14px] font-semibold text-[#242628] hover:bg-accent-300">
+        {t("home.seeCalendar")} <IconArrowRight className="size-4" />
+      </Link>
     </div>
   );
 }
 
 function TelegramIcon() {
   return (
-    <svg aria-hidden viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor">
+    <svg aria-hidden viewBox="0 0 24 24" className="h-5 w-5" fill="#229ED9">
       <path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1-1 .2-1.5L20.4 3c.9-.3 1.6.2 1.5 1.3Z" />
     </svg>
   );

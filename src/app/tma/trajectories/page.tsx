@@ -56,7 +56,7 @@ export default function TrajectoriesScreen() {
         )}
         {open.terms.map((term) => (
           <section key={term.term} className={term.past ? "opacity-55" : ""}>
-            <h2 className="mb-1.5 px-1 text-[13px] tracking-[0.04em] text-tg-hint uppercase">{t(`t${term.term}`)}</h2>
+            <h2 className="mb-1.5 px-1 text-[13px] font-extrabold tracking-[0.04em] text-tg-hint uppercase">{t(`t${term.term}`)}</h2>
             <ul className="section divide-y divide-tg-separator/60">
               {term.steps.map((s, i) => (
                 <li key={i} className="p-3.5 text-[14px]">

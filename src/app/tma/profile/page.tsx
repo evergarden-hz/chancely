@@ -84,7 +84,7 @@ export default function ProfileScreen() {
     <div className="space-y-3">
       <ScreenTitle eyebrow={t("profile.title")}>{t.rich("profile.titleRich", { em: (c) => <em>{c}</em> })}</ScreenTitle>
 
-      <div className="relative overflow-hidden rounded-none bg-[#264820] p-5 text-white">
+      <div className="relative overflow-hidden rounded-[24px] bg-[#013330] p-5 text-white">
         <div aria-hidden className="pointer-events-none absolute -right-10 -bottom-14 size-40 rounded-full bg-accent/35 blur-3xl" />
         <div className="relative flex items-center gap-3">
           <span className="grid size-12 place-items-center rounded-full bg-white/15 text-[20px] font-extrabold ring-4 ring-white/10">{name.slice(0, 1).toUpperCase()}</span>
@@ -95,13 +95,13 @@ export default function ProfileScreen() {
           <span className="ml-auto text-[28px] font-extrabold tracking-[-0.02em] tabular-nums">{pct}%</span>
         </div>
         <div className="relative mt-4 h-2 overflow-hidden rounded-full bg-white/15">
-          <div className="h-full rounded-none bg-accent transition-[width] duration-500" style={{ width: `${pct}%` }} />
+          <div className="h-full rounded-full bg-accent transition-[width] duration-500" style={{ width: `${pct}%` }} />
         </div>
         <p className="relative mt-2.5 text-[12px] text-white/70">{pct < 100 ? t("profile.completenessHint") : t("profile.completenessDone")}</p>
       </div>
 
       <Link href="/tma/apply" onClick={() => haptic.select()} className="section flex items-center gap-3 p-4">
-        <span className="grid size-11 shrink-0 place-items-center rounded-none bg-accent/15 text-accent"><IconFile className="size-[22px]" /></span>
+        <span className="grid size-11 shrink-0 place-items-center rounded-[14px] bg-accent/15 text-accent"><IconFile className="size-[22px]" /></span>
         <span className="min-w-0 flex-1">
           <span className="block text-[16px] font-extrabold tracking-[-0.02em]">{t("applicant.entry")}</span>
           <span className="hint block text-[12px]">{t("applicant.entryHint")}</span>
@@ -117,7 +117,7 @@ export default function ProfileScreen() {
               key={g}
               onClick={() => set("grade", draft.grade === g ? null : g)}
               aria-pressed={draft.grade === g}
-              className={`h-12 rounded-none text-[18px] font-extrabold tabular-nums transition-colors ${draft.grade === g ? "bg-tg-button text-tg-button-text" : "bg-tg-secondary"}`}
+              className={`h-12 rounded-[14px] text-[18px] font-extrabold tabular-nums transition-colors ${draft.grade === g ? "bg-tg-button text-tg-button-text" : "bg-tg-secondary"}`}
             >
               {g}
             </button>
@@ -182,7 +182,7 @@ function Block({ n, title, hint, children }: { n: string; title: string; hint?: 
       <div className="flex items-baseline gap-2.5">
         <span className="text-[12px] font-extrabold text-accent tabular-nums">{n}</span>
         <div>
-          <h2 className="text-[18px] tracking-[-0.02em]">{title}</h2>
+          <h2 className="text-[18px] font-extrabold tracking-[-0.02em]">{title}</h2>
           {hint && <p className="hint text-[12px]">{hint}</p>}
         </div>
       </div>
@@ -229,7 +229,7 @@ function Toggle({ on, onChange, label, hint }: { on: boolean; onChange: (v: bool
       role="switch"
       aria-checked={on}
       onClick={() => onChange(!on)}
-      className="flex items-center justify-between gap-3 rounded-none bg-tg-secondary px-4 py-3 text-left"
+      className="flex items-center justify-between gap-3 rounded-[16px] bg-tg-secondary px-4 py-3 text-left"
     >
       <span>
         <span className="block text-[15px] font-bold">{label}</span>

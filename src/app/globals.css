@@ -8,76 +8,71 @@
 @custom-variant dark (&:where([data-scheme="dark"], [data-scheme="dark"] *));
 
 /*
- * Brand: "editorial". Warm greige paper, charcoal ink, a lime highlighter as the one loud colour,
- * a deep moss green for links and actions. Serif display type (Source Serif 4), square corners,
- * hairline rules instead of shadows. Moss 700 on paper is 8.9:1; lime is a fill and marker colour only,
- * accent-600 is its text tone.
+ * Brand: "cream + violet". A warm blush-cream field, dense violet condensed display type (Oswald),
+ * Inter for the UI, and discrete high-saturation campaign surfaces (lime, wallet blue, orchid, coral,
+ * deep teal) used as whole flat panels, never as glows. Pill buttons, rounded cards, no shadows.
+ * Violet 700 on cream is 11:1; lime is a fill colour only, accent-600 is its text tone.
  */
 @theme {
-  --color-brand-50: #eef2ea;
-  --color-brand-100: #dde6d6;
-  --color-brand-200: #bccdb1;
-  --color-brand-300: #8fae80;
-  --color-brand-400: #5f8a52;
-  --color-brand-500: #3f6c35;
-  --color-brand-600: #315a29;
-  --color-brand-700: #264820;
-  --color-brand-800: #1c3718;
-  --color-brand-900: #132711;
-  --color-accent-100: #effccb;
-  --color-accent-300: #d4fa64;
-  --color-accent-400: #c3ee3f;
-  --color-accent-500: #a3d11f;
-  --color-accent-600: #4c6600;
-  --color-pop-pink: #d4fa64;
-  --color-pop-mint: #3f6c35;
-  --color-pop-sun: #d4fa64;
-  --color-paper: #eeeae3;
-  --color-band: #e5dfd5;
-  --color-ink: #232220;
-  --color-muted: #66615a;
-  --color-surface: #f6f4ef;
-  --color-edge: #2322201f;
-  --color-edge-strong: #23222047;
-  --radius-xs: 0px;
-  --radius-sm: 0px;
-  --radius-md: 0px;
-  --radius-lg: 0px;
-  --radius-xl: 0px;
-  --radius-2xl: 0px;
-  --radius-3xl: 0px;
-  --radius-4xl: 0px;
-  --font-sans: var(--font-onest), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-serif: var(--font-serif4), "Iowan Old Style", Georgia, "Times New Roman", serif;
-  --font-display: var(--font-serif4), Georgia, "Times New Roman", serif;
+  --color-brand-50: #f6effb;
+  --color-brand-100: #ecdcf7;
+  --color-brand-200: #d9b8ef;
+  --color-brand-300: #bf8ae3;
+  --color-brand-400: #9a55cc;
+  --color-brand-500: #6f22a8;
+  --color-brand-600: #561487;
+  --color-brand-700: #460c70;
+  --color-brand-800: #3d065f;
+  --color-brand-900: #2a0442;
+  --color-accent-100: #effccf;
+  --color-accent-300: #cdf77a;
+  --color-accent-400: #baf24a;
+  --color-accent-500: #9fd62c;
+  --color-accent-600: #4b6b00;
+  --color-pop-blue: #639af9;
+  --color-pop-orchid: #d075ff;
+  --color-pop-coral: #fa4b00;
+  --color-pop-peach: #ffc0a5;
+  --color-pop-teal: #013330;
+  --color-pop-lime: #baf24a;
+  --color-paper: #fff1eb;
+  --color-band: #ffe4d8;
+  --color-ink: #242628;
+  --color-muted: #5d6066;
+  --color-surface: #ffffff;
+  --color-edge: #2426281a;
+  --color-edge-strong: #e9e4e0;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: var(--font-oswald), "Arial Narrow", ui-sans-serif, sans-serif;
+  --font-mono: var(--font-jbmono), ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-/* Dark: a warm charcoal night, same lime and moss. */
+/* Dark: a deep violet night, same campaign colours. */
 html[data-scheme="dark"] {
   color-scheme: dark;
-  --color-paper: #191816;
-  --color-band: #211f1c;
-  --color-surface: #24221f;
-  --color-ink: #ece8e0;
-  --color-muted: #a49e94;
-  --color-edge: #ece8e01f;
-  --color-edge-strong: #ece8e042;
-  --color-brand-50: #1e261b;
-  --color-brand-100: #253021;
-  --color-brand-200: #30402b;
-  --color-brand-300: #b4d79a;
-  --color-accent-100: rgb(212 250 100 / 0.14);
-  --color-accent-600: #d4fa64;
-  --color-stone-50: #211f1c;
-  --color-stone-100: #2a2824;
-  --color-stone-200: #35322d;
-  --color-stone-300: #48443d;
-  --color-stone-400: #6f6a61;
-  --color-stone-500: #8f897f;
-  --color-stone-600: #aea89e;
-  --color-stone-700: #cbc6bc;
-  --color-stone-800: #e0dcd4;
-  --color-stone-900: #ece8e0;
+  --color-paper: #140a1b;
+  --color-band: #1d1027;
+  --color-surface: #22132e;
+  --color-ink: #fff1eb;
+  --color-muted: #b6a9bf;
+  --color-edge: #ffffff1a;
+  --color-edge-strong: #33213f;
+  --color-brand-50: #2a1739;
+  --color-brand-100: #341c47;
+  --color-brand-200: #46265f;
+  --color-brand-300: #d9b8ef;
+  --color-accent-100: rgb(186 242 74 / 0.16);
+  --color-accent-600: #baf24a;
+  --color-stone-50: #1d1027;
+  --color-stone-100: #271834;
+  --color-stone-200: #332241;
+  --color-stone-300: #463355;
+  --color-stone-400: #6e5c7c;
+  --color-stone-500: #8f7f9b;
+  --color-stone-600: #b1a3bb;
+  --color-stone-700: #cfc4d5;
+  --color-stone-800: #e6dde9;
+  --color-stone-900: #fff1eb;
 }
 
 @layer base {
@@ -90,11 +85,14 @@ html[data-scheme="dark"] {
     @apply bg-paper text-ink antialiased;
   }
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-ink;
+    @apply outline-2 outline-offset-2 outline-brand-500;
   }
-  h1, h2, h3 {
+  h1, h2 {
     font-family: var(--font-display);
-    font-weight: 400;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  h3 {
     text-wrap: balance;
   }
   p, li {
@@ -102,7 +100,7 @@ html[data-scheme="dark"] {
   }
   ::selection {
     background: var(--color-accent-300);
-    color: #232220;
+    color: #242628;
   }
   time, .tabular {
     font-variant-numeric: tabular-nums;
@@ -132,33 +130,37 @@ html[data-scheme="dark"] {
   @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
 }
 
-/* Flat, square controls. Primary is the lime highlighter; it turns ink on hover. */
+/* Pill controls, flat colour, no shadows. Primary is ink; lime is the loud promo variant. */
 @utility btn {
-  @apply relative inline-flex min-h-11 items-center justify-center gap-2 rounded-none px-5 py-2 text-sm font-semibold transition-[background-color,color,box-shadow] duration-150 ease-out select-none disabled:pointer-events-none disabled:opacity-50;
+  @apply relative inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-2 text-[15px] font-semibold transition-[background-color,color,transform] duration-150 ease-out select-none active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50;
 }
 
 @utility btn-primary {
-  @apply btn bg-accent-300 text-[#232220] hover:bg-ink hover:text-accent-300;
+  @apply btn bg-ink text-white hover:bg-brand-800 dark:bg-accent-400 dark:text-[#242628] dark:hover:bg-accent-300;
+}
+
+@utility btn-lime {
+  @apply btn bg-accent-400 text-[#242628] hover:bg-accent-300;
 }
 
 @utility btn-secondary {
-  @apply btn bg-transparent text-ink shadow-[inset_0_0_0_1px_var(--color-edge-strong)] hover:bg-ink hover:text-paper hover:shadow-none;
+  @apply btn bg-surface text-ink ring-1 ring-edge hover:bg-stone-100;
 }
 
 @utility btn-danger {
-  @apply btn bg-[#b3261e] text-white hover:bg-[#8c1d17];
+  @apply btn bg-[#d93a00] text-white hover:bg-[#b83100];
 }
 
 @utility card {
-  @apply rounded-none bg-surface shadow-[inset_0_0_0_1px_var(--color-edge)];
+  @apply rounded-2xl bg-surface;
 }
 
 @utility chip {
-  @apply inline-flex items-center rounded-none px-2 py-0.5 text-xs font-semibold;
+  @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
 }
 
 @utility input {
-  @apply block min-h-12 w-full rounded-none border-0 bg-surface px-4 py-2.5 text-[15px] text-ink shadow-[inset_0_0_0_1px_var(--color-edge-strong)] transition-shadow placeholder:text-stone-400 hover:shadow-[inset_0_0_0_1px_var(--color-ink)] focus:shadow-[inset_0_0_0_2px_var(--color-ink)] focus:outline-none;
+  @apply block min-h-12 w-full rounded-xl border-0 bg-surface px-4 py-2.5 text-[15px] text-ink ring-1 ring-edge-strong transition-shadow placeholder:text-stone-400 hover:ring-brand-200 focus:ring-2 focus:ring-brand-500 focus:outline-none;
 }
 
 @utility label {
@@ -166,46 +168,44 @@ html[data-scheme="dark"] {
 }
 
 @utility h1 {
-  @apply font-display text-[34px] leading-[1.06] font-normal tracking-[-0.02em] text-ink sm:text-[52px];
+  @apply font-display text-[38px] leading-[0.98] font-semibold tracking-[-0.01em] text-brand-800 sm:text-[56px] dark:text-ink;
 }
 
 @utility h2 {
-  @apply font-display text-[26px] leading-[1.12] font-normal tracking-[-0.015em] text-ink sm:text-[34px];
+  @apply font-display text-[28px] leading-[1.02] font-semibold tracking-[-0.005em] text-brand-800 sm:text-[38px] dark:text-ink;
 }
 
 @utility display-1 {
-  @apply font-display text-[46px] leading-[1.02] font-normal tracking-[-0.03em] text-ink sm:text-[76px] lg:text-[112px];
+  @apply font-display text-[64px] leading-[0.9] font-bold tracking-[-0.015em] text-brand-800 sm:text-[104px] lg:text-[150px] dark:text-ink;
 }
 
 @utility display-2 {
-  @apply font-display text-[34px] leading-[1.05] font-normal tracking-[-0.025em] text-ink sm:text-[48px] lg:text-[60px];
+  @apply font-display text-[42px] leading-[0.95] font-semibold tracking-[-0.01em] text-brand-800 sm:text-[64px] lg:text-[80px] dark:text-ink;
 }
 
-/* Small italic serif kicker, like a byline. */
+/* Small mono kicker in a white pill. */
 @utility eyebrow {
-  @apply inline-flex items-center gap-1.5 font-serif text-[15px] font-normal text-muted italic;
+  @apply inline-flex items-center gap-1.5 rounded-full bg-surface px-3 py-1 font-mono text-[11px] font-medium tracking-[0.08em] text-ink uppercase;
 }
 
 @utility surface {
-  @apply rounded-none bg-surface shadow-[inset_0_0_0_1px_var(--color-edge)];
+  @apply rounded-[20px] bg-surface;
 }
 
-/* A section on the darker paper band, full bleed. */
 @utility band {
   @apply bg-band;
 }
 
-/* Lime highlighter on a short run of text (links, labels). */
 @utility mark {
-  @apply bg-accent-300 px-1 text-[#232220] [box-decoration-break:clone];
+  @apply rounded-full bg-accent-400 px-2 text-[#242628];
 }
 
 @utility lead {
-  @apply font-serif text-[19px] leading-[1.5] text-ink sm:text-[23px];
+  @apply text-[18px] leading-[1.5] text-ink sm:text-[21px];
 }
 
 @layer components {
-  /* <em> inside headings: a hand-drawn loop around the word. */
+  /* <em> inside headings: the word sits on a tilted lime sticker. */
   .display-1 em,
   .display-2 em,
   .h1 em,
@@ -213,36 +213,32 @@ html[data-scheme="dark"] {
   .accent-em em {
     font-style: normal;
     color: inherit;
-    padding: 0 0.16em;
-    margin: 0 -0.08em;
-    white-space: nowrap;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' preserveAspectRatio='none'%3E%3Cpath d='M118 9C70 3 14 10 6 30s58 27 112 24 79-14 74-28S150 3 92 7' fill='none' stroke='%23232220' stroke-width='1.6' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
-    box-decoration-break: clone;
-    -webkit-box-decoration-break: clone;
+    display: inline-block;
+    line-height: 0.92;
+    padding: 0.03em 0.1em 0.06em;
+    background: var(--color-accent-400);
+    border-radius: 0.14em;
   }
   html[data-scheme="dark"] .display-1 em,
   html[data-scheme="dark"] .display-2 em,
   html[data-scheme="dark"] .h1 em,
   html[data-scheme="dark"] .h2 em,
   html[data-scheme="dark"] .accent-em em {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' preserveAspectRatio='none'%3E%3Cpath d='M118 9C70 3 14 10 6 30s58 27 112 24 79-14 74-28S150 3 92 7' fill='none' stroke='%23d4fa64' stroke-width='1.6' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+    color: #242628;
   }
-  /* Loop in lime, for headings on dark ground. */
-  .em-lime em {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' preserveAspectRatio='none'%3E%3Cpath d='M118 9C70 3 14 10 6 30s58 27 112 24 79-14 74-28S150 3 92 7' fill='none' stroke='%23d4fa64' stroke-width='1.6' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") !important;
-  }
-  /* The warm variant is the lime highlighter instead of the loop. */
+  /* Warm variant: an orchid sticker. */
   .em-warm em {
-    background: linear-gradient(transparent 58%, var(--color-accent-300) 58%, var(--color-accent-300) 92%, transparent 92%);
-    margin: 0;
-    padding: 0 0.04em;
-    color: inherit;
+    background: var(--color-pop-orchid) !important;
+    color: #242628 !important;
   }
-  html[data-scheme="dark"] .em-warm em {
-    background: linear-gradient(transparent 58%, rgb(212 250 100 / 0.35) 58%, rgb(212 250 100 / 0.35) 92%, transparent 92%);
+  /* On a dark campaign panel: lime text, no sticker. */
+  .em-lime em {
+    background: none !important;
+    color: var(--color-accent-400) !important;
+    padding: 0;
   }
 }
 
 @utility prose-text {
-  @apply font-serif text-[17px] whitespace-pre-line leading-[1.6] text-stone-700;
+  @apply whitespace-pre-line leading-relaxed text-stone-700;
 }

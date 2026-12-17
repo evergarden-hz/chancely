@@ -55,20 +55,20 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
 
         <div className="mt-10 grid items-start gap-6 lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-10">
           <aside className="space-y-3 lg:sticky lg:top-24">
-            <div className="relative overflow-hidden rounded-none bg-brand-800 p-6 text-white">
+            <div className="relative overflow-hidden rounded-[28px] bg-brand-800 p-6 text-white">
               <div aria-hidden className="pointer-events-none absolute -right-10 -bottom-16 size-48 rounded-full bg-accent-400/30 blur-3xl" />
               <div className="relative flex items-baseline justify-between text-[13px] font-bold">
                 <span className="text-white/80">{t("filled")}</span>
                 <span className="text-[22px] font-extrabold tabular-nums">{pct}%</span>
               </div>
               <div className="relative mt-2 h-2 overflow-hidden rounded-full bg-white/15">
-                <div className="h-full rounded-none bg-accent-400" style={{ width: `${pct}%` }} />
+                <div className="h-full rounded-full bg-accent-400" style={{ width: `${pct}%` }} />
               </div>
               <p className="relative mt-4 text-[12px] leading-snug text-white/75">{t("private")}</p>
             </div>
-            <nav aria-label={t("sections")} className="hidden rounded-none bg-surface p-2 shadow-[inset_0_0_0_1px_var(--color-edge)] lg:block">
+            <nav aria-label={t("sections")} className="hidden rounded-[22px] bg-surface p-2  lg:block">
               {nav.map(([id, label, done]) => (
-                <a key={id} href={`#${id}`} className="flex items-center gap-2 rounded-none px-3 py-2 text-[14px] font-semibold text-stone-600 hover:bg-stone-50 hover:text-ink">
+                <a key={id} href={`#${id}`} className="flex items-center gap-2 rounded-[12px] px-3 py-2 text-[14px] font-semibold text-stone-600 hover:bg-stone-50 hover:text-ink">
                   <span className={`size-2 rounded-full ${done ? "bg-open" : "bg-stone-300"}`} />
                   {label}
                 </a>
@@ -84,9 +84,9 @@ export default async function ApplyProfilePage({ params }: { params: Promise<{ l
             <DocumentsBlock documents={data.documents} usedBytes={data.usedBytes} />
             <Block n="07" id="achievements" title={t("achievements")}>
               <div className="flex flex-wrap items-center gap-4">
-                <span className="grid size-12 place-items-center rounded-none bg-accent-100 text-accent-600"><IconMedal className="size-6" /></span>
+                <span className="grid size-12 place-items-center rounded-[16px] bg-accent-100 text-accent-600"><IconMedal className="size-6" /></span>
                 <p className="min-w-[12rem] flex-1 text-[14px] text-muted">{t("achievementsText", { n: achievements.length })}</p>
-                <Link href="/portfolio" className="btn-secondary rounded-none">{t("toPortfolio")} <IconArrowRight className="size-4" /></Link>
+                <Link href="/portfolio" className="btn-secondary rounded-[14px]">{t("toPortfolio")} <IconArrowRight className="size-4" /></Link>
               </div>
             </Block>
             <ExtensionBlock

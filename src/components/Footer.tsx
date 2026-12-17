@@ -13,24 +13,25 @@ export async function Footer() {
     { title: t("footer.project"), links: [{ href: "/privacy", label: t("nav.privacy") }, ...(tg ? [{ href: tg, label: t("footer.bot"), external: true }] : [])] },
   ];
   return (
-    <footer className="overflow-hidden bg-band pt-16">
+    <footer className="overflow-hidden px-3 pb-3 sm:px-4 sm:pb-4">
+      <div className="mx-auto max-w-[1440px] overflow-hidden rounded-[36px] bg-brand-800 pt-16 text-white">
       <div className="container-page grid gap-10 pb-6 sm:grid-cols-[1.4fr_repeat(3,1fr)]">
         <div>
-          <Link href="/" className="text-ink">
+          <Link href="/" className="[&_span]:!text-white">
             <Wordmark />
           </Link>
-          <p className="mt-4 max-w-xs font-serif text-[16px] leading-relaxed text-muted">{t("footer.about", { brand: BRAND })}</p>
+          <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-white/70">{t("footer.about", { brand: BRAND })}</p>
         </div>
         {cols.map((c) => (
           <nav key={c.title} aria-label={c.title}>
-            <p className="font-serif text-[15px] text-muted italic">{c.title}</p>
+            <p className="font-mono text-[11px] tracking-[0.08em] text-accent-400 uppercase">{c.title}</p>
             <ul className="mt-3 space-y-2.5">
               {c.links.map((l) => (
                 <li key={l.href}>
                   {l.external ? (
-                    <a href={l.href} target="_blank" rel="noopener noreferrer" className="font-serif text-[17px] text-ink underline decoration-edge-strong underline-offset-4 hover:decoration-ink">{l.label}</a>
+                    <a href={l.href} target="_blank" rel="noopener noreferrer" className="text-[15px] text-white/85 hover:text-accent-400">{l.label}</a>
                   ) : (
-                    <Link href={l.href} className="font-serif text-[17px] text-ink underline decoration-edge-strong underline-offset-4 hover:decoration-ink">{l.label}</Link>
+                    <Link href={l.href} className="text-[15px] text-white/85 hover:text-accent-400">{l.label}</Link>
                   )}
                 </li>
               ))}
@@ -40,10 +41,11 @@ export async function Footer() {
       </div>
       <p
         aria-hidden
-        className="pointer-events-none mt-10 -mb-[0.22em] text-center font-serif text-[21vw] leading-none tracking-[-0.05em] text-ink/[0.07] select-none lg:text-[260px]"
+        className="pointer-events-none mt-10 -mb-[0.16em] text-center font-display text-[24vw] leading-none font-bold tracking-[-0.01em] text-accent-400 select-none lg:text-[300px]"
       >
-        Go<span className="italic">Chance</span>
+        {BRAND}
       </p>
+      </div>
     </footer>
   );
 }

@@ -11,7 +11,7 @@ const LANG_NAME: Record<string, string> = { uz: "Oʻzbekcha", ru: "Русски�
 
 function Check({ name, value, checked, label }: { name: string; value: string; checked: boolean; label: string }) {
   return (
-    <label className="group inline-flex cursor-pointer items-center gap-1.5 rounded-none bg-surface px-3.5 py-2 text-[14px] font-semibold text-ink shadow-[inset_0_0_0_1px_var(--color-edge)] transition-colors select-none hover:bg-stone-50 has-checked:bg-brand-700 has-checked:text-white has-checked:shadow-none has-focus-visible:ring-2 has-focus-visible:ring-brand-500 has-focus-visible:ring-offset-2">
+    <label className="group inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-surface px-3.5 py-2 text-[14px] font-semibold text-ink ring-1 ring-edge transition-colors select-none hover:bg-stone-50 has-checked:bg-brand-700 has-checked:text-white has-checked:shadow-none has-focus-visible:ring-2 has-focus-visible:ring-brand-500 has-focus-visible:ring-offset-2">
       <input type="checkbox" name={name} value={value} defaultChecked={checked} className="sr-only" />
       <IconCheck className="-ml-1 hidden size-4 group-has-checked:block" />
       {label}
@@ -21,7 +21,7 @@ function Check({ name, value, checked, label }: { name: string; value: string; c
 
 function Toggle({ name, checked, label, hint }: { name: string; checked: boolean; label: string; hint?: string }) {
   return (
-    <label className="flex cursor-pointer items-center justify-between gap-4 rounded-none bg-stone-50 px-4 py-3.5">
+    <label className="flex cursor-pointer items-center justify-between gap-4 rounded-[16px] bg-stone-50 px-4 py-3.5">
       <span>
         <span className="block text-[15px] font-bold text-ink">{label}</span>
         {hint && <span className="block text-[13px] text-muted">{hint}</span>}
@@ -38,7 +38,7 @@ export function Block({ n, title, hint, id, children }: { n: string; title: stri
       <div className="flex items-baseline gap-3">
         <span className="text-[13px] font-extrabold text-accent-500 tabular-nums">{n}</span>
         <div>
-          <h2 className="text-[20px] tracking-[-0.03em] text-ink">{title}</h2>
+          <h2 className="text-[20px] font-extrabold tracking-[-0.03em] text-ink">{title}</h2>
           {hint && <p className="mt-0.5 text-[13px] text-muted">{hint}</p>}
         </div>
       </div>
@@ -121,8 +121,8 @@ export function ProfileForm({ user, countries, locale }: { user: AppUser; countr
           </div>
         </Block>
 
-        <div className="sticky bottom-3 z-10 flex items-center gap-3 rounded-none bg-surface/90 p-3 shadow-[0_20px_40px_-20px_rgb(15_31_25/0.35),0_0_0_1px_rgb(15_31_25/0.06)] backdrop-blur">
-          <button className="btn-primary h-12 rounded-none px-7 text-[15px]" disabled={pending}>{t("profile.save")}</button>
+        <div className="sticky bottom-3 z-10 flex items-center gap-3 rounded-[20px] bg-surface/90 p-3 ring-1 ring-edge backdrop-blur">
+          <button className="btn-primary h-12 rounded-[14px] px-7 text-[15px]" disabled={pending}>{t("profile.save")}</button>
           <span aria-live="polite" className="text-[14px] font-semibold">
             {state.ok && !pending && <span className="inline-flex items-center gap-1 text-open"><IconCheck className="size-4" /> {t("profile.saved")}</span>}
             {state.error && <span className="text-red-700">{t(`errors.${state.error}`)}</span>}
@@ -130,7 +130,7 @@ export function ProfileForm({ user, countries, locale }: { user: AppUser; countr
         </div>
       </form>
 
-      <details className="group mt-10 rounded-none border-2 border-dashed border-red-200 p-5 sm:p-6">
+      <details className="group mt-10 rounded-[24px] border-2 border-dashed border-red-200 p-5 sm:p-6">
         <summary className="flex cursor-pointer list-none items-center gap-2 text-[15px] font-extrabold text-red-800 [&::-webkit-details-marker]:hidden">
           <IconTrash className="size-[18px]" /> {t("profile.danger")}
           <IconChevronDown className="ml-auto size-4 transition-transform group-open:rotate-180" />
@@ -139,7 +139,7 @@ export function ProfileForm({ user, countries, locale }: { user: AppUser; countr
         <form action={delAction} className="mt-4 flex flex-col gap-2 sm:flex-row">
           <input type="hidden" name="locale" value={locale} />
           <input name="confirm" placeholder="DELETE" autoComplete="off" className="input sm:max-w-48" aria-label={t("profile.deleteConfirm")} />
-          <button className="btn-danger rounded-none" disabled={deleting}>{t("profile.delete")}</button>
+          <button className="btn-danger rounded-[14px]" disabled={deleting}>{t("profile.delete")}</button>
         </form>
         <p className="mt-2 text-[12px] text-muted">{t("profile.deleteConfirm")}</p>
         {delState.error && <p className="mt-2 text-sm text-red-700">{t(`errors.${delState.error}`)}</p>}

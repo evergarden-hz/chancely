@@ -27,17 +27,17 @@ export default async function StoriesPage({ params, searchParams }: { params: Pr
       <h1 className="display-2 mt-3">{t.rich("titleRich", { em: (c) => <em>{c}</em> })}</h1>
       <p className="mt-4 max-w-xl text-[16px] leading-relaxed text-muted">{t("lead")}</p>
       <Link href={user ? "/stories/new" : `/login?next=/${locale}/stories/new`} className="btn-primary mt-5 inline-flex">{t("share")}</Link>
-      {note && <p className="mt-4 max-w-xl rounded-none bg-brand-50 px-4 py-2.5 text-[14px] text-ink">{note}</p>}
+      {note && <p className="mt-4 max-w-xl rounded-[14px] bg-brand-50 px-4 py-2.5 text-[14px] text-ink">{note}</p>}
 
       {mine.length > 0 && (
         <section className="mt-8 max-w-3xl">
-          <h2 className="text-[17px] text-ink">{t("mine")}</h2>
+          <h2 className="text-[17px] font-extrabold text-ink">{t("mine")}</h2>
           <ul className="mt-3 space-y-2">
             {mine.map((m) => (
               <li key={m.id} className="surface p-4 text-[14px]">
                 <p className="flex flex-wrap items-center gap-2">
                   <b className="text-ink">{m.opp?.title ?? "—"}</b>
-                  <span className="rounded-none bg-stone-100 px-2 py-0.5 text-[12px] font-bold text-stone-600">{t(`status_${m.status}`)}</span>
+                  <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[12px] font-bold text-stone-600">{t(`status_${m.status}`)}</span>
                   <form action={deleteStoryAction} className="ml-auto"><input type="hidden" name="id" value={m.id} /><button className="text-[12px] font-bold text-red-700 hover:underline dark:text-red-400">{t("delete")}</button></form>
                 </p>
                 {m.review_note && <p className="mt-1 text-[13px] text-muted">{m.review_note}</p>}
